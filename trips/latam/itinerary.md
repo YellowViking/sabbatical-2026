@@ -17,7 +17,7 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 
 | Dates | Stop (nights) | Dorm pick: total, channel | Private alt (location first) | Getting there | Guide |
 |---|---|---|---|---|---|
-| Day 1 → 5 | **Rio de Janeiro** (4) | Discovery Hostel, Glória (location 9.6, privacy curtains, social), $77, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Copacabana by BRT + metro | [→](guides/rio-de-janeiro.md) |
+| Day 1 → 5 | **Rio de Janeiro** (4) | Discovery Hostel, Glória, 9-bed dorm (location 9.6, curtains, social, breakfast), $70, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Copacabana by BRT + metro | [→](guides/rio-de-janeiro.md) |
 | Day 5 → 7 | **Ilha Grande** (2) | Balaio Hostel (location 9.7, curtains), $41, Booking | Blue Door Brasil, $95 | 07:00 Costa Verde to Conceição de Jacareí + 09:30 Porto Real flex boat → Abraão 09:50, ≈ $23 (05:00 bus + 08:00 state ferry is $13; door-to-door van $44) | [→](guides/ilha-grande.md) |
 | Day 7 → 8 | **Paraty** (1) | Hostel Morada do Sol (location 9.2, curtained bunks), $18, Booking | Casa Nossa, $25 | Ferry + Colitur bus | [→](guides/paraty.md) |
 | Day 8 → 10 | **São Paulo** (2) | Lamparina (location 9.5, curtains, stove), $29, Booking | Zen Hostel Brasil, $42 | ✅ Reunidas 09:00 → 15:40, $19.89 (MASP is free on Tuesdays) | [→](guides/sao-paulo.md) |
@@ -28,13 +28,13 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 | Day 15 → 17 | **Florianópolis** (2) | Pequi Hostel (location 9.8, curtains; quiet hours, kitchen), $32, Booking | | Bus 2120 Rita Maria → Lagoa (44 min) | [→](guides/florianopolis.md) |
 | Day 17 → 19 | **Porto Alegre** (2, Christmas) | ⚠️ No dorm with curtains: Espaço Semente private single (location 10), $30, Booking | backup: Nick Hostel men-only dorm, $21 | ✅ Nordeste Florianópolis 08:00 → 14:25, R$178.99 (≈ $30); leave the bag at the hostel on Day 19 (the Rodoviária's left-luggage shuts at 20:00 on Saturdays) | [→](guides/porto-alegre.md) |
 | Day 19 → 20 | night bus | — | — | ✅ Planalto Porto Alegre 23:30 → Chuí 09:00, R$267.95 ($45) | [→](guides/porto-alegre.md) |
-| Day 20 → 21 | **Punta del Diablo** (1) | Mar de Fondo Hostel (location 9.6; kitchen; ⚠️ no curtains, none in town pass), $26, Booking | | ✅ COT Chuy 11:30 → Punta del Diablo 12:15; Santa Teresa park free | [→](guides/punta-del-diablo.md) |
+| Day 20 → 21 | **Punta del Diablo** (1) | Mar de Fondo Hostel private double (no dorm in town has curtains; terrace, kitchen), $66, Booking | | ✅ COT Chuy 11:30 → Punta del Diablo 12:15; Santa Teresa park free | [→](guides/punta-del-diablo.md) |
 | Day 21 → 23 | **Cabo Polonio** (2) | Hostel Albatros (location 9.5; kitchen; ⚠️ no curtains, none in the village), $70, Booking | | From Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → gate 14:30) + 4x4 truck $12 return; no ATM | [→](guides/cabo-polonio.md) |
 | 30 Dec → 1 Jan | **Montevideo**, New Year (2) | MedioMundo Hostel (location 9.4, curtains; no NYE surcharge), $50, Booking | | | [→](guides/montevideo.md) |
 | Day 25 | Colonia stopover → ferry → night bus | — | — | COT 09:30 → Colonia 12:20, $14; ✅ Colonia Express 18:00 → BA 19:15, $48; El Práctico 22:20 → Córdoba 07:10, $44 | [→](guides/colonia.md) |
 | Day 26 → 33 | **Córdoba** (2 + 1) + **Los Gigantes refugio** (2) + **Cerro Champaquí** (2, added 27 Nov) | Aldea Hostel, 3 nights $41, Booking; Club Andino refugio Day 28 → 30 (price on request); Champaquí: Valle del Tabaquillo refuge 7 → 8 (WhatsApp) + Hostel La Resolana, Villa Alpina, 8 → 9, $22 | | Free Condorito day trip Day 27 by COATA; Sarmiento bus to Los Gigantes Mon/Wed only; Champaquí: Lep to Villa General Belgrano + remís, free online declaration (guide optional) | [→](guides/cordoba.md) |
 | Day 33 → 34 | night bus + Aconquija bus | — | — | Córdoba → Tucumán overnight; Aconquija 06:00 → Cafayate via Tafí | [→](guides/cafayate.md) |
-| Day 34 → 36 | **Cafayate** (2) | Hostel Alelí private double (location 9.8; no dorm with curtains), $33, Booking | La Montaña B&B, $86 | | [→](guides/cafayate.md) |
+| Day 34 → 36 | **Cafayate** (2) | Hostel Alelí private economy quadruple (location 9.8; no dorm with curtains), $29, Booking | La Montaña B&B, $86 | | [→](guides/cafayate.md) |
 | Day 36 → 38 | **Salta** (2) | Hostel Marilian (location 9.4, curtains), $24, Booking | Casa Puka (curtains), $22.94 (backup) | ✅ Flecha Bus 11:30 → 15:20, ≈ $18 | [→](guides/salta.md) |
 | Day 38 → 41 | **Tilcara** (1) + **Iruya** (1, new 26 Nov) + **Purmamarca** (1) | Casa Atelier double $35 + Hospedaje Ale (private; Iruya has no dorms) $37 + MiskyPacha double $31 (no dorms with curtains in these villages), Booking | Nido de Cóndores (quiet), $65 | Humahuaca → Iruya 08:20 (≈ 3 h, gravel road; can wash out in January) | [→](guides/quebrada-de-humahuaca.md) |
 | Day 41 | over the Andes | — | — | ✅ **Andesmar Purmamarca 03:40 → San Pedro 11:30**, ARS 120,000 (Plataforma10, 26 Nov) | [→](guides/san-pedro-de-atacama.md) |
@@ -54,12 +54,12 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 | Day 64 → 67 | **Boquete** (3, Carnaval) | ONDA Boquete (location 9.7, curtains), $99.76 Agoda ($112 Booking) | | ✈ Air Panama 7P670 Albrook 07:15 → David on Carnaval Tuesday (Mon–Sat service), $67 (24 Nov) | [→](guides/boquete.md) |
 | Day 67 → 71 | **San Gerardo de Rivas** (3, +1 on 27 Nov) + **Chirripó** (Base Crestones, Day 69 → 70) ⚠️ SINAC showed **0 permits** for every February night on 27 Nov: watch for cancellations. **No permit → [Bocas del Toro](guides/bocas-del-toro.md) instead** (Day 67 is Filthy Friday) | Casa Colibri Chirripó (location 9.8; ⚠️ curtains unverified, the only dorm), $127 (3 nights around the Crestones night), Booking | | ✅ Tracopa Paso Canoas 08:00 → San Isidro; ✅ 14:30 bus → San Gerardo | [→](guides/san-gerardo-de-rivas.md) |
 | ↳ Plan B: Day 67 → 70 | **Bocas del Toro** (3; only if no Chirripó permit by **Day 54**; Filthy Friday on Day 67), then Uvita from Day 70 (+1 night) | Bambuda Bocas Town (location 9.2, curtains; no guest kitchen, live music), ≈ $147 incl. tax, Booking; budget backup Spanish by the Sea $53.46 (no curtains) | | 🚐 Hello Travel Boquete 08:00 → Bocas ≈ 12:30, $30 · out Day 70: 06:00 boat → David → Paso Canoas → ✅ Tracopa 13:20 → Uvita 16:30 | [→](guides/bocas-del-toro.md) |
-| Day 71 → 73 | **Uvita** (2) | Yuli Hotel (location 9.3, curtains), $90, Booking | | | [→](guides/uvita.md) |
+| Day 71 → 73 | **Uvita** (2) | Ballena Oasis Homes, whole studio (location 9.5, A/C, kitchenette), $55, Booking; dorm backup Yuli $90 (curtains); budget option Cascada Verde $23 | | | [→](guides/uvita.md) |
 | Day 73 → 75 | **Monteverde** (2) | OutBox Inn (location 9.7, curtains, kitchen), $43, Booking | Cowboy Hostel double, $66 | Buses via Quepos and Puntarenas | [→](guides/monteverde.md) |
 | Day 75 → 78 | **La Fortuna** (3) | Alpha Arenal (location 9.4, curtains, kitchen), $27, Booking | | Jeep-boat-jeep | [→](guides/la-fortuna.md) |
 | Day 78 → 80 | **Liberia / Rincón de la Vieja** (2) | Hostel Pura Vida (location 9.5, curtains), $28, Booking | | | [→](guides/rincon-de-la-vieja.md) |
 | Day 80 → 82 | **San Juan del Sur** (2) | ⚠️ No dorm passes: Lobolira, whole 1-bedroom cabin (location 9.6), $44, Booking | | CR exit $8 + Nicaragua entry ≈ $12–14 ($10 stamp + border charges), cash | [→](guides/san-juan-del-sur.md) |
-| Day 82 → 85 | **Ometepe** (3) | Hospedaje Central (private single with bath + guest kitchen, location 9.4, 8 min from the port), $45, Booking | | Ferry from San Jorge | [→](guides/ometepe.md) |
+| Day 82 → 85 | **Ometepe** (3) | Casa Caimana, private double (location 9.0, family guesthouse, garden), $26, Booking; backup Hospedaje Central $45 (A/C) | | Ferry from San Jorge | [→](guides/ometepe.md) |
 | Day 85 → 87 | **Granada** (1) + **Laguna de Apoyo** (1, new 26 Nov) | De Boca en Boca (location 9.8, curtains) $14 + Coco Bay private double, shared bath (location 9.6; the dorm has no curtains) $40, Booking | | Masaya volcano at night on Day 85 ($10 + ≈ $5 ride up) | [→](guides/granada.md) |
 | Day 87 → 90 | **León** (3) | Poco a Poco Hostel, 6-bed dorm (location 9.5, curtains), $36, Booking | | Telica closed; El Hoyo overnight instead | [→](guides/leon.md) |
 | Day 90 → 93 | **Estelí** (3) + **Somoto Canyon** day trip Day 92 (added 27 Nov) | Melody 78 private double (location 9.5; the dorm has no curtains), $81 (3 nights), Booking | Casa Vínculos, $108 (3 nights) | ✅ León 05:20 → Estelí ≈ 08:20, C$110; guided Tisey and Miraflor days; ✅ Somoto: 05:30 bus C$46 + $30 tour | [→](guides/esteli.md) |
@@ -127,24 +127,31 @@ Every stay or leg that falls on a holiday has a backup: either shifted dates or 
 
 ## Getting to the beds (Google Maps, 24 Nov; terminals corrected 26 Nov)
 
-> ⚠️ **2 Dec:** many picks changed in the curtain re-check (see the table above and each guide). Rows below still describe the older picks where they differ; each guide has the current walk times.
+> **Updated 2 Dec** for the re-checked picks (Google Maps routes recomputed by the map agents; every guide's map and walk times now match its pick).
 Every guide's booking table now has a **Getting there** column: the property found on Google Maps and routed from where you arrive (bus terminal, pier, airport) at midday on the check-in date, with a one-click Maps route. **Picks that aren't a simple walk:**
 
 | Stop | Bed | How |
 |---|---|---|
-| [Arequipa](guides/arequipa.md) | Dorm pick: Econunay | 🚕 taxi/rideshare ≈ 17 min from the bus terminal (walk 1 hr 3 min, 4.2 km); centre 12 min on foot |
-| [Colca](guides/colca-canyon.md) | Sangalle backup: Oasis Paraíso Ecolodge | 🥾 **hike only**: trail down from Cabanaconde; Google Maps walk 1 hr 38 min (5.4 km) |
-| [Colca](guides/colca-canyon.md) | Sangalle oasis, Day 55 → 56: Paraíso Las Palmeras - Sangalle | 🥾 **hike only**: trail down from Cabanaconde (guide: ≈ 2–3 h down, 3–4 h back up at dawn); Google Maps walk 1 hr 34 min (5.1 km) |
-| [Foz do Iguaçu](guides/foz-do-iguacu.md) | Dorm pick: Hostel Bambu | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 10 min on foot |
-| [Isla del Sol](guides/copacabana-isla-del-sol.md) | Isla del Sol backup: Hostal Inti Wayra | 🥾 boat to Yumani pier, then a steep stairway walk; Google Maps walk 15 min (600 m) |
-| [Isla del Sol](guides/copacabana-isla-del-sol.md) | Isla del Sol, Day 52 → 53: Inti Wasi Lodge | 🥾 boat to Yumani pier, then a steep stairway walk; Google Maps walk 13 min (600 m) |
-| [León](guides/leon.md) | Dorm pick: Casa Lula | 🚕 taxi/rideshare ≈ 11 min from the bus terminal (walk 28 min, 2.1 km); centre 5 min on foot |
-| [La Paz](guides/la-paz.md) | Dorm pick: La Casa Bonita | 🚕 taxi/rideshare ≈ 29 min from El Alto airport; Google has no bus data here, so local minibus/colectivo (ask locally); centre 18 min on foot |
-| [Panama City](guides/panama-city.md) | Dorm pick: El Machico Hostel | 🚕 taxi/rideshare ≈ 33 min from Tocumen airport; or Metro Line 2 → Line 1 from the airport ($0.85, see the guide); ℹ️ outside the centre (56 min on foot, buses run) |
-| [Puno](guides/puno.md) | Dorm pick: Kantaya Hostel | 🚕 taxi/rideshare ≈ 10 min from the bus terminal (walk 28 min, 1.9 km); centre 6 min on foot |
-| [Potosí](guides/potosi.md) | Pick (private): Los Faroles Hostal | 🚕 taxi/rideshare ≈ 19 min from the new bus terminal (walk 1 hr 9 min, 4.2 km); Google has no bus data here, so local minibus/colectivo (ask locally); centre 6 min on foot |
-| [Sucre](guides/sucre.md) | Dorm pick: Villa Oropeza Hostel | 🚕 taxi/rideshare ≈ 12 min from the bus terminal (walk 31 min, 2.2 km); Google has no bus data here, so local minibus/colectivo (ask locally); centre 5 min on foot |
-| [Uvita](guides/uvita.md) | Dorm pick: Hostel Cascada Verde | 🚕 taxi/rideshare ≈ 5 min from the Costanera bus stop (walk 33 min, 2.2 km) |
+| [Rio de Janeiro](guides/rio-de-janeiro.md) | Dorm pick: Discovery Hostel (Glória) | BRT + metro L2 from GIG ≈ 1 h 30, then 🚶 2 min (130 m) from Glória metro; Escadaria Selarón 11 min on foot |
+| [São Paulo](guides/sao-paulo.md) | Dorm pick: Lamparina Hostel | 🚌 42 min from Tietê bus terminal (Metrô L1 → L2 to Sumaré, then 🚶 6 min); centre 8 min on foot |
+| [Curitiba](guides/curitiba.md) | Dorm pick: Bela Curitiba Hostel | 🚌 23 min from the Rodoferroviária (walk 12 min → bus 462; 🚶 34 min, 2.4 km); Jardim Botânico 5 min on foot |
+| [Foz do Iguaçu](guides/foz-do-iguacu.md) | Dorm pick: The Lodge Iguassu (capsules) | 🚕 12 min (4.4 km) from the Rodoviária Internacional; centre (TTU) 29 min on foot |
+| [Florianópolis](guides/florianopolis.md) | Dorm pick: Pequi Hostel | 🚌 56 min from Rita Maria bus station (walk 12 min → bus 320 → walk 6 min; taxi ≈ 25 min); Lagoa centrinho on the doorstep |
+| [Porto Alegre](guides/porto-alegre.md) | Private pick: Espaço Semente Poa Lírio (no dorm has curtains) | 🚌 25 min from the Rodoviária (bus 491; 🚶 34 min, 2.4 km; 🚕 10 min); Redenção park 🚶 19 min |
+| [Punta del Diablo](guides/punta-del-diablo.md) | Private pick: Mar de Fondo Hostel double | 🚕 ≈ 7 min from the bus terminal (walk 30 min, 2.3 km); fishermen's beach 8 min on foot |
+| [Cabo Polonio](guides/cabo-polonio.md) | Dorm pick: Hostel Albatros (⚠️ no curtains; decision pending) | 🚚 4x4 truck from the park gate, then 🚶 5 min (350 m) from the truck stop |
+| [Montevideo](guides/montevideo.md) | Dorm pick: MedioMundo Hostel | 🚌 13 min by bus 407 from Tres Cruces (walk 30 min); ℹ️ outside the centre (46 min on foot, buses run) |
+| [Córdoba](guides/cordoba.md) | Dorm pick: Aldea Hostel Córdoba | 🚌 14 min (bus 29) from the bus terminal (walk 32 min); centre 16 min on foot |
+| [Sucre](guides/sucre.md) | Dorm pick: Villa Oropeza Hostel | 🚕 ≈ 12 min from the bus terminal (walk 31 min, 2.2 km); centre 5 min on foot |
+| [Potosí](guides/potosi.md) | Pick (private): Los Faroles Hostal | 🚕 ≈ 19 min from the new bus terminal (walk 1 hr 9 min, 4.2 km); local minibuses run (no Google bus data) |
+| [La Paz](guides/la-paz.md) | Dorm pick: Raven La Paz | 🚕 ≈ 35 min (9.6 km) from El Alto airport (bus terminal 🚕 ≈ 18 min); Plaza San Francisco 38 min on foot |
+| [Isla del Sol](guides/copacabana-isla-del-sol.md) | Isla del Sol, Day 55 → 56: Inti Wasi Lodge | 🥾 boat to Yumani pier, then a steep stairway walk; Google Maps walk 13 min (600 m) |
+| [Puno](guides/puno.md) | Dorm pick: Kantaya Hostel | 🚕 ≈ 10 min from the bus terminal (walk 28 min, 1.9 km); centre 6 min on foot |
+| [Colca](guides/colca-canyon.md) | Sangalle oasis, Day 58 → 59: Paraíso Las Palmeras | 🥾 **hike only**: trail down from Cabanaconde, 🥾 1 h 34 min (5.1 km) on Google; ≈ 2–3 h down, 3–4 h back up at dawn |
+| [Arequipa](guides/arequipa.md) | Dorm pick: Way Kap Hostel | 🚕 ≈ 12 min from the Terminal Terrestre (walk 53 min, 3.6 km); Plaza de Armas 5 min on foot |
+| [Panama City](guides/panama-city.md) | Dorm pick: El Machico Hostel | 🚕 ≈ 33 min from Tocumen airport (or Metro, $0.85); ℹ️ 56 min on foot to the centre, buses run |
+| [Uvita](guides/uvita.md) | Pick: Ballena Oasis Homes (studio) | 🚶 28 min (2.1 km) from the Costanera bus stop (taxi ≈ 5 min); park entrance 11 min on foot |
+| [León](guides/leon.md) | Dorm pick: Poco a Poco Hostel | 🚶 28 min (2.1 km) from La Terminal (taxi ≈ 11 min); cathedral 8 min on foot |
 
 **26 Nov correction:** in 19 stops the routes had started from the town's centre point instead of the real bus terminal, pier or metro station. They now start from the terminal Google Maps names (e.g. León's La Terminal, Puno's Terminal Terrestre, Liberia's Terminal Municipal, Siqueira Campos metro in Rio). León and Puno picks are now a short taxi ride from the terminal; Boquete's, Colonia's and San Juan del Sur's are now short walks.
 
@@ -183,8 +190,8 @@ Every bed in the guides' **Book** tables shows its **location** score: Booking.c
 Each guide's private alternative was already chosen location-first, and all of them score 9.2 or higher (San Gerardo's El Pelícano isn't scored).
 
 ## Money
-**Expected spend ≈ $7.3–7.9k** (≈ $78–84/day all-in). **Carry ≈ $8.8k**, which includes a ≈ $1k private-room buffer. *(27 Nov: +6 hub nights, the San Blas tour ($193 + $25 fees) and its extra night, home Day 94. 2 Dec: every bed re-checked for location ≥ 9.0 then curtains, +$217.)*
-- **Living ≈ $4.20k** (≈ $45/day). Beds at the picks come to ≈ $1.76k for Day 1 → 94.
+**Expected spend ≈ $7.3–7.9k** (≈ $78–84/day all-in). **Carry ≈ $8.8k**, which includes a ≈ $1k private-room buffer. *(27 Nov: +6 hub nights, the San Blas tour ($193 + $25 fees) and its extra night, home Day 94. 2 Dec: every bed re-checked (location ≥ 9.0, curtains, reviews, then the cheapest passing bed), +$199.)*
+- **Living ≈ $4.18k** (≈ $45/day). Beds at the picks come to ≈ $1.74k for Day 1 → 94.
 - **Transport ≈ $1.33–1.68k.**
 - **Uyuni tour ≈ $0.3k.**
 - **Fees and admin ≈ $0.72–0.86k** (incl. Cerro Toco and the Somoto tour).

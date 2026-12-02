@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Optional route C · Day 60 → 64 · night bus + 3 nights · an open option, not yet the plan**<br>
 > 🏞️ Overland up the coast: the desert oasis at Huacachina, then the Ballestas islands and the Paracas reserve<br>
-> 🛏️ **Hostal Huacachina Sunset** (dorm $15) · **Hostel Killamoon Centro**, Paracas (dorm $14) · **Tupac Hostel**, Lima airport (dorm $9.90)<br>
+> 🛏️ **Banana's Adventure Hostel** (dorm $22, curtains, location 9.7) · **SG Paracas Hostel** (dorm $9, curtains, location 9.7) · **Chakana Family Home**, Lima airport (private room $21, location 9.1; no airport dorm passes)<br>
 > 🚌 **In:** night bus Arequipa → Ica, Day 60 · ✈ **Out:** Copa Lima → Panama City on United miles, Day 64 10:30
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJAvE9IScAqsuXycfQtjOexJVmq81_mut80PkZLw_vqmZuAbTLio3DZckjgwtEjPg8gnZ3ExjEhjQw7SPOKDclPrSb9o3sdeAN1knk0KsqLhwY4VPTuCadECNXXynwDIGcHNMApNDo6Ho=w1200-h360-p-k-no" alt="The Huacachina oasis and its lagoon ringed by sand dunes at dusk" width="100%">
@@ -16,18 +16,19 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 - The desert oasis at Huacachina and the Ballestas islands at Paracas.
 - Then **Copa Lima → Panama City on United miles** (17,500 + $31.49 saver), avoiding the two-ticket connection risk entirely.
 - **Cost:** +2 to +3 days (spare days 12 → 9–10) and one Arequipa night. It brings back the Peru coast that the route model had dropped.
+- ⚠️ **Clash:** option C has you in Paracas on Day 62 → 63, the same nights as the current plan's San Blas tour. Taking C means re-planning Panama (not done here).
 
 ## 🗺️ Map
 
-![Map of Huacachina: the two beds around the lagoon and the dunes viewpoint](img/huacachina-paracas-map-2d480e9c.jpg)
+![Map of Huacachina: the pick on the lagoon, the budget backup to the east, the private alternative and the dunes viewpoint](img/huacachina-paracas-map-5fc32292.jpg)
 
-**Huacachina:** ★ **[Hostal Huacachina Sunset](https://www.google.com/maps?ftid=0x9110e300ff31a041:0xf0921de97bddabee)** (the pick, [book](https://www.hostelworld.com/hostels/p/101506/hostal-huacachina-sunset/?from=2027-02-06&to=2027-02-07&guests=1)) · **1** [La Casa de Bamboo](https://www.google.com/maps?ftid=0x9110e301403a3c2d:0x392625e54be338eb) (quieter private, [book](https://www.hostelworld.com/hostels/p/271225/la-casa-de-bamboo/?from=2027-02-06&to=2027-02-07&guests=1)) · **2** [dunes viewpoint](https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b) [🚶 1 min](https://www.google.com/maps/dir/?api=1&origin=-14.0887238,-75.76307&destination=-14.090853,-75.7631259&travelmode=walking) · the night buses stop in Ica, ≈ 10 min by taxi: [Cruz del Sur](https://www.google.com/maps?ftid=0x9110e31c802fcce9:0x74ba6bdb3bb91306), [Civa](https://www.google.com/maps?ftid=0x9110e2be6257a82f:0x1052fe15bfad8a4c) · Viajero and Wild Rover (on the map's north side) are the party hostels to avoid
+**Huacachina:** ★ **[Banana's Adventure Hostel](https://www.google.com/maps?ftid=0x9110e301adcc311d:0x356cf63fcdde20ea)** (the pick, [book](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Shambala Hostel](https://www.google.com/maps?ftid=0x9110e3d8a8c26af1:0x7028a61168003dcf) (budget backup, [🚶 23 min](https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.0868722,-75.7645255&travelmode=walking) to the lagoon, [book](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [dunes viewpoint](https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b) [🚶 6 min (450 m)](https://www.google.com/maps/dir/?api=1&origin=-14.0868722,-75.7645255&destination=-14.090853,-75.7631259&travelmode=walking) · **3** [Desert Nights Hostel](https://www.google.com/maps?ftid=0x9110e2ee93098d9f:0xec65e913b3fa3c31) (private alternative, [book](https://www.booking.com/hotel/pe/el-nuevo-desert-nights-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · the night buses stop in Ica: [Cruz del Sur](https://www.google.com/maps?ftid=0x9110e31c802fcce9:0x74ba6bdb3bb91306) [🚕 16 min (6 km)](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0868722,-75.7645255&travelmode=driving), [Civa](https://www.google.com/maps?ftid=0x9110e2be6257a82f:0x1052fe15bfad8a4c) · Viajero and Wild Rover, right next to the ★ on the north shore, are the party hostels to avoid
 
-![Terrain map of the Paracas area: Paracas town, the Islas Ballestas offshore and the Paracas National Reserve on the peninsula](img/huacachina-paracas-area-map-61ec05c7.jpg)
+![Terrain map of the Paracas area: Paracas town, the Islas Ballestas offshore and the Paracas National Reserve on the peninsula](img/huacachina-paracas-area-map-55141a60.jpg)
 
-**Paracas:** ★ **[Hostel Killamoon Centro](https://www.google.com/maps?ftid=0x9110634297e15493:0xa84a74977cc3ab5a)** ([book](https://www.hostelworld.com/hostels/p/321528/hostel-killamoon-centro/?from=2027-02-07&to=2027-02-08&guests=1)) (SGH Paracas and the [El Chaco pier](https://www.google.com/maps?ftid=0x9110633d90963d1f:0xc2d83b1455b00774) are a few hundred metres away in town) · **3** [Islas Ballestas](https://www.google.com/maps?ftid=0x911079c545bac155:0xcb277dbb79b2baf3) · **4** [Paracas National Reserve](https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439) [🚕 ≈ 21 min](https://www.google.com/maps/dir/?api=1&origin=-13.8385305,-76.2493319&destination=-13.9118585,-76.3183345&travelmode=driving) · Lima: [Tupac Hostel](https://www.google.com/maps?ftid=0x9105cef22da3fc5f:0xcdbb12f9b9fb2972) by the [airport](https://www.google.com/maps?ftid=0x9105cc3d52f51e01:0x1f75ae97fb12652c)
+**Paracas:** ★ **[SG Paracas Hostel](https://www.google.com/maps?ftid=0x9110632d76a172d1:0x56b129276726bd53)** ([book](https://www.booking.com/hotel/pe/hospedaje-san-gabriel-paracas.html?checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · in town, too close to pin: [El Chaco pier](https://www.google.com/maps?ftid=0x9110633d90963d1f:0xc2d83b1455b00774) [🚶 2 min (150 m)](https://www.google.com/maps/dir/?api=1&origin=-13.8328258,-76.2479251&destination=-13.8322905,-76.2490733&travelmode=walking), the [Cruz del Sur stop](https://www.google.com/maps?ftid=0x91106315d2216f09:0x460396a1494d97f6) [🚶 10 min (750 m)](https://www.google.com/maps/dir/?api=1&origin=-13.829573,-76.245358&destination=-13.8328258,-76.2479251&travelmode=walking), the backups [Atenas Backpacker](https://www.google.com/maps?ftid=0x911063162e8c57d5:0x21701f14875ce469) and [Kasanty House](https://www.google.com/maps?ftid=0x9110630018ee816f:0xfbb2ef880eb720da) · **4** [Islas Ballestas](https://www.google.com/maps?ftid=0x911079c545bac155:0xcb277dbb79b2baf3) · **5** [Paracas National Reserve](https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439) [🚕 ≈ 24 min](https://www.google.com/maps/dir/?api=1&origin=-13.8328258,-76.2479251&destination=-13.9118585,-76.3183345&travelmode=driving) · Lima: [Chakana Family Home](https://www.google.com/maps?ftid=0x9105cf7b4a67a2c7:0xa23ea00b73a44c18) by the [airport](https://www.google.com/maps?ftid=0x9105cc3d52f51e01:0x1f75ae97fb12652c) [🚕 11 min (4.1 km)](https://www.google.com/maps/dir/?api=1&origin=-12.03965,-77.0942917&destination=-12.0297011,-77.1162278&travelmode=driving)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps, 2 Dec): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
 **Open the live map:** [Huacachina](https://www.google.com/maps/@-14.0880,-75.7635,16z) · [Paracas](https://www.google.com/maps/@-13.83,-76.32,11z)
 
@@ -41,7 +42,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 | **Day 60** | Arequipa day, then the 🚌 **night bus to Ica** (≈ 12–13 h). Book a 160–180° lower-deck seat; keep valuables on you. |
 | **Day 61** | Arrive Ica ≈ 06:00–07:30. Take a **registered taxi from inside the terminal** to Huacachina (≈ 10 min, S/8–10 per LP); don't walk out with luggage before dawn. **Free:** climb the dunes on foot for sunset from the slopes behind the hotels, not through the buggy checkpoint. **Cheap:** rent a sandboard for S/5–8 an hour and walk up yourself (LP). Paid: buggy + sandboarding 2 h, ≈ $15–25 + S/3.60 municipal fee. |
 | **Day 62** | 🚌 Morning bus to Paracas (≈ 1 h). Afternoon: 🚲 **Paracas National Reserve** by rented bike (S/11 entry ✅ SERNANP; open 09:00–16:00, so enter by mid-afternoon). |
-| **Day 63** | ⛴️ **Islas Ballestas boat 08:00** from El Chaco pier: S/50–80 ≈ $13–22, + S/11 protected-area fee + S/5 pier tax, cash; boats run mornings only. Then 🚌 Cruz del Sur ≈ 10:40 → Lima ≈ 14:40 (⚠️ LP lists 10:40 as a *southbound* bus; see Good to know), and on to the airport (60–90 min; rush hour 16:30–20:30). Night at the airport hostel. |
+| **Day 63** | ⛴️ **Islas Ballestas boat 08:00** from El Chaco pier: S/50–80 ≈ $13–22, + S/11 protected-area fee + S/5 pier tax, cash; boats run mornings only. Then 🚌 Cruz del Sur ≈ 10:40 → Lima ≈ 14:40 (⚠️ LP lists 10:40 as a *southbound* bus; see Good to know), and on to the airport (60–90 min; rush hour 16:30–20:30). Night at Chakana Family Home, 11 min by taxi from the airport. |
 | **Day 64** | ✈ **Copa CM400 10:30 → Panama City 14:18** on miles. |
 
 ## 🔖 Book (one click)
@@ -50,13 +51,21 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive. Prices ≈ unless mar
 
 **Beds** (1 night each)
 
-| | Where | Total | Rating | Getting there | Book |
+| | Where | Total | Location | Getting there | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Huacachina, Day 61 → 62** | **Hostal Huacachina Sunset** · dorm / private | **$15** / $42 | Hostelworld 9.7 | 🚕 registered taxi from inside the Ica terminal, ≈ 10 min | [Hostelworld](https://www.hostelworld.com/hostels/p/101506/hostal-huacachina-sunset/?from=2027-02-06&to=2027-02-07&guests=1) · [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+Huacachina+Sunset&checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&selected_currency=USD) |
-| Huacachina, quieter private | **La Casa de Bamboo** · private | $45 | Hostelworld 9.4 (119) | as above | [Hostelworld](https://www.hostelworld.com/hostels/p/271225/la-casa-de-bamboo/?from=2027-02-06&to=2027-02-07&guests=1) |
-| ⭐ **Paracas, 7 → 8 Feb** | **Hostel Killamoon Centro** · dorm | **$14** | Hostelworld 9.1 (210); Booking 6% below 7 | 🚌 bus from Ica, ≈ 1 h | [Hostelworld](https://www.hostelworld.com/hostels/p/321528/hostel-killamoon-centro/?from=2027-02-07&to=2027-02-08&guests=1) · [Booking (search)](https://www.booking.com/searchresults.html?ss=Killamoon+Paracas&checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&selected_currency=USD) |
-| Paracas backup | **SGH Paracas** · dorm | $12 | 9.3 (70); some staff-party noise reports | as above | [Hostelworld](https://www.hostelworld.com/hostels/p/320545/sgh-paracas/?from=2027-02-07&to=2027-02-08&guests=1) |
-| ⭐ **Lima airport, Day 63 → 64** | **Tupac Hostel – Lima Airport** · dorm, kitchen | **$9.90** | 9.2 (688) | 🚌 Cruz del Sur to Lima, then 60–90 min to the airport | [Hostelworld](https://www.hostelworld.com/hostels/p/89319/tupac-hostel-lima-airport/?from=2027-02-08&to=2027-02-09&guests=1) |
+| ⭐ **Huacachina, Day 61 → 62** (2 Dec) | **Banana's Adventure Hostel** · bed in a 6-bed mixed dorm with curtains; buffet breakfast, pool, rooftop | **$22** ✅ 2 Dec | 9.7 | 🚕 16 min (6 km) from Cruz del Sur, Ica · [route](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0868722,-75.7645255&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=481867&checkin=2027-02-06&checkout=2027-02-07&NumberofAdults=1&Rooms=1) |
+| Huacachina, budget backup | **Shambala Hostel** · bed in a 10-bed mixed dorm with curtained pods; breakfast, big kitchen | $8 ✅ 2 Dec | 9.0 | 🚕 12 min from Cruz del Sur; 🚶 23 min to the lagoon | [Booking](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/340950/shambala-hostel/?from=2027-02-06&to=2027-02-07&guests=1) |
+| Huacachina, private | **Desert Nights Hostel** · twin room, shared bathroom, on the lagoon | $40 ✅ 2 Dec | 9.5 | 🚕 14 min from Cruz del Sur | [Booking](https://www.booking.com/hotel/pe/el-nuevo-desert-nights-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Huacachina~~ | ~~**Hostal Huacachina Sunset**~~ · **no bed-curtain evidence**, 19% of Booking reviews below 7 (dropped 2 Dec) | ~~$15~~ | 9.3 | | |
+| ⭐ **Paracas, Day 62 → 63** (2 Dec) | **SG Paracas Hostel** (SGH) · bed in a 10-bed mixed dorm with curtains (4-bed $11); kitchen, rooftop terrace | **$9** ✅ 2 Dec | 9.7 | 🚶 10 min (750 m) from the Cruz del Sur stop · [route](https://www.google.com/maps/dir/?api=1&origin=-13.829573,-76.245358&destination=-13.8328258,-76.2479251&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/hospedaje-san-gabriel-paracas.html?checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/320545/sgh-paracas/?from=2027-02-07&to=2027-02-08&guests=1) |
+| Paracas backup (private) | **Atenas Backpacker Hospedaje** · twin room, own bathroom, breakfast | $20 ✅ 2 Dec | 9.7 | 🚶 8 min (600 m) from the Cruz del Sur stop | [Booking](https://www.booking.com/hotel/pe/atenas-backpacker-hospedaje.html?checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Paracas private, quietest | **Kasanty House** · double room on a quiet street | $30 ✅ 2 Dec | 9.5 | 🚶 13 min (1 km) from the Cruz del Sur stop | [Booking](https://www.booking.com/hotel/pe/kasanty-house.html?checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Paracas~~ | ~~**Hostel Killamoon Centro**~~ · **location 8.1** (dropped 2 Dec) | ~~$14~~ | 8.1 | | |
+| ⭐ **Lima airport, Day 63 → 64** (2 Dec) | **Chakana Family Home Lima Airport** · single room, own bathroom, breakfast; paid 24-h airport shuttle | **$21** ✅ 2 Dec | 9.1 | 🚕 36 min from Cruz del Sur (Javier Prado); airport 🚕 11 min (4.1 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-12.03965,-77.0942917&destination=-12.0297011,-77.1162278&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/chakana-home-family-lima-airport-carmen-de-la-legua-reynoso.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=10293135&checkin=2027-02-08&checkout=2027-02-09&NumberofAdults=1&Rooms=1) |
+| Lima airport backup | **CASA LOPEZ** · queen room, own bathroom (only 25 reviews) | $18 ✅ 2 Dec | 9.8 | airport 🚕 15 min (6.4 km) | [Booking](https://www.booking.com/hotel/pe/casa-lopez.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Lima airport~~ | ~~**Tupac Hostel – Lima Airport**~~ · **location 7.4** (dropped 2 Dec) | ~~$9.90~~ | 7.4 | | |
+
+**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains, then good reviews; then the cheapest bed that passes.** ⚠️ No dorm near Lima airport passes (Tupac 7.4, Kurmi 8.3, Sunset Hostel Airport 8.0), so a private room is the pick there.
 
 **Transport**
 
@@ -66,14 +75,14 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive. Prices ≈ unless mar
 | Bus | 🚌 Ica → Paracas | **Day 62:** PerúBus 09:30 · Cruz del Sur ~10:00 | PerúBus $6–7 · Cruz del Sur $8–15 | [PerúBus](https://www.perubus.com.pe/) · [Cruz del Sur](https://www.cruzdelsur.com.pe/) |
 | Boat | ⛴️ Islas Ballestas from El Chaco pier | **Day 63 08:00** (mornings only) | S/50–80 ≈ $13–22 + S/11 + S/5, cash | at the pier |
 | Bus | 🚌 Paracas → Lima | **Day 63** Cruz del Sur ~10:40 → ~14:40 | $13–22 | [Cruz del Sur](https://www.cruzdelsur.com.pe/) |
-| ⚠️ Out | ✈ **Copa** Lima → Panama City on United miles | **Tue 9 Feb CM400 10:30 → 14:18** | **17,500 + $31.49** saver (✅ 24 Nov for the old date; ⚠️ re-check for 9 Feb, which is also Panama's Carnaval Tuesday) | [United award search, 9 Feb](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-02-09&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A) |
+| ⚠️ Out | ✈ **Copa** Lima → Panama City on United miles | **Day 64 CM400 10:30 → 14:18** | **17,500 + $31.49** saver (✅ 24 Nov for the old date; ⚠️ re-check: Day 64 is also Panama's Carnaval Tuesday) | [United award search, 9 Feb](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-02-09&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A) |
 | Fewer miles | ✈ **LifeMiles on Avianca via Bogotá** | 01:50, 02:55 or 17:55 departures; seen for Day 60, re-check for 5 and Day 64 | 12,730 + $36.49 | [LifeMiles search](https://www.lifemiles.com/fly/find?from=LIM&to=PTY&date=2027-02-09&cabin=1&adults=1&children=0&infants=0&oneWay=true) · full comparison in the [Panama City guide](panama-city.md) |
 | Faster variant | ✈ **Copa CM132** | **Day 63 16:40 → 20:27**. Needs an early bus from Pisco and skips Ballestas | 17,500 saver ✅ | [United award search, Day 63](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-02-08&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A) |
 
 <details><summary>How to read these tables</summary>
 
-- **Rating** is the property's own guest rating (Hostelworld unless marked), with the review count in brackets. No Booking location scores were taken for this option.
-- **Getting there** comes from the day plan, not from a Google Maps route.
+- **Location** is the guests' location score on Booking.com (2 Dec). The floor is 9.0; 9.4 or higher is preferred.
+- **Getting there** comes from Google Maps (2 Dec), from where the bus stops to the bed; the **route** link opens it.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only.
 - Prices are ≈ unless marked ✅; confirm on the operators' sites when booking.
 
@@ -88,33 +97,55 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive. Prices ≈ unless mar
 
 ## 🛏️ Where to sleep
 
+Re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains, then good reviews; then the cheapest bed that passes.**
+
 **Party check:** Huacachina is a party oasis.
 - **Viajero Huacachina:** reviews read "This is a party hostel". Avoid.
 - **Wild Rover:** a party chain. Avoid.
 
-### ⭐ Pick, Huacachina (Day 61 → 62): Hostal Huacachina Sunset
-- Dorm **$15**, private $42. Hostelworld 9.7.
-- The calmer pick: 763 Booking reviews, 2.5% below 7, **but it faces the main party venue**.
+### ⭐ Pick, Huacachina (Day 61 → 62): Banana's Adventure Hostel
+- **Unit:** a bed in a 6-bed mixed dorm with an en-suite bathroom; buffet breakfast included.
+- **Price:** **$22** on Booking (2 Dec; the only rate, free cancellation); Agoda $24.79. The 4-bed is $26.
+- **Reviews:** Booking 9.1 (1,819; 2% below 7); **location 9.7**, right on the lagoon. Dunes viewpoint 🚶 6 min.
+- **Curtains, verified:** reviews say "Beds have curtains for privacy" and "Each bed has blackout curtains, a sizeable locker and under-bed storage"; the photos show curtained bunks.
+- **Atmosphere:** pool, hammock garden, rooftop terrace over the oasis, and a garden restaurant and bar. Social but not a party hostel: reviewers say the music goes off at 22:00–23:00. Booking's summary flags bar noise through thin walls (70 mentions), so bring earplugs.
+- No guest kitchen; eating out is cheap here.
 
-### Quieter private, Huacachina: La Casa de Bamboo
-- Private **$45**, Hostelworld 9.4 (119).
+### Budget backup, Huacachina: Shambala Hostel
+- A bed in a 10-bed mixed dorm, **$8** non-refundable on Booking (breakfast included; 8-bed $9).
+- Booking 9.4 (85; 3.5% below 7); **location 9.0**, the floor. It's 1.6 km east of the lagoon (🚶 23 min).
+- **Curtains, verified:** a Sep 2026 review of the 10-bed ("featuring privacy with curtains"), the owner's answer (pod beds with curtains, lights and plugs), and the photos. One room's photos show no curtains, so ask for a pod bed.
+- A big kitchen, bar, lounge, yoga; adults only. $14 cheaper than the pick, but outside the oasis.
 
-### ⭐ Pick, Paracas (Day 62 → 63): Hostel Killamoon Centro
-- Dorm **$14**. Hostelworld 9.1 (210); Booking 6% below 7.
-- Calm (10 "calm" mentions).
+### Private alternative, Huacachina: Desert Nights Hostel
+- A twin room with a shared bathroom, **$40** on Booking. Location 9.5, on the lagoon. Booking 8.4 (1,353; 10% below 7).
+- Dropped: **Hostal Huacachina Sunset** (the pick until 2 Dec): no bed-curtain evidence and 19% of 763 Booking reviews below 7. **La Casa de Bamboo:** Booking 7.9, 17% below 7.
 
-### Backup, Paracas: SGH Paracas
-- Dorm **$12**, 9.3 (70). Some staff-party noise reports.
+### ⭐ Pick, Paracas (Day 62 → 63): SG Paracas Hostel (SGH)
+- **Unit:** a bed in a 10-bed mixed dorm, **$9** non-refundable on Booking (2 Dec); the 4-bed is $11 and Hostelworld $12.
+- **Reviews:** Booking 8.8 (581; 6% below 7); **location 9.7**, by El Chaco pier (🚶 2 min).
+- **Curtains, verified:** every bunk in the dorm photos has blue curtains, and Hostelworld reviewers write "each had a curtain around them for privacy".
+- **Atmosphere:** a rooftop terrace lounge and a small, well-equipped kitchen with a stove. Calm, not a party hostel ("relax and have a nice sleep while you party elsewhere").
+- Replaces **Hostel Killamoon Centro** (Booking location 8.1). No other Paracas dorm passes: Viajero Paracas is a party hostel, and Paracas Backpackers House has no curtain evidence and 16% below 7.
 
-### Lima airport night (Day 63 → 64): Tupac Hostel – Lima Airport
-- Dorm **$9.90**, 9.2 (688), kitchen.
+### Backup and private, Paracas: Atenas Backpacker or Kasanty House
+- **Atenas Backpacker Hospedaje:** a twin room with its own bathroom and breakfast, **$20**. Location 9.7; Booking 8.9 (885; 4% below 7). Some late street music.
+- **Kasanty House:** a double room, **$30**. Location 9.5; Booking 9.5 (94; none below 7), quiet street, garden and terrace.
+
+### Lima airport night (Day 63 → 64): Chakana Family Home Lima Airport
+- ⚠️ **No dorm near the airport passes** (Tupac 7.4, Kurmi 8.3, Sunset Hostel Airport 8.0), so the pick is a private room.
+- A single room with its own bathroom and breakfast, **$21** on Booking (free cancellation; Agoda $21.25).
+- Booking 9.1 (612; 4% below 7); **location 9.1**. Shared kitchen, sun terrace, paid 24-hour airport shuttle.
+- The new Jorge Chávez terminal (opened 2025, on the west side) is 🚕 11 min (4.1 km); the Cruz del Sur terminal on Javier Prado is 🚕 36 min.
+- **Backup: CASA LOPEZ**, a queen room, **$18** non-refundable. Location 9.8 but only 25 reviews (3 below 7); airport 🚕 15 min.
+- Dropped: **Tupac Hostel** (Booking location 7.4; a Hostelworld reviewer calls it "worn down in bad area and very noisy").
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Overlooking_Huacachina_%287136152747%29.jpg/500px-Overlooking_Huacachina_%287136152747%29.jpg" width="100%" alt="Looking down on the Huacachina lagoon and palms from the dunes"><br><b><a href="https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b">Huacachina dunes on foot</a></b> · free · sunset · <a href="https://www.google.com/maps/dir/?api=1&origin=-14.0887238,-75.76307&destination=-14.090853,-75.7631259&travelmode=walking">🚶 1 min</a><br>Climb from the slopes behind the hotels, not through the buggy checkpoint.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QM9BHwrp7Pba1hSbVP7eDK43fnUb20y4vMvK2-vfpPF1UuP9vCBayJxZJgyBPen5Y3lnzzWPjinnK1LMv1psN8K730rtM5M-C_pU-4DplXUUANzOqRvsNEXhEEnDJTnsJyjVPqYw=w640-h400-p-k-no" width="100%" alt="Ochre desert cliffs dropping to the Pacific in the Paracas National Reserve"><br><b><a href="https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439">Paracas National Reserve</a></b> by rented bike · S/11 (foreigners) · <a href="https://www.google.com/maps/dir/?api=1&origin=-13.8385305,-76.2493319&destination=-13.9118585,-76.3183345&travelmode=driving">🚕 ≈ 21 min</a><br>Day 62, afternoon.</td>
+<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Overlooking_Huacachina_%287136152747%29.jpg/500px-Overlooking_Huacachina_%287136152747%29.jpg" width="100%" alt="Looking down on the Huacachina lagoon and palms from the dunes"><br><b><a href="https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b">Huacachina dunes on foot</a></b> · free · sunset · <a href="https://www.google.com/maps/dir/?api=1&origin=-14.0868722,-75.7645255&destination=-14.090853,-75.7631259&travelmode=walking">🚶 6 min (450 m)</a><br>Climb from the slopes behind the hotels, not through the buggy checkpoint.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QM9BHwrp7Pba1hSbVP7eDK43fnUb20y4vMvK2-vfpPF1UuP9vCBayJxZJgyBPen5Y3lnzzWPjinnK1LMv1psN8K730rtM5M-C_pU-4DplXUUANzOqRvsNEXhEEnDJTnsJyjVPqYw=w640-h400-p-k-no" width="100%" alt="Ochre desert cliffs dropping to the Pacific in the Paracas National Reserve"><br><b><a href="https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439">Paracas National Reserve</a></b> by rented bike · S/11 (foreigners) · <a href="https://www.google.com/maps/dir/?api=1&origin=-13.8328258,-76.2479251&destination=-13.9118585,-76.3183345&travelmode=driving">🚕 ≈ 24 min</a><br>Day 62, afternoon.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/15-Islas_Ballestas-nX-59.jpg/500px-15-Islas_Ballestas-nX-59.jpg" width="100%" alt="Sea lions hauled out on a pebble beach under the cliffs of the Islas Ballestas"><br><b><a href="https://www.google.com/maps?ftid=0x911079c545bac155:0xcb277dbb79b2baf3">Islas Ballestas</a></b> boat · S/50–80 + S/11 + S/5<br>08:00 from <a href="https://www.google.com/maps?ftid=0x9110633d90963d1f:0xc2d83b1455b00774">El Chaco pier</a>, cash. Boats run mornings only.</td>
@@ -166,14 +197,14 @@ Not live-researched for this option; the cost estimate below includes 2 extra fo
 - Lima's airport is in Callao. LP says to allow at least an hour by taxi, and traffic is lightest before 06:30.
 
 **What changes downstream:** you'd land in Panama on Day 64 instead of Day 61.
-- Panama City and Boquete shift to 6 → 11 Feb, so Boquete falls over Carnaval (6–9 Feb), and its beds and buses get dearer.
+- Panama City and Boquete shift later by the same amount, so Boquete falls over Carnaval (Sat 6 – Tue 9 Feb 2027), and its beds and buses get dearer.
 - Every later date moves +3 days, and the flight home moves to Day 92. Day 89 has the award at 25k + $100, but only a 28.7 h routing (7 seats, checked 24 Nov); Day 88 has a 14–17 h routing.
 - The faster variant (CM132 on Day 60) shifts everything by +2 days instead.
 
 **Rough cost vs option A (cash, same day):**
 - Option A: ≈ $345 cash (two flights $326 + the second Arequipa night).
-- Option C: ≈ $185 cash + 17,500 miles. That covers the night bus, two beds, the buses, Ballestas with fees, the Lima airport bed, the Copa award taxes and 2 extra food days.
-- So C saves ≈ $160 cash and adds Huacachina + Paracas, but costs 3 days and the miles.
+- Option C: ≈ $198 cash + 17,500 miles (beds re-priced 2 Dec: +$13). That covers the night bus, two beds, the buses, Ballestas with fees, the Lima airport bed, the Copa award taxes and 2 extra food days.
+- So C saves ≈ $147 cash and adds Huacachina + Paracas, but costs 3 days and the miles.
 
 ## ✈ Leaving: Copa Lima → Panama City on miles, Day 64
 

@@ -8,9 +8,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 🗺️ Map
 
-![Map of eastern Managua: Mercado Mayoreo, the airport homestay and the airport](img/flight-home-map-5cddc4a1.jpg)
+![Map of eastern Managua: Mercado Mayoreo, the airport homestay, the backup and the airport](img/flight-home-map-549ea8d6.jpg)
 
-★ **[Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)** (the pick, [book](https://www.booking.com/hotel/ni/apartment-3-minutes-from-airport.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559) (Estelí buses arrive here) · **✈** [Augusto C. Sandino International Airport (MGA)](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a). The backup, [Casa MONTOCO 114](https://www.google.com/maps/search/?api=1&query=12.14853,-86.175621), isn't pinned on the map: it's ≈ 0.6 km west of the terminal, a 5-min taxi like ★.
+★ **[Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)** (the pick, [book](https://www.booking.com/hotel/ni/apartment-3-minutes-from-airport.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559) (Estelí buses arrive here) · **✈** [Augusto C. Sandino International Airport (MGA)](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) · **1** [Casa MONTOCO 114](https://www.google.com/maps?ftid=0x8f73fc08070df05b:0x10075cfeb86a9dc2) (backup, [book](https://www.booking.com/hotel/ni/casa-114.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)), [🚕 ≈ 5 min](https://www.google.com/maps/dir/?api=1&origin=12.148511,-86.175615&destination=12.1444609,-86.1710823&travelmode=driving) to the terminal (walk 24 min), like ★.
 
 **Open the live map:** [airport area](https://www.google.com/maps/@12.1420,-86.1830,15z)
 
@@ -30,7 +30,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Where | Total | Location | From Mercado Mayoreo | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** | **Casa Robles MGA Airport Homestay** · apartment (private) | **$17** ✅ 2 Dec | 9.5 | 🚕 ≈ 2 km from Mercado Mayoreo (Estelí buses) · [route](https://www.google.com/maps/dir/?api=1&origin=12.1351145,-86.1948813&destination=12.1485596,-86.1897278&travelmode=driving) · to the terminal: [route](https://www.google.com/maps/dir/?api=1&origin=12.1485596,-86.1897278&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/apartment-3-minutes-from-airport.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Casa MONTOCO 114** · twin (the singles are partitioned by curtains only) | $18 ✅ 2 Dec | 9.1 | 🚕 ≈ 5 min to the terminal (0.6 km) · [route](https://www.google.com/maps/dir/?api=1&origin=12.14853,-86.175621&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-114.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Casa MONTOCO 114** · twin (the singles are partitioned by curtains only) | $18 ✅ 2 Dec | 9.1 | 🚕 ≈ 12 min (4.6 km) from Mercado Mayoreo · [route](https://www.google.com/maps/dir/?api=1&origin=12.1351145,-86.1948813&destination=12.148511,-86.175615&travelmode=driving) · to the terminal 🚕 ≈ 5 min (1.9 km; walk 24 min): [route](https://www.google.com/maps/dir/?api=1&origin=12.148511,-86.175615&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-114.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Rule (user, 2 Dec):** for the airport night, closeness to the terminal counts more than the location score; both beds are private rooms and a 5-min taxi from MGA.
 
@@ -54,7 +54,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 - The award leaves at **07:00**, and Estelí is ≈ 2½ h from Managua with the first bus at 03:30, too late for a 05:00 airport arrival.
 - **Night Day 93 → 94: Casa Robles MGA Airport Homestay** · apartment **$17 on Booking** (✅ 2 Dec) · 9.1 (363 reviews; 1 % below 5), **location 9.5** · ≈ 2 km west of the terminal, **5 min by taxi** (Google Maps, 05:00).
-- **Backup:** Casa MONTOCO 114 (twin $18, ✅ 2 Dec; 8.1/397, location 9.1, 9 % below 5). It's ≈ 0.6 km from the terminal (5 min by taxi). Book the twin: two 2026 reviews say the single rooms are walled off from the lounge by a curtain only.
+- **Backup:** Casa MONTOCO 114 (twin $18, ✅ 2 Dec; 8.1/397, location 9.1, 9 % below 5). It's ≈ 0.7 km from the terminal as the crow flies (🚕 ≈ 5 min, 1.9 km by road; 🚶 24 min). Book the twin: two 2026 reviews say the single rooms are walled off from the lounge by a curtain only.
 - **Upgrade (walk to the terminal):** [Best Western Las Mercedes Airport](https://www.booking.com/hotel/ni/best-western-las-mercedes.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), across the road from MGA (≈ 14 min on foot, Google Maps), king or twin **$94** (✅ 2 Dec); Booking 8.1 (2,343), location 9.4.
 
 ## ✈ The flight: Alaska award, Day 94
