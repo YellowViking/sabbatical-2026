@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 > **Stop 10 · Day 21 → 23 · 2 nights · New Year week (peak)**<br>
 > 🏞️ An off-grid village on a cape inside a national park: sea lions, a lighthouse and big moving dunes<br>
 > 🛏️ **Hostel Albatros**, a bed in a 6-bed dorm, $70 for 2 nights (location 9.5; ⚠️ no bed curtains, and no dorm in the village has them)<br>
-> 🚌 **In:** from Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → the gate 14:30), then the 4x4 truck (or walk the 7.1 km truck track, ≈ 1 h 35, free) · **Out:** truck 14:00 + Rutas del Sol 15:10, Day 23
+> 🚌 **In:** from Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → the gate 14:30), then the 4x4 truck (the only practical way in with luggage) · **Out:** truck 14:00 + Rutas del Sol 15:10, Day 23
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxlS4fXkx-a3Th1xH2DxCVd_oJnOLqYRhHgXMN8-sh8cNxlcYQSL7tDbznqAN7M8sEVBqTjXPV_OUlpKyjsu5U_IWjw9M42izYEA6BbHKMyAhKRm4zoSqdOLUw76QpULOrVkZg=w1200-h360-p-k-no" alt="The Cabo Polonio lighthouse above the granite rocks of the cape" width="100%">
 
@@ -74,7 +74,7 @@ There's no direct bus; change at **Rocha** onto the Montevideo → Cabo Polonio 
 1. 🚌 **Rutas del Sol 09:20** Punta del Diablo → **Rocha 11:00** (or Cynsa 11:30 → 13:00).
 2. 🚌 **Rutas del Sol 13:30** Rocha → La Paloma → La Pedrera → **Cabo Polonio gate 14:30** (Puerta del Polonio, Ruta 10 km 264.5).
 3. 🚚 **4x4 truck** into the village, ≈ 20 min, **UYU 470 return** (pay at the gate; cash or debit).
-   - **Or walk in, free:** 7.1 km (≈ 1 h 35, Google Maps) from the gate terminal along the trucks' sand track, between dunes and coastal scrub, to the village (FriendHike). With a full pack in the afternoon heat the truck is easier; walking out on Day 23 means leaving the village by ≈ 13:15 for the 15:10 bus.
+   - With a full pack, take the truck both ways: the 7 km sand track from the gate isn't a walk to do with luggage.
 - ⚠️ These are the **winter 2026** times; the summer timetable usually starts around 19 December and may add a coastal run. Recheck in mid-December.
 
 ## 🛏️ Where to sleep

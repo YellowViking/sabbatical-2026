@@ -139,7 +139,7 @@ Every guide's booking table now has a **Getting there** column: the property fou
 | [Florianópolis](guides/florianopolis.md) | Dorm pick: Pequi Hostel | 🚌 56 min from Rita Maria bus station (walk 12 min → bus 320 → walk 6 min; taxi ≈ 25 min); Lagoa centrinho on the doorstep |
 | [Porto Alegre](guides/porto-alegre.md) | Private pick: Espaço Semente Poa Lírio (no dorm has curtains) | 🚌 25 min from the Rodoviária (bus 491; 🚶 34 min, 2.4 km; 🚕 10 min); Redenção park 🚶 19 min |
 | [Punta del Diablo](guides/punta-del-diablo.md) | Private pick: Mar de Fondo Hostel double | 🚕 ≈ 7 min from the bus terminal (walk 30 min, 2.3 km); fishermen's beach 8 min on foot |
-| [Cabo Polonio](guides/cabo-polonio.md) | Dorm pick: Hostel Albatros (⚠️ no curtains: none in the village; the user chose the village over the curtained Valizas dorm, 2 Dec) | 🚚 4x4 truck from the park gate (or 🚶 7.1 km, ≈ 1 h 35, along the truck track, free), then 🚶 5 min (350 m) from the truck stop |
+| [Cabo Polonio](guides/cabo-polonio.md) | Dorm pick: Hostel Albatros (⚠️ no curtains: none in the village; the user chose the village over the curtained Valizas dorm, 2 Dec) | 🚚 4x4 truck from the park gate (7 km of sand, ≈ 20 min; no walking with luggage), then 🚶 5 min (350 m) from the truck stop |
 | [Montevideo](guides/montevideo.md) | Dorm pick: MedioMundo Hostel | 🚌 13 min by bus 407 from Tres Cruces (walk 30 min); ℹ️ outside the centre (46 min on foot, buses run) |
 | [Córdoba](guides/cordoba.md) | Dorm pick: Aldea Hostel Córdoba | 🚌 14 min (bus 29) from the bus terminal (walk 32 min); centre 16 min on foot |
 | [Sucre](guides/sucre.md) | Dorm pick: Villa Oropeza Hostel | 🚕 ≈ 12 min from the bus terminal (walk 31 min, 2.2 km); centre 5 min on foot |
