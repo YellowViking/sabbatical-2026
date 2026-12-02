@@ -31,7 +31,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 |---|---|
 | **Day 23** | 🚌 Back from Cabo Polonio, Tres Cruces 20:10. Shop for New Year's Eve tonight or tomorrow morning. |
 | **Day 24** · 🎆 New Year's Eve | Morning: ⛰️ **Cerro de Montevideo** (or shopping, before supermarkets close early). From late morning: 📄 **paper and water wars** in Ciudad Vieja and Centro, and the 🍺 **cider and beer fight** at the Mercado del Puerto. City buses stop at ≈ 18:30. Evening: hostel asado or shared dinner. 🎆 **Midnight:** fireworks along the Rambla, from Playa Ramírez or Pocitos. |
-| **Day 25** · 🎆 New Year's Day | No city buses. 🚶 Walk 2.5 km (30 min) to Tres Cruces for the **09:30 COT** to [Colonia](colonia.md). |
+| **Day 25** · 🎆 New Year's Day | No city buses (Día del Transportista). 🚕 Taxi or Uber ≈ 10 min ([route](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=driving)) to Tres Cruces for the **09:30 COT** to [Colonia](colonia.md); order it the night before. On foot it's 30 min (2.5 km), too far with the pack. |
 
 ## 🔖 Book (one click)
 
@@ -44,7 +44,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | ⭐ **Pick**, New Year | **MedioMundo Hostel** · bed in a 6-bed mixed dorm with bed curtains | **$50** ✅ 2 Dec | 9.4 | 🚌 13 min by bus 407; walk 30 min; ℹ️ outside the centre (46 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8938383,-56.1663727&destination=-34.9105207,-56.166859599999995&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/mediomundo-hostel.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/268049/mediomundo-hostel/?from=2026-12-30&to=2027-01-01&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1271943&checkin=2026-12-30&checkout=2027-01-01&NumberofAdults=1&Rooms=1) |
 | Backup, New Year | **Viajero Montevideo Hostel** · 10-bed mixed ensuite dorm, bed curtains; ⚠️ rooftop bar, music past midnight in reviews | $44.53 | 9.0 | 🚌 19 min: walk 4 min → bus 714 → walk 6 min; walk 54 min; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8938383,-56.1663727&destination=-34.906412599999996,-56.202146299999995&travelmode=transit) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=245581&checkin=2026-12-30&checkout=2027-01-01&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/37593/viajero-montevideo-hostel/?from=2026-12-30&to=2027-01-01&guests=1) · (not on Booking) |
 | Private alt | **Apartamento céntrico** (Guayabos 1790, Cordón) · 1-bed flat with a kitchen | $140 ✅ 2 Dec | 9.8 | 🚌 10 min by bus 188; walk 25 min (1.8 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8938383,-56.1663727&destination=-34.9034498,-56.1770776&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/apartamento-centrico-montevideo1.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (room table) |
-| 🎆 Holiday backup, New Year | **Circus Hotel Montevideo** · bed in a 6-bed mixed dorm, **no bed curtains** (review) | $32 ✅ 2 Dec | 9.2 | 🚌 28 min by bus 407 (taxi 14 min); Plaza Independencia 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8938383,-56.1663727&destination=-34.908818,-56.204281&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| 🎆 Holiday backup, New Year | **Circus Hotel Montevideo** · bed in a 6-bed mixed dorm, no bed curtains (review); 11% of reviews below 7 | $42 ✅ 2 Dec | 9.2 | 🚌 28 min by bus 407 (taxi 14 min); Plaza Independencia 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8938383,-56.1663727&destination=-34.908818,-56.204281&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | 🎆 Holiday backup, New Year (alt town) | **Casarão Sacramento Hostel**, **Colonia del Sacramento** · bed in an 8-bed mixed dorm | $40 | 9.8 | 🚶 7 min (450 m) from Colonia's bus terminal; old town 5 min on foot. Also removes the 1 Jan Montevideo → Colonia bus · [route](https://www.google.com/maps/dir/?api=1&origin=-34.4726414,-57.8425142&destination=-34.472580,-57.847469&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/casarao-sacramento-hostel-amp-suites.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -66,12 +66,12 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ## 🚌 Getting here: Cabo Polonio → Montevideo, Day 23
 
 - **Rutas del Sol** from the Cabo Polonio gate to **Tres Cruces, arriving 20:10** (UYU 1,003 ≈ $25; the trip is in the [Cabo Polonio guide](cabo-polonio.md)).
-- MedioMundo is 2.5 km from Tres Cruces: bus 407 (13 min) or a 30-min walk. It has 24 h reception.
+- MedioMundo is 2.5 km from Tres Cruces: take bus 407 (13 min; the 30-min walk is too far with the pack). It has 24 h reception.
 - Since 27 Nov the trip reaches Uruguay overland from Brazil ([Punta del Diablo](punta-del-diablo.md) on the 27th), so Montevideo is only the New Year stop.
 
 ## 🛏️ Where to sleep
 
-**Live-checked 24 Nov; MedioMundo and Circus again on 2 Dec.** **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed privacy curtains.** MedioMundo passes both; it is also the only hostel rated 8+ on Booking with location ≥ 9.4 for these nights (5 in total).
+**Live-checked 24 Nov; MedioMundo and Circus again on 2 Dec.** **Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** MedioMundo is the only hostel rated 8+ on Booking with location ≥ 9.4 for these nights (5 in total). The only cheaper passing dorm, Circus ($42, location 9.2), saves just $8 for the two nights and is weaker on every other count (see the holiday backups), so **MedioMundo stays the pick**.
 
 ### ⭐ Pick: MedioMundo Hostel
 - **Unit:** a bed in a 6-bed mixed dorm.
@@ -99,7 +99,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ### 🎆 Holiday backups (New Year's Eve)
 - Only **5 hostels** rated ≥ 8 were left for Day 23 → 25 (itinerary check); MedioMundo was still $50.
-- **Same city:** **Circus Hotel Montevideo**, a bed in a 6-bed mixed dorm, location 9.2 (2,859 reviews), **$32** (✅ 2 Dec). Plaza Independencia is 8 min on foot. ⚠️ **No bed curtains** ("Beds didn't have curtain", Booking review), so it is a sell-out fallback only.
+- **Same city:** **Circus Hotel Montevideo**, a bed in a 6-bed mixed dorm, location 9.2, Booking 8.8 (2,860 reviews; **11% below 7**), **$42** (✅ 2 Dec evening; $32 that morning). Plaza Independencia is 8 min on foot. Why it isn't the pick: it saves only $8 on MedioMundo, its location is below the 9.4 preference and its review spread is weaker, it has no bed curtains ("Beds didn't have curtain", Booking review), and on New Year's Day, with no buses, Ciudad Vieja is ≈ 4 km from Tres Cruces against MedioMundo's 2.7 km. A sell-out fallback.
 - **Another town:** New Year in **Colonia**: **Casarão Sacramento Hostel**, a bed in an 8-bed mixed dorm, location 9.8, **$40** (Colonia was 86% unavailable). It also removes the 1 Jan Montevideo → Colonia bus, which runs no published holiday timetable.
 
 ## 🌳 Things to do (free and outdoors first)
@@ -221,7 +221,7 @@ So it doesn't fit this route (since 27 Nov there's no weekend in Montevideo).
 
 ## 🚌 Leaving
 
-**Fri 1 Jan → Colonia:** **walk** the 2.5 km (30 min) from the hostel to Tres Cruces for the **COT 09:30 → Colonia 12:20**, UYU 579 ≈ $14. Details and the holiday fallbacks are in the [Colonia guide](colonia.md).
+**Day 25 (New Year's Day) → Colonia:** no city buses run that day, so take a 🚕 **taxi or Uber** from the hostel to Tres Cruces, ≈ 10 min (2.7 km by road, [route](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=driving)); order it the night before, as fewer cars work on the holiday (≈). Then the **COT 09:30 → Colonia 12:20**, UYU 579 ≈ $14. The 30-min walk (2.5 km) is too far with the pack. Details and the holiday fallbacks are in the [Colonia guide](colonia.md).
 
 ---
 <sub>Photos: Google Maps contributors (Pocitos, Feria de Tristán Narvaja, Punta Carretas lighthouse, Puerta de la Ciudadela, Mercado del Puerto, Playa Ramírez, Fortaleza del Cerro, Museo Nacional de Artes Visuales, Cerro de las Ánimas, Bar Facal, Montevideo Brew House). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Candombe_Montevideo_Uruguay.jpg">Candombe</a> (Larrycox54, CC0), <a href="https://commons.wikimedia.org/wiki/File:Chivito_al_pan_uruguayo.jpg">Chivito</a> (mattrubens on Flickr, CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Fain%C3%A1_argentina.jpg">Fainá</a> (Tubby3, CC BY-SA 4.0).</sub>

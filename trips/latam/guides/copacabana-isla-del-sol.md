@@ -29,8 +29,8 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Day | Plan |
 |---|---|
-| **Day 55** | 🚌 **07:30 Vicuña Travel** from La Paz, arriving ≈ 11:30 (launch across the Tiquina strait on the way). Leave the big bag at a Copacabana hostel or agency for the night. ⛴️ **13:30 boat to Yumani** (≈ 1.5 h). Climb the Inca stairway, sunset from the ridge. Night at Inti Wasi. |
-| **Day 56** | 🥾 **07:00 ridge walk Yumani → Challa → Challapampa** (≈ 8–12 km, 3–4 h, up to 4,050 m). ⛴️ Boat back from Challapampa ≈ 13:00–13:30 (Copacabana ≈ 15:00). 🐟 Trout on the waterfront. 🚌 **18:00 Titicaca Bolivia Bus** to Puno (≈ 21:00). **Shorter option:** skip the ridge, take the **10:30 boat from Yumani** and the **13:30 bus**. |
+| **Day 55** | 🚌 **07:30 Vicuña Travel** from La Paz, arriving ≈ 11:30 (launch across the Tiquina strait on the way). Leave the big bag at a Copacabana hostel or agency for the night. ⛴️ **13:30 boat to Yumani** (≈ 1.5 h). Climb the Inca stairway with a daypack only, sunset from the ridge. Night at Inti Wasi. |
+| **Day 56** | 🥾 **07:00 ridge walk Yumani → Challa → Challapampa** (≈ 8–12 km, 3–4 h, up to 4,050 m). ⛴️ Boat back from Challapampa ≈ 13:00–13:30 (Copacabana ≈ 15:00). 🎒 Collect the big bag. 🐟 Trout on the waterfront. 🚌 **18:00 Titicaca Bolivia Bus** to Puno (≈ 21:00). **Shorter option:** skip the ridge, take the **10:30 boat from Yumani** and the **13:30 bus**. |
 
 ## 🔖 Book (one click)
 
@@ -40,7 +40,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the pier / bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Inti Wasi Lodge**, Yumani · double, private bathroom, breakfast | **$18** ✅ 2 Dec | 9.6 | 🥾 boat to Yumani pier, then a steep stairway walk; Google Maps walk 13 min (600 m) · [route](https://www.google.com/maps/dir/?api=1&origin=-16.038460999999998,-69.1444077&destination=-16.036048,-69.1472613&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/inti-wasi-lodge-la-paz.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **Inti Wasi Lodge**, Yumani · double, private bathroom, breakfast | **$18** ✅ 2 Dec | 9.6 | 🥾 boat to Yumani pier, then a steep stairway walk with a daypack (the big bag stays in Copacabana); Google Maps walk 13 min (600 m) · [route](https://www.google.com/maps/dir/?api=1&origin=-16.038460999999998,-69.1444077&destination=-16.036048,-69.1472613&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/inti-wasi-lodge-la-paz.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup, night 1 | **Hostal Inti Wayra**, Yumani · twin, shared bathroom, breakfast | $26 ✅ 2 Dec | 9.1 | 🥾 boat to Yumani pier, then a steep stairway walk; Google Maps walk 15 min (600 m) · [route](https://www.google.com/maps/dir/?api=1&origin=-16.038460999999998,-69.1444077&destination=-16.0376583,-69.1473793&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/hostal-inti-wayra.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Optional, Copacabana | **Mia Posada Hostel & Coworking** · double private room with bathroom (the single has gone) | **$22** ✅ 27 Nov | 10.0 *(HW)* | 🚶 walk 7 min (450 m) from the bus stop (Plaza Sucre); centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.1651831,-69.0876162&destination=-16.166212599999998,-69.085061&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/322936/mia-posada-hostel-coworking/?from=2027-01-31&to=2027-02-01&guests=1) |
 | Optional, Copacabana | **Hostal Florencia** · single, shared bathroom | $6.08 | — | — | [Hostelworld](https://www.hostelworld.com/hostels/p/263464/hostal-florencia/?from=2027-01-31&to=2027-02-01&guests=1) |
@@ -132,7 +132,7 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 - Take the **13:30 boat to Yumani** (south, ≈ 1.5 h, ≈ **Bs 30–40** one way at the pier). Buy at the pier office and insist on a ticket.
   - ✅ Sunday is fine: the boats run **daily at 08:30 and 13:30** (Bus Hop, Jun 2026; copacabanaisladelsoltour.com, Nov 2026).
   - LP: the boat co-operative **Asociación Unión Marines** sells at kiosks on the beach, B$20 one way / B$30 return, leaving Copacabana at **08:30 and 13:30**. Boats back leave Yumani at **10:30 and 15:00–16:00** (B$25). Buy direct, not through the agencies on Av. 6 de Agosto (LP).
-- Climb the Inca stairway (steep: go slowly). Sunset from the ridge, then sleep on the island.
+- Climb the Inca stairway with a daypack only (steep: go slowly; the big bag stays in Copacabana). Sunset from the ridge, then sleep on the island.
   - LP: the **Escalera del Inca** gains almost 200 m in under 1 km, past terraced gardens (fee B$10). Donkeys carry a pack up for ≈ B$30 (LP).
   - **Pilko Kaina** ruins: a two-storey Inca palace on a terraced slope, ≈ 2 km (30 min) south of Yumani, B$10 (LP). Good for the late afternoon, and the obvious extra if the north is closed. Mirador Palla Khasa is a viewpoint just north of Yumani (LP).
 
@@ -143,7 +143,7 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 - **If the north is closed:** walk to the Challa boundary and back, add the **Pilko Kaina** ruins south of Yumani (LP), then take the 15:00–16:00 boat from Yumani (or LP's 10:30).
 - Then the 18:00 bus to Puno (13:30 if you skip the ridge walk).
 
-**Back in Copacabana (Day 56, before the 18:00 bus):** the **Horca del Inca** (Kesanani) hill, an Inca astronomical stone, or the Calvario hill viewpoint above the bay (sunrise there needs a Copacabana night).
+**Back in Copacabana (Day 56, before the 18:00 bus):** collect the big bag first. Then the **Horca del Inca** (Kesanani) hill, an Inca astronomical stone, or the Calvario hill viewpoint above the bay (sunrise there needs a Copacabana night).
 
 **North–south walk status for 2026–27:**
 - AllTrails hikers logged the full Challapampa ↔ Yumani walk in **Aug, Sep and Oct 2026**.

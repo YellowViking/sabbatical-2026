@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 37 · Day 90 → 93 · 3 nights · new 26 Nov; Somoto Canyon day added 27 Nov**<br>
 > 🏞️ Nicaragua's only cool highland stop (≈ 850 m), with two cloud-forest and waterfall reserves on its doorstep, and Somoto Canyon a bus ride north<br>
-> 🛏️ **Melody 78 Hostel & Suites**, a private double in the centre, $81 for 3 nights (location 9.5; its dorm has no bed curtains)<br>
+> 🛏️ **Melody 78 Hostel & Suites**, a bed in a 6-bed mixed dorm with its own bathroom, in the centre, $42 for 3 nights on Hostelworld (location 9.5)<br>
 > 🚌 **In:** 05:20 bus from León, Day 90 · **Out:** express bus to Managua ≈ 12:00–13:15, Day 93
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sw94uBcj3WuejeaUDRpCr2FqDBdIni7ilyeUQCe5M6YvcjK5Hz-5lxFbjmYjF9wOrGz4NG4UN8R96QodIk188D_T5yrKPZ6F5MyEKTPBFtmB_JJOybDaq07MQ-YvNEOur0NLbm=w1200-h360-p-k-no" alt="The northern highlands from the Tisey–La Estanzuela reserve" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Estelí: the beds, the COTRAN Sur bus terminal and the UCA Miraflor office](img/esteli-map-a66686e3.jpg)
 
-**In town:** ★ **[Melody 78 Hostel & Suites](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)** (the pick: a private double, [book](https://www.booking.com/hotel/ni/melody-78-hostel-amp-suites-esteli1.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hotel Casa Vínculos](https://www.google.com/maps?ftid=0x8f718c426f762687:0x3c3c11f436d3018) (backup, [book](https://www.booking.com/hotel/ni/casa-vinculos.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel NO STRESS TRAVELLERS](https://www.google.com/maps?ftid=0x8f718de690753a4b:0xc0e570801aa636a4) (private alt, [book](https://www.booking.com/hotel/ni/no-stress-travelleres.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) (buses from León, to Managua and Tisey) · **3** [UCA Miraflor](https://www.google.com/maps?ftid=0x8f718d5b57ad02a9:0x7a3c15b27002e9bf) [🚕 ≈ 8 min](https://www.google.com/maps/dir/?api=1&origin=13.0889274,-86.3568541&destination=13.1040123,-86.351278&travelmode=driving) (the Miraflor cooperative)
+**In town:** ★ **[Melody 78 Hostel & Suites](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)** (the pick: a 6-bed mixed dorm, [book](https://www.hostelworld.com/hostels/p/311020/melody-78-hostel-suites/?from=2027-03-07&to=2027-03-10&guests=1); private double [here](https://www.booking.com/hotel/ni/melody-78-hostel-amp-suites-esteli1.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hotel Casa Vínculos](https://www.google.com/maps?ftid=0x8f718c426f762687:0x3c3c11f436d3018) (backup, [book](https://www.booking.com/hotel/ni/casa-vinculos.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel NO STRESS TRAVELLERS](https://www.google.com/maps?ftid=0x8f718de690753a4b:0xc0e570801aa636a4) (private alt, [book](https://www.booking.com/hotel/ni/no-stress-travelleres.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) (buses from León, to Managua and Tisey) · **3** [UCA Miraflor](https://www.google.com/maps?ftid=0x8f718d5b57ad02a9:0x7a3c15b27002e9bf) [🚕 ≈ 8 min](https://www.google.com/maps/dir/?api=1&origin=13.0889274,-86.3568541&destination=13.1040123,-86.351278&travelmode=driving) (the Miraflor cooperative)
 
 ![Map of the area: Estelí, the Tisey–La Estanzuela reserve to the south and Miraflor to the north-east](img/esteli-area-map-14d94a3f.jpg)
 
@@ -42,12 +42,12 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From COTRAN Sur | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **Melody 78 Hostel & Suites** · private double | **$81** ✅ 2 Dec | 9.5 | 🚶 24 min (1.7 km) from the COTRAN Sur bus terminal (taxi ≈ 8 min); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0889274,-86.3568541&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/melody-78-hostel-amp-suites-esteli1.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (v3, 2 Dec) | **Melody 78 Hostel & Suites** · bed in the Deluxe 6-bed mixed dorm with its own bathroom | **$42** ✅ 2 Dec | 9.5 | 🚕 ≈ 8 min from the COTRAN Sur bus terminal (walk 24 min, 1.7 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0889274,-86.3568541&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/311020/melody-78-hostel-suites/?from=2027-03-07&to=2027-03-10&guests=1) (Booking sells only the doubles) |
+| Private option | **Melody 78** · private double (the pick until the v3 re-rank) | $81 (+$39) ✅ 2 Dec | 9.5 | same building | [Booking](https://www.booking.com/hotel/ni/melody-78-hostel-amp-suites-esteli1.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup | **Hotel Casa Vínculos** · double or twin | $108 ✅ 2 Dec | 9.2 | 🚶 24 min (1.7 km) from the COTRAN Sur bus terminal (taxi ≈ 8 min); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0871299,-86.358624&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-vinculos.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ~~Pick~~ | ~~**Melody 78** dorm bed~~ · 6-bed mixed dorm, **no bed curtains** (photos; dropped 2 Dec) | $42 | 9.5 | same building | [Hostelworld](https://www.hostelworld.com/hostels/p/311020/melody-78-hostel-suites/?from=2027-03-07&to=2027-03-10&guests=1) |
 | Private alt | **Hotel NO STRESS TRAVELLERS** · double with bathroom | $102 ✅ 2 Dec | 9.0 | 🚶 19 min (1.5 km) (taxi ≈ 5 min); centre 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0885276,-86.3508616&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/no-stress-travelleres.html?checkin=2027-03-07&checkout=2027-03-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then bed privacy curtains. Melody 78 is the only hostel in town and its dorm bunks have no curtains, so the pick is its private double (+$39).
+**Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Melody 78's dorm passes, so the pick moved back from its private double to the dorm (−$39); the dorm bunks have no curtains.
 
 **Transport and day trips**
 
@@ -76,16 +76,15 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked 26 Nov (Booking + Hostelworld APIs), and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
+Live-checked 26 Nov (Booking + Hostelworld APIs), and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
 
-### ⭐ Pick (since 2 Dec): Melody 78 Hostel & Suites, private double
-- **Price:** **$81 for 3 nights on Booking** (✅ 2 Dec); the mountain-view double is $108.
-- **Reviews:** Booking 8.8 (13 reviews, 0 % below 5), **location 9.5**. Central, 0.2 mi from downtown; bar and restaurant on the second floor, 24-hour reception, guest kitchen (property text).
-- **Why a private:** it's the only hostel in Estelí on Booking or Hostelworld, and the dorm photos show plain wooden bunks with **no curtains**.
-- Few reviews, so **check the newest before booking**.
-
-### ~~Pick~~ Dropped 2 Dec: Melody 78 dorm bed (no bed curtains)
-- Deluxe 6-bed mixed dorm with its own bathroom, $14 a night ($42) on Hostelworld (9.7, 10 ratings). The budget fallback if the doubles sell out.
+### ⭐ Pick (v3 re-rank, 2 Dec): Melody 78 Hostel & Suites, dorm bed
+- **Unit:** a bed in the **Deluxe 6-bed mixed dorm with its own bathroom**. **$42 for 3 nights on Hostelworld** ($14 a night, ✅ 2 Dec; HW may add tax at checkout). Booking sells only the doubles. The other dorm is female-only.
+- **Reviews:** Booking 8.8 (13 reviews; 1 below 7, none below 5), **location 9.5**; Hostelworld 9.7 (10 ratings; location 10). No bed-bug, dirt or party complaints. Few reviews, so **check the newest before booking**.
+- **Where:** central, 0.2 mi from downtown; bar and restaurant on the second floor, 24-hour reception, guest kitchen (property text).
+- **Getting there with luggage:** 🚕 ≈ 8 min (a cheap in-town taxi) from COTRAN Sur, where the León bus arrives; the walk is 24 min (1.7 km).
+- **No bed curtains:** the Hostelworld dorm photos show plain wooden bunks. That's only a tie-breaker now.
+- **Private option:** Melody 78's double, **$81 for 3 nights on Booking** (+$39; the mountain-view double is $108).
 
 ### Backup: Hotel Casa Vínculos
 - Double or twin, **$108 for 3 nights on Booking** (✅ 2 Dec).

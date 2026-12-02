@@ -20,7 +20,7 @@ The main route on its own: [interactive route map](https://raw.githubusercontent
   - **San Gerardo +1** (Day 67 → 71). ⚠️ SINAC showed **0 Chirripó permits** for every night from now to mid-May (27 Nov): watch for cancellations, which return to sale when someone cancels at least 15 days ahead.
   - **Estelí +2:** the [Somoto Canyon](guides/somoto.md) day trip (Day 92, $30 tour), plus one more night for a better Alaska award day. On Day 93 the only routing at that price had a 34-minute change at JFK.
   - **San Blas (Guna Yala)**, a 2-day / 1-night island tour from Panama City on Day 62 → 63, with a 2nd Panama City night after it (added later on 27 Nov at the user's request). It replaced a 2-night Bocas del Toro detour the same day: San Blas is the more distinctive island stay and avoids Bocas's long trip back to San Gerardo. See the [San Blas guide](guides/san-blas.md).
-  - **Bocas del Toro is the Chirripó fallback** (user, 27 Nov): if no Chirripó permit appears, Boquete → Bocas on Day 67 (a Friday, so Filthy Friday) replaces the San Gerardo nights, Bocas Day 67 → 70, then one long bus day to Uvita (Uvita +1 night), so nothing later moves. **Decide by Day 54** (the last day a cancelled permit is likely to reappear); meanwhile hold Spanish by the Sea ($53.46, free cancellation). Plan B costs ≈ $250 against ≈ $310 for Chirripó. [Bocas guide](guides/bocas-del-toro.md).
+  - **Bocas del Toro is the Chirripó fallback** (user, 27 Nov): if no Chirripó permit appears, Boquete → Bocas on Day 67 (a Friday, so Filthy Friday) replaces the San Gerardo nights, Bocas Day 67 → 70, then one long bus day to Uvita (Uvita +1 night), so nothing later moves. **Decide by Day 54** (the last day a cancelled permit is likely to reappear); meanwhile hold Spanish by the Sea ($53.46, free cancellation). Plan B costs ≈ $235 against ≈ $310 for Chirripó (the extra Uvita night is now a $12 Karandi dorm bed). [Bocas guide](guides/bocas-del-toro.md).
   - **Home: Day 94, Thu 11 March** (93 nights): Alaska award MGA 07:00 → Miami → AS38 → Portland → Seattle 22:39, 25k + $94.42.
 - **Quebrada de las Conchas, Day 35:** the 10.9 km loop hike (AllTrails 4.7, 94 reviews) instead of the bike ride. The 08:30 Flecha Bus drops you at the trailhead.
 
@@ -30,10 +30,10 @@ The user chose the coastal route over Paraguay, after the Broke Backpacker's Uru
 | Dates | Now (main route) | Plan A, dropped (Paraguay) |
 |---|---|---|
 | Day 14 | 🚌 Nordeste Foz 16:30 → Florianópolis 08:10 (R$276.99) | Nordeste Foz 08:00 → Asunción |
-| Day 15 → 17 | **[Florianópolis](guides/florianopolis.md)**, Pequi Hostel $31 | Asunción, then Encarnación |
+| Day 15 → 17 | **[Florianópolis](guides/florianopolis.md)**, Mama Africa $27 | Asunción, then Encarnación |
 | Day 17 → 19 | 🎄 **[Porto Alegre](guides/porto-alegre.md)** | 🎄 Encarnación (whole flat $76; hostels full) |
 | Day 19 → 20 | 🚌 Planalto Porto Alegre 23:30 → Chuí 09:00 (R$267.95) | EGA Encarnación 13:30 → Montevideo 07:15 ($124) |
-| Day 20 → 21 | **[Punta del Diablo](guides/punta-del-diablo.md)**, Mar de Fondo $26, Santa Teresa park | Montevideo |
+| Day 20 → 21 | **[Punta del Diablo](guides/punta-del-diablo.md)**, Pueblo Arriba $30, Santa Teresa park | Montevideo |
 | From 28 Dec | Cabo Polonio, then New Year in Montevideo (unchanged) | same |
 
 - **What it costs:** Paraguay as a new country. **What it gains:** the classic coast route, a city the user wanted to see, Punta del Diablo and Santa Teresa park at no extra day, and no twice-weekly bus to depend on.

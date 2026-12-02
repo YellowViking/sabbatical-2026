@@ -47,7 +47,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | Backup 2 | **Guest House Nena** · private double (the pick until 2 Dec) | $36 ✅ 2 Dec | 9.3 | 🚶 7 min (450 m) from Moyogalpa port; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5416810327774,-85.6979298591614&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Dorm option | **Nómadas Hostel** · bed in a mixed dorm (curtains not verified) | $31 ✅ 2 Dec | 9.2 | 🚶 9 min (600 m) from the Moyogalpa ferry pier; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.537611,-85.698511&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then bed privacy (curtains, or a private room). Nena slipped to 9.3. **Ranking v2 (user, 2 Dec):** no Moyogalpa dorm has verified bed curtains, so the pick is a private room, and the cheapest one that passes wins: Casa Caimana at $26 (9.2 reviews), $19 less than Hospedaje Central. Life is Good (8.3) and Rancho Tranquillo (8.7) are below the 9.0 floor and were dropped.
+**Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and curtains are only a tie-breaker. Casa Caimana's private double ($26, 9.2 reviews) is still cheaper than every passing dorm in Moyogalpa (Hospedaje Central and Soma $30, Nómadas $31), so it stays. Hostal Siero's dorm ($24) has 14 % of reviews below 7; Mamacita Cafe House's 10-bed dorm ($18, location 9.0) has only 7 reviews, outdoor cold showers and toilets, so it's a budget fallback, not the pick.
 
 **Transport**
 
@@ -84,7 +84,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - Maderas is a long bus ride away, so do Maderas only if you skip Concepción.
 - If you'd rather do Maderas + Ojo de Agua, base in Balgüe at **La Urraca Loca** (HW **9.8/645, 0 % < 7**, kitchen, curtains on lower bunks, quiet; $36 for 3 nights).
 
-Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy (curtains, or a private room), then good reviews; among those, the cheapest wins (ranking v2).**
+Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
 
 ### ⭐ Pick (ranking v2, 2 Dec): Casa Caimana
 - **Unit:** private double room with its own bathroom, garden view and a patio (fan, no A/C).

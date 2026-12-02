@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 6 · Day 12 → 14 · 2 nights · pre-Christmas weekend**<br>
 > 🏞️ The Iguaçu falls from both sides: the Brazilian panorama on Saturday, the Argentine walkways on Sunday<br>
-> 🛏️ **The Lodge Iguassu**, a sleeping capsule in a shared room, breakfast included, $35 for 2 nights (location 9.7)<br>
+> 🛏️ **El Shaddai Hostel e Pousada**, a bed in a 6-bed mixed ensuite dorm, breakfast buffet included, $32 for 2 nights on Hostelworld (location 9.6 on Hostelworld; not on Booking), 🚶 10 min from the TTU bus terminal<br>
 > 🚌 **In:** Catarinense night bus from Curitiba, arriving ~07:00 Day 12 · **Out:** Nordeste night bus 16:30 to Florianópolis, Day 14
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9ISDvIozMTtOgSuSEQmzPoPYDa3HcCB6u8gC2SQRiMU9cOKiBvmKm1SWNlqET2avsRhWSKYhDLadPTO4Lg-kFKtfAqD__rXZEQYVEYDZtH3PEfqMH1I5CUOTbPGnMm9AphOg=w1200-h360-p-k-no" alt="The Garganta do Diabo walkway on the Brazilian side, with the falls behind" width="100%">
@@ -13,9 +13,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ## 🗺️ Map
 
-![Map of central Foz do Iguaçu: the beds, the TTU city-bus terminal, the international bus station and the food stops](img/foz-do-iguacu-map-9d4e2a92.jpg)
+![Map of central Foz do Iguaçu: the beds, the TTU city-bus terminal, the international bus station and the food stops](img/foz-do-iguacu-map-ffdc4fef.jpg)
 
-**In town:** ★ **[The Lodge Iguassu](https://www.google.com/maps?ftid=0x94f6912fae7489a5:0x991714f28a48ef62)** (the pick, [book](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel Bambu](https://www.google.com/maps?ftid=0x94f691b338faa2ed:0x40408d595f9c227) (backup, [book](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1)) · **2** [Village Iguassu Hotel](https://www.google.com/maps?ftid=0x94f690386c2a8611:0x1686c7d9ce34a4bc) (private alt, [book](https://www.booking.com/hotel/br/village-foz.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **T** [TTU city-bus terminal](https://www.google.com/maps?ftid=0x94f69047772d25c9:0xcf28e5399f55e525) [🚶 29 min](https://www.google.com/maps/dir/?api=1&origin=-25.5473899,-54.5840551&destination=-25.5325741,-54.5871359&travelmode=walking) (bus 120 to the park; the Argentina bus Thu–Sun; reviewers say a stop for both is 2 min from The Lodge) · **B** [Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) · **3** [Buffet Shami](https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-25.5473899,-54.5840551&destination=-25.536496,-54.5859972&travelmode=walking) and [Restaurante Treviso](https://www.google.com/maps?ftid=0x94f690480b4d68d7:0x3ca27abf17078125) · [277 Craft Beer](https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5) [🚶 1 min](https://www.google.com/maps/dir/?api=1&origin=-25.5473899,-54.5840551&destination=-25.5481357,-54.5840157&travelmode=walking) (next door to the ★, so no pin of its own)
+**In town:** ★ **[El Shaddai Hostel e Pousada](https://www.google.com/maps?ftid=0x94f69039ce8fdaa9:0xc1bab822912398f0)** (the pick, [book](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1)) · **1** [The Lodge Iguassu](https://www.google.com/maps?ftid=0x94f6912fae7489a5:0x991714f28a48ef62) (capsules option, [🚶 29 min](https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.5473899,-54.5840551&travelmode=walking) from the ★, [book](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); [Hostel Bambu](https://www.google.com/maps?ftid=0x94f691b338faa2ed:0x40408d595f9c227), backup 2, is 450 m from it) · **2** [Village Iguassu Hotel](https://www.google.com/maps?ftid=0x94f690386c2a8611:0x1686c7d9ce34a4bc) (private alt, [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.5347062,-54.5886472&travelmode=walking) from the ★, [book](https://www.booking.com/hotel/br/village-foz.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **T** [TTU city-bus terminal](https://www.google.com/maps?ftid=0x94f69047772d25c9:0xcf28e5399f55e525) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.5325741,-54.5871359&travelmode=walking) (bus 120 to the park and the Río Uruguay bus to Argentina start here) · **B** [Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) · **3** [Buffet Shami](https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.536496,-54.5859972&travelmode=walking) and [Restaurante Treviso](https://www.google.com/maps?ftid=0x94f690480b4d68d7:0x3ca27abf17078125) · [277 Craft Beer](https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5) [🚶 30 min](https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.5481357,-54.5840157&travelmode=walking) (next door to **1**, so no pin of its own)
 
 ![Map of the falls: the Brazilian trail on the east bank, and the Argentine visitor centre, circuits, Garganta del Diablo and Sendero Macuco on the west bank](img/foz-do-iguacu-area-map-ea303fab.jpg)
 
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 | Day | Plan |
 |---|---|
-| **Day 12** | 🌙 Night bus arrives ~07:00 at the Rodoviária Internacional; city bus or Uber (≈ R$ 20–25) to the hostel to drop your pack. 🇧🇷 **Brazilian side**: bus 120 from the TTU (≈ 40 min, R$ 6), the **08:30 slot**, the falls trail first, then Ytepopo. 🎟️ Buy tomorrow's Argentine park ticket online. 🍺 277 Craft Beer in the evening (closed Sunday). |
+| **Day 12** | 🌙 Night bus arrives ~07:00 at the Rodoviária Internacional; city bus 45 to the TTU and 🚶 10 min to the hostel (or Uber ≈ R$ 20) to drop your pack. 🇧🇷 **Brazilian side**: bus 120 from the TTU (≈ 40 min, R$ 6), the **08:30 slot**, the falls trail first, then Ytepopo. 🎟️ Buy tomorrow's Argentine park ticket online. 🍺 277 Craft Beer in the evening (closed Sunday). |
 | **Day 13** | 🇦🇷 **Argentine side**, all day: Río Uruguay bus from the TTU to Puerto Iguazú, then the park bus; **at the gate by 08:00**. Train to the **Garganta del Diablo**, then the Circuito Superior and Inferior, and the **Sendero Macuco** (closes 15:00). ⚠️ **The Garganta del Diablo circuit has been closed since 3 Aug 2026** (high water) ✅ park news, so check before going. Last bus back to Brazil 20:30. |
 | **Day 14** | A free morning: the **Marco das Três Fronteiras** or Parque das Aves (paid), or rest. Check out and leave the bag at the hostel. 🚌 Uber to the rodoviária ~15:45 for the **16:30 Nordeste** night bus to Florianópolis. |
 
@@ -41,9 +41,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **The Lodge Iguassu** · capsule in a shared room (each pod closes for privacy), breakfast | **$35** ✅ 2 Dec | 9.7 | 🚕 taxi/rideshare ≈ 12 min (4.4 km) from the international bus terminal; centre, 2 min from the park-bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=-25.5207072,-54.5633344&destination=-25.5473899,-54.5840551&travelmode=driving) | [Booking](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Hostel Bambu** · bed in a 10-bed mixed ensuite dorm, privacy curtains, big kitchen | $37.70 + fee ✅ 2 Dec | 9.1 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5447915,-54.580391199999994&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1) |
-| ~~Backup~~ | ~~**El Shaddai Hostel e Pousada**~~ · 6-bed mixed ensuite dorm, **no bed curtains** (dropped 2 Dec) | $30.24 + fee | 9.6 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5358505,-54.5905189&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=36757434&checkin=2026-12-19&checkout=2026-12-21&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** (2 Dec, ranking v3) | **El Shaddai Hostel e Pousada** · bed in a 6-bed mixed ensuite dorm, breakfast buffet, pool, big kitchen with a stove; no bed curtains | **$32.32** + fee ✅ 2 Dec | 9.6 *(HW)* | 🚌 city bus 45 to the TTU, then [🚶 10 min (650 m)](https://www.google.com/maps/dir/?api=1&origin=-25.5325741,-54.5871359&destination=-25.5358505,-54.5905189&travelmode=walking) (🚕 ≈ 11 min, 3.8 km); the falls buses leave from the TTU · [route](https://www.google.com/maps/dir/?api=1&origin=-25.5207072,-54.5633344&destination=-25.5358505,-54.5905189&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1) |
+| Capsules option, ≈ +$5 | **The Lodge Iguassu** · capsule in a shared room (each pod closes for privacy), breakfast; no stove (the pick until the v3 re-rank) | $35 + 5% VAT ✅ 2 Dec | 9.7 | 🚌 bus 45 to the TTU, then bus 120 to the stop 2 min away, or 🚶 29 min (🚕 ≈ 12 min, 4.4 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-25.5207072,-54.5633344&destination=-25.5473899,-54.5840551&travelmode=driving) | [Booking](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup 2 | **Hostel Bambu** · bed in a 10-bed mixed ensuite dorm, privacy curtains, big kitchen | $37.70 + fee ✅ 2 Dec | 9.1 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5447915,-54.580391199999994&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1) |
 | Private alt | **Village Iguassu Hotel** · deluxe double for one | $67 ✅ 2 Dec | 9.5 | 🚕 taxi/rideshare ≈ 11 min (3.8 km) from the international bus terminal; centre · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.534752672759094,-54.58855792880058&travelmode=driving) | [Booking](https://www.booking.com/hotel/br/village-foz.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Park tickets**
@@ -72,40 +72,41 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ## 🌙 Getting here: Curitiba → Foz do Iguaçu, Day 11 → 12
 
 - The **Catarinense night bus** (21:00 from Curitiba; see the [Curitiba guide](curitiba.md)) reaches the **Rodoviária Internacional at ~07:00**.
-- The Lodge is 4.4 km away: an Uber is [🚕 ≈ 12 min](https://www.google.com/maps/dir/?api=1&origin=-25.5207072,-54.5633344&destination=-25.5473899,-54.5840551&travelmode=driving) (≈ R$ 20–25); at 07:00 Google finds no faster bus than the 1-h walk. Drop your pack and go straight to the falls.
+- El Shaddai is 3.8 km away. Take city bus **45 "TTU – Rodoviária"** (FozTrans; 12 stops from the Rodoviária Internacional to the TTU), then [🚶 10 min (650 m)](https://www.google.com/maps/dir/?api=1&origin=-25.5325741,-54.5871359&destination=-25.5358505,-54.5905189&travelmode=walking). Google Maps has no Foz bus data, so check the time at the stop; if nothing comes, an Uber is [🚕 ≈ 11 min](https://www.google.com/maps/dir/?api=1&origin=-25.5207072,-54.5633344&destination=-25.5358505,-54.5905189&travelmode=driving) (≈ R$ 20). Drop your pack: bus 120 to the falls leaves from the same TTU.
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Bambu isn't on Booking, and its Hostelworld location score (9.1) skews high, so The Lodge (Booking 9.7, private capsules) is now the pick. Re-ranked on 2 Dec (cheapest passing bed first): The Lodge is also the cheapest bed that passes; Casa Faya ($48) and Triana ($42) show only window curtains.
+Live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** El Shaddai isn't on Booking, so its location rests on Hostelworld (9.6, which runs high), but it is 10 min on foot from the TTU, where the bus from the Rodoviária arrives and both falls buses leave. It is also the cheapest bed that passes, so it is the pick; The Lodge's capsules are the privacy option.
 
-### ⭐ Pick (since 2 Dec): The Lodge Iguassu
-- **Unit:** a sleeping capsule in a shared room ("Standard Compartilhado Cápsulas"), breakfast included; a superior capsule is $40. A camping-themed capsule hostel in the centre, ~450 m from Bambu.
-- **Price:** **$35 for 2 nights on Booking** (2 Dec). Agoda was $33.25 on 24 Nov. Not on Hostelworld.
+### ⭐ Pick (v3, 2 Dec): El Shaddai Hostel e Pousada
+- **Unit:** a bed in a 6-bed mixed ensuite dorm, breakfast buffet included (a men's 4-bed ensuite dorm is $19.75 a night). R. Engenheiro Rebouças 306, Centro.
+- **Price:** **Hostelworld $32.32 for 2 nights** + Hostelworld's booking fee (2 Dec; taxes included; 15% deposit, the rest at the hostel, free cancellation to 17 Dec). Not on Booking; Agoda's lowest room was $42.
+- **Reviews:** Hostelworld 96% (1,587); location 96, cleanliness 98, atmosphere 85. None of its 40 newest reviews (Feb–Nov 2026) is below 70%.
+- **Where:** 🚶 10 min (650 m) from the TTU; 3.8 km from the Rodoviária Internacional (bus 45 to the TTU, or 🚕 ≈ 11 min). Village Iguassu is next door; The Lodge and 277 Craft Beer are 30 min on foot.
+- **Checks:**
+  - ✅ Big kitchen with a stove (3 hobs, closes at 22:00), a pool, a garden, 24-h reception and lockers.
+  - "Super clean", "the breakfast buffet is amazing" (Sep–Nov 2026). Quiet, "not that social" (several reviews); thin walls between rooms (Feb, Jun 2026).
+  - No bed curtains: "no privacy in the rooms as no curtains" (Sep 2026). A nice-to-have only.
+
+### Capsules option (≈ +$5): The Lodge Iguassu
+- **Unit:** a sleeping capsule in a shared room ("Standard Compartilhado Cápsulas"), breakfast included; a superior capsule is $40. The pick from 2 Dec until the v3 re-rank.
+- **Price:** **$35 for 2 nights on Booking** + 5% VAT (2 Dec). Not on Hostelworld.
 - **Reviews:** Booking 8.8 (1,060; **9% below 7**), location **9.7**.
-- **Where:** taxi ≈ 12 min from the Rodoviária Internacional; "two minutes walk to the bus stop for the waterfalls and Argentina".
+- **Where:** 4.4 km from the Rodoviária Internacional (bus 45 to the TTU, then bus 120, or 🚕 ≈ 12 min); "two minutes walk to the bus stop for the waterfalls and Argentina"; 277 Craft Beer next door.
 - **Checks:**
-  - **Privacy ✅:** enclosed fibreglass pods with a sliding cover, stacked two high (the listing photos, checked 2 Dec). "Não é tão diferente de uma beliche com a cortina bem fechada, mas as cápsulas… oferecem bastante privacidade" (Oct 2026); "privacy in the capsules" (Oct 2026); "die Betten boten viel Privatsphäre" (Dec 2026). Mood light and a fan in each pod.
-  - ⚠️ **No stove:** "a cozinha… não tem fogão" (Aug 2026); "the kitchen is very minimal" (Oct 2026). Eat out or use the microwave.
-  - Quiet: "muito silencioso mesmo com ocupação máxima". Bathrooms are small and damp (Booking summary, 113 mentions); capsule air is stuffy for some (Sep 2026).
+  - **Privacy ✅:** enclosed fibreglass pods with a sliding cover, stacked two high (listing photos, checked 2 Dec); "privacy in the capsules" (Oct 2026).
+  - ⚠️ **No stove** ("a cozinha… não tem fogão", Aug 2026). Bathrooms small and damp (Booking summary, 113 mentions).
 
-### Backup: Hostel Bambu
-- **Unit:** a bed in a 10-bed mixed ensuite dorm. R. Edmundo de Barros 621, centre. The pick until 2 Dec.
-- **Price:** **Hostelworld $37.70** + fee for 2 nights (2 Dec; it was $33.60 on 24 Nov). Not on Booking or Agoda.
+### Backup 2: Hostel Bambu
+- **Unit:** a bed in a 10-bed mixed ensuite dorm. R. Edmundo de Barros 621, centre, 450 m from The Lodge. The pick until 2 Dec.
+- **Price:** **Hostelworld $37.70** + fee for 2 nights (2 Dec). Not on Booking or Agoda.
 - **Reviews:** Hostelworld 89% (2,274), location 91 (Hostelworld's, which runs high).
-- **Checks:**
-  - **Privacy curtains ✅,** shelf, light, sockets and a lockable cupboard per bed (Hostelworld reviews Jan, Mar and Jul 2026; its listing: "each bunk bed features blackout curtains").
-  - "Best hostel kitchen I've been in"; AC; free coffee.
-  - **⚠ Pool and bar:** free caipirinha at 20:00 and a Friday BBQ. "Social, not a party hostel"; ask for a dorm away from the pool.
-  - Three 2026 reviews call the bathrooms dirty and the place run-down or damp.
-
-### ~~Backup~~ Dropped 2 Dec: El Shaddai Hostel e Pousada (no bed curtains)
-- 6-bed mixed ensuite dorm, Hostelworld $30.24 + fee (24 Nov). Hostelworld 96% (1,587), location 96.
-- "No privacy in the rooms as no curtains" (Sep 2026). Quiet, gated, big breakfast, small pool; ~1.5 km from the centre.
+- **Checks:** privacy curtains, shelf, light and a lockable cupboard per bed; "best hostel kitchen I've been in"; pool and bar with a free caipirinha at 20:00 ("social, not a party hostel"); three 2026 reviews call the bathrooms dirty or damp.
 
 ### Private alt (location first): Village Iguassu Hotel
 - A deluxe double for one, central. Booking 8.8 (1,289), location 9.5.
 - **$67 for 2 nights** from the room table, Booking (2 Dec). ⚠️ Reviewers mention "unexpected extra fees at check-in" (108 mentions), so check the total before paying.
-- **Inside the pick:** The Lodge's own private double ("Luxo Casal") is $88, location 9.7.
+- **El Shaddai's own single room with a bathroom** is $44.89 a night on Hostelworld; The Lodge's private double ("Luxo Casal") is $88, location 9.7.
 - **A whole flat:** "Conforto e estilo na melhor localização de Foz", Booking 9.8 (49), location 9.8, was $129 on 24 Nov.
 
 **Not chosen:** Casa Faya (location 9.5, 8-bed $48) and Triana Guest House (location 9.4, 4-bed $42): no curtain evidence and pricier. Tetris (7 of its last 16 Hostelworld reviews below 60: "abandoned", loud music), Concept Design ($51, pool, "missing curtains"), Hostel Poesia (46%).
@@ -175,11 +176,11 @@ All ≈ leads from Google, 24 Nov.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rgkhzay2FhR-dEyzVZWa2R93f0nu19RD2nPxy0eT0UvNtCuXtzAGWXCHaRpgWycuglomYVv-2KMp405cji3n_LqY2QxxNqX3_I6EXG5pgl15Ep51pW9EiikdpfqIoQcFLrI0cbixEiwW2B=w640-h400-p-k-no" width="100%" alt="The buffet counter at Buffet Shami"><br><b><a href="https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6">Buffet Shami</a></b> · R$ 6.99/100 g, a plate ≈ R$ 35 ($6) · <a href="https://www.google.com/maps/dir/?api=1&origin=-25.5473899,-54.5840551&destination=-25.536496,-54.5859972&travelmode=walking">🚶 21 min</a><br>Halal Lebanese food by weight, Av. Brasil 258. Mon–Sat 11:00–15:00.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rgkhzay2FhR-dEyzVZWa2R93f0nu19RD2nPxy0eT0UvNtCuXtzAGWXCHaRpgWycuglomYVv-2KMp405cji3n_LqY2QxxNqX3_I6EXG5pgl15Ep51pW9EiikdpfqIoQcFLrI0cbixEiwW2B=w640-h400-p-k-no" width="100%" alt="The buffet counter at Buffet Shami"><br><b><a href="https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6">Buffet Shami</a></b> · R$ 6.99/100 g, a plate ≈ R$ 35 ($6) · <a href="https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.536496,-54.5859972&travelmode=walking">🚶 10 min</a><br>Halal Lebanese food by weight, Av. Brasil 258. Mon–Sat 11:00–15:00.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QpAkgb0tiSMeHGT3xmG1rw0W-l4LOBYWznDZ1ezieuDeNx8gEh6R2iAdbSWR9dXsASvMU4uD_wUhpSC0BQhbc3R3hYY4pE23O8e02iXIzh-nbZ8JTnQKIFs_9JNKWEHn-CH3oGDa-6-yk=w640-h400-p-k-no" width="100%" alt="Two plates of steak, rice, chips and salad at Restaurante Treviso"><br><b><a href="https://www.google.com/maps?ftid=0x94f690480b4d68d7:0x3ca27abf17078125">Restaurante Treviso</a></b> · buffet R$ 20–40 ($3.50–7)<br>R. Eng. Rebouças 727. Google 4.5 (969 reviews).</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJ2RbEUR6USxnh3f_A1UPdGtq6rMxu-IZv7qtMrtmJsElZ7Kg3HSXsgEML0pGjQkbIL6Wm61ELdkf0Lkwo-2tJf3o4E5W_YDY4yE-OxeByaLKI5UeG-wHlbeZCmmTi1fRiBBHbnqYdWU50=w640-h400-p-k-no" width="100%" alt="Two glasses of house beer at 277 Craft Beer"><br><b><a href="https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5">277 Craft Beer</a></b> · craft beer · <a href="https://www.google.com/maps/dir/?api=1&origin=-25.5473899,-54.5840551&destination=-25.5481357,-54.5840157&travelmode=walking">🚶 1 min</a><br>R. Mal. Floriano Peixoto 709: a World Beer Cup-medalled brewpub. Mon–Sat 17:00–00:30, so go on Saturday night (closed Sunday).</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJ2RbEUR6USxnh3f_A1UPdGtq6rMxu-IZv7qtMrtmJsElZ7Kg3HSXsgEML0pGjQkbIL6Wm61ELdkf0Lkwo-2tJf3o4E5W_YDY4yE-OxeByaLKI5UeG-wHlbeZCmmTi1fRiBBHbnqYdWU50=w640-h400-p-k-no" width="100%" alt="Two glasses of house beer at 277 Craft Beer"><br><b><a href="https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5">277 Craft Beer</a></b> · craft beer · <a href="https://www.google.com/maps/dir/?api=1&origin=-25.5358505,-54.5905189&destination=-25.5481357,-54.5840157&travelmode=walking">🚶 30 min</a><br>R. Mal. Floriano Peixoto 709: a World Beer Cup-medalled brewpub. Mon–Sat 17:00–00:30, so go on Saturday night (closed Sunday).</td>
 <td width="50%" valign="top"></td>
 </tr>
 </table>

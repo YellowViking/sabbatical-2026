@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](
 
 > **Optional · Chirripó fallback · Day 67 → 70 · 3 nights**, then one long day to Uvita (Uvita gains a night: Day 70 → 73)<br>
 > 🏝️ Caribbean archipelago of stilt-house towns, jungle islands and reefs: Starfish Beach, the Bastimentos jungle walk, poison frogs in a different colour on each island, and the Zapatilla Cays, with **Filthy Friday** on arrival day<br>
-> 🛏️ **Bambuda Bocas Town**, a bed in a 6-bed dorm with privacy curtains, **$134 for 3 nights** on Booking + 10% tax (✅ 2 Dec, location 9.2); no guest kitchen. Budget, no curtains: Spanish by the Sea, $49 + tax<br>
+> 🛏️ **Bambuda Bocas Town**, a bed in a 6-bed dorm with privacy curtains, **$134 for 3 nights** on Booking + 10% tax (✅ 2 Dec, location 9.2); no guest kitchen. Budget: Spanish by the Sea, $49 + tax, but it fails on reviews (16% below 7, cockroach complaints in 2026)<br>
 > 🚐 **In:** Hello Travel shuttle Boquete 08:00 → Bocas Town ≈ 12:30, Day 67 · **Out:** 06:00 water taxi → Almirante → David → Paso Canoas → ✅ Tracopa 13:20 → Uvita 16:30, Day 70
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3Dt_5IO-KQMffEwqwWBgi9L7nzlVbMyFnWYH_ogvOMNBMKEyGbCk3pb7rswsFSfZA0hl1aduq4sw4jqMkSyxGRGGrEXXSODiM9Bm2UZ-hkxa-5nWVLumy48NO5e5owlUOTEahiMZXQvcH=w1200-h360-p-k-no" alt="Aerial view of Starfish Beach: a boat crossing turquoise shallows along a palm-lined shore" width="100%">
@@ -181,7 +181,11 @@ Bocas's weekly island-hopping day party: three venues on different islands, with
 
 ## 🛏️ Where to sleep
 
-All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71); the pick and backups again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Bambuda Bocas Town is the only Bocas Town hostel that passes both, so it's the pick despite no kitchen and the price. Hostelworld listed **15 Bocas properties** with beds; Booking had 13 hostels at 8.0+.
+All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71); the pick and backups again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Bambuda Bocas Town is the only Bocas Town hostel that passes both, so it's the pick despite no kitchen and the price.
+
+**Ranking v3 (user, 2 Dec, evening):** curtains are now only a nice-to-have; location ≥ 9.0, public-transport reach and good reviews (≈ ≤ 10% below 7, no bugs, mould, dirt or party complaints) are the must-haves, then the cheapest bed wins. Bambuda still wins: every cheaper hostel with location ≥ 9.0 fails on reviews (re-checked 2 Dec): Spanish by the Sea 16% below 7 (10 of the newest 50); Boca Estrella 12.5% with late music and a mouldy room (Oct 2026); Cliff's 10.8% with cockroaches (Feb 2026); Hostal On The Sea 15%; Cataleya (Hostelworld only) location 8.8 and "filthy", mould (2025).
+
+Hostelworld listed **15 Bocas properties** with beds; Booking had 13 hostels at 8.0+.
 
 ### ⭐ Pick (since 2 Dec): Bambuda Bocas Town
 - **Room:** bed in a 6-bed dorm ("Single Bed in 6-Bed Dormitory Room"); 4- and 9-pod rooms also exist.
@@ -194,7 +198,7 @@ All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71); the pick and b
   - **Party check:** social, with live music, Saturday sunset sessions (house music 15:00–21:00) and themed nights in its own description. Recent reviews split: "not a party hostel" (Hostelworld Feb 2026; Booking May 2026), "a bit away from the party bustle" (Nov 2026); one Feb 2026 review calls it a party hostel "but once you get to the dorm it's hard to hear the music". Bring earplugs.
   - Construction next door (14 noise mentions on Booking). Pool deck and swing over the water.
 
-### Backup (budget): Spanish by the Sea (dropped as the pick 2 Dec: no bed curtains)
+### Backup (budget): Spanish by the Sea (dropped as the pick 2 Dec; fails on reviews under v3)
 - **Room:** bed in a 3- or 4-bed mixed dorm with fans; or the "Single Bed in 4-Bed Dormitory Room" with **A/C** ($59).
 - **Price:** **$49 + 10% tax for 3 nights on Booking** (✅ 2 Dec; free cancellation, pay at the hostel) vs **$54 on Hostelworld**. 4 nights $71.28 (27 Nov). Pancake-and-fruit breakfast included.
 - **Reviews:** Booking **8.1 (701; 16% below 7)**, location **9.0**; Hostelworld **9.4 (193)**.
@@ -204,6 +208,7 @@ All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71); the pick and b
   - **Kitchen:** stove, fridge, pots and pans (Hostelworld's facility list); "good kitchen" in Nov 2026.
   - ⚠️ **No bed curtains** ("there are also no curtains for the beds", Booking Jan 2025; "the beds should have curtains", Dec 2024; window curtains "don't stop any light", Jan 2026). Bring an eye mask.
   - ⚠️ **Hot at night** in the fan dorms: pay the extra $10 for the A/C dorm if you sleep badly in heat.
+  - ⚠️ **Recent reviews (Booking, re-checked 2 Dec):** 10 of the newest 50 (Apr → Dec 2026) score below 7: "dirty, there were cockroaches" (4-bed dorm, Jul 2026), "pillows dirty, as if mouldy; a cockroach in the bed" (Jul 2026), "you can't sleep in peace" (Dec 2026). Booking's summary: "dirty fans, bad smells, and bugs" (34 mentions). That's why it stays only a fallback, even though you already hold a free-cancellation booking.
 
 ### Backup (cheapest): Cataleya Hostel
 - **Room:** mixed dorm with **A/C** and its own bathroom · **$30 for 3 nights** on Hostelworld (the only channel).

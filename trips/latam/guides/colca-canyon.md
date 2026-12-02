@@ -3,7 +3,7 @@
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Puno](puno.md) · [Arequipa](arequipa.md) →
 
 > **Stop 23 · Day 57 → 59 · 2 nights (Chivay, then the Sangalle oasis) · canyon trek**<br>
-> 🏞️ Chivay → Cruz del Cóndor → Cabanaconde → Sangalle: condors at dawn, a rim walk, ≈ 1,100 m down to an oasis and a 05:00 climb out<br>
+> 🏞️ Chivay → Cruz del Cóndor → Cabanaconde → Sangalle: condors at dawn, the bus on to Cabanaconde, ≈ 1,100 m down to an oasis with a daypack (the big bag waits in Cabanaconde) and a 05:00 climb out<br>
 > 🛏️ **Samay Lodge**, Chivay, $12 · then **Paraíso Las Palmeras**, Sangalle oasis, $32<br>
 > 🚌 **In:** 4M Express from Puno, Day 57 06:15 · **Out:** bus Cabanaconde → Arequipa, Day 59 09:30
 
@@ -32,8 +32,8 @@ The recommended plan: one night in Chivay, then one in Sangalle (Plan B is under
 | Day | Plan |
 |---|---|
 | **Day 57** | 🚌 **4M Express** pickup in Puno 05:50–06:10, via Lagunillas and **Patapampa (4,910 m)**, to the Plaza de Chivay ≈ 12:30. Buy the boleto if it wasn't checked on the bus. 🥾 Over the Inca bridge to **Corporaque** (7 km, free, LP) and/or ♨️ **La Calera hot springs** (3 km, S/15; LP says it closes at 18:00). Sleep in Chivay. |
-| **Day 58** | 🚌 ≈ 06:00 bus to **Cruz del Cóndor** (≈ 07:30; LP: a 07:30 Milagros bus from Chivay's bus station, S/8); condors fly ≈ 08:00–10:00, but LP says they rarely appear in Jan–Feb. 🥾 **Rim walk to Cabanaconde** (≈ 12 km, 2.5–3 h) or flag the next bus. Early lunch; buy Thursday's bus ticket on the plaza. 🥾 **Descend to Sangalle** by noon (≈ 1,100 m down, 2–3 h). Sleep at the oasis. |
-| **Day 59** | 🥾 **05:00 climb out** (≈ 3–3.5 h), in Cabanaconde by ≈ 08:30. Breakfast, then the 🚌 **09:30 Transandino** (or the next Andalucía) to Arequipa, arriving ≈ 15:15 (5 h 45 min). |
+| **Day 58** | 🚌 ≈ 06:00 bus to **Cruz del Cóndor** (≈ 07:30; LP: a 07:30 Milagros bus from Chivay's bus station, S/8); condors fly ≈ 08:00–10:00, but LP says they rarely appear in Jan–Feb. 🚌 **On to Cabanaconde by bus** (≈ 1 h, with the big bag): stay on the same bus, or get off for the condors and flag the next one (LP: the craft sellers' minivan ≈ 11:00, S/5). 🎒 **Leave the big bag** at a hostel or agency on the plaza (e.g. Cabanaconde Backpackers; ask) and repack a daypack. Early lunch; buy Day 59's bus ticket on the plaza. 🥾 **Descend to Sangalle** with the daypack by noon (≈ 1,100 m down, 2–3 h). Sleep at the oasis. (The ≈ 12 km rim walk only if the big bag can ride ahead on the bus; don't count on it.) |
+| **Day 59** | 🥾 **05:00 climb out** (≈ 3–3.5 h), in Cabanaconde by ≈ 08:30. 🎒 Collect the big bag, breakfast, then the 🚌 **09:30 Transandino** (or the next Andalucía) to Arequipa, arriving ≈ 15:15 (5 h 45 min). |
 
 ## 🔖 Book (one click)
 
@@ -55,7 +55,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
 | ⚠️ In | 🚌 **4M Express** · Puno → Chivay | **Day 57**, pickup 05:50–06:10, dep ≈ 06:15 → Plaza de Chivay 12:15–12:45 | **$54** | [4M Express](https://www.4m-express.com/) (confirm by WhatsApp; closes 3 days before) |
-| Local | 🚌 Arequipa → Cabanaconde bus · Chivay → Cruz del Cóndor | **Day 58**, passes Chivay ≈ 06:00–06:30, Cruz del Cóndor ≈ 07:30–08:00 | ≈ S/5–10 | on board |
+| Local | 🚌 Arequipa → Cabanaconde bus · Chivay → Cruz del Cóndor → Cabanaconde | **Day 58**, passes Chivay ≈ 06:00–06:30, Cruz del Cóndor ≈ 07:30–08:00 | ≈ S/5–10 | on board |
 | Out | 🚌 **Turismo Transandino** (or Andalucía) · Cabanaconde → Arequipa | **Day 59 09:30** (5 h 45 min) | **S/35** (≈ $9.50) | counters on Cabanaconde's plaza, the day before · [Reyna](https://polarisweb.reyna.com.pe/) (lists Cabanaconde but returns no trips) |
 | Fee | Boleto turístico (AUTOCOLCA) | checked on the road into Chivay, at Cruz del Cóndor and at the Cabanaconde trailhead | **S/70** (≈ $19), cash | colcaperu.gob.pe |
 
@@ -87,7 +87,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
   - Departures from Arequipa per redBus's route page: Andalucía from 03:30 (last 23:45), Transandino from 00:00 (last 12:30), Nativa Express 03:00; 13 a day, about 5.5 h to Cabanaconde, S/35.
   - The early ones pass **Chivay ≈ 06:00–06:30 and Cruz del Cóndor ≈ 07:30–08:00**, about 1 h before Cabanaconde. ≈ S/5–10 from Chivay.
   - A Cabanaconde lodge (colcahotel.com) says the last Chivay → Cabanaconde combi leaves at 14:00–15:00.
-  - **LP's version:** Milagros buses leave **Chivay's bus station** (not the plaza) at **07:30** for Cruz del Cóndor, S/8. After that, the only public ride on to Cabanaconde is the minivan that carries the craft sellers, at ≈ 11:00 (S/5). Otherwise walk the 12.5 km or wait for a later bus. Ask at the station on Tuesday, when you arrive, which of the two times (≈ 06:00 or 07:30) is right.
+  - **LP's version:** Milagros buses leave **Chivay's bus station** (not the plaza) at **07:30** for Cruz del Cóndor, S/8. After that, the only public ride on to Cabanaconde is the minivan that carries the craft sellers, at ≈ 11:00 (S/5). Otherwise wait for a later bus (walking the 12.5 km only works with a daypack, and the big bag would need to ride ahead). Ask at the station on Tuesday, when you arrive, which of the two times (≈ 06:00 or 07:30) is right.
   - **LP's older fares from Arequipa:** Chivay S/13 (3½ h), Cabanaconde S/17 (5 h). Andalucía uses the Terrapuerto terminal, Reyna the Terminal Terrestre (they're side by side). The buses get cold as they climb, so keep a warm layer out.
 - **Boleto turístico (AUTOCOLCA): S/70 (≈ $19) for a foreign adult**, cash.
   - Sources: 4M's route page, three 2026 tour sites, and AUTOCOLCA's own e-ticket page (colcaperu.gob.pe, "Entradas desde S/0.00 a S/70.00"; I didn't load the price table itself).
@@ -131,13 +131,13 @@ Hostelworld shows nothing at the oasis for these dates.
 
 ### Cabanaconde (Plan B night, or a lunch stop)
 - **Homestay Pachamama** · twin, shared toilet · **US$38** · Booking. 9.5 (1,289 reviews), **1% below 7**, location 9.8, 0.26 km from the plaza.
-- **Cheapest: Cabanaconde Backpackers – Plaza de Armas** · small single · **US$14** · Booking. 8.3 (255 reviews), **12% below 7**. Also on Hostelworld, private $18.
+- **Cheapest: Cabanaconde Backpackers – Plaza de Armas** · small single · **US$14** · Booking. 8.3 (255 reviews), **12% below 7**. Also on Hostelworld, private $18. On the plaza, so it's the first place to ask about leaving the big bag for the night in Sangalle.
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMsB_7q31ZT3JyRfDSpWD3MmAUZuE86MJZF2PsWpl8U1npil0tBQijLsqw0UGtq4VHrcNZjIyglRp1k0h1Q2iNzWq4iW1A7J1Wp2Jri2XvHXE-aEJERLS3sNFRqnNcxnzpTPL8Vg=w640-h400-p-k-no" width="100%" alt="The steep walls of the Colca Canyon seen from the rim near Cruz del Cóndor"><br><b>Rim walk, Cruz del Cóndor → Cabanaconde</b> · free<br>≈ 12 km, 2.5–3 h, mostly gentle, along the rim road and paths. Or flag the next bus.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMsB_7q31ZT3JyRfDSpWD3MmAUZuE86MJZF2PsWpl8U1npil0tBQijLsqw0UGtq4VHrcNZjIyglRp1k0h1Q2iNzWq4iW1A7J1Wp2Jri2XvHXE-aEJERLS3sNFRqnNcxnzpTPL8Vg=w640-h400-p-k-no" width="100%" alt="The steep walls of the Colca Canyon seen from the rim near Cruz del Cóndor"><br><b>Rim walk, Cruz del Cóndor → Cabanaconde</b> · free, optional<br>≈ 12 km, 2.5–3 h, mostly gentle, along the rim road and paths. Only if the big bag can ride ahead to Cabanaconde on the bus (ask; not guaranteed). Otherwise take the bus.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T90kE0UKLZBcc2qvmiorO_XWRUua2tR3OkuBjJ2wCMAObG4uOPFa5GbLM0o0s1lQNSpskKc933fexnxeQVYZ6TtPo99e1myuzxGUW8FGVJZL8KAxQDMP-jRMbD5M7w4OT3JoSKOwEKRMtY=w640-h400-p-k-no" width="100%" alt="Switchbacks of the trail zigzagging down the canyon wall to Sangalle"><br><b><a href="https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222">Descent to Sangalle</a> + the 05:00 climb out</b> · free with the boleto<br>≈ 1,100 m down in 2–3 h; 3–3.5 h back up at dawn.</td>
 </tr>
 <tr>
@@ -162,15 +162,17 @@ Hostelworld shows nothing at the oasis for these dates.
 
 **Day 58, condors, rim and descent:**
 - About 06:00, the bus from Chivay to **Cruz del Cóndor** (arrive ≈ 07:30). Condors fly about 08:00–10:00. January is low season for condors (dry-season months are best), so sightings aren't guaranteed. Free with the boleto.
-  - LP is blunter: the condors are **unlikely to appear at all in January and February**, and less likely on rainy days. Treat them as a bonus; the 1,200 m drop and the rim walk are the reason to stop.
-- Walk the rim road and paths **Cruz del Cóndor → Cabanaconde, ≈ 12 km, 2.5–3 h, mostly gentle**, or flag the next bus.
+  - LP is blunter: the condors are **unlikely to appear at all in January and February**, and less likely on rainy days. Treat them as a bonus; the 1,200 m drop and the descent to the oasis are the reason to stop.
+- **Bus on to Cabanaconde** (≈ 1 h) with the big bag: stay on the same bus, or get off for the condors and flag the next one (LP: the craft sellers' minivan ≈ 11:00, S/5). Don't walk this stretch with the big bag.
+  - The rim road and paths (≈ 12 km, 2.5–3 h, mostly gentle) are an option only if the big bag can ride ahead on the bus to Cabanaconde. Ask the driver; don't count on it.
+- 🎒 **Leave the big bag in Cabanaconde** at a hostel or agency on the plaza (e.g. Cabanaconde Backpackers; ask, a small tip is normal) and go down with a daypack: water, filter, warm layer, headlamp, soles.
 - Early lunch in Cabanaconde, then **descend to Sangalle**: about 1,100 m down, 2–3 h, **starting by noon**. January rain mostly falls 13:00–16:00 (the brainstorm's hourly analysis: 67% of January mornings are dry).
 - ⚠️ The switchbacks get muddy and loose, so use poles and grippy shoes.
 - Other trails down from Cabanaconde, about as long as the Sangalle one: to San Juan de Chuccho, Tapay or Llahuar (LP).
 
 **Day 59, climb out:**
 - **05:00 climb out**, about 3–3.5 h up, in Cabanaconde by about 08:30.
-- Breakfast, then the 09:30 Transandino (or the next Andalucía) to Arequipa, arriving ≈ 15:00–17:30.
+- 🎒 Collect the big bag on the plaza, breakfast, then the 09:30 Transandino (or the next Andalucía) to Arequipa, arriving ≈ 15:00–17:30.
 - No ATMs below Cabanaconde, so carry soles for the lodge, dinner and water.
 
 <details><summary><b>Plan B: one night in Cabanaconde, then one in Sangalle</b></summary>

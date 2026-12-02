@@ -42,7 +42,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** | **Lamparina Hostel** · bed in a 10-bed mixed dorm, privacy curtains | **$29** ✅ 2 Dec | 9.5 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 6 min; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5526464,-46.6778234&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/lamparina-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/308736/lamparina-hostel/?from=2026-12-15&to=2026-12-17&guests=1) |
-| Backup (2 Dec) | **Hostel Pinheiros SP** · bed in a 10-bed mixed dorm, privacy curtains, reading light and socket per bed | $20 ✅ 2 Dec | 9.6 | 🚌 35 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 4 to Faria Lima → walk 8 min · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5658308,-46.6974152&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/hostel-pinheiros-sp.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (2 Dec) | **Hostel Pinheiros SP** · bed in a 10-bed mixed dorm, privacy curtains, reading light and socket per bed | $22 ✅ 2 Dec | 9.6 | 🚌 35 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 4 to Faria Lima → walk 8 min · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5658308,-46.6974152&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/hostel-pinheiros-sp.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | ~~Backup~~ | ~~**Ô de Casa Hostel Bar**~~ · 8-bed dorm, **no bed curtains**, bar noise (dropped 2 Dec) | $42 | 9.6 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → walk 3 min → subway Linha 4 → walk 4 min → bus 847P-42; ℹ️ outside the centre (37 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5606513,-46.690293499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/a-de-casa-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/46144/o-de-casa-hostel-bar/?from=2026-12-15&to=2026-12-17&guests=1) |
 | Private alt | **Zen Hostel Brasil** · economy private room, shared bathroom | $45 ✅ 2 Dec | 9.7 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 4 min; centre 28 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5487057,-46.6907425&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/zen-hostel-brasil.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
@@ -74,7 +74,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 All live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lamparina passes both; Ô de Casa (no curtains) is replaced as the backup.
 
 ### ⭐ Pick: Lamparina Hostel
-> **Judgement (2 Dec, user asked for a call):** Lamparina stays at $29, with Hostel Pinheiros SP ($20) as the budget backup. Both pass location and curtains. The extra $4.50 a night buys clearly better reviews (9.4 vs 9.0; 3.6% vs 6.3% below 7), a full gas-stove kitchen and staff-run group activities: the small atmosphere premium the ranking allows.
+> **Judgement (2 Dec, user asked for a call):** Lamparina stays at $29, with Hostel Pinheiros SP ($22 on the v3 re-check) as the budget backup. Both pass location and curtains. The extra $3.50 a night buys clearly better reviews (9.4 vs 9.0; 3.6% vs 6.3% below 7), a full gas-stove kitchen and staff-run group activities: the small atmosphere premium the ranking allows.
 - **Unit:** a bed in a 10-bed mixed dorm (6-bed $43). R. Galeno de Almeida 166, Pinheiros.
 - **Price:** **$29 for 2 nights on Booking** (2 Dec; it was $27 on 24 Nov). Hostelworld was $28.22 + fee on 24 Nov.
 - **Reviews:** Booking 9.4 (469; **4% below 7**), location **9.5**. Hostelworld 97% (318); dirty bathrooms in Mar–Apr 2026, before a renovation that Nov 2026 reviews praise.
@@ -84,11 +84,11 @@ All live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking locati
   - AC.
   - **Kitchen with a gas stove** (Nov 2026 review).
   - "Not a party place, it's pretty quiet actually" (Jun 2026); the staff run free walks and events.
-  - **Why not the $20 backup (ranking of 2 Dec: cheapest passing bed first):** Lamparina is $9 more for 2 nights but clearly better: 9.4 vs 9.0 (4% vs 6% of reviews below 7), staff-run group activities and walks (39 review mentions), a small coworking corner and a gas-stove kitchen, 250 m from Sumaré metro.
+  - **Why not the $22 backup (ranking of 2 Dec: cheapest passing bed first):** Lamparina is $7 more for 2 nights but clearly better: 9.4 vs 9.0 (4% vs 6% of reviews below 7), staff-run group activities and walks (39 review mentions), a small coworking corner and a gas-stove kitchen, 250 m from Sumaré metro.
 
 ### Backup (since 2 Dec): Hostel Pinheiros SP
 - **Unit:** a bed in a 10-bed mixed dorm (8-bed $23). Pinheiros, by Faria Lima metro (L4).
-- **Price:** **$20 for 2 nights on Booking** (2 Dec).
+- **Price:** **$22 for 2 nights on Booking** (2 Dec; $20 earlier the same day).
 - **Reviews:** Booking 9.0 (207; **6% below 7**), location **9.6**.
 - **Checks:**
   - **Privacy curtains ✅:** "Cozy mattresses equipped with privacy curtains, individual reading lights, and power sockets" (Booking review summary, 18 mentions).

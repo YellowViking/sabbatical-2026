@@ -4,42 +4,42 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 > **Stop 9 · Day 20 → 21 · 1 night · New Year week (peak)**<br>
 > 🏞️ A fishing village turned surf town on the Atlantic, next to Santa Teresa National Park; first night in Uruguay<br>
-> 🛏️ **Mar de Fondo Hostel**, a private double room (shared bathroom), $66 (location 9.6; no dorm in town has bed curtains, so a private is the pick)<br>
+> 🛏️ **Pueblo Arriba Hostel**, a bed in an 8-bed mixed dorm, $30 (location 9.1; 🚕 5 min or a summer shuttle van from the bus terminal)<br>
 > 🚌 **In:** Planalto night bus to Chuí (09:00), border on foot, COT 11:30 Chuy → Punta del Diablo 12:15 · **Out:** Rutas del Sol 09:20 → Rocha, then 13:30 → Cabo Polonio gate 14:30
 
 ## 🗺️ Map
 
-![Map of Punta del Diablo: the hostel, the backups, the bus terminal at the entrance of town and the beaches](img/punta-del-diablo-map-0a745174.jpg)
+![Map of Punta del Diablo: the hostel, the backups, the bus terminal at the entrance of town and the beaches](img/punta-del-diablo-map-5b3f97f2.jpg)
 
-**In town:** ★ **[Mar de Fondo Hostel](https://www.google.com/maps?ftid=0x95732d90822cad85:0xe9e27c7586034aa5)** (the pick: its private double, as no dorm in town has bed curtains, [book](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Piramide](https://www.google.com/maps?ftid=0x95732d98566014ab:0xcc75565cc4a483ed) (backup: budget private, location 9.2, [book](https://www.booking.com/hotel/uy/piramide-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Bahía](https://www.google.com/maps/search/?api=1&query=-34.0439856,-53.5523614) (private alt) · **3** [Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49) (dorm fallback 2; the pick's own dorm is fallback 1) · **B** [bus terminal](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b) · **4** [Playa de los Pescadores](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-34.0423608,-53.5422271&destination=-34.0448089,-53.5373583&travelmode=walking), with [Kiosco Alba](https://www.google.com/maps?ftid=0x95732d250fbe5e79:0xd24b64a88b4ef880) on it [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-34.0423608,-53.5422271&destination=-34.0452831,-53.5367653&travelmode=walking) · **5** [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-34.0423608,-53.5422271&destination=-34.0399536,-53.5390487&travelmode=walking) · **6** [Playa de la Viuda](https://www.google.com/maps?ftid=0x95732deb52375ea3:0x5ac9b0721da95ecd) [🚶 29 min](https://www.google.com/maps/dir/?api=1&origin=-34.0423608,-53.5422271&destination=-34.0554383,-53.5476703&travelmode=walking)
+**In town:** ★ **[Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49)** (the pick: a bed in an 8-bed dorm, [book](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Mar de Fondo Hostel](https://www.google.com/maps?ftid=0x95732d90822cad85:0xe9e27c7586034aa5) (backup dorm, ⚠️ one bed-bug report; its double is the private option, [book](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Piramide](https://www.google.com/maps?ftid=0x95732d98566014ab:0xcc75565cc4a483ed) (budget private, [book](https://www.booking.com/hotel/uy/piramide-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Bahía](https://www.google.com/maps/search/?api=1&query=-34.0439856,-53.5523614) (private alt, [book](https://www.booking.com/hotel/uy/bahia-punta-del-diablo.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [bus terminal](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b) [🚕 5 min](https://www.google.com/maps/dir/?api=1&origin=-34.0392367,-53.5466401&destination=-34.0369043,-53.5620507&travelmode=driving) · **4** [Playa de los Pescadores](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67) [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=-34.0392367,-53.5466401&destination=-34.0448089,-53.5373583&travelmode=walking), with [Kiosco Alba](https://www.google.com/maps?ftid=0x95732d250fbe5e79:0xd24b64a88b4ef880) on it [🚶 15 min](https://www.google.com/maps/dir/?api=1&origin=-34.0392367,-53.5466401&destination=-34.0452831,-53.5367653&travelmode=walking) · **5** [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-34.0392367,-53.5466401&destination=-34.0399536,-53.5390487&travelmode=walking) · **6** [Playa de la Viuda](https://www.google.com/maps?ftid=0x95732deb52375ea3:0x5ac9b0721da95ecd) [🚶 28 min](https://www.google.com/maps/dir/?api=1&origin=-34.0392367,-53.5466401&destination=-34.0554383,-53.5476703&travelmode=walking)
 
 **Around:** [Santa Teresa National Park](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4) · [Fortaleza de Santa Teresa](https://www.google.com/maps?ftid=0x950d1dcb7cbb5fad:0xa812dbb5abe809) · [Invernáculo](https://www.google.com/maps?ftid=0x95732d52cd50c7d9:0x5fc9bb7448881183) · [Laguna Negra viewpoint](https://www.google.com/maps?ftid=0x950ccdd229dfb22f:0xc36ceafcc290fed5)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 2 Dec): 🚶 walk. Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps, 2 Dec): 🚶 walk · 🚕 taxi. Click it for the route.
 
 ## 📅 Day by day
 
 | Day | Plan |
 |---|---|
 | **Day 19** | 🚌 **Planalto 23:30** night bus from Porto Alegre (see the [Porto Alegre guide](porto-alegre.md)). |
-| **Day 20** | Chuí 09:00. 🛂 Brazilian exit stamp, walk over the border avenue, 🚌 **COT 11:30** Chuy → Uruguayan entry stamp at Migración → Punta del Diablo 12:15. Drop the pack at Mar de Fondo. Afternoon: 🌳 **Santa Teresa National Park** and fort (COT 14:05, back 17:05 or 18:50) **or** the beach walk north on Playa Grande. 🌅 Sunset at the fishermen's point, buñuelos de algas. |
-| **Day 21** | Early swim at Playa del Rivero. 🚌 **Rutas del Sol 09:20 → Rocha 11:00**, then **13:30 → Cabo Polonio gate 14:30** and the 4x4 truck into [Cabo Polonio](cabo-polonio.md). |
+| **Day 20** | Chuí 09:00. 🛂 Brazilian exit stamp, walk over the border avenue, 🚌 **COT 11:30** Chuy → Uruguayan entry stamp at Migración → Punta del Diablo 12:15. 🚕 Taxi or summer shuttle van from the terminal (5 min) and drop the pack at Pueblo Arriba. Afternoon: 🌳 **Santa Teresa National Park** and fort (COT 14:05, back 17:05 or 18:50) **or** the beach walk north on Playa Grande. 🌅 Sunset at the fishermen's point, buñuelos de algas. |
+| **Day 21** | Early swim at Playa del Rivero (10 min on foot). 🚕 Taxi to the terminal (book it the evening before), then 🚌 **Rutas del Sol 09:20 → Rocha 11:00**, then **13:30 → Cabo Polonio gate 14:30** and the 4x4 truck into [Cabo Polonio](cabo-polonio.md). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds again on 2 Dec. ⚠️ = time-sensitive: it is the start of peak season.
 
-**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed privacy curtains.** ⚠️ **Nothing ≥ 9.0 with curtains on these dates:** Booking lists only 4 hostels here, and none shows or mentions bed curtains. **Ranking v2 (user, 2 Dec): a private room is the pick when no dorm passes**, so the pick is Mar de Fondo's own double, the cheapest private with location ≥ 9.4; its dorm is the fallback.
+**Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk from where you arrive (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints). Then the cheapest bed wins. Bed curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** No dorm here has curtains. Mar de Fondo's dorm is $4 cheaper and better placed, but a Feb 2026 review reports bed bugs in that 4-bed dorm, so the pick is **Pueblo Arriba's 8-bed dorm**. Mar de Fondo's double, the pick under the old curtain rule, stays as the private option.
 
 **Beds** (Day 20 → 21, 1 night)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **Mar de Fondo Hostel** · private double room, shared bathroom; terrace, small bar, equipped kitchen | **$66** ✅ 2 Dec | 9.6 | 🚶 30 min (2.3 km), or 🚕 ≈ 7 min; the fishermen's beach 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0423608,-53.5422271&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup (budget private) | **Piramide** · chalet; Booking 8.4 (32 reviews), no common areas | $48 ✅ 2 Dec | 9.2 | 🚶 27 min (2.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0438309,-53.5442086&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/piramide-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **Bahía** · 1-bedroom apartment | $79 ✅ 2 Dec | 9.3 | 🚶 19 min (1.4 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0439856,-53.5523614&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/bahia-punta-del-diablo.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Dorm fallback (~~pick~~ until 2 Dec) | **Mar de Fondo Hostel** · bed in a 4-bed dorm, kitchen; ⚠️ open bunks, no curtains | $26 ✅ 2 Dec | 9.6 | same as the pick | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Dorm fallback 2 | **Pueblo Arriba Hostel** · bed in an 8-bed mixed dorm, kitchen; no curtain evidence | $30 ✅ 2 Dec | 9.1 | 🚶 24 min (1.8 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0395354,-53.5466401&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/341643/pueblo-arriba-hostel/?from=2026-12-27&to=2026-12-28&guests=1) ($29.41) |
+| ⭐ **Pick** (✅ 2 Dec) | **Pueblo Arriba Hostel** · bed in an 8-bed mixed dorm; kitchen, pool, hammocks | **$30** ✅ 2 Dec | 9.1 | 🚕 ≈ 5 min (2.2 km), or a summer shuttle van to the centre; on foot 24 min (1.8 km), too far with the pack · [taxi route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0392367,-53.5466401&travelmode=driving) | [Booking](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/341643/pueblo-arriba-hostel/?from=2026-12-27&to=2026-12-28&guests=1) ($29.41 + fee) |
+| Backup (cheaper, ⚠️) | **Mar de Fondo Hostel** · bed in a 4-bed dorm, kitchen, terrace; ⚠️ **one bed-bug report** in this dorm (Booking review, Feb 2026) | $26 ✅ 2 Dec | 9.6 | 🚕 ≈ 7 min (2.7 km); on foot 30 min (2.3 km) · [taxi route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0423608,-53.5422271&travelmode=driving) | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private option (~~pick~~ until 2 Dec), +$36 | **Mar de Fondo Hostel** · double room, shared bathroom | $66 ✅ 2 Dec | 9.6 | same as the backup | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (room table) |
+| Budget private | **Piramide** · chalet; Booking 8.4 (32 reviews), no common areas | $48 ✅ 2 Dec | 9.2 | 🚕 ≈ 5 min; on foot 27 min (2.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0438309,-53.5442086&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/piramide-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Bahía** · 1-bedroom apartment | $79 ✅ 2 Dec | 9.3 | 🚕 ≈ 3 min; on foot 19 min (1.4 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0439856,-53.5523614&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/bahia-punta-del-diablo.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | 🎆 Peak-week backup | **Pura Vida**, **Chuy** · 1-bedroom apartment | $85 | 9.8 | 🚶 15 min (1.1 km) from the Chuy bus terminal · [route](https://www.google.com/maps/dir/?api=1&origin=-33.7012,-53.453986&destination=-33.6933614,-53.4483928&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/pura-vida-chuy.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -76,27 +76,29 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 - All three leave from the **Chuy bus terminal** ([on Maps](https://www.google.com/maps?ftid=0x950cdffbcc17e795:0xc97c60fc64116724); COT has its counter there) and run daily.
 - ⚠️ **These are the winter 2026 times.** The government's timetable dataset (DNT) is valid only to **18 December 2026** ✅ [catalogodatos.gub.uy](https://catalogodatos.gub.uy/dataset/1d50ccf7-121d-48a7-951e-28a02858d24e), and Rutas del Sol still showed "Horarios Invierno 2026" on 27 Nov. A summer timetable starts around 19 December and usually adds runs; recheck in mid-December.
 - **Fare:** Chuy → Punta del Diablo isn't published (COT's fare tool says "no disponible"): ≈ UYU 200 (≈ $5). Rutas del Sol's table (from Montevideo only, valid from 1 Jul 2026) shows Montevideo → Punta del Diablo UYU 1,036 and → Chuy UYU 1,137.
-- **Punta del Diablo's terminal** is at the entrance of town, by the visitor centre ([on Maps](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b)). From there it's 🚶 30 min (2.3 km) to Mar de Fondo ([route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0423608,-53.5422271&travelmode=walking)), or 🚕 ≈ 7 min.
+- **Punta del Diablo's terminal** is at the entrance of town, by the visitor centre ([on Maps](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b)), ≈ 2–3 km from the beaches. In high season the intercity buses don't drive into the village (Inmobiliaria Gerali, lead).
+  - **To Pueblo Arriba with the pack:** 🚕 **taxi ≈ 5 min** (2.2 km by road, [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0392367,-53.5466401&travelmode=driving)). Taxis wait at the terminal in summer; or call **Remise y Taxi de Punta**, +598 99 876 300 (portaldeldiablo.com.uy). A 2019 traveller paid UYU 150 by day and 200 at night terminal ↔ centre (Reddit, lead), so expect ≈ UYU 300–400 now (≈).
+  - **Or the summer shuttle vans** (*camionetas*) that run from the terminal to the centre in the season (viajeauruguay.com, lead); ask at the terminal. Pueblo Arriba is on the way in, at the top of the village.
+  - On foot it's 24 min (1.8 km, [route](https://www.google.com/maps/dir/?api=1&origin=-34.0369043,-53.5620507&destination=-34.0392367,-53.5466401&travelmode=walking)): fine without luggage, not with the pack.
 
 ## 🛏️ Where to sleep
 
-**Live-checked 27 Nov on Booking and Hostelworld for Day 20 → 21, 1 adult; the beds again on 2 Dec.** Booking had 30 properties rated 8+ in town but only 4 hostels; Hostelworld lists only 2. **Rule (user, 2 Dec): location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains, then good reviews; a private room is the pick only when no dorm passes.** ⚠️ No hostel dorm in town passes the curtain test (photos and reviews, 2 Dec), so the pick is a private room.
+**Live-checked 27 Nov on Booking and Hostelworld for Day 20 → 21, 1 adult; the beds again on 2 Dec.** Booking had 30 properties rated 8+ in town but only 4 hostels; Hostelworld lists only 2. **Rule v3 (user, 2 Dec):** location ≥ 9.0 (≥ 9.4 preferred), reachable by bus or a short walk (a short taxi as the last mile is fine), and good reviews, then the cheapest bed; curtains are only a tie-breaker. No dorm in town has bed curtains (photos and reviews, 2 Dec), and it no longer matters.
 
-### ⭐ Pick (since 2 Dec): Mar de Fondo Hostel, private double
-- **Unit:** a double room with a shared bathroom. **$66** on Booking (✅ 2 Dec). It's the cheapest private in town with location ≥ 9.4.
-- **Reviews:** Booking **9.2 (269; 3% below 7)**, **location 9.6**.
-- **Common areas:** a terrace and a small bar, plus an "equipped kitchen". Continental breakfast, 24-hour front desk.
-- **Party check:** no review mentions party, loud, music or noise (English and Spanish keyword search, 27 Nov).
-- 🚶 30 min (2.3 km) from the bus terminal, or 🚕 ≈ 7 min; the fishermen's beach is 8 min on foot.
-- Not on Hostelworld.
+### ⭐ Pick (since 2 Dec, evening): Pueblo Arriba Hostel
+- **Unit:** a bed in an 8-bed mixed dorm, **$30** on Booking (room table, ✅ 2 Dec; [book](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)). Hostelworld shows $29.41 before its booking fee. The 4-bed dorm is $54.
+- **Reviews:** Booking **8.9 (81; 2.5% below 7)**, **location 9.1**. No bed-bug, dirt or party reports. The one low review of the latest 25 (6, Mar 2026) found the full 8-bed dorm cramped, with no insect screens and worn mattresses; a Jan 2025 review says the bathrooms are across the courtyard and the rooms have no key.
+- **Common areas:** a "nice kitchen you can use" (Apr 2026), a pool, a bar and hammocks; the host offers horse rides.
+- **Where:** at the top of the village, on the way in from the terminal: 🚕 ≈ 5 min from the bus terminal (or the summer shuttle van), then Playa del Rivero 🚶 10 min and the fishermen's beach 14 min.
+- No bed curtains (the photos show only private rooms; no review mentions them). That is a tie-breaker now, not a rule.
 
-### Backup (budget private): Piramide
-- A chalet, **$48** on Booking (✅ 2 Dec): $18 less than the pick, but **location 9.2** (below the 9.4 preference), Booking 8.4 on only 32 reviews, and no common areas.
-- 🚶 27 min (2.0 km) from the bus terminal.
+### Backup (cheaper, ⚠️): Mar de Fondo Hostel, 4-bed dorm
+- **$26** (✅ 2 Dec), **location 9.6**, Booking **9.2 (269; 3% below 7)**; terrace, small bar, equipped kitchen, no party complaints. 🚕 ≈ 7 min from the terminal (2.7 km by road).
+- ⚠️ **Why it isn't the pick:** a Booking review from Feb 2026, in this 4-bed dorm, reports being "bitten over 30 times in the night by mosquitos and bedbugs" and leaving early (the staff let them cancel the rest of the stay). It's one report in 269, but it's in the hostel's latest season. If you book it, check the mattress seams on arrival.
+- **Private option (the pick until 2 Dec), +$36:** its double room with a shared bathroom, **$66** (✅ 2 Dec).
 
-### Dorm fallbacks (no bed curtains)
-- **Mar de Fondo Hostel**, a bed in a 4-bed dorm, **$26** (✅ 2 Dec; the pick until 2 Dec). ❌ The Booking dorm photos show open wooden bunks, and no review mentions curtains (2 Dec).
-- **Pueblo Arriba Hostel**, a bed in an 8-bed mixed dorm, **$30** on Booking (✅ 2 Dec; Hostelworld $29.41); the 4-bed dorm is $54. Booking 8.9 (81; 1% below 7), **location 9.1**. No curtain evidence: the photos show private rooms only, and no review mentions curtains. Kitchen ("nice kitchen you can use", Apr 2026), a pool, a bar and hammocks. The bathrooms are across the courtyard and the rooms have no key (Jan 2025 review).
+### Budget private: Piramide
+- A chalet, **$48** on Booking (✅ 2 Dec): location 9.2, Booking 8.4 on only 32 reviews, and no common areas. 🚶 27 min (2.0 km) from the bus terminal, so take the taxi.
 
 **Not chosen:**
 - **Compay Hostel** ($18 dorm; 8.5, 296 reviews, 7% below 7; location 9.5): a party hostel per its reviews (Plan B2 check).
@@ -129,7 +131,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 - 🚶 **The beach walk towards Brazil:** north-east along **Playa Grande** to Santa Teresa, often empty; sea lions, and penguins are possible.
 - 🏄 **Playa Grande** for surfing or bodyboarding, ≈ 20 min on foot.
 - 🌅 **The fishermen's point** (Playa de los Pescadores and the rocks of La Punta) and its sunset; the artisans' fair is on the point.
-- 🏖️ **Playa del Rivero** (the surf beach next to the hostel) and **Playa de la Viuda** to the south.
+- 🏖️ **Playa del Rivero** (the surf beach, 10 min on foot from the hostel) and **Playa de la Viuda** to the south.
 
 ## 🍽️ Eat and drink
 
@@ -152,6 +154,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 
 There is **no direct bus**. Change at **Rocha** onto the Montevideo → Cabo Polonio line (winter 2026 timetable; the summer one isn't out yet):
 
+0. 🚕 **To the terminal:** ≈ 5 min by taxi from Pueblo Arriba (book it the evening before; Remise y Taxi de Punta, +598 99 876 300), or the summer shuttle van if its times fit.
 1. 🚌 **Rutas del Sol 09:20 Punta del Diablo → Rocha 11:00** (the 07:30 from 18 de Julio / 08:00 from Chuy, daily). Later option: **Cynsa 11:30 → Rocha 13:00** (a 30-min change). COT's 12:15 reaches Rocha at 13:35, too late. ✅ [Rutas del Sol](https://www.rutasdelsol.com.uy/rutas-horarios) + DNT
 2. 🚌 **Rutas del Sol 13:30 Rocha → La Paloma 14:00 → La Pedrera 14:15 → Cabo Polonio 14:30** (the 10:10 from Montevideo Tres Cruces, daily; DNT lists 14:45). **Get off at "Cabo Polonio", the Puerta del Polonio gate on Ruta 10 km 264.5**, which is also the truck terminal. It is the same bus as the Montevideo plan in the [Cabo Polonio guide](cabo-polonio.md), so the arrival is unchanged.
 3. 🚚 **4x4 truck** into the village: ≈ 20 min, **UYU 470 return** ✅ [Turismo Rocha](https://turismorocha.gub.uy/en/schedules-cabo-polonio-uruguay); details in the [Cabo Polonio guide](cabo-polonio.md).

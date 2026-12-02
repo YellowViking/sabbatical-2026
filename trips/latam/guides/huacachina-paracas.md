@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Optional route C · Day 60 → 64 · night bus + 3 nights · an open option, not yet the plan**<br>
 > 🏞️ Overland up the coast: the desert oasis at Huacachina, then the Ballestas islands and the Paracas reserve<br>
-> 🛏️ **Banana's Adventure Hostel** (dorm $22, curtains, location 9.7) · **SG Paracas Hostel** (dorm $9, curtains, location 9.7) · **Chakana Family Home**, Lima airport (private room $21, location 9.1; no airport dorm passes)<br>
+> 🛏️ **Shambala Hostel**, Huacachina (dorm $8, location 9.0, 23 min on foot from the lagoon) · **SG Paracas Hostel** (dorm $9, curtains, location 9.7) · **Chakana Family Home**, Lima airport (private room $21, location 9.1; no airport dorm passes)<br>
 > 🚌 **In:** night bus Arequipa → Ica, Day 60 · ✈ **Out:** Copa Lima → Panama City on United miles, Day 64 10:30
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TJAvE9IScAqsuXycfQtjOexJVmq81_mut80PkZLw_vqmZuAbTLio3DZckjgwtEjPg8gnZ3ExjEhjQw7SPOKDclPrSb9o3sdeAN1knk0KsqLhwY4VPTuCadECNXXynwDIGcHNMApNDo6Ho=w1200-h360-p-k-no" alt="The Huacachina oasis and its lagoon ringed by sand dunes at dusk" width="100%">
@@ -20,9 +20,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ## 🗺️ Map
 
-![Map of Huacachina: the pick on the lagoon, the budget backup to the east, the private alternative and the dunes viewpoint](img/huacachina-paracas-map-5fc32292.jpg)
+![Map of Huacachina: the pick on the Ica side of the oasis, Banana's and the private alternative on the lagoon, and the dunes viewpoint](img/huacachina-paracas-map-7d9d0cc9.jpg)
 
-**Huacachina:** ★ **[Banana's Adventure Hostel](https://www.google.com/maps?ftid=0x9110e301adcc311d:0x356cf63fcdde20ea)** (the pick, [book](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Shambala Hostel](https://www.google.com/maps?ftid=0x9110e3d8a8c26af1:0x7028a61168003dcf) (budget backup, [🚶 23 min](https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.0868722,-75.7645255&travelmode=walking) to the lagoon, [book](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [dunes viewpoint](https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b) [🚶 6 min (450 m)](https://www.google.com/maps/dir/?api=1&origin=-14.0868722,-75.7645255&destination=-14.090853,-75.7631259&travelmode=walking) · **3** [Desert Nights Hostel](https://www.google.com/maps?ftid=0x9110e2ee93098d9f:0xec65e913b3fa3c31) (private alternative, [book](https://www.booking.com/hotel/pe/el-nuevo-desert-nights-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · the night buses stop in Ica: [Cruz del Sur](https://www.google.com/maps?ftid=0x9110e31c802fcce9:0x74ba6bdb3bb91306) [🚕 16 min (6 km)](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0868722,-75.7645255&travelmode=driving), [Civa](https://www.google.com/maps?ftid=0x9110e2be6257a82f:0x1052fe15bfad8a4c) · Viajero and Wild Rover, right next to the ★ on the north shore, are the party hostels to avoid
+**Huacachina:** ★ **[Shambala Hostel](https://www.google.com/maps?ftid=0x9110e3d8a8c26af1:0x7028a61168003dcf)** (the pick, on the Ica side of the oasis, [book](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Banana's Adventure Hostel](https://www.google.com/maps?ftid=0x9110e301adcc311d:0x356cf63fcdde20ea) (in the oasis, +$14, [🚶 23 min (1.6 km)](https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.0868722,-75.7645255&travelmode=walking), [book](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [dunes viewpoint](https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b) [🚶 19 min (1.3 km)](https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.090853,-75.7631259&travelmode=walking) · **3** [Desert Nights Hostel](https://www.google.com/maps?ftid=0x9110e2ee93098d9f:0xec65e913b3fa3c31) (private alternative, [🚶 19 min](https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.0886019,-75.7634063&travelmode=walking), [book](https://www.booking.com/hotel/pe/el-nuevo-desert-nights-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · the night buses stop in Ica: [Cruz del Sur](https://www.google.com/maps?ftid=0x9110e31c802fcce9:0x74ba6bdb3bb91306) [🚕 12 min (4.4 km)](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0854349,-75.7534899&travelmode=driving), [Civa](https://www.google.com/maps?ftid=0x9110e2be6257a82f:0x1052fe15bfad8a4c) · Viajero and Wild Rover, next to Banana's on the north shore, are the party hostels to avoid
 
 ![Terrain map of the Paracas area: Paracas town, the Islas Ballestas offshore and the Paracas National Reserve on the peninsula](img/huacachina-paracas-area-map-55141a60.jpg)
 
@@ -40,7 +40,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 |---|---|
 | **Day 59** | Colca → Arequipa (as in the main plan). **One night in Arequipa** instead of two. |
 | **Day 60** | Arequipa day, then the 🚌 **night bus to Ica** (≈ 12–13 h). Book a 160–180° lower-deck seat; keep valuables on you. |
-| **Day 61** | Arrive Ica ≈ 06:00–07:30. Take a **registered taxi from inside the terminal** to Huacachina (≈ 10 min, S/8–10 per LP); don't walk out with luggage before dawn. **Free:** climb the dunes on foot for sunset from the slopes behind the hotels, not through the buggy checkpoint. **Cheap:** rent a sandboard for S/5–8 an hour and walk up yourself (LP). Paid: buggy + sandboarding 2 h, ≈ $15–25 + S/3.60 municipal fee. |
+| **Day 61** | Arrive Ica ≈ 06:00–07:30. Take a **registered taxi from inside the terminal** to Shambala (≈ 12 min, S/8–10 per LP); don't walk out with luggage before dawn. The lagoon is 23 min on foot from the hostel. **Free:** climb the dunes on foot for sunset from the slopes behind the hotels, not through the buggy checkpoint. **Cheap:** rent a sandboard for S/5–8 an hour and walk up yourself (LP). Paid: buggy + sandboarding 2 h, ≈ $15–25 + S/3.60 municipal fee. |
 | **Day 62** | 🚌 Morning bus to Paracas (≈ 1 h). Afternoon: 🚲 **Paracas National Reserve** by rented bike (S/11 entry ✅ SERNANP; open 09:00–16:00, so enter by mid-afternoon). |
 | **Day 63** | ⛴️ **Islas Ballestas boat 08:00** from El Chaco pier: S/50–80 ≈ $13–22, + S/11 protected-area fee + S/5 pier tax, cash; boats run mornings only. Then 🚌 Cruz del Sur ≈ 10:40 → Lima ≈ 14:40 (⚠️ LP lists 10:40 as a *southbound* bus; see Good to know), and on to the airport (60–90 min; rush hour 16:30–20:30). Night at Chakana Family Home, 11 min by taxi from the airport. |
 | **Day 64** | ✈ **Copa CM400 10:30 → Panama City 14:18** on miles. |
@@ -53,8 +53,8 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive. Prices ≈ unless mar
 
 | | Where | Total | Location | Getting there | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Huacachina, Day 61 → 62** (2 Dec) | **Banana's Adventure Hostel** · bed in a 6-bed mixed dorm with curtains; buffet breakfast, pool, rooftop | **$22** ✅ 2 Dec | 9.7 | 🚕 16 min (6 km) from Cruz del Sur, Ica · [route](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0868722,-75.7645255&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=481867&checkin=2027-02-06&checkout=2027-02-07&NumberofAdults=1&Rooms=1) |
-| Huacachina, budget backup | **Shambala Hostel** · bed in a 10-bed mixed dorm with curtained pods; breakfast, big kitchen | $8 ✅ 2 Dec | 9.0 | 🚕 12 min from Cruz del Sur; 🚶 23 min to the lagoon | [Booking](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/340950/shambala-hostel/?from=2027-02-06&to=2027-02-07&guests=1) |
+| ⭐ **Huacachina, Day 61 → 62** (2 Dec, ranking v3) | **Shambala Hostel** · bed in a 10-bed mixed dorm (pod beds with curtains in most rooms); breakfast, big kitchen, adults only | **$8** ✅ 2 Dec | 9.0 | 🚕 12 min (4.4 km) from Cruz del Sur, Ica; 🚶 23 min to the lagoon · [route](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0854349,-75.7534899&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/340950/shambala-hostel/?from=2027-02-06&to=2027-02-07&guests=1) ($9.91) |
+| Huacachina, in the oasis (the pick until v3) | **Banana's Adventure Hostel** · bed in a 6-bed mixed dorm with curtains; buffet breakfast, pool, rooftop | $22 ✅ 2 Dec (+$14) | 9.7 | 🚕 16 min (6 km) from Cruz del Sur, Ica · [route](https://www.google.com/maps/dir/?api=1&origin=-14.0642061,-75.7338063&destination=-14.0868722,-75.7645255&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/banana-s-adventure.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=481867&checkin=2027-02-06&checkout=2027-02-07&NumberofAdults=1&Rooms=1) |
 | Huacachina, private | **Desert Nights Hostel** · twin room, shared bathroom, on the lagoon | $40 ✅ 2 Dec | 9.5 | 🚕 14 min from Cruz del Sur | [Booking](https://www.booking.com/hotel/pe/el-nuevo-desert-nights-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | ~~Huacachina~~ | ~~**Hostal Huacachina Sunset**~~ · **no bed-curtain evidence**, 19% of Booking reviews below 7 (dropped 2 Dec) | ~~$15~~ | 9.3 | | |
 | ⭐ **Paracas, Day 62 → 63** (2 Dec) | **SG Paracas Hostel** (SGH) · bed in a 10-bed mixed dorm with curtains (4-bed $11); kitchen, rooftop terrace | **$9** ✅ 2 Dec | 9.7 | 🚶 10 min (750 m) from the Cruz del Sur stop · [route](https://www.google.com/maps/dir/?api=1&origin=-13.829573,-76.245358&destination=-13.8328258,-76.2479251&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/hospedaje-san-gabriel-paracas.html?checkin=2027-02-07&checkout=2027-02-08&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/320545/sgh-paracas/?from=2027-02-07&to=2027-02-08&guests=1) |
@@ -97,25 +97,26 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive. Prices ≈ unless mar
 
 ## 🛏️ Where to sleep
 
-Re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains, then good reviews; then the cheapest bed that passes.**
+Re-checked 2 Dec. **Ranking v3 (user, 2 Dec, evening):** Booking location ≥ 9.0 and reachable by public transport (a short taxi only for the last stretch), plus good reviews, are the must-haves; then the cheapest bed wins. Bed curtains, atmosphere and a kitchen are nice-to-haves worth ≈ $2–3 a night at most.
 
 **Party check:** Huacachina is a party oasis.
 - **Viajero Huacachina:** reviews read "This is a party hostel". Avoid.
 - **Wild Rover:** a party chain. Avoid.
 
-### ⭐ Pick, Huacachina (Day 61 → 62): Banana's Adventure Hostel
+### ⭐ Pick, Huacachina (Day 61 → 62, ranking v3): Shambala Hostel
+- **Unit:** a bed in a 10-bed mixed dorm, **$8** on Booking ([book](https://www.booking.com/hotel/pe/shambala-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); ✅ 2 Dec; breakfast included; the cheapest rate can't be refunded but can be rescheduled; 8-bed $9; Hostelworld $9.91).
+- **Reviews:** Booking 9.4 (85; 3.5% below 7; 2 of the newest 64), cleanliness 9.3, staff 9.8; **location 9.0**, the floor ("a quiet 10 to 15-minute walk to the Huacachina oasis away from the noise", 26 mentions). No bed-bug, mould or party complaints; two 2026 reviews say the bathroom gets sandy and needs more cleaning.
+- **Where:** on the Ica side of Huacachina (address: Huacachina), 🚕 12 min (4.4 km) from Cruz del Sur in Ica, 4 min closer than the lagoon; the lagoon is 🚶 23 min (1.6 km) and the dunes viewpoint 🚶 19 min.
+- **Curtains (nice-to-have):** a Sep 2026 review of the 10-bed ("featuring privacy with curtains"), the owner's answer (pod beds with curtains, lights and plugs), and the photos. One room's photos show none, so ask for a pod bed.
+- **Atmosphere:** big kitchen, bar, lounge, yoga; adults only; calm. **$14 cheaper than Banana's**, which is more than the v3 premium for being on the lagoon with a pool.
+
+### In the oasis (+$14, the pick until v3): Banana's Adventure Hostel
 - **Unit:** a bed in a 6-bed mixed dorm with an en-suite bathroom; buffet breakfast included.
 - **Price:** **$22** on Booking (2 Dec; the only rate, free cancellation); Agoda $24.79. The 4-bed is $26.
 - **Reviews:** Booking 9.1 (1,819; 2% below 7); **location 9.7**, right on the lagoon. Dunes viewpoint 🚶 6 min.
 - **Curtains, verified:** reviews say "Beds have curtains for privacy" and "Each bed has blackout curtains, a sizeable locker and under-bed storage"; the photos show curtained bunks.
 - **Atmosphere:** pool, hammock garden, rooftop terrace over the oasis, and a garden restaurant and bar. Social but not a party hostel: reviewers say the music goes off at 22:00–23:00. Booking's summary flags bar noise through thin walls (70 mentions), so bring earplugs.
 - No guest kitchen; eating out is cheap here.
-
-### Budget backup, Huacachina: Shambala Hostel
-- A bed in a 10-bed mixed dorm, **$8** non-refundable on Booking (breakfast included; 8-bed $9).
-- Booking 9.4 (85; 3.5% below 7); **location 9.0**, the floor. It's 1.6 km east of the lagoon (🚶 23 min).
-- **Curtains, verified:** a Sep 2026 review of the 10-bed ("featuring privacy with curtains"), the owner's answer (pod beds with curtains, lights and plugs), and the photos. One room's photos show no curtains, so ask for a pod bed.
-- A big kitchen, bar, lounge, yoga; adults only. $14 cheaper than the pick, but outside the oasis.
 
 ### Private alternative, Huacachina: Desert Nights Hostel
 - A twin room with a shared bathroom, **$40** on Booking. Location 9.5, on the lagoon. Booking 8.4 (1,353; 10% below 7).
@@ -144,7 +145,7 @@ Re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Overlooking_Huacachina_%287136152747%29.jpg/500px-Overlooking_Huacachina_%287136152747%29.jpg" width="100%" alt="Looking down on the Huacachina lagoon and palms from the dunes"><br><b><a href="https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b">Huacachina dunes on foot</a></b> · free · sunset · <a href="https://www.google.com/maps/dir/?api=1&origin=-14.0868722,-75.7645255&destination=-14.090853,-75.7631259&travelmode=walking">🚶 6 min (450 m)</a><br>Climb from the slopes behind the hotels, not through the buggy checkpoint.</td>
+<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Overlooking_Huacachina_%287136152747%29.jpg/500px-Overlooking_Huacachina_%287136152747%29.jpg" width="100%" alt="Looking down on the Huacachina lagoon and palms from the dunes"><br><b><a href="https://www.google.com/maps?ftid=0x9110e30032671339:0xf1fa4e32393c9e6b">Huacachina dunes on foot</a></b> · free · sunset · <a href="https://www.google.com/maps/dir/?api=1&origin=-14.0854349,-75.7534899&destination=-14.090853,-75.7631259&travelmode=walking">🚶 19 min (1.3 km)</a><br>Climb from the slopes behind the hotels, not through the buggy checkpoint.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QM9BHwrp7Pba1hSbVP7eDK43fnUb20y4vMvK2-vfpPF1UuP9vCBayJxZJgyBPen5Y3lnzzWPjinnK1LMv1psN8K730rtM5M-C_pU-4DplXUUANzOqRvsNEXhEEnDJTnsJyjVPqYw=w640-h400-p-k-no" width="100%" alt="Ochre desert cliffs dropping to the Pacific in the Paracas National Reserve"><br><b><a href="https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439">Paracas National Reserve</a></b> by rented bike · S/11 (foreigners) · <a href="https://www.google.com/maps/dir/?api=1&origin=-13.8328258,-76.2479251&destination=-13.9118585,-76.3183345&travelmode=driving">🚕 ≈ 24 min</a><br>Day 62, afternoon.</td>
 </tr>
 <tr>
@@ -203,8 +204,8 @@ Not live-researched for this option; the cost estimate below includes 2 extra fo
 
 **Rough cost vs option A (cash, same day):**
 - Option A: ≈ $345 cash (two flights $326 + the second Arequipa night).
-- Option C: ≈ $198 cash + 17,500 miles (beds re-priced 2 Dec: +$13). That covers the night bus, two beds, the buses, Ballestas with fees, the Lima airport bed, the Copa award taxes and 2 extra food days.
-- So C saves ≈ $147 cash and adds Huacachina + Paracas, but costs 3 days and the miles.
+- Option C: ≈ $184 cash + 17,500 miles (beds re-priced 2 Dec: +$13, then −$14 for Shambala under ranking v3). That covers the night bus, two beds, the buses, Ballestas with fees, the Lima airport bed, the Copa award taxes and 2 extra food days.
+- So C saves ≈ $161 cash and adds Huacachina + Paracas, but costs 3 days and the miles.
 
 ## ✈ Leaving: Copa Lima → Panama City on miles, Day 64
 

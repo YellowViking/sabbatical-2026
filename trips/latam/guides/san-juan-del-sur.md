@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 33 · Day 80 → 82 · 2 nights · border crossing**<br>
 > 🏞️ Surf town on a horseshoe Pacific bay, with Playa Maderas 20 min north<br>
-> 🛏️ **Lobolira**, a whole 1-bedroom cabin 3 blocks from the beach, $44 for 2 nights (location 9.6; no in-town dorm passes location ≥ 9.0 with bed curtains and good reviews)<br>
+> 🛏️ **Lobolira**, a whole 1-bedroom cabin 3 blocks from the beach, $44 for 2 nights (location 9.6; no in-town dorm passes location ≥ 9.0 with good reviews)<br>
 > 🚌 **In:** buses from Liberia via the Peñas Blancas border, Day 80 (leave by ~08:00) · **Out:** bus to Rivas and the ferry to Ometepe, Day 82
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S59ePt0-NQslO000JBRfnXJTRHL5-f1HVoYbsxtN4nrVou3k0_FBJI7VUllNcydLTFBYWI8E5ZokPPByFf4kJg3g9Q1YlXjNVx-Mz3Btt19zmhcwhFrk840nIQuEzNing1QpRmXWyTTUyO=w1200-h360-p-k-no" alt="The bay of San Juan del Sur from the hill above town" width="100%">
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 80** | 🚌 Leave Liberia by ~08:00 → **Peñas Blancas** border (lines can take 1–2 h) → Rivas → San Juan del Sur, ≈ 3½–4½ h. Walk 7 min from the market bus stop to the hostel. 🌅 Sunset on the main beach (free). |
+| **Day 80** | 🚌 Leave Liberia by ~08:00 → **Peñas Blancas** border (lines can take 1–2 h) → Rivas → San Juan del Sur, ≈ 3½–4½ h. Walk 12 min (850 m) from the market bus stop to the cabin, or a taxi ≈ 4 min. 🌅 Sunset on the main beach (free). |
 | **Day 81** | 🏄 Coastal walk or shuttle to **Playa Maderas** (20 min north), on to Playa Majagual; Playa Marsella. |
 | **Day 82** | 🚌 Bus to Rivas → San Jorge → ⛴️ ferry to **Ometepe** (see Leaving). |
 
@@ -42,12 +42,12 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Where | Total | Location | From the bus stop | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** (2 Dec) | **Lobolira** · whole 1-bedroom cabin, 3 blocks from the beach | **$44** ✅ 2 Dec | 9.6 | 🚶 12 min (850 m) from the market bus stop (taxi ≈ 4 min); beach 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.24832,-85.87341&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/cabanas-lobolira-lobito.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup (dorm) | **Casa Oro Eco Hostel** · bed in an 8-bed dorm with privacy curtains | $23 ✅ 2 Dec | 9.0 | 🚶 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.25246,-85.871214&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-oro.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/281370/casa-oro/?from=2027-02-25&to=2027-02-27&guests=1) |
+| Fallback (dorm) | **Casa Oro Eco Hostel** · bed in an 8-bed dorm with privacy curtains; ⚠️ reviews 7.1, 25 % below 7 | $23 ✅ 2 Dec | 9.0 | 🚶 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.25246,-85.871214&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-oro.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/281370/casa-oro/?from=2027-02-25&to=2027-02-27&guests=1) |
 | ~~Pick~~ | ~~**Hostel SaltWater**~~ · 6-bed dorm, location ⚠️ 8.7 and **no curtains on the top bunks** (dropped 2 Dec) | $25 | ⚠️ 8.7 | 🚶 7 min (500 m) from the market bus stop; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2556725,-85.8711053&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1) |
 | ~~Pick~~ | ~~**Nalu Nalu Hostal**~~ · ❌ sold out Day 80 → 82 on Booking and Hostelworld (27 Nov, still on 2 Dec; on sale again from Day 87) | — | 9.6 | 🚶 2 min (130 m) from the market bus stop; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2530333,-85.8711678&travelmode=walking) | [Booking (watch for cancellations)](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332428/nalu-nalu-hostal/?from=2027-02-25&to=2027-02-27&guests=1) |
-| Private alt | **Hostal Brisas y Olas** · private double | $36 ✅ 2 Dec | 9.6 | 🚶 ≈ 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.252155,-85.871857&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostal-brisa-y-olas.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Fallback (private) | **Hostal Brisas y Olas** · private double; ⚠️ reviews 8.3, 27 % below 7 | $36 ✅ 2 Dec | 9.6 | 🚶 ≈ 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.252155,-85.871857&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostal-brisa-y-olas.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then verified bed privacy curtains. ⚠️ Nothing in town passes both with decent reviews: SaltWater is 8.7, Nalu Nalu is sold out, and the only ≥ 9.0 dorm with curtains (Casa Oro) scores 7.1. So the pick is the whole cabin (+$19).
+**Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins (curtains are only a tie-breaker). ⚠️ Even without the curtain rule no dorm in town passes: SaltWater is location 8.7, Nalu Nalu is sold out, Casa Oro (7.1) and Brisas y Olas (8.3) have about a quarter of their reviews below 7, Surf Town (7.9) and Pachamama are party hostels, and Sohla had a bed-bug report (Nov 2025). So the pick stays the whole cabin (Hostel Julieta $23 and Murph's $27 are in Rivas, not here). Passing backup: **ORÍGENES Guest House** double, $60 (location 9.4, 9.2/80).
 
 **Transport and border**
 
@@ -96,7 +96,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked 25 Nov and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** ⚠️ No dorm in town passes both with decent reviews on these dates, so the pick is a whole cabin.
+Live-checked 25 Nov and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.** ⚠️ No dorm in town passes on reviews on these dates, so the pick is a whole cabin.
 
 ### ⭐ Pick (since 2 Dec): Lobolira cabin
 - **Unit:** a whole 1-bedroom cabin ("1 bedroom cabin, 3 blocks from beach and center of San Juan").
