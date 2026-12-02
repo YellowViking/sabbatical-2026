@@ -17,7 +17,7 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 
 | Dates | Stop (nights) | Dorm pick: total, channel | Private alt (location first) | Getting there | Guide |
 |---|---|---|---|---|---|
-| Day 1 → 5 | **Rio de Janeiro** (4) | Cocos Hostel Rio (location 9.8, privacy curtains), $111, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Copacabana by BRT + metro | [→](guides/rio-de-janeiro.md) |
+| Day 1 → 5 | **Rio de Janeiro** (4) | Discovery Hostel, Glória (location 9.6, privacy curtains, social), $77, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Copacabana by BRT + metro | [→](guides/rio-de-janeiro.md) |
 | Day 5 → 7 | **Ilha Grande** (2) | Lila Limão, $45, Booking | Blue Door Brasil, $95 | 07:00 Costa Verde to Conceição de Jacareí + 09:30 Porto Real flex boat → Abraão 09:50, ≈ $23 (05:00 bus + 08:00 state ferry is $13; door-to-door van $44) | [→](guides/ilha-grande.md) |
 | Day 7 → 8 | **Paraty** (1) | Girassol Hostel (location 9.7; kitchen; 4 min from the rodoviária), $12, Booking | Casa Nossa, $25 | Ferry + Colitur bus | [→](guides/paraty.md) |
 | Day 8 → 10 | **São Paulo** (2) | Lamparina (curtains, stove), $27, Booking | Zen Hostel Brasil, $42 | ✅ Reunidas 09:00 → 15:40, $19.89 (MASP is free on Tuesdays) | [→](guides/sao-paulo.md) |
