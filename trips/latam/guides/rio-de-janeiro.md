@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 1 · Day 1 → 5 · 4 nights · first stop**<br>
 > 🏞️ Granite peaks, rainforest trails and city beaches, with a base in Copacabana<br>
-> 🛏️ **Copacabana Central Hostel**, a bed in an 8-bed mixed dorm, $49 for 4 nights<br>
+> 🛏️ **Cocos Hostel Rio**, a bed in a 6-bed mixed dorm with capsule bunks and privacy curtains, $111 for 4 nights (location 9.8)<br>
 > ✈️ **In:** Alaska award SEA → GIG (AA lands 09:25), then BRT + metro to Copacabana · 🚌 **Out:** Costa Verde bus 07:00 to Conceição de Jacareí + flex boat 09:30 to Ilha Grande, Day 5
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4cmSDPhUEH5Xs-tSW_Zic82n3Ztrh-WAkgPPglpCl5wQVpuUaMgfmxa1Jk-vYDs5ntrn2Ho-4anQ2MoFvGcHD4lpFnyG0SXG0WtOmVWtszPBdyHl0Dl82nlkpvBxnzatYPwYSyA=w1200-h360-p-k-no" alt="The Lagoa Rodrigo de Freitas and Ipanema from Mirante do Sacopã" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of Copacabana: the beds, Siqueira Campos metro, Morro do Leme and the por-quilo lunch spots](img/rio-de-janeiro-map-79429d4e.jpg)
 
-**Copacabana:** ★ **[Copacabana Central Hostel](https://www.google.com/maps?ftid=0x9bd5d66a7fa1a9:0xd0ae10b9943f7a49)** (the pick, [book](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Cocos Hostel Rio](https://www.google.com/maps?ftid=0x9bd550d30d78ff:0x53532bb3c686d821) (backup, [book](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Studio da Lu](https://www.google.com/maps?ftid=0x9bd5403609603f:0x3cd17fa909632393) (private alt, [book](https://www.booking.com/hotel/br/studio-da-lu.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **M** [Siqueira Campos metro](https://www.google.com/maps?ftid=0x9bd55b012ed4c7:0xf761ab206b7d8270) · **3** [Morro do Leme fort](https://www.google.com/maps?ftid=0x99800ed91498a1:0xf639d75d266abc97) [🚌 52 min (bus 539)](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9632598,-43.1619625&travelmode=transit) + [Caminho dos Pescadores](https://www.google.com/maps?ftid=0x99800f5636df5b:0xc7f79983208fbe87) · **4** [Aipo e Aipim](https://www.google.com/maps?ftid=0x9bd5512ce5c2fd:0x3d7d4c9ed939dd7d) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9701059,-43.1854558&travelmode=walking) · **5** [Companhia do Garfo](https://www.google.com/maps?ftid=0x9980002f673de1:0xc342a77d782f6080) [🚶 24 min](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9628334,-43.1742477&travelmode=walking)
+**Copacabana:** ★ **[Copacabana Central Hostel](https://www.google.com/maps?ftid=0x9bd5d66a7fa1a9:0xd0ae10b9943f7a49)** (dropped 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Cocos Hostel Rio](https://www.google.com/maps?ftid=0x9bd550d30d78ff:0x53532bb3c686d821) (**the pick since 2 Dec**, [book](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Studio da Lu](https://www.google.com/maps?ftid=0x9bd5403609603f:0x3cd17fa909632393) (private alt, [book](https://www.booking.com/hotel/br/studio-da-lu.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **M** [Siqueira Campos metro](https://www.google.com/maps?ftid=0x9bd55b012ed4c7:0xf761ab206b7d8270) · **3** [Morro do Leme fort](https://www.google.com/maps?ftid=0x99800ed91498a1:0xf639d75d266abc97) [🚌 52 min (bus 539)](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9632598,-43.1619625&travelmode=transit) + [Caminho dos Pescadores](https://www.google.com/maps?ftid=0x99800f5636df5b:0xc7f79983208fbe87) · **4** [Aipo e Aipim](https://www.google.com/maps?ftid=0x9bd5512ce5c2fd:0x3d7d4c9ed939dd7d) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9701059,-43.1854558&travelmode=walking) · **5** [Companhia do Garfo](https://www.google.com/maps?ftid=0x9980002f673de1:0xc342a77d782f6080) [🚶 24 min](https://www.google.com/maps/dir/?api=1&origin=-22.9655401,-43.1882969&destination=-22.9628334,-43.1742477&travelmode=walking)
 
 ![Map of Rio: Copacabana, Urca, the Tijuca forest peaks, Pedra Bonita, Pedra da Gávea and the old centre](img/rio-de-janeiro-area-map-2e991548.jpg)
 
@@ -44,8 +44,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the metro | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Copacabana Central Hostel** · bed in an 8-bed mixed dorm | **$49** | 9.3 | 🚶 6 min (400 m) from Siqueira Campos metro; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9655401,-43.1882969&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/339185/copacabana-central-hostel/?from=2026-12-08&to=2026-12-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=85737944&checkin=2026-12-08&checkout=2026-12-12&NumberofAdults=1&Rooms=1) |
-| Backup | **Cocos Hostel Rio** · bed in a 6-bed mixed dorm, privacy panels | $105 | 9.8 | 🚶 7 min (500 m) from Siqueira Campos metro; centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9704156,-43.188045699999996&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/336326/cocos-hostel-rio/?from=2026-12-08&to=2026-12-12&guests=1) |
+| ⭐ **Pick** (2 Dec) | **Cocos Hostel Rio** · bed in a 6-bed mixed dorm, capsule bunks with privacy curtains | **$111** ✅ 2 Dec | 9.8 | 🚶 7 min (500 m) from Siqueira Campos metro; centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9704156,-43.188045699999996&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/336326/cocos-hostel-rio/?from=2026-12-08&to=2026-12-12&guests=1) |
+| Backup (budget) | **Discovery Hostel** (Glória) · bed in a 6-bed mixed dorm with curtains ($70 for a 9-bed) | $77 ✅ 2 Dec | 9.6 | 🚶 2 min from Glória metro (Copacabana 15 min by metro; Flamengo beach 10 min on foot) · [map](https://www.google.com/maps/search/?api=1&query=Discovery+Hostel+Rua+Benjamin+Constant+26+Rio) | [Booking](https://www.booking.com/hotel/br/discovery-hostel.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/70667/discovery-hostel/?from=2026-12-08&to=2026-12-12&guests=1) |
+| ~~Pick~~ | ~~**Copacabana Central Hostel**~~ · 8-bed dorm, **no bed curtains** (dropped 2 Dec) | $52 | 9.4 | 🚶 6 min (400 m) from Siqueira Campos metro; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9655401,-43.1882969&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/339185/copacabana-central-hostel/?from=2026-12-08&to=2026-12-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=85737944&checkin=2026-12-08&checkout=2026-12-12&NumberofAdults=1&Rooms=1) |
 | Private alt | **Studio da Lu** · whole 1-bedroom flat | $154 | 9.9 | 🚶 17 min (1.2 km) from Siqueira Campos metro (taxi ≈ 4 min); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9754926,-43.192932&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/studio-da-lu.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -77,9 +78,14 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All three were live-checked on 24 Nov.
+All three were live-checked on 24 Nov; Cocos and Discovery again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### ⭐ Pick: Copacabana Central Hostel
+### Backup (budget): Discovery Hostel, Glória
+- **Unit:** a bed in a 6-bed mixed dorm, $77 for 4 nights on Booking ($70 in a 9-bed; Hostelworld $89). Rua Benjamin Constant 26.
+- **Reviews:** Booking 9.2, location **9.6** ("steps from the Glória metro, supermarkets, walking distance to the beach", 143 mentions). Hostelworld 94% (1,899). Curtains: "I stayed in a 6-bed dorm which had privacy curtains", "beds with curtains" (Hostelworld reviews). Small showers with queues; social, with a big breakfast.
+- **Where:** Glória, not Copacabana: 15 min by metro to Copacabana, 10 min on foot to Flamengo beach, close to Lapa and Santa Teresa.
+
+### ~~Pick~~ Dropped 2 Dec: Copacabana Central Hostel (no bed curtains)
 - **Unit:** a bed in an 8-bed mixed dorm. Travessa Santa Margarida 23, Copacabana.
 - **Price:** **$49 for 4 nights on Booking** (non-refundable, dates changeable; $54 with free cancellation to 3 Dec). Agoda $51.78; Hostelworld $58.84 + fee.
 - **Reviews:** Booking 9.2 (110 reviews; **5% below 7**), location 9.3. Hostelworld 96% (18 ratings; the 5 written reviews since Jul 2026 are all 80+). Opened 2025–26.
@@ -90,10 +96,10 @@ All three were live-checked on 24 Nov.
   - Not a party hostel (no bar).
   - Some street noise at night, so bring earplugs.
 
-### Backup: Cocos Hostel Rio
-- **Unit:** a bed in a 6-bed mixed dorm, Copacabana.
-- **Price:** **$105 for 4 nights on Booking** (free cancellation to 26 Nov, pay online; breakfast +$4). Hostelworld $117.92.
-- **Reviews:** Booking 9.4 (246; **3% below 7**), location 9.8. Hostelworld 98% (33).
+### ⭐ Pick (since 2 Dec): Cocos Hostel Rio
+- **Unit:** a bed in a 6-bed mixed dorm (4-bed $127), Copacabana.
+- **Price:** **$111 for 4 nights on Booking** (2 Dec); Hostelworld $126.
+- **Reviews:** Booking 9.4, location **9.8**. Booking's review summary: "Capsule-style bunks feature **privacy curtains**, personal lights, fans, power outlets, and proper stairs" (44 mentions); bathrooms mixed (queues at busy times). Parties not allowed. Hostelworld 98% (33).
 - **Where:** ~500 m from Siqueira Campos metro.
 - **Checks:**
   - **Beds have privacy panels: "half box, half curtain"** (Oct 2026 review).

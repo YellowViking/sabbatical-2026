@@ -35,7 +35,7 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 
 | Region | Dates | Days | Beds (actual picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Brazil (Rio → Foz) | Day 1 → 14 | 13 | $180 | $17 | $6.0 | $5.5 | **$550** | 12 bed nights + 1 night bus; picks $13–49 |
+| Brazil (Rio → Foz) | Day 1 → 14 | 13 | $242 | $17 | $6.0 | $5.5 | **$612** | 12 bed nights + 1 night bus; Rio now Cocos $111 (curtains, location 9.8; was $49) |
 | Brazil's south coast | Day 14 → 19 | 5 | $52 | $17 | $6.0 | $5.5 | **$195** | Night bus from Foz; Florianópolis (Pequi $31) and Porto Alegre over Christmas (Nick Hostel $21) |
 | Uruguay | Day 19 → 25 | 6 | $146 | $22 | $9.0 | $6.5 | **$371** | Day 19 on the night bus to Chuí; Punta del Diablo $26, Cabo Polonio $70, New Year at MedioMundo $50 (no surcharge) |
 | Argentina | Day 25 → 41 | 16 | $257 | $17 | $6.6 | $4 | **$699** | 2 night buses; Los Gigantes refugio ≈ $15/night and the Champaquí refuge ≈ $30 assumed (prices on request) + La Resolana $22; Iruya private $37 (no dorms) |
@@ -46,7 +46,7 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 | Panama | Day 61 → 67 | 6 | $138 | $17 | $5.0 | $5.5 | **$286** | Carnaval in all three stops; El Machico $19 × 2, ONDA Boquete $99.76 on Agoda; the San Blas night and its meals are in the tour (above), so food counts 5 days |
 | Costa Rica | Day 67 → 80 | 13 | $287 | $22 | $7.5 | $7 | **$762** | San Gerardo 3 village nights $124 + ≈ $45 Base Crestones bunk (if a permit appears) |
 | Nicaragua | Day 80 → 94 | 14 | $181 | $10 | $3.1 | $3 | **$406** | San Juan del Sur ≈ $25 (Nalu Nalu sold out), Granada 1 + Apoyo 1, León 3, Estelí 3 ($42), airport homestay $17 |
-| **Total** | | **93** | **$1,515** (≈ $16/night) | **$1,451** | **$543** | **$447** | **≈ $3,956** (≈ $42.5/day) | |
+| **Total** | | **93** | **$1,577** (≈ $17/night) | **$1,451** | **$543** | **$447** | **≈ $4,018** (≈ $43/day) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md), checked live on 24–25 Nov for the exact dates and 1 adult. Seven picks were swapped on 25 Nov for a location score ≥ 9.0, and Uvita is now booked via Booking (net +$25). Hostelworld adds a small booking fee, and Costa Rican and Nicaraguan prices on Booking may exclude 13% / 15% tax.
 - **26 Nov changes (net +$8 in beds, +1 day):** Iruya added (+$37), San Pedro down to 3 nights (−$19), Granada split with a Laguna de Apoyo night (+$4), Estelí added (+$14), and the Managua airport night is a $17 homestay instead of ≈ $45 (−$28).
