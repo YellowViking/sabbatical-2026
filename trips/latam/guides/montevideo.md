@@ -51,8 +51,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Rutas del Sol** · Cabo Polonio gate → Tres Cruces (see the [Cabo Polonio guide](cabo-polonio.md)) | **Day 23**, arriving 20:10 | UYU 1,003 ≈ $25 | [Rutas del Sol](https://www.rutasdelsol.com.uy/) |
-| In | **Rutas del Sol** · Cabo Polonio → Tres Cruces | Day 23 15:10 → **20:10** | UYU 1,003 ≈ $25 | [Rutas del Sol](https://www.rutasdelsol.com.uy/) |
+| In | **Rutas del Sol** · Cabo Polonio gate → Tres Cruces (see the [Cabo Polonio guide](cabo-polonio.md)) | Day 23 15:10 → **20:10** | UYU 1,003 ≈ $25 | [Rutas del Sol](https://www.rutasdelsol.com.uy/) |
 | ⚠️ Out | **COT** · Tres Cruces → Colonia (see the [Colonia guide](colonia.md)) | **Day 25 09:30 → 12:20** | UYU 579 ≈ $14 | [COT](https://www.cot.com.uy/) |
 
 <details><summary>How to read these tables</summary>
