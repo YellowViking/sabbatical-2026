@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 30 · Day 73 → 75 · 2 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal<br>
-> 🛏️ **Monteverde Backpackers**, 6-bed ensuite dorm, $24 for 2 nights<br>
+> 🛏️ **OutBox Inn**, a bed in an 8-bed mixed dorm with privacy curtains, $43 for 2 nights (location 9.7, ✅ 2 Dec)<br>
 > 🚌 **In:** Uvita → Quepos → Puntarenas → Santa Elena, Day 73 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 75 08:00
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGvQ0r7-N2u7WFd8k2tWQfCM52ZF02PP1qSYSdx31e1xj6Uk65Jaix1tOM5MCCVnIHnhY5X7d9NnqenS-IhRjbD2Ejm5Eiz5lJP33nQkpctiDvE8iYrICXWsO5R9qOh3oZOcZLhOModGsD=w1200-h360-p-k-no" alt="Mist in the canopy of the Santa Elena cloud forest" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Santa Elena: the beds and the bus stop](img/monteverde-map-3f2d5a75.jpg)
 
-**In town:** ★ **[Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda)** (the pick, [book](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-02-18&to=2027-02-20&guests=1)) · **B** [Santa Elena bus stop](https://www.google.com/maps?ftid=0x8fa01b80f7bc7937:0x24a35d5bdc738b2) · **1** [OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c) (backup, [book](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Cattleya](https://www.google.com/maps?ftid=0x8fa01bdbd65b1177:0xaa41898629d1c128) (backup 2, [book](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8811fb:0xeb4d86f71730a0a1) (sold out Day 73 → 75) · [Mi Casa Su Casa](https://www.google.com/maps?ftid=0x8fa01b494e386f05:0xecada9d1ebcb087c) (private alt since 27 Nov, not pinned, [book](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD))
+**In town:** ★ **[Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda)** (dropped 2 Dec: no bed curtains; now the backup, [book](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-02-18&to=2027-02-20&guests=1)) · **B** [Santa Elena bus stop](https://www.google.com/maps?ftid=0x8fa01b80f7bc7937:0x24a35d5bdc738b2) · **1** [OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c) (**the pick since 2 Dec**, [book](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Cattleya](https://www.google.com/maps?ftid=0x8fa01bdbd65b1177:0xaa41898629d1c128) (backup 2, [book](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8811fb:0xeb4d86f71730a0a1) (sold out Day 73 → 75) · [Mi Casa Su Casa](https://www.google.com/maps?ftid=0x8fa01b494e386f05:0xecada9d1ebcb087c) (private alt since 27 Nov, not pinned, [book](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD))
 
 ![Map of the area: Santa Elena, the Santa Elena reserve and Cerro Amigos](img/monteverde-area-map-4438861d.jpg)
 
@@ -41,10 +41,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the Santa Elena bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Monteverde Backpackers** · standard 6-bed mixed dorm, ensuite | **$24** | 9.4 | 🚶 6 min (450 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3170834,-84.8254517&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-02-18&to=2027-02-20&guests=1) |
-| Backup | **OutBox Inn** · 8-bed ensuite dorm, privacy curtains | $43 | 9.7 | 🚶 10 min (650 m); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **OutBox Inn** · bed in an 8-bed mixed dorm; each bed has a privacy curtain, light and socket | **$43** ✅ 2 Dec | 9.7 | 🚶 10 min (650 m); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/292834/outbox-inn/?from=2027-02-18&to=2027-02-20&guests=1) |
+| Backup (budget) | **Monteverde Backpackers** · 6-bed mixed ensuite dorm, **no bed curtains** (dropped as the pick 2 Dec) | $24 | 9.4 | 🚶 6 min (450 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3170834,-84.8254517&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-02-18&to=2027-02-20&guests=1) |
 | Backup 2 | **Hostel Cattleya** · standard 4-bed mixed dorm | $22 | ⚠️ 8.7 | 🚶 2 min (130 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.314357099999999,-84.8285722&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/285313/hostel-cattleya/?from=2027-02-18&to=2027-02-20&guests=1) |
-| Private alt | **Mi Casa Su Casa** · economy double | $135 ✅ 27 Nov | 9.4 | 🚶 21 min (1.2 km); taxi ≈ 4 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3224077,-84.8225832&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Mi Casa Su Casa** · economy double | $135 ✅ 2 Dec | 9.4 | 🚶 21 min (1.2 km); taxi ≈ 4 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3224077,-84.8225832&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Value private | **Cowboy Hostel** · double room, private bathroom; big shared kitchen | $66 ✅ 2 Dec | 9.1 | 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3151901,-84.8274241&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cowboy-hostel-habitaciones-con-bano-privado.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | ~~Private alt~~ | ~~**Casa Geranios #2**~~ · whole 1-bedroom apartment with kitchen | **sold out** ✅ 27 Nov | 9.6 | 🚶 5 min (350 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.315987164037,-84.825181419438&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/casa-geranios-2.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
@@ -80,21 +81,23 @@ A long day: ~11–12 h door to door, ≈ $15.
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+Live-checked on 24 Nov; OutBox Inn again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### ⭐ Pick: Monteverde Backpackers
-- **Room:** standard 6-bed mixed dorm, ensuite.
-- **Price:** **$24 for 2 nights** (tax included) · Hostelworld (not in Booking's hostel results for these dates).
-- **Reviews:** HW **8.7 (2,337; 5.2 % < 7)**, newest 91–100 (Oct–Nov 2026).
+### ⭐ Pick (since 2 Dec): OutBox Inn
+- **Room:** bed in an 8-bed mixed dorm.
+- **Price:** **$43 for 2 nights on Booking** (✅ 2 Dec); Hostelworld $24/night + IVA.
+- **Reviews:** Booking 8.8 (653; 7% below 7), location **9.7** ("central, walking distance to shops, restaurants and supermarkets", 109 mentions); Hostelworld 96% (963).
+- **Where:** in Santa Elena, 650 m from the bus stop.
+- **Checks:**
+  - **Curtains verified:** "curtain for each bed, lamp, electricity charger" (Booking, Apr 2026); "curtains for privacy" (Mar 2026); "privacy curtain, light, charger, and locker" (Aug 2025); 6 Hostelworld reviews say the same.
+  - **Kitchen:** an outdoor guest kitchen on the terrace: "fully functional", "had everything we needed" (Hostelworld, Mar and Jul 2026); Booking's summary: "well-equipped outdoor cooking area" (36 mentions). (Hostelworld's facility list shows only a microwave, which is what the earlier note went by.) The Open Kitchen next door is a restaurant, not the guest kitchen.
+  - Not a party hostel, but thin walls: motorbikes and a nearby club/beer garden can be heard until ≈ 22:30 (15 mentions). Bring earplugs.
+
+### Backup (budget): Monteverde Backpackers (dropped as the pick 2 Dec: no bed curtains)
+- **Room:** standard 6-bed mixed dorm, ensuite · **$24 for 2 nights** (tax included) · Hostelworld only.
+- **Reviews:** HW **8.7 (2,339; 5.2 % < 7)**.
 - **Where:** central Santa Elena, next to the supermarket, ~150 m from the bus stop.
-- **Checks:** fully equipped kitchen; simple breakfast included; "chill, not a party hostel"; **no bed curtains** and thin walls (some noise complaints).
-
-### Backup (location 9.7, from 25 Nov): OutBox Inn
-- **Room:** 8-bed ensuite dorm with **privacy curtains**, lights and outlets.
-- **Price:** **$43 on Booking** (free cancellation) vs $54.24 on Hostelworld incl. IVA.
-- **Reviews:** Booking 8.8 (650; 3% below 7), location **9.7**; HW 9.6/962 (2.1 % < 7).
-- **Where:** in Santa Elena, 600 m from the bus stop.
-- **Checks:** **no guest stove** (microwave only); the beer garden next door plays music until ~22:30.
+- **Checks:** fully equipped kitchen; simple breakfast included; "chill, not a party hostel"; **no bed curtains** ("there are no curtains on the dorm beds", Hostelworld Jan and Apr 2026) and thin walls.
 
 ### Backup 2: Hostel Cattleya (⚠️ location 8.7)
 - **Room:** standard 4-bed mixed dorm.
@@ -104,8 +107,9 @@ All live-checked on 24 Nov.
 - **Checks:** "huge, very nice kitchen" (cooker listed); "definitely not a party hostel"; building-site noise in the mornings.
 
 ### Private alt (location first, since 27 Nov): Mi Casa Su Casa
-- Economy double in a guesthouse · Booking location **9.4** (243 reviews, 3 % below 7) · **$135 for 2 nights** ✅ 27 Nov (room table) · [Booking.com](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · 1.2 km north-east of the bus stop (🚶 21 min, taxi ≈ 4 min).
+- Economy double in a guesthouse · Booking location **9.4** (score 9.4, 243 reviews, 3 % below 7) · **$135 for 2 nights** ✅ 2 Dec (room table) · [Booking.com](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · 1.2 km north-east of the bus stop (🚶 21 min, taxi ≈ 4 min).
 - ~~**Casa Geranios #2**~~ (whole 1-bedroom apartment with kitchen, location 9.6, $125): **sold out for Day 73 → 75** ✅ 27 Nov (still $126 for Day 80 → 82).
+- **Value private (2 Dec): Cowboy Hostel**, a double with private bathroom, **$66 for 2 nights** on Booking. Location **9.1**, score 8.7 (450; 8% below 7), 3 min from the bus stop. "Large, clean, modern, well-equipped shared kitchen" (48 mentions); thin walls and wind noise (26).
 - **Cheaper on Hostelworld:** Pension Santa Elena double, shared bath, $60.90 (centre, but 14.8 % < 7).
 
 ## 🌳 Things to do (free and outdoors first)

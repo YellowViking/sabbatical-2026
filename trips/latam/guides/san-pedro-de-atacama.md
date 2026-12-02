@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 16 · Day 41 → 45 · 4 nights** (+1 on 27 Nov: a buffer day before Cerro Toco)<br>
 > 🏞️ Adobe oasis town in the Atacama desert: moon-like valleys by bike, salt lagoons, a 5,604 m volcano and dark skies<br>
-> 🛏️ **Hostal Lackuntur**, a bed in a 4-bed mixed dorm, US$73 for 4 nights<br>
+> 🛏️ **Hostal Lackuntur**, a bed in a 4-bed mixed dorm, US$73 for 4 nights (location 9.4, ✅ 2 Dec) · ⚠️ nothing ≥ 9.0 with curtains on these dates<br>
 > 🚌 **In:** Andesmar from Purmamarca over Paso de Jama, Day 41 03:40 → ≈ 11:30 · **Out:** the 3-day jeep tour to Uyuni, Day 45 morning
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdJ6HUgSMZ0XbK2M2n3-IBs9h9qD1hJx1PAgwnJfgZzsYDffnekbk96N1Vw0Dzz0zvTcyCjTklJREJ5WRcTKxrUFJK_8bAygvx4nVTDfVRq8jhspotUY02x98ETe4CIOY-77vz-uXTeGMc=w1200-h360-p-k-no" alt="A sand dune ridge in the Valle de la Luna" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ![Map of San Pedro de Atacama: the beds, the bus terminal, the border post, the plaza and Caracoles](img/san-pedro-de-atacama-map-2439aa99.jpg)
 
-**In town:** ★ **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (the pick, [book](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3) (backup, [book](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2027-01-17&to=2027-01-21&guests=1)) · **2** [Casa Voyage Hostel](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf) (backup 2, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=21962859&checkin=2027-01-17&checkout=2027-01-21&NumberofAdults=1&Rooms=1)) · **3** [Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4) (cheapest decent, [book](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2027-01-17&to=2027-01-21&guests=1)) · **4** [Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) (private alt, [book](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal de Buses](https://www.google.com/maps?ftid=0x96a974ff051501b3:0x872ecffad0ba7dfc) · **C** [border and customs post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42) (immigration and the SAG check on arrival) · **5** [Plaza](https://www.google.com/maps?ftid=0x96a97457b18828f3:0x7bf1d074228e27c9) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9108494,-68.2001541&travelmode=walking) · **6** [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9116345,-68.2025483&travelmode=walking) (bike hire, casas de cambio) · **7** [Cervecería St. Peter](https://www.google.com/maps?ftid=0x95a02b40eae5f02b:0x8197efe8cd91c5e1) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.912814,-68.199487&travelmode=walking). [La Picada del Indio](https://www.google.com/maps?ftid=0x96a97457bd5b4b85:0x27092be076626eb8) is labelled on the map, by the plaza.
+**In town:** ★ **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (the pick, no bed curtains: none at 9.0+ has them, [book](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3) (backup, [book](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2027-01-17&to=2027-01-21&guests=1)) · **2** [Casa Voyage Hostel](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf) (backup 2, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=21962859&checkin=2027-01-17&checkout=2027-01-21&NumberofAdults=1&Rooms=1)) · **3** [Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4) (cheapest decent, [book](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2027-01-17&to=2027-01-21&guests=1)) · **4** [Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) (private alt, [book](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal de Buses](https://www.google.com/maps?ftid=0x96a974ff051501b3:0x872ecffad0ba7dfc) · **C** [border and customs post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42) (immigration and the SAG check on arrival) · **5** [Plaza](https://www.google.com/maps?ftid=0x96a97457b18828f3:0x7bf1d074228e27c9) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9108494,-68.2001541&travelmode=walking) · **6** [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9116345,-68.2025483&travelmode=walking) (bike hire, casas de cambio) · **7** [Cervecería St. Peter](https://www.google.com/maps?ftid=0x95a02b40eae5f02b:0x8197efe8cd91c5e1) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.912814,-68.199487&travelmode=walking). [La Picada del Indio](https://www.google.com/maps?ftid=0x96a97457bd5b4b85:0x27092be076626eb8) is labelled on the map, by the plaza.
 
 Note: the walking routes in the beds table start from a different Google "bus terminal" point, ≈ 500 m north-west of **B** (next to the ★).
 
@@ -45,10 +45,12 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostal Lackuntur** · bed in a 4-bed mixed dorm | **US$73** (4 nights, ✅ 27 Nov) | 9.4 | 🚶 12 min (850 m); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.908264,-68.197843&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Backpackers San Pedro** · 4-bed mixed dorm | ≈ US$83.24 | 9.6 *(HW)* | 🚶 12 min (800 m); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.907743,-68.1969659&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2027-01-17&to=2027-01-21&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78398178&checkin=2027-01-17&checkout=2027-01-21&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** ⚠️ | **Hostal Lackuntur** · bed in a 4-bed mixed dorm, ⚠️ **no bed curtains** | **US$73** (4 nights, ✅ 2 Dec) | 9.4 | 🚶 12 min (850 m); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.908264,-68.197843&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Backpackers San Pedro** · 4-bed mixed dorm, no bed curtains | ≈ US$83.76 ✅ 2 Dec | 9.6 *(HW)* | 🚶 12 min (800 m); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.907743,-68.1969659&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2027-01-17&to=2027-01-21&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78398178&checkin=2027-01-17&checkout=2027-01-21&NumberofAdults=1&Rooms=1) |
 | Backup 2 | **Casa Voyage Hostel** · bed in a 10-bed mixed dorm, curtains | US$63.60 | ⚠️ 8.8 | 🚶 11 min (850 m); centre 11 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.916985099999998,-68.19840649999999&travelmode=walking) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=21962859&checkin=2027-01-17&checkout=2027-01-21&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/304202/casa-voyage-hostel/?from=2027-01-17&to=2027-01-21&guests=1) |
-| Private alt | **Hostal Ayni** · single room | US$180 | 9.7 | 🚶 4 min (250 m); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.913666499999998,-68.1955863&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Hostal Ayni** · single room | US$180 ✅ 2 Dec | 9.7 | 🚶 4 min (250 m); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.913666499999998,-68.1955863&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2027-01-17&checkout=2027-01-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains. ⚠️ **Nothing ≥ 9.0 with curtains on these dates:** every hostel at 9.0+ (Anka 9.9, Lackuntur 9.4, Mamatierra 9.3, Campo Base 9.1) has open bunks, by reviews and photos (✅ 2 Dec). Lackuntur stays the pick on location and price; Casa Voyage has curtains but location 8.8.
 
 **Transport and tickets**
 
@@ -76,26 +78,27 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick: Hostal Lackuntur
-Live-checked 25 Nov, chosen for location.
+### ⭐ Pick: Hostal Lackuntur (⚠️ no bed curtains: nothing ≥ 9.0 has them, 2 Dec)
+Live-checked 25 Nov, chosen for location; re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 - **Unit:** a bed in a 4-bed mixed dorm.
-- **Price:** **US$55 for 3 nights on Booking** (rechecked 26 Nov for Day 39 → 42; Genius price; free cancellation to Day 37, pay the property before arrival). Not on Hostelworld for these dates.
-- **Reviews:** Booking **9.3 (1,228 reviews; 1% below 7)**, location **9.4**.
+- **Price:** **US$73 for 4 nights on Booking** ✅ 2 Dec (pay the property before arrival). Not on Hostelworld.
+- **Reviews:** Booking **9.3 (1,220 reviews; 1.8% below 7)**, location **9.4**.
 - **Where:** 12 min (850 m) on foot from the bus terminal, 0.65 km from the plaza.
-- **Checks:** ✅ shared kitchen ("amazing view of the volcano from the kitchen"). "Perfectly chilled vibes, far from a party environment"; beds and rooms cleaned daily. Outdoor pool (facility list; no pool-party reports). ✗ no bunk curtains (a 2025 review asks for them). No AC, and the private rooms are thin-walled (Nov 2026).
-- **Why it won:** it beats the approved swap to Backpackers San Pedro: cheaper (on 25 Nov, $74 vs $84.80 for the then 4 nights; now $55 vs ≈ $62.55 for 3) and scored by 1,228 Booking guests rather than Hostelworld.
+- **Checks:** ✅ shared kitchen ("well-equipped … a beautiful view of the volcano", 74 mentions). "Perfectly chilled vibes, far from a party environment"; beds and rooms cleaned daily. Outdoor pool (no pool-party reports). No AC; the private rooms are thin-walled (Nov 2026).
+- ⚠️ **No bunk curtains:** Booking reviews in Jan, Sep and Dec 2025 all ask for them.
+- **Why it stays:** no hostel at location 9.0+ has curtains on these dates (2 Dec sweep of every Booking hostel, review score 8+): **Anka** (9.9, $136) and **Mamatierra** (9.3, $122) show open bunks in their photos, and Mamatierra's reviews ask for curtains (Oct 2025); **Campo Base** (9.1, $102): "Lack of curtains on beds" (Nov 2026). Of those, Lackuntur is the cheapest by far. If curtains matter more than location, take **Casa Voyage** (backup 2: curtains on every bunk, but location 8.8).
 
 ### Backup: Backpackers San Pedro
 - **Unit:** 4-bed mixed dorm.
-- **Price:** **≈ US$62.55 for 3 nights** on Hostelworld (26 Nov; US$84.80 for the old 4 nights). Booking's separate listing US$84, only 8 reviews; Agoda US$99.88.
+- **Price:** **≈ US$83.76 for 4 nights** on Hostelworld ✅ 2 Dec. Booking's separate listing US$84 (26 Nov), only 8 reviews; Agoda US$99.88.
 - **Reviews:** Hostelworld 9.7 (2,789; 5% below 7 in the last 12 months).
 - **Where:** 0.5 km to the plaza, the most central.
 - **Checks:** several kitchens with stoves ("great cooking facilities"). ✗ no bunk curtains (window curtains only). Not a party hostel, but garden music sometimes past 23:00. No pool.
 
-### Backup 2: Casa Voyage Hostel
+### Backup 2: Casa Voyage Hostel (curtains, but location 8.8)
 The pick until 25 Nov. ⚠️ Location 8.8.
 - **Unit:** bed in a 10-bed mixed dorm (8-bed also free).
-- **Price:** **US$48 for 3 nights on Booking** (26 Nov; HW ≈ US$54.93). Older 4-night prices (before 26 Nov): **US$64.68 on Agoda** (signed-in price; Agoda 8.9 on 2,488 reviews) ≈ **Booking US$65** (non-refundable, pay before arrival; US$80 with free cancellation); Hostelworld US$74.48 + its booking fee.
+- **Price:** **≈ US$73.56 for 4 nights on Hostelworld** ✅ 2 Dec. Earlier: US$48 for 3 nights on Booking (26 Nov). Older 4-night prices (before 26 Nov): **US$64.68 on Agoda** (signed-in price; Agoda 8.9 on 2,488 reviews) ≈ **Booking US$65** (non-refundable, pay before arrival; US$80 with free cancellation); Hostelworld US$74.48 + its booking fee.
 - **Reviews:** Hostelworld 9.6 (799); Booking 1,225 reviews, **6.0% below 7**.
 - **Where:** 0.7 km to the plaza, 11 min (850 m) on foot from the bus terminal (quiet side, 10 min from Caracoles).
 - **Checks:**
@@ -111,7 +114,7 @@ The pick until 25 Nov. ⚠️ Location 8.8.
 - Kitchen with stove (small, queues). No curtains. Pool + bar whose music sometimes runs past midnight.
 
 ### Private alt (location first): Hostal Ayni
-- **Single Room** (shared kitchen; family-run, Claudio and Rossana). **US$135 for 3 nights** (room table, 26 Nov; free cancellation to Day 37) on Booking.
+- **Single Room** (shared kitchen; family-run, Claudio and Rossana). **US$180 for 4 nights** ✅ 2 Dec (room table) on Booking.
 - Booking location **9.7**, 295 reviews, 4.1% below 7.
 - 0.5 km to the plaza, ≈ 0.2 km to the terminal.
 - **Next:** Hostal Casa Flores, twin, location 9.3, 524 reviews, US$189.

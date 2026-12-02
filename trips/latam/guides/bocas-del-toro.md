@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](
 
 > **Optional · Chirripó fallback · Day 67 → 70 · 3 nights**, then one long day to Uvita (Uvita gains a night: Day 70 → 73)<br>
 > 🏝️ Caribbean archipelago of stilt-house towns, jungle islands and reefs: Starfish Beach, the Bastimentos jungle walk, poison frogs in a different colour on each island, and the Zapatilla Cays, with **Filthy Friday** on arrival day<br>
-> 🛏️ **Spanish by the Sea**, bed in a 3–4-bed mixed dorm (fan), **$53.46 for 3 nights** on Booking (✅ 27 Nov, incl. 10% tax; free cancellation, pay at the hostel)<br>
+> 🛏️ **Bambuda Bocas Town**, a bed in a 6-bed dorm with privacy curtains, **$134 for 3 nights** on Booking + 10% tax (✅ 2 Dec, location 9.2); no guest kitchen. Budget, no curtains: Spanish by the Sea, $49 + tax<br>
 > 🚐 **In:** Hello Travel shuttle Boquete 08:00 → Bocas Town ≈ 12:30, Day 67 · **Out:** 06:00 water taxi → Almirante → David → Paso Canoas → ✅ Tracopa 13:20 → Uvita 16:30, Day 70
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3Dt_5IO-KQMffEwqwWBgi9L7nzlVbMyFnWYH_ogvOMNBMKEyGbCk3pb7rswsFSfZA0hl1aduq4sw4jqMkSyxGRGGrEXXSODiM9Bm2UZ-hkxa-5nWVLumy48NO5e5owlUOTEahiMZXQvcH=w1200-h360-p-k-no" alt="Aerial view of Starfish Beach: a boat crossing turquoise shallows along a palm-lined shore" width="100%">
@@ -20,7 +20,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](
 
 ![Map of Bocas Town: the beds, the Taxi 25 dock, the park bus stop, Filthy Friday HQ and the supermarket](img/bocas-del-toro-map-2936f390.jpg)
 
-**In town:** ★ **[Spanish by the Sea](https://www.google.com/maps?ftid=0x8fa61daf28f9d5af:0x6e10df1154c64fe9)** (the pick, [book](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Taxi 25 dock (Transporte Marítimo Valencia)](https://www.google.com/maps?ftid=0x8fa61dbcd99ae6e9:0x53c97ab36ec1d60b), where the Almirante boats and the Boquete shuttle land, [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=9.3357221,-82.2413338&destination=9.3410457,-82.2393585&travelmode=walking) · **F** [Filthy Friday HQ](https://www.google.com/maps?ftid=0x8fa61df84862ffbf:0x4a32a6933520bc46) (check-in), next to the dock · **P** [Parque Simón Bolívar](https://www.google.com/maps?ftid=0x8fa61dbcec67e571:0x82784289b6053880), the Boca del Drago and Bluff buses, [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=9.3357221,-82.2413338&destination=9.3398755,-82.2404635&travelmode=walking) · **1** [Cataleya Hostel](https://www.google.com/maps/search/?api=1&query=9.3405266,-82.2434441) (budget backup, [book](https://www.hostelworld.com/hostels/p/305822/cataleya-hostel/?from=2027-02-12&to=2027-02-15&guests=1)) · **2** [Hostal On The Sea](https://www.google.com/maps/search/?api=1&query=9.343685,-82.2437422) (homestay backup, [book](https://www.booking.com/hotel/pa/pencas-beach-resort-bocas-town.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Surfari Bocas](https://www.google.com/maps/search/?api=1&query=9.3369727,-82.2418446) (en-suite private, [book](https://www.booking.com/hotel/pa/surfari-bocas-b-amp-b.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **4** [Supermercado Bocas](https://www.google.com/maps/search/?api=1&query=9.3378362,-82.2405395) for cooking, 🚶 ≈ 3 min
+**In town:** ★ **[Spanish by the Sea](https://www.google.com/maps?ftid=0x8fa61daf28f9d5af:0x6e10df1154c64fe9)** (dropped as the pick 2 Dec: no bed curtains; now the budget backup, [book](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · [Bambuda Bocas Town](https://www.google.com/maps?ftid=0x8fa61d926dc985eb:0x29afc0db7837ad6d) (**the pick since 2 Dec**, not pinned: on the water 7 min north-west of the dock, [book](https://www.booking.com/hotel/pa/bocas-town-hostel.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Taxi 25 dock (Transporte Marítimo Valencia)](https://www.google.com/maps?ftid=0x8fa61dbcd99ae6e9:0x53c97ab36ec1d60b), where the Almirante boats and the Boquete shuttle land, [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=9.3357221,-82.2413338&destination=9.3410457,-82.2393585&travelmode=walking) · **F** [Filthy Friday HQ](https://www.google.com/maps?ftid=0x8fa61df84862ffbf:0x4a32a6933520bc46) (check-in), next to the dock · **P** [Parque Simón Bolívar](https://www.google.com/maps?ftid=0x8fa61dbcec67e571:0x82784289b6053880), the Boca del Drago and Bluff buses, [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=9.3357221,-82.2413338&destination=9.3398755,-82.2404635&travelmode=walking) · **1** [Cataleya Hostel](https://www.google.com/maps/search/?api=1&query=9.3405266,-82.2434441) (budget backup, [book](https://www.hostelworld.com/hostels/p/305822/cataleya-hostel/?from=2027-02-12&to=2027-02-15&guests=1)) · **2** [Hostal On The Sea](https://www.google.com/maps/search/?api=1&query=9.343685,-82.2437422) (homestay backup, [book](https://www.booking.com/hotel/pa/pencas-beach-resort-bocas-town.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Surfari Bocas](https://www.google.com/maps/search/?api=1&query=9.3369727,-82.2418446) (en-suite private, [book](https://www.booking.com/hotel/pa/surfari-bocas-b-amp-b.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **4** [Supermercado Bocas](https://www.google.com/maps/search/?api=1&query=9.3378362,-82.2405395) for cooking, 🚶 ≈ 3 min
 
 ![Area map of the archipelago: Isla Colón with Boca del Drago, Starfish Beach and Bluff; Bastimentos with Old Bank, Wizard and Red Frog; the Zapatilla Cays, Coral Cay, Green Acres and the bat cave](img/bocas-del-toro-area-map-aae7e57e.jpg)
 
@@ -34,7 +34,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](
 
 | Day | Plan |
 |---|---|
-| **Day 67** · Fri | 🚐 **08:00** Hello Travel shuttle from your Boquete hostel (via the Caldera–Gualaca shortcut, then the water taxi), Bocas Town ≈ **12:30**. Check in at Spanish by the Sea (9 min walk from the dock). 🎉 **Filthy Friday** if you want it (see below). |
+| **Day 67** · Fri | 🚐 **08:00** Hello Travel shuttle from your Boquete hostel (via the Caldera–Gualaca shortcut, then the water taxi), Bocas Town ≈ **12:30**. Check in at Bambuda Bocas Town (7 min walk from the dock). 🎉 **Filthy Friday** if you want it (see below). |
 | **Day 68** · Sat | 🥾 **Bastimentos**: water taxi to Old Bank, then the jungle path to **Wizard Beach** and along the coast to **Red Frog Beach** (look for the orange-red poison frogs), boat back from the Red Frog dock. Recover from Friday. |
 | **Day 69** · Sun | 🐠 **Zapatilla Cays** boat tour (Dolphin Bay, Coral Cay, Zapatilla), or the free day: the **Boca del Drago bus** to **Starfish Beach**. Swap with Day 68 on the sunnier day. Pack for the 06:00 start. |
 | **Day 70** · Mon | 🚌 **06:00** water taxi → Almirante → bus to David → Frontera bus → **Paso Canoas border** → ✅ **Tracopa 13:20 → Uvita 16:30** (CR time). Night 1 of 3 in [Uvita](uvita.md). |
@@ -47,11 +47,12 @@ Dates and 1 adult are pre-filled. Prices for **Day 67 → 70 (3 nights)** were r
 
 | | Where | Total, 3 nights | 4 nights (Day 67 → 71) | Location | From the Taxi 25 dock | Book |
 |---|---|---:|---:|:---:|---|---|
-| ⭐ **Pick** | **Spanish by the Sea** · bed in a 3- or 4-bed mixed dorm (fan) | **$53.46** ✅ 27 Nov ($48.60 Genius + 10% tax; free cancellation, pay at the hostel) · A/C dorm $65.34 · HW $54 | $71.28 | 9.0 | 🚶 9 min (560 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3357221,-82.2413338&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/43269/spanish-by-the-sea-bocas/?from=2027-02-12&to=2027-02-15&guests=1) |
-| Backup (budget) | **Cataleya Hostel** · mixed dorm with A/C | **$30** ✅ 27 Nov (HW $10/night) | $40 | 9.0 *(HW)* | 🚶 6 min (360 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3405266,-82.2434441&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/305822/cataleya-hostel/?from=2027-02-12&to=2027-02-15&guests=1) (not on Booking or Agoda) |
+| ⭐ **Pick** (2 Dec) | **Bambuda Bocas Town** · bed in a 6-bed dorm; curtain in front of each bunk, light and socket · ⚠️ no guest kitchen; bar with sunset sessions | **$134** + 10% tax ✅ 2 Dec | not checked | 9.2 | 🚶 7 min · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3433277,-82.242917&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/bocas-town-hostel.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/312499/bambuda-bocas-town/?from=2027-02-12&to=2027-02-15&guests=1) |
+| Backup (budget) | **Spanish by the Sea** · bed in a 3- or 4-bed mixed dorm (fan), **no bed curtains** (dropped as the pick 2 Dec) | $49 + 10% tax ✅ 2 Dec (A/C dorm $59) · HW $54 | $71.28 (27 Nov) | 9.0 | 🚶 9 min (560 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3357221,-82.2413338&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/43269/spanish-by-the-sea-bocas/?from=2027-02-12&to=2027-02-15&guests=1) |
+| Backup (cheapest) | **Cataleya Hostel** · mixed dorm with A/C | **$30** ✅ 27 Nov (HW $10/night) | $40 | 9.0 *(HW)* | 🚶 6 min (360 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3405266,-82.2434441&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/305822/cataleya-hostel/?from=2027-02-12&to=2027-02-15&guests=1) (not on Booking or Agoda) |
 | Backup (homestay) | **Hostal On The Sea** · bed in a 4-bed mixed dorm over the water | $65 ($50 + 10% tax + $10 city tax; free cancellation until Day 64) | $87 | **9.5** | 🚶 8 min (470 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.343685,-82.2437422&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/pencas-beach-resort-bocas-town.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **Spanish by the Sea** · double room (fan; shared bathroom ≈) | $118.80 ($108 + 10%; free cancellation) | $158.40 | 9.0 | 🚶 9 min | [Booking](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private, en-suite | **Surfari Bocas** (B&B) · double room, private bathroom, A/C | $178.54 ($162.31 Genius + 10%) | $229 | 9.3 | 🚶 8 min (500 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3369727,-82.2418446&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/surfari-bocas-b-amp-b.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Spanish by the Sea** · double room (fan; shared bathroom ≈) | $118.80 ($108 + 10%, ✅ 2 Dec; free cancellation) | $158.40 | 9.0 | 🚶 9 min | [Booking](https://www.booking.com/hotel/pa/spanish-by-the-sea-bocas.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private, en-suite | **Surfari Bocas** (B&B) · double room, private bathroom, A/C | $178.54 ($162 Genius + 10%, ✅ 2 Dec) | $229 | 9.3 | 🚶 8 min (500 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.3410457,-82.2393585&destination=9.3369727,-82.2418446&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/surfari-bocas-b-amp-b.html?checkin=2027-02-12&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -84,7 +85,7 @@ Dates and 1 adult are pre-filled. Prices for **Day 67 → 70 (3 nights)** were r
 - **Uvita's whale's tail needs low tide inside park hours (07:00–16:00).** The best afternoon is **Day 71** (low ≈ 16:25, see the [Uvita guide](uvita.md)); on Day 72 low tide is ≈ 17:15, after the park closes. Split A puts you in Uvita for the whole of Day 71; split C arrives at 16:30 that day and misses it.
 - February is **dry season on the Pacific** but rainy on the Caribbean: a third Uvita night is a surer bet than a fourth Bocas night.
 - Three Bocas nights still give two full island days (Day 68–69) after Filthy Friday.
-- If the forecast for Day 68–69 is bad and you'd rather keep a spare day for the Zapatilla boat, switch to **C** by **Day 68**: add a 4th night at Spanish by the Sea and cancel Cascada Verde's Day 70 → 71 night (free until Day 68 ✅ 27 Nov; after that you lose $14.69). C also lets you catch the Smithsonian's Monday tour.
+- If the forecast for Day 68–69 is bad and you'd rather keep a spare day for the Zapatilla boat, switch to **C** by **Day 68**: add a 4th night at the Bocas hostel and cancel the Uvita Day 70 → 71 night (Cascada Verde's was free to cancel until Day 68 on 27 Nov; check Yuli's terms, the new Uvita pick). C also lets you catch the Smithsonian's Monday tour.
 
 ## 🚐 Getting here: Boquete → Bocas Town, Day 67 (Friday)
 
@@ -117,7 +118,7 @@ Bocas's weekly island-hopping day party: three venues on different islands, with
 - ✅ **When and where:** check in at **[Filthy Friday HQ](https://www.google.com/maps?ftid=0x8fa61df84862ffbf:0x4a32a6933520bc46)**, Avenida E, 60 m from the Taxi 25 dock, **11:00–15:00; they ask you to arrive by 13:00**. Doors 12:00, the party ends **21:00**.
 - ✅ **18+**, with ID (a photo of your passport on your phone is accepted). Leave the passport at the hostel.
 - ≈ **Venues** aren't published. Older reports name Aqua Lounge (Isla Carenero) and Barco Hundido; a Sep 2026 forum post named Klika and Tropical Arts.
-- **Day 67 timing:** the shuttle lands at the Taxi 25 dock ≈ 12:30–13:00, a minute from the HQ. Drop your bag at Spanish by the Sea (9 min; check-in from 14:00, ask to leave the bag) and be back at the HQ by ≈ 13:30. Message them that you arrive on the Boquete shuttle.
+- **Day 67 timing:** the shuttle lands at the Taxi 25 dock ≈ 12:30–13:00, a minute from the HQ. Drop your bag at Bambuda Bocas Town (7 min; ask to leave the bag before check-in) and be back at the HQ by ≈ 13:30. Message them that you arrive on the Boquete shuttle.
 - [Book GA tickets for Day 67](https://www.filthyfriday.rocks/choose-your-package?product=b5bcec77-eccf-4cc4-9db3-850e1b9610c2&guests=1&startDate=2027-02-12)
 
 ## 🌳 Things to do (free and outdoors first)
@@ -172,7 +173,7 @@ Bocas's weekly island-hopping day party: three venues on different islands, with
 - **Sport fishing (lead):** ✅ [sportfishingbocasdeltoro.com](https://sportfishingbocasdeltoro.com) half day (5 h) **$590** per boat, full day $815; a local panga ≈ from $250 a day. No shared trips found.
 
 ### Rainy-day options
-- **Spanish lessons** at the pick itself (Spanish by the Sea is a school; ask for a drop-in lesson).
+- **Spanish lessons** at Spanish by the Sea, the budget backup (it's a school; ask for a drop-in lesson).
 - ✅ **Smithsonian (STRI) research station:** free public tours **Mon and Wed 14:30** (≈ 1 h), walk-ins welcome, closed on holidays ([stri.si.edu](https://stri.si.edu)). Not on Day 67–69; on Day 70 only if you stay 4 nights.
 - ✅ **[Green Acres chocolate farm](https://www.google.com/maps?ftid=0x8fa602027b2179b9:0xf3ac87b3c98bd4d5)** (by Dolphin Bay): tours 10:00 and 14:00 daily, **$25**, reservation required, plus a boat there.
 - ≈ **[Nivida bat cave](https://www.google.com/maps?ftid=0x8fa8a74853f474e9:0x98539c7af7f95e66)** (Bahía Honda, Bastimentos): guided, ≈ $40–45 plus ≈ $8–15 for the cave and gear; you wade through the cave river.
@@ -180,20 +181,31 @@ Bocas's weekly island-hopping day party: three venues on different islands, with
 
 ## 🛏️ Where to sleep
 
-All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71). Hostelworld listed **15 Bocas properties** with beds; Booking had 13 hostels at 8.0+.
+All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71); the pick and backups again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Bambuda Bocas Town is the only Bocas Town hostel that passes both, so it's the pick despite no kitchen and the price. Hostelworld listed **15 Bocas properties** with beds; Booking had 13 hostels at 8.0+.
 
-### ⭐ Pick: Spanish by the Sea
-- **Room:** bed in a 3- or 4-bed mixed dorm with fans; or the "Single Bed in 4-Bed Dormitory" with **A/C** for $11.88 more.
-- **Price:** **$53.46 for 3 nights on Booking** ($48.60 with Genius + 10% tax; **free cancellation any time, pay at the hostel**) vs **$54 on Hostelworld**. 4 nights $71.28. Pancake-and-fruit breakfast included.
-- **Reviews:** Booking **8.2 (695; 16% below 7)**, location **9.0**; Hostelworld **9.4 (193)**.
+### ⭐ Pick (since 2 Dec): Bambuda Bocas Town
+- **Room:** bed in a 6-bed dorm ("Single Bed in 6-Bed Dormitory Room"); 4- and 9-pod rooms also exist.
+- **Price:** **$134 for 3 nights on Booking** (✅ 2 Dec) + Panama's 10% tax at checkout (≈ $147); Hostelworld ≈ $70/night, so book on Booking. 4 nights not checked.
+- **Reviews:** Booking 8.7 (1,115; 8.5% below 7), location **9.2** ("short walk to the airport and town centre, direct waterfront access", 96 mentions); Hostelworld 89% (406).
+- **Where:** over the water at the north-west end of Bocas Town, 🚶 7 min from the Taxi 25 dock.
+- **Checks:**
+  - **Curtains verified:** "I like the curtains in front of the bunkbeds" (Booking, 6-bed dorm, Jan 2025); "bed units have light and power points, privacy curtains" (Mar 2024); "curtains on all our dorm beds" (Hostelworld description).
+  - ⚠️ **No guest kitchen** since 2024 ("they got rid of the communal kitchen", Booking Aug 2025; "no communal kitchen but a great selection of food at the restaurant", Hostelworld Apr 2025). Eat at the restaurant or nearby.
+  - **Party check:** social, with live music, Saturday sunset sessions (house music 15:00–21:00) and themed nights in its own description. Recent reviews split: "not a party hostel" (Hostelworld Feb 2026; Booking May 2026), "a bit away from the party bustle" (Nov 2026); one Feb 2026 review calls it a party hostel "but once you get to the dorm it's hard to hear the music". Bring earplugs.
+  - Construction next door (14 noise mentions on Booking). Pool deck and swing over the water.
+
+### Backup (budget): Spanish by the Sea (dropped as the pick 2 Dec: no bed curtains)
+- **Room:** bed in a 3- or 4-bed mixed dorm with fans; or the "Single Bed in 4-Bed Dormitory Room" with **A/C** ($59).
+- **Price:** **$49 + 10% tax for 3 nights on Booking** (✅ 2 Dec; free cancellation, pay at the hostel) vs **$54 on Hostelworld**. 4 nights $71.28 (27 Nov). Pancake-and-fruit breakfast included.
+- **Reviews:** Booking **8.1 (701; 16% below 7)**, location **9.0**; Hostelworld **9.4 (193)**.
 - **Where:** Calle 4, a block back from the main street; 9 min walk from the Taxi 25 dock, by the supermarkets.
 - **Checks (reviews):**
   - **Not a party hostel:** "not a party hostel, but definitely social" (HW, Oct 2025); "quiet during the night", "away from the noisy bars" (Booking, 2024–26). It's a Spanish school, so the crowd skews to students and remote workers.
   - **Kitchen:** stove, fridge, pots and pans (Hostelworld's facility list); "good kitchen" in Nov 2026.
-  - ⚠️ **No bed curtains** ("the beds should have curtains", Dec 2024; window curtains "don't stop any light"). Bring an eye mask.
-  - ⚠️ **Hot at night** in the fan dorms: pay the $11.88 for the A/C dorm if you sleep badly in heat.
+  - ⚠️ **No bed curtains** ("there are also no curtains for the beds", Booking Jan 2025; "the beds should have curtains", Dec 2024; window curtains "don't stop any light", Jan 2026). Bring an eye mask.
+  - ⚠️ **Hot at night** in the fan dorms: pay the extra $10 for the A/C dorm if you sleep badly in heat.
 
-### Backup (budget): Cataleya Hostel
+### Backup (cheapest): Cataleya Hostel
 - **Room:** mixed dorm with **A/C** and its own bathroom · **$30 for 3 nights** on Hostelworld (the only channel).
 - **Reviews:** Hostelworld **9.4 (350)**, location 9.0. But **16 of the last 68 reviews (24%) score below 7**, mostly in 2024–25 (smell, mould, dirty showers, water cuts); the 2026 reviews are good.
 - **Checks:** "officially a non-party hostel"; **kitchen with a stove**; terrace with hammocks. **No bed curtains** (Feb 2024 review). Near the airstrip: daytime plane noise (Mar 2025).
@@ -212,8 +224,8 @@ All live-checked on 27 Nov for Day 67 → 70 (and Day 67 → 71). Hostelworld li
 - **Boca Estrella** ($32 + tax on Booking, location 9.3): music "always really loud", once until 06:00 (Booking and HW reviews, Jul–Nov 2026).
 - **Klika** ($16/night): its restaurant "blasts music until past midnight most nights"; no kitchen.
 - **Cliff's Hostel** ($49 + tax): "a good stopping spot for a Filthy Friday party", party people coming back at dawn; HW 8.0.
-- **Bambuda Bocas Town** ($135 + tax for 3 nights): pool-and-bar hostel. Aqua Lounge and Selina are Bocas's best-known party hostels.
-- None of Bocas Town's non-party hostels lists **privacy curtains**; the curtained pods are at Bambuda.
+- Aqua Lounge and Selina are Bocas's best-known party hostels (Aqua Lounge: top bunks have no curtains).
+- **No other Bocas Town hostel with location ≥ 9.0 has bed curtains** (2 Dec): Hostal On The Sea 9.5, Boca Estrella 9.3, Cliff's 9.0 ("no curtains on the beds", Mar 2026) and Spanish by the Sea 9.0 all lack them.
 
 ## ℹ️ Good to know
 
@@ -251,7 +263,7 @@ If Day 70 goes wrong (a late boat, a long border queue), sleep at **Penny House*
 - **How permits come back:** SINAC resells a Chirripó overnight place only when its holder cancels **≥ 15 days ahead** (permits can't be moved). So places for the climb night **Day 69 → 70** can reappear until about **Day 54**, and for the Day 68 → 69 fallback until about Day 53. After that, few people cancel.
 - **Rule: check SINAC's calendar every few days until Day 54. No overnight permit by the end of Day 54 → switch to Bocas.** A one-day "Diario" permit alone isn't worth keeping San Gerardo for.
 - **Book now, all refundable:**
-  - Spanish by the Sea, Day 67 → 70, on Booking: **free cancellation any time, pay at the hostel** ✅ 27 Nov.
+  - Spanish by the Sea (budget backup), Day 67 → 70, on Booking: **free cancellation any time, pay at the hostel** ✅ 27 Nov. Bambuda Bocas Town's cancellation terms weren't checked on 2 Dec: read them on its room table before booking.
   - Keep **Casa Colibri** (San Gerardo) too: Booking's current rate shows **free cancellation before Day 64** for Day 67 → 69 and **before Day 67** for Day 70 → 71, pay at the property ✅ 27 Nov. Check the terms on your own booking confirmation.
   - Don't buy the Hello Travel shuttle until you switch; it runs daily.
   - The onward bus ticket out of Costa Rica is needed in either plan.
@@ -260,7 +272,7 @@ If Day 70 goes wrong (a late boat, a long border queue), sleep at **Penny House*
   2. Book the Hello Travel shuttle for Day 67 and the Filthy Friday ticket.
   3. Add the **Uvita night Day 70 → 71** at Cascada Verde ($14.69; the Day 71 → 73 booking stays as it is).
   4. Boquete's **Out** line changes from the 05:30 David bus to the 08:00 shuttle pickup.
-- **If a permit turns up after you switched:** Spanish by the Sea cancels free, and Casa Colibri can be rebooked if it still has beds (3–5 dorm beds were free on 27 Nov).
+- **If a permit turns up after you switched:** Spanish by the Sea cancels free (check Bambuda's terms), and Casa Colibri can be rebooked if it still has beds (3–5 dorm beds were free on 27 Nov).
 
 ---
 <sub>Photos: Google Maps contributors (Starfish Beach ×2, Wizard Beach, Cayos Zapatilla, Filthy Friday, Bluff Beach, the Smithsonian research station). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Strawberry_poison-dart_frog_(Oophaga_pumilio_or_Dendrobates_pumilio)_(9429685305).jpg">Strawberry poison-dart frog, Isla Bastimentos</a> (Pavel Kirillov, CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Dart_frog.jpg">Dart frog, Isla Colón morph</a> (Geoff Gallice, CC BY 2.0).</sub>

@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 > **Stop 14 · Day 36 → 38 · 2 nights**<br>
 > 🏞️ Colonial city in a green valley, with a hill to climb and peñas at night; the last big ATM town before Chile<br>
-> 🛏️ **Clivias Hostel**, a bed in a 4–6-bed mixed dorm, $30 for 2 nights<br>
+> 🛏️ **Hostel Marilian**, a bed in a 10-bed dorm with curtains on every bunk, $24 for 2 nights (location 9.4)<br>
 > 🚌 **In:** Flecha Bus from Cafayate, Day 36 11:30 · **Out:** 20 de Junio to Jujuy, Day 38 08:05, then on to Tilcara
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QaDPraVLYEU1Yb2IsTxWtmLvg_gIjQvB6b8oqzq7omrlj-VeCcPm_swdB8Kuq3bsU5XFNqs4jBAD3UKri0qsNceAKXKxP8jbfUnhgtD9n89GD6bDmbLOpTmCzjqrcKfigc61s_sTuC3ZjL=w1200-h360-p-k-no" alt="Salta spread across the Lerma valley, seen from Cerro San Bernardo" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 ![Map of Salta: the beds, the bus terminal, Cerro San Bernardo, the MAAM, the peñas and the food stops](img/salta-map-395f86eb.jpg)
 
-**In town:** ★ **[Clivias Hostel](https://www.google.com/maps?ftid=0x941bc3e06129a1ad:0x66d2460e9631db06)** (the pick, [book](https://www.booking.com/hotel/ar/clivias-hostel.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) (backup, [book](https://www.hostelworld.com/hostels/p/339659/casa-puka/?from=2027-01-12&to=2027-01-14&guests=1)) · **2** [La Cara Oculta B&B](https://www.google.com/maps?ftid=0x941bc3a3adfcffff:0x412c365456c74072) (private alt, [book](https://www.booking.com/hotel/ar/la-cara-oculta-de-salta-bed-and-breakfast.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [bus terminal](https://www.google.com/maps?ftid=0x941bc39c2d17a0ff:0x29485b2452663942) · **3** [Cerro San Bernardo steps](https://www.google.com/maps?ftid=0x941bc390b23194c9:0x47e2f0762698e640) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7866469,-65.3980644&travelmode=walking) (behind the Güemes monument) · **4** [Cerro San Bernardo top](https://www.google.com/maps?ftid=0x941bc3872150d647:0x20527e4797f2b19d) [🚌 55 min (bus 2A)](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7892723,-65.3925136&travelmode=transit) · **5** [MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.789012,-65.411038&travelmode=walking) · **6** [Peña La Vieja Estación](https://www.google.com/maps?ftid=0x941bc3b8a77392bf:0xf55bf9340c98a2c4) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7790674,-65.4114888&travelmode=walking) (Calle Balcarce peñas) · **7** [La Salteñería](https://www.google.com/maps?ftid=0x941bc3d0efadb8b1:0x7c0ac20b622c36f7) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7903273,-65.4055358&travelmode=walking) · **8** [Patio de la Empanada](https://www.google.com/maps?ftid=0x941bc3afb04852af:0x501173e4f6faa132) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7930866,-65.4188869&travelmode=walking) · **9** [La Nueva Criollita](https://www.google.com/maps?ftid=0x941bc3bc8b427759:0x27d5720165d2da1a) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7861806,-65.4090808&travelmode=walking) · **10** [La Birrería](https://www.google.com/maps?ftid=0x941bc3809928617d:0x465dbe654ecea2dd) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.787215,-65.405665&travelmode=walking) and [Temple Craft](https://www.google.com/maps?ftid=0x941bc3bd17e0daff:0x7b1d4678d74f1216)
+**In town:** ★ **[Clivias Hostel](https://www.google.com/maps?ftid=0x941bc3e06129a1ad:0x66d2460e9631db06)** (dropped 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/ar/clivias-hostel.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · [Hostel Marilian](https://www.google.com/maps?ftid=0x941bc3b326452a85:0xc5a91add7f50a8fb) (**the pick since 2 Dec**, not drawn on the map: ≈ 300 m south of ★, [book](https://www.booking.com/hotel/ar/hostel-marilian.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) (backup, [book](https://www.hostelworld.com/hostels/p/339659/casa-puka/?from=2027-01-12&to=2027-01-14&guests=1)) · **2** [La Cara Oculta B&B](https://www.google.com/maps?ftid=0x941bc3a3adfcffff:0x412c365456c74072) (private alt, [book](https://www.booking.com/hotel/ar/la-cara-oculta-de-salta-bed-and-breakfast.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [bus terminal](https://www.google.com/maps?ftid=0x941bc39c2d17a0ff:0x29485b2452663942) · **3** [Cerro San Bernardo steps](https://www.google.com/maps?ftid=0x941bc390b23194c9:0x47e2f0762698e640) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7866469,-65.3980644&travelmode=walking) (behind the Güemes monument) · **4** [Cerro San Bernardo top](https://www.google.com/maps?ftid=0x941bc3872150d647:0x20527e4797f2b19d) [🚌 55 min (bus 2A)](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7892723,-65.3925136&travelmode=transit) · **5** [MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.789012,-65.411038&travelmode=walking) · **6** [Peña La Vieja Estación](https://www.google.com/maps?ftid=0x941bc3b8a77392bf:0xf55bf9340c98a2c4) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7790674,-65.4114888&travelmode=walking) (Calle Balcarce peñas) · **7** [La Salteñería](https://www.google.com/maps?ftid=0x941bc3d0efadb8b1:0x7c0ac20b622c36f7) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7903273,-65.4055358&travelmode=walking) · **8** [Patio de la Empanada](https://www.google.com/maps?ftid=0x941bc3afb04852af:0x501173e4f6faa132) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7930866,-65.4188869&travelmode=walking) · **9** [La Nueva Criollita](https://www.google.com/maps?ftid=0x941bc3bc8b427759:0x27d5720165d2da1a) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.7861806,-65.4090808&travelmode=walking) · **10** [La Birrería](https://www.google.com/maps?ftid=0x941bc3809928617d:0x465dbe654ecea2dd) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-24.78978,-65.4081522&destination=-24.787215,-65.405665&travelmode=walking) and [Temple Craft](https://www.google.com/maps?ftid=0x941bc3bd17e0daff:0x7b1d4678d74f1216)
 
 ![Map of the area: Salta, Cerro San Bernardo and the Quebrada de San Lorenzo to the north-west](img/salta-area-map-182f9db7.jpg)
 
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 | Day | Plan |
 |---|---|
-| **Day 36** | 🚌 **11:30 Flecha Bus** from Cafayate through the Quebrada de las Conchas (sit on the left), arriving 15:20. Walk 20 min to Clivias. 🏛️ **MAAM** this afternoon (last entry 18:30; ✅ open Tue–Sun, **closed on Mondays**). 🎶 Peñas on **Calle Balcarce** at night. |
+| **Day 36** | 🚌 **11:30 Flecha Bus** from Cafayate through the Quebrada de las Conchas (sit on the left), arriving 15:20. Walk 18 min to Hostel Marilian. 🏛️ **MAAM** this afternoon (last entry 18:30; ✅ open Tue–Sun, **closed on Mondays**). 🎶 Peñas on **Calle Balcarce** at night. |
 | **Day 37** | 🌳 **Quebrada de San Lorenzo** in the morning (best then). 🥾 **Cerro San Bernardo** on foot in the late afternoon, for the view at sunset. 🏧 Draw the pesos you need for the Quebrada. |
 | **Day 38** | 🚌 **08:05 20 de Junio** to Jujuy (or Balut 09:30), then Evelia or Balut to Tilcara. |
 
@@ -37,12 +37,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (first = cheapest when checked on 24 Nov). ⚠️ = time-sensitive.
 
+**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed privacy curtains.** Clivias (9.9) has open single beds and lofts with no curtains, so Hostel Marilian (9.4, curtained bunks) is the pick and Casa Puka (curtains) the backup.
+
 **Beds** (Day 36 → 38, 2 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Clivias Hostel** · bed in a 4–6-bed mixed dorm | **$30** | 9.9 | 🚶 20 min (1.4 km); centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.78978,-65.4081522&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/clivias-hostel.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/331485/clivias-hostel/?from=2027-01-12&to=2027-01-14&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=68521137&checkin=2027-01-12&checkout=2027-01-14&NumberofAdults=1&Rooms=1) |
-| Backup | **Casa Puka** · bed in an 8-bed mixed dorm, curtains | $23.10 ✅ 27 Nov (Hostelworld only; Booking shows no rooms) | 9.9 *(HW)* | 🚌 17 min: bus 2E → walk 5 min (or walk 28 min); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.7907492,-65.4157321&travelmode=transit) | [Hostelworld](https://www.hostelworld.com/hostels/p/339659/casa-puka/?from=2027-01-12&to=2027-01-14&guests=1) · [Booking](https://www.booking.com/hotel/ar/casa-puka-salta.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Hostel Marilian** · bed in a 10-bed dorm, **curtains on every bunk** | **$24** ✅ 2 Dec | 9.4 | 🚶 18 min (1.3 km); 2 blocks from Plaza 9 de Julio · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.792286,-65.40915&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/hostel-marilian.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Casa Puka** · bed in an 8-bed mixed dorm, curtains | $22.94 ✅ 2 Dec (Hostelworld only; Booking shows no rooms) | 9.9 *(HW)* | 🚌 17 min: bus 2E → walk 5 min (or walk 28 min); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.7907492,-65.4157321&travelmode=transit) | [Hostelworld](https://www.hostelworld.com/hostels/p/339659/casa-puka/?from=2027-01-12&to=2027-01-14&guests=1) · [Booking](https://www.booking.com/hotel/ar/casa-puka-salta.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Pick~~ | ~~**Clivias Hostel**~~ · 4–6-bed mixed dorm, single beds and lofts, **no bed curtains** (dropped 2 Dec) | $30 ✅ 2 Dec | 9.9 | 🚶 20 min (1.4 km); centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.78978,-65.4081522&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/clivias-hostel.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/331485/clivias-hostel/?from=2027-01-12&to=2027-01-14&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=68521137&checkin=2027-01-12&checkout=2027-01-14&NumberofAdults=1&Rooms=1) |
 | Private alt | **La Cara Oculta de Salta B&B** · double, shared bathroom | $56 | 9.8 | 🚶 16 min (1.1 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.39821599999999&destination=-24.7926678,-65.4077933&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/la-cara-oculta-de-salta-bed-and-breakfast.html?checkin=2027-01-12&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -73,21 +76,31 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-Live-checked 24 Nov.
+Live-checked 24 Nov; re-checked 2 Dec for the new rule (**location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains**).
 
-### ⭐ Pick: Clivias Hostel
+### ⭐ Pick (since 2 Dec): Hostel Marilian
+- **Where:** 2 blocks from Plaza 9 de Julio; 🚶 18 min (1.3 km) from the bus terminal.
+- **Unit:** a bed in a 10-bed dorm. **$24 for 2 nights on Booking** (✅ 2 Dec). Not on Hostelworld.
+- **Reviews:** Booking 8.5 (365; 8% below 7), **location 9.4** ("a few blocks from the main square", 44 mentions).
+- ✅ **Bed curtains:** the Booking dorm photos show a full curtain on every bunk, and reviews say "nice to have curtains on each bed for privacy", "big and comfy with curtains and plugs".
+- ✅ Shared kitchen (property description). AC.
+- ⚠️ The shared bathrooms are small, with leaky taps and weak locks (10 mentions); some dorms have no window.
+- No party complaints found.
+
+### ~~Pick~~ Dropped 2 Dec: Clivias Hostel (no bed curtains)
 - **Where:** Deán Funes 14. 220 m from Plaza 9 de Julio, 1.0 km from the bus terminal.
 - **Unit:** a bed in a 4–6-bed mixed dorm.
 - **Price:** **$30 for 2 nights on Booking** (room table). Others: Hostelworld $32.88, Agoda $33.62.
 - **Reviews:** Booking 9.6 (425 reviews; **1% below 7**; location 9.9); Hostelworld 96 (87, none below 70); Agoda 9.7 (406).
-- **Checks:** ✅ a "well stocked and organized" kitchen with a cooker; AC; "social but not a party", a hotel-like calm. Curtains: not confirmed. No pool.
+- **Checks:** ✅ a "well stocked and organized" kitchen with a cooker; AC; "social but not a party", a hotel-like calm. No pool.
+- ❌ **No bed curtains:** Booking's review summary praises "spacious single frames rather than traditional bunk setups", and the photos show open single beds and lofts (2 Dec). Still $30, the best-rated place in town if curtains don't matter.
 
 ### Backup: Casa Puka
 - **Where:** Alvarado 1029. 560 m from the plaza, 1.7 km from the terminal.
 - **Unit:** a bed in an 8-bed mixed dorm.
-- **Price:** **$23.50 on Hostelworld** ($11.75 a night).
+- **Price:** **$22.94 on Hostelworld** ($11.47 a night, ✅ 2 Dec).
 - **Reviews:** Hostelworld **99** (54 reviews since Aug 2026, none below 70). Booking has only 3 reviews and showed no beds.
-- **Checks:** ✅ **curtains on the beds** and ✅ kitchen (both in several reviews). The owners host asado nights and family breakfasts; one review mentions "lots of music", but it's social rather than a party hostel.
+- **Checks:** ✅ **curtains on the beds** ("The beds all have curtains", Oct 2026; the Booking photos show a full curtain on every bunk) and ✅ kitchen (both in several reviews). Hostelworld location 99 *(HW)*; Booking's 10.0 rests on 3 reviews. The owners host asado nights and family breakfasts; one review mentions "lots of music", but it's social rather than a party hostel.
 - **Also live:** Pacha Hostel Backpack (Agoda 9.6, 571 reviews, $27.61 for 2 nights on Agoda).
 
 ### Private alt (location first): La Cara Oculta de Salta B&B

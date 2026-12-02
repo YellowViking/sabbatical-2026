@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 7 · Day 15 → 17 · 2 nights · on the main route since 27 Nov (was Plan B)**<br>
 > 🏞️ Island of 42 beaches, dunes and forest trails, on the classic Brazil → Uruguay backpacker route<br>
-> 🛏️ **Pequi Hostel**, Lagoa da Conceição, a dorm bed, $31 for 2 nights (location 9.8)<br>
+> 🛏️ **Pequi Hostel**, Lagoa da Conceição, a dorm bed with a privacy curtain, $32 for 2 nights (location 9.8)<br>
 > 🚌 **In:** night bus from Foz, Day 14 16:30 · **Out:** Nordeste 08:00 to Porto Alegre, Day 17 (Christmas Eve)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCb6URQ-0Mqq0cJDMy3kWtmhGYlyjA-dDRb8UgR_y1qDI9O-khUtxcw-mumVI-ndpN2v0ayo0sXZ2B9Y94VZHFQGEmwpxbIHADu57e0DvPBYYpAJPcf5v7zA55zX3RAJB-o-Y=w1200-h360-p-k-no" alt="Lagoa da Conceição and the dunes from the Morro da Lagoa viewpoint" width="100%">
@@ -29,7 +29,7 @@ Nothing from Day 21 on changed. The Paraguay guides stay as [Plan A (dropped)](a
 
 ![Map of Lagoa da Conceição: the beds, the viewpoint, the Joaquina dunes, Praia Mole, Barra da Lagoa and the Costa da Lagoa trail](img/florianopolis-map-8ba12dd7.jpg)
 
-**Lagoa:** ★ **[Pequi Hostel](https://www.google.com/maps?ftid=0x95273fd9379e1ed1:0x22a20988379db3c0)** (the pick, [book](https://www.booking.com/hotel/br/pequi-hostel-florianopolis1.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Tucano House](https://www.google.com/maps?ftid=0x95273eb91d602a79:0xe6aa61ddbe54bc7b) (backup, [book](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Morro da Lagoa viewpoint](https://www.google.com/maps?ftid=0x952739345fb5a2c9:0x31c25b312b37d38c) [🚌 12 min (bus 330)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.6007367,-48.4813383&travelmode=transit) · **4** [Joaquina dunes](https://www.google.com/maps?ftid=0x95273c3abbc1d301:0x82ac6764819ffa48) [🚌 29 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.6209666,-48.4531507&travelmode=transit) · **5** [Praia Mole](https://www.google.com/maps?ftid=0x95273e7c21378ba7:0xa317ef29d5487b28) [🚌 12 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.603173599999998,-48.435012199999996&travelmode=transit) · **6** [Barra da Lagoa](https://www.google.com/maps?ftid=0x95273f97d95a7995:0xa2ad4910c9545a11) [🚌 24 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.5734502,-48.424938999999995&travelmode=transit) · **7** [Costa da Lagoa trail](https://www.google.com/maps?ftid=0x95273f0022df9c4b:0xd41c49e20debb2c3) [🚌 23 min (bus 362)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.5809163,-48.4575465&travelmode=transit) (start at Canto dos Araçás)
+**Lagoa:** ★ **[Pequi Hostel](https://www.google.com/maps?ftid=0x95273fd9379e1ed1:0x22a20988379db3c0)** (the pick, [book](https://www.booking.com/hotel/br/pequi-hostel-florianopolis1.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Tucano House](https://www.google.com/maps?ftid=0x95273eb91d602a79:0xe6aa61ddbe54bc7b) (dropped as backup 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · [Mama Africa Hostel](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3) (**the backup since 2 Dec**, not drawn on the map: 200 m south-east of **1**, [book](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Morro da Lagoa viewpoint](https://www.google.com/maps?ftid=0x952739345fb5a2c9:0x31c25b312b37d38c) [🚌 12 min (bus 330)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.6007367,-48.4813383&travelmode=transit) · **4** [Joaquina dunes](https://www.google.com/maps?ftid=0x95273c3abbc1d301:0x82ac6764819ffa48) [🚌 29 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.6209666,-48.4531507&travelmode=transit) · **5** [Praia Mole](https://www.google.com/maps?ftid=0x95273e7c21378ba7:0xa317ef29d5487b28) [🚌 12 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.603173599999998,-48.435012199999996&travelmode=transit) · **6** [Barra da Lagoa](https://www.google.com/maps?ftid=0x95273f97d95a7995:0xa2ad4910c9545a11) [🚌 24 min (bus V-360)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.5734502,-48.424938999999995&travelmode=transit) · **7** [Costa da Lagoa trail](https://www.google.com/maps?ftid=0x95273f0022df9c4b:0xd41c49e20debb2c3) [🚌 23 min (bus 362)](https://www.google.com/maps/dir/?api=1&origin=-27.605318999999998,-48.4678009&destination=-27.5809163,-48.4575465&travelmode=transit) (start at Canto dos Araçás)
 
 ![Map of the island: the bus station by the bridge, Lagoa, Santo Antônio de Lisboa in the north-west and Lagoinha do Leste in the south](img/florianopolis-area-map-ef735d10.jpg)
 
@@ -56,8 +56,10 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-s
 
 | | Where | Total | Location | From the bus station | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Pequi Hostel** · bed in an 8-bed mixed dorm | **$31** ✅ 27 Nov | 9.8 | 🚌 44 min: walk 15 min → bus 2120 → walk 5 min (taxi ≈ 25 min) · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.605318999999998,-48.4678009&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/pequi-hostel-florianopolis1.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/303448/pequi-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($64.68) |
-| Backup | **Tucano House** · bunk in a mixed dorm, kitchen | $26 ✅ 27 Nov | 9.0 | 🚌 54 min: walk 15 min → bus 2120 → walk 13 min · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.600945,-48.465633499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/23936/tucano-house-summer-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($56.16) |
+| ⭐ **Pick** | **Pequi Hostel** · bed in an 8-bed mixed dorm, privacy curtains | **$32** ✅ 2 Dec | 9.8 | 🚌 44 min: walk 15 min → bus 2120 → walk 5 min (taxi ≈ 25 min) · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.605318999999998,-48.4678009&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/pequi-hostel-florianopolis1.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/303448/pequi-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($64.68) |
+| Backup (2 Dec) | **Mama Africa Hostel** · bed in an 8-bed mixed dorm, privacy curtains (ask for a lower bunk), breakfast | $27 ✅ 2 Dec | 9.5 | 🚌 ≈ 50 min: walk 15 min → bus 2120 → walk ~10 min (taxi ≈ 25 min); 9 min on foot from Pequi · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.602599338289128,-48.464051852095906&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Backup~~ | ~~**Tucano House**~~ · bunk in a mixed dorm, **no bed curtains** (dropped 2 Dec) | $26 | 9.0 | 🚌 54 min: walk 15 min → bus 2120 → walk 13 min · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.600945,-48.465633499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/23936/tucano-house-summer-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($56.16) |
+| Private alt | **Rosa dos Ventos Suíte 4** · standard suite, private bathroom | $68 ✅ 2 Dec | 10 | 🚌 ≈ 45 min: walk 15 min → bus 2120 → walk ~5 min (taxi ≈ 25 min); 3 min on foot from Pequi · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.6037,-48.4662&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/rosa-dos-ventos-da-lagoa.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -83,18 +85,31 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-s
 
 ## 🛏️ Where to sleep
 
+Live-checked on 26–27 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Pequi passes both; Tucano House (no curtains) is replaced as the backup.
+
 ### ⭐ Pick: Pequi Hostel
-- **Unit:** bed in an 8-bed mixed dorm. **$31 for 2 nights on Booking** (✅ 27 Nov; it was $62 for 4 nights on 26 Nov).
-- **Reviews:** Booking **9.6** (250 reviews, **0 % below 7**), location **9.8**; Hostelworld listed.
-- **House rules:** no parties or events, **quiet hours 22:00–07:00**; shared kitchen.
+- **Unit:** bed in an 8-bed mixed dorm. **$32 for 2 nights on Booking** (2 Dec; $31 on 27 Nov). Hostelworld $17.06 a night.
+- **Reviews:** Booking **9.6** (250 reviews, **2% below 7**), location **9.8**.
+- **Curtains ✅:** a returning guest noted "agora a instalação das cortinas em cada cama" (Booking, Mar 2025), and the listing photos show bunks with white curtains. (A Nov 2024 complaint that only the volunteers had curtains predates the install.)
+- **House rules:** no parties or events, **quiet hours 22:00–07:00**; shared kitchen, "clean, tidy, and well-equipped" (Booking summary).
 - **Where:** in Lagoa da Conceição, LP's "rowdy and social" hub, 39 min on foot from the viewpoint and 5 min from the 2120 bus.
 
-### Backup: Tucano House
-- Bunk in a mixed dorm, **$26 for 2 nights on Booking** (✅ 27 Nov).
-- Hostelworld **9.6 from 1,275 reviews**, Booking 9.3 (244; 1 % below 7), location 9.0; kitchen ✅ (Hostelworld).
-- Reviews mention shared dinners and "a party" side: fine as a backup, not for early hike starts.
+### Backup (since 2 Dec): Mama Africa Hostel
+- **Unit:** bed in an 8-bed mixed dorm, breakfast included. **$27 for 2 nights on Booking** (2 Dec). 9 min on foot from Pequi, by the lagoon.
+- **Reviews:** Booking 9.2 (457; **2% below 7**), location **9.5**.
+- **Curtains ✅:** "Cada cama tem um varão com cortina que prioriza a privacidade" (Apr 2026); "cortininha para ter privacidade" (Jun 2026); Booking summary "comfortable mattresses with privacy curtains, but bunks have low headroom and lack individual lights" (15 mentions). ⚠️ One Mar 2026 review says only the lower bunks have curtains, so ask for a lower bunk.
+- **Party check:** "não é um party-hostel… é tranquilo" (Apr 2026); it hands out coupons for local parties. One Nov 2026 review mentions group noise.
 
-**Not chosen:** Mama Africa ($53, location 9.5) and the Nômades / Sea Wolf chain hostels (social, priced $64–89). Everything was available on 26 Nov with no Christmas banner.
+### ~~Backup~~ Dropped 2 Dec: Tucano House (no bed curtains)
+- Bunk in a mixed dorm, $26 for 2 nights on Booking (27 Nov). Hostelworld 96% (1,275), Booking 9.3 (244), location 9.0; kitchen.
+- "The room have no curtains, which is a big minus" (Hostelworld, Mar 2026); "no curtains or lockers in the room" (Feb 2026). Shared dinners and a party side.
+
+### Private alt (location first): Rosa dos Ventos Suíte 4
+- A standard suite with a private bathroom in Lagoa's centrinho, 3 min on foot from Pequi. Booking 9.6 (26 reviews), location **10**.
+- **$68 for 2 nights** from the room table, Booking (2 Dec).
+- **Cheaper:** Centrinho Hostel's double with a shared bathroom, **$49** (location 10, only 1 review). **More reviews:** Rosa dos Ventos Suíte 3, a ground-floor flat, $86 (9.6 from 59, location 9.9).
+
+**Not chosen:** Sea Wolf Lagoa (location 9.5, curtains, but "loud disturbances… and parties" in Booking's summary); the Nômades chain hostels (social, $45+). Everything was available on 2 Dec with no Christmas banner.
 
 ## 🌳 Things to do (free and outdoors first)
 

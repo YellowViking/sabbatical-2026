@@ -31,10 +31,9 @@ Prices are in USD at R$ 5.958 = $1 (open.er-api.com, 24 Nov 2026). Beds were liv
 3. **Buying without a CPF:** whether ClickBus and Mobifácil (Reunidas) accept a passport, and their checkout fees, are unknown. The fallback is the rodoviária counter with your passport the day before. The Penha, Catarinense and Cometa own sites didn't load.
 4. **PARNASO (Teresópolis option):** whether a passport alone is enough to enter (the form asks for a CPF), and the 100-a-day cap on Pedra do Sino. Fill in the TCRN risk form before going.
 5. **Bed checks:**
-   - Foz's Bambu and El Shaddai are Hostelworld-only (not on Booking or Agoda), so there is no second channel to compare.
+   - Foz's pick is now The Lodge Iguassu (Booking location 9.7, enclosed pods; 2 Dec). Bambu, the backup, is Hostelworld-only, so there is no second channel to compare.
    - Hostelworld adds a booking fee at checkout that its API doesn't show.
-   - Booking totals are shown with the signed-in Genius discount.
-6. **Curtains:** confirmed only at **Lamparina (São Paulo), Cocos (Rio backup), Bambu (Foz)** and The Lodge's capsules. The Rio, Ilha Grande, Paraty and Curitiba picks have none or don't mention them.
+   - Booking totals6. **Curtains (re-checked 2 Dec under the user's rule: location ≥ 9.0, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Morada do Sol (Paraty), Lamparina (São Paulo), Bela Curitiba, The Lodge (Foz), Pequi (Florianópolis). ⚠️ Porto Alegre has no dorm with curtains, so the pick is a private single (Espaço Semente).Curitiba picks have none or don't mention them.
 7. **Teresópolis option:** if chosen, every stop after Rio moves +2 days. Only Rio's bed was re-checked for the shifted dates; Ilha Grande, Paraty, São Paulo, Curitiba and Foz would need re-checking, along with the Serra Verde date (it would become Day 13).
 8. **Stamps:** whether the direct Foz → Asunción buses stop for both border stamps is unverified. Ask the driver, or take the do-it-yourself route over the bridge.
 9. **Iguaçu high water (found 26 Nov):** recheck both before Day 12.

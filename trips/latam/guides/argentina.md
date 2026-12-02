@@ -35,7 +35,7 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Córdoba + Los Gigantes]
 | Item | USD |
 |---|---|
 | Buses: COATA return $20, Sarmiento return $24, Córdoba → Tucumán $30 (Flecha cama $55), Aconquija $27, Cafayate → Salta $18, Salta → Jujuy → Tilcara $18, Tilcara ↔ Humahuaca → Purmamarca $7, **Andesmar to San Pedro $73** | ≈ **$217** |
-| Beds: Aldea 3 nights $41, Cielito Lindo $28.80, Clivias $30, Tilcara Mística $23, Giramundo $17 | **$139.80** + the refugio (2 nights, price unknown) |
+| Beds (re-checked 2 Dec: location ≥ 9.0, then curtains): Aldea 3 nights $41, Hostel Alelí private $33, Marilian $24, Casa Atelier private $35, MiskyPacha private $31 | **$164** + the refugio (2 nights, price unknown) |
 | Fees and rentals: Río Colorado guide $12–18, bike $27, Hornocal 4x4 + fee ≈ $13, Garganta ≈ $3–4, Los Gigantes land ≈ $9, MAAM (unknown) | ≈ $65–75 |
 
 ## Money tips (26 Nov, Worldly Adventurer)
@@ -82,11 +82,11 @@ The ferry-to-night-bus transfer is in the [Colonia guide](colonia.md). LP adds:
    - If Day 38 sells out, the nearest buses are Day 37 and Day 39 (same times):
      - **Wed 13:** the Quebrada becomes 1 night (Purmamarca only, from Salta on the 12th); San Pedro becomes 13 → 18 (5 nights).
      - **Fri 15:** add a second Purmamarca night; San Pedro becomes 15 → 18 (3 nights, still enough to acclimatise before the Day 42 jeep tour).
-4. **Privacy curtains not confirmed** at Cielito Lindo, Clivias or Tilcara Mística (confirmed at Aldea, Faz and Casa Puka).
-5. **Giramundo Purmamarca:** 15% of reviews are below 7, and there's late live music next door. It's the only hostel in Purmamarca; Nido de Cóndores ($65) is the quiet alternative before the 03:40 alarm.
+4. **Curtains (re-checked 2 Dec):** confirmed at Aldea (Córdoba), Marilian and Casa Puka (Salta). Cafayate, Tilcara and Purmamarca have no dorm with curtains at location ≥ 9.0, so their picks are now private rooms (Alelí, Casa Atelier, MiskyPacha).
+5. **Purmamarca:** Giramundo, the only hostel, has no bed curtains (Nov 2026 review), 15% of reviews below 7 and late live music next door, so the pick is now a MiskyPacha double with bathroom ($31), quieter before the 03:40 alarm.
 6. **The price cross-check covers Booking, Hostelworld and Agoda (signed in) only.**
    - The Google Maps seller lookup returned **no prices** for any of the 14 properties on these January dates, so no index check.
-   - The properties' own engines were not checked: Clivias, Casa Puka, Cielito Lindo and Tilcara Mística may sell direct.
+   - The properties' own engines were not checked: Marilian, Casa Puka, Alelí and Casa Atelier may sell direct.
 7. **Leads, not verified:** fees (Río Colorado guides, Garganta del Diablo, Hornocal 4x4 and community fee, Los Gigantes land, Paseo de los Colorados), Córdoba's risk-zone declaration form, and all restaurant and bar names and prices (AI Mode).
 8. **Alto Paraná** (the Córdoba private alt) has no availability for Day 30 → 31; Hostel Alvear's single room ($25.12, Hostelworld) covers that night.
 9. **Jujuy's bus terminal** is in Alto Comedero, ≈ 5–6 km south-east of the centre (LP; OpenStreetMap). The Jujuy backup bed (El Balcón de la Tata) was routed as a 10-min walk from a point in the centre, so it needs a remís to the 02:45 Andesmar bus. Flagged in the [Quebrada guide](quebrada-de-humahuaca.md); confirm the boarding point with Andesmar.

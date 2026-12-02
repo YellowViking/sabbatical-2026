@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 > **Stop 13 · Day 34 → 36 · 2 nights · January peak season**<br>
 > 🏞️ A small valley town: the Río Colorado falls on foot, then a hike in the red Quebrada de las Conchas<br>
-> 🛏️ **Cielito Lindo Hostel**, a bed in a 10-bed dorm, $28.80 for 2 nights<br>
+> 🛏️ **Hostel Alelí**, a private double room, $33 for 2 nights (location 9.8; no dorm in town has bed curtains)<br>
 > 🚌 **In:** night bus Córdoba → Tucumán, then Aconquija 06:00 → 12:31, Day 34 · **Out:** bus to Salta through the Quebrada, Day 36
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLpnXLRvpx-QkU11LLhBOuX_qkg3btqhYdQnbfDUY-D5OyGdDT2TnskrYcxOPjdA4lav_7ANMca6AzNbSHDGPnEucmB_OFlMWyirNA70k4p6K98jkvI3d4CCEmN4H_MEXc-zuWXw=w1200-h360-p-k-no" alt="Red rock ridges of the Quebrada de las Conchas from the Tres Cruces viewpoint" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 ![Map of Cafayate: the hostel by the plaza, the B&B, the bus stops, empanada places and the bike shops](img/cafayate-map-96e4e53c.jpg)
 
-**In town:** ★ **[Cielito Lindo Hostel](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)** ([book](https://www.hostelworld.com/hostels/p/314663/cielito-lindo-hostel/?from=2027-01-10&to=2027-01-12&guests=1)) (the pick; [Martínez Cerveza Artesanal](https://www.google.com/maps?ftid=0x941f310022e80071:0xc540fce9e3ed326) is around the corner) · **1** [La Montaña B&B](https://www.google.com/maps?ftid=0x941f316b23341d59:0x2b8ce8cd7b1f79ae) (backup, private, [book](https://www.booking.com/hotel/ar/hostal-la-montaa-a.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Aconquija stop](https://www.google.com/maps?ftid=0x941f316cb47dda7b:0x5304d55cf95ad67d) ([Flecha Bus](https://www.google.com/maps?ftid=0x941f311367fe2467:0x3e6d5c6b0ba0160c) is beside it) · **2** [La Casa de las Empanadas](https://www.google.com/maps?ftid=0x941f31134d4c2613:0x46b2cf6f80ae90c5) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0719237,-65.9766273&travelmode=walking) · **3** [El Hornito](https://www.google.com/maps?ftid=0x941f311390684abb:0x9423fe955a24437a) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.070701,-65.9788683&travelmode=walking) · **4** [La Esquina de la Abuela](https://www.google.com/maps?ftid=0x941f31119c45732d:0x76166f1431332911) [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.069065,-65.9818867&travelmode=walking) · **5** [Cafayate Bike & Travel](https://www.google.com/maps?ftid=0x941f3100409a837d:0x4274436ca5911169) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0703029,-65.9749757&travelmode=walking) · **6** [RuralBikeCafayate](https://www.google.com/maps?ftid=0x941f317eb842e72f:0xab4132d409bd1e0) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0687531,-65.9762336&travelmode=walking)
+**In town:** ★ **[Cielito Lindo Hostel](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)** ([book](https://www.hostelworld.com/hostels/p/314663/cielito-lindo-hostel/?from=2027-01-10&to=2027-01-12&guests=1)) (dorm backup since 2 Dec: no bed curtains; [Martínez Cerveza Artesanal](https://www.google.com/maps?ftid=0x941f310022e80071:0xc540fce9e3ed326) is around the corner) · [Hostel Alelí](https://www.google.com/maps/search/?api=1&query=Hostel+Alel%C3%AD+Cafayate) (**the pick since 2 Dec**, a private double; not drawn on the map: ≈ 80 m north-west of ★, [book](https://www.booking.com/hotel/ar/hostal-aleli.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [La Montaña B&B](https://www.google.com/maps?ftid=0x941f316b23341d59:0x2b8ce8cd7b1f79ae) (private alt, [book](https://www.booking.com/hotel/ar/hostal-la-montaa-a.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Aconquija stop](https://www.google.com/maps?ftid=0x941f316cb47dda7b:0x5304d55cf95ad67d) ([Flecha Bus](https://www.google.com/maps?ftid=0x941f311367fe2467:0x3e6d5c6b0ba0160c) is beside it) · **2** [La Casa de las Empanadas](https://www.google.com/maps?ftid=0x941f31134d4c2613:0x46b2cf6f80ae90c5) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0719237,-65.9766273&travelmode=walking) · **3** [El Hornito](https://www.google.com/maps?ftid=0x941f311390684abb:0x9423fe955a24437a) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.070701,-65.9788683&travelmode=walking) · **4** [La Esquina de la Abuela](https://www.google.com/maps?ftid=0x941f31119c45732d:0x76166f1431332911) [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.069065,-65.9818867&travelmode=walking) · **5** [Cafayate Bike & Travel](https://www.google.com/maps?ftid=0x941f3100409a837d:0x4274436ca5911169) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0703029,-65.9749757&travelmode=walking) · **6** [RuralBikeCafayate](https://www.google.com/maps?ftid=0x941f317eb842e72f:0xab4132d409bd1e0) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-26.0733782,-65.9775045&destination=-26.0687531,-65.9762336&travelmode=walking)
 
 ![Map of the area: Cafayate, the Río Colorado falls to the south-west, and the viewpoints of the Quebrada de las Conchas along RN68 to the north-east](img/cafayate-area-map-93b795f6.jpg)
 
@@ -38,12 +38,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
+**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed privacy curtains.** Cafayate has only two hostels on Booking, and Cielito Lindo's dorms have open bunks, so the pick is now a private room at Hostel Alelí for $4 more.
+
 **Beds** (Day 34 → 36, 2 nights)
 
 | | Where | Total | Location | From the bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Cielito Lindo Hostel** · bed in a 10-bed mixed dorm | **$28.80** | 9.8 | 🚶 17 min (1.2 km) from the Aconquija bus stop; centre 2 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-26.0654453,-65.9724853&destination=-26.0733782,-65.9775045&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/314663/cielito-lindo-hostel/?from=2027-01-10&to=2027-01-12&guests=1) · [Booking](https://www.booking.com/hotel/ar/cielito-lindo-cafayate.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=12531179&checkin=2027-01-10&checkout=2027-01-12&NumberofAdults=1&Rooms=1) |
-| Backup (private) | **La Montaña B&B** (Hostal La Montaña) · small double | $86 | 9.9 | 🚶 12 min (900 m) from the Aconquija bus stop; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-26.0654453,-65.9724853&destination=-26.072635,-65.97370149999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/hostal-la-montaa-a.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=416350&checkin=2027-01-10&checkout=2027-01-12&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** (2 Dec) | **Hostel Alelí** · private double room (bathroom shared) | **$33** ✅ 2 Dec | 9.8 | 🚶 18 min (1.3 km) from the Aconquija bus stop; 1 block from the plaza · [route](https://www.google.com/maps/dir/?api=1&origin=-26.0654453,-65.9724853&destination=-26.0729316994182,-65.9780748079135&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/hostal-aleli.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (dorm; ~~pick~~ until 2 Dec) | **Cielito Lindo Hostel** · bed in a 10-bed mixed dorm, **no bed curtains** (photos) | $28.80 (Booking $29 ✅ 2 Dec) | 9.8 | 🚶 17 min (1.2 km) from the Aconquija bus stop; centre 2 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-26.0654453,-65.9724853&destination=-26.0733782,-65.9775045&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/314663/cielito-lindo-hostel/?from=2027-01-10&to=2027-01-12&guests=1) · [Booking](https://www.booking.com/hotel/ar/cielito-lindo-cafayate.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=12531179&checkin=2027-01-10&checkout=2027-01-12&NumberofAdults=1&Rooms=1) |
+| Private alt (B&B) | **La Montaña B&B** (Hostal La Montaña) · small double, private bathroom | $86 ✅ 2 Dec | 9.9 | 🚶 12 min (900 m) from the Aconquija bus stop; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-26.0654453,-65.9724853&destination=-26.072635,-65.97370149999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/ar/hostal-la-montaa-a.html?checkin=2027-01-10&checkout=2027-01-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=416350&checkin=2027-01-10&checkout=2027-01-12&NumberofAdults=1&Rooms=1) |
 
 **Transport**
 
@@ -79,19 +82,27 @@ The night bus to Tucumán, then Aconquija over the Infiernillo pass. **Tafí del
 
 ## 🛏️ Where to sleep
 
-**Live-checked 24 Nov.**
+**Live-checked 24 Nov; re-checked 2 Dec for the new rule (location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains).** ⚠️ Nothing ≥ 9.0 with curtains on these dates: Cafayate has only two hostels on Booking, and Cielito Lindo's photos show open bunks. A private room costs almost the same, so it's the pick.
 
-### ⭐ Pick: Cielito Lindo Hostel
+### ⭐ Pick (since 2 Dec): Hostel Alelí
+- **Unit:** a private double room (the bathrooms are shared). **$33 for 2 nights on Booking** (✅ 2 Dec); its quadruple with shared bathroom is $29.
+- **Reviews:** Booking 9.4 (51; 4% below 7), **location 9.8** ("one block from the main square"); value for money 9.5, staff 9.9.
+- The host gives local tips and lifts to the bus terminal (11 mentions). Showers can run short of hot water (4 mentions).
+- Kitchen: listed on Booking, not confirmed in reviews. A small guesthouse, not a party place.
+
+### Backup (dorm; pick until 2 Dec): Cielito Lindo Hostel
 - **Unit:** a bed in a 10-bed mixed dorm.
 - **Where:** Vicario Toscano 149, 130 m from the plaza.
 - **Total for 2 nights: $28.80 on Hostelworld or Agoda** (signed in); Booking $29.
 - **Ratings:** Booking 8.9 (646 reviews; **4% below 7**); Hostelworld 97 (37); Agoda 9.0 (650). Location 9.8.
 - ✅ A "large and clean" kitchen with a cooker; garden and bar.
 - ⚠️ Several reviews mention **bar music past quiet hours**, especially on Saturday (your nights are Sun and Mon), and the domes are the most exposed, so bring earplugs.
-- It's a social bar hostel, not a party hostel, and has no pool. Curtains: not confirmed.
+- It's a social bar hostel, not a party hostel, and has no pool.
+- ❌ **No bed curtains:** the Google and Booking dorm photos show open bunks, and no review mentions curtains (2 Dec).
 
-### Backup
-- Cafayate has **no second hostel worth taking** (the other one on Booking scores 2.0), so the backup is the private below.
+### Other options
+- Cafayate has **no second hostel worth taking** (the other one on Booking scores 2.0).
+- **Shared-bath double ≥ 9.0:** Hostal Tierra de Vinos, location 9.6 (8.5, 945 reviews), $48 for 2 nights.
 - Cheapest decent alternative: **ALPACA Departamentos** (Booking 8.9, 48 reviews, location 8.9), a twin room at **$74** for 2 nights on Booking.
 
 ### Private alt (location first): La Montaña B&B

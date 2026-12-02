@@ -4,9 +4,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 29 · Day 71 → 73 · 2 nights**<br>
 > 🏞️ Pacific beach town by the "whale's tail" sandbar of Marino Ballena, with jungle waterfalls in the hills behind<br>
-> 🛏️ **Hostel Cascada Verde**, 8-bed mixed dorm, $23 for 2 nights<br>
+> 🛏️ **Yuli Hotel**, a bed in a 6-bed mixed ensuite dorm with bed curtains, $90 for 2 nights (✅ 2 Dec, location 9.3), by the national park entrance<br>
 > 🚌 **In:** from San Gerardo via San Isidro (Grupo Blanco), Day 71 · **Out:** 05:15 Grupo Blanco to Quepos, on to Monteverde, Day 73<br>
-> ↳ **Plan B (no Chirripó permit):** in from [Bocas del Toro](bocas-del-toro.md) on Day 70 (✅ Tracopa Paso Canoas 13:20 → Uvita 16:30), with a 3rd night here, Day 70 → 71, at Cascada Verde ($14.69)
+> ↳ **Plan B (no Chirripó permit):** in from [Bocas del Toro](bocas-del-toro.md) on Day 70 (✅ Tracopa Paso Canoas 13:20 → Uvita 16:30), with a 3rd night here, Day 70 → 71, at Yuli ([$47](https://www.booking.com/hotel/cr/yuli.html?checkin=2027-02-15&checkout=2027-02-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), ✅ 2 Dec)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPhc6dPtbF1hQ-RhbFIUbjAOMmiai-gI2vAfLKuxJGJtKC0IpkDKuEFIZ_ph_qpf8k-iUnmtpTphOZ19KzvkTsIXD7N1e8dw_is7_1oAN-cVJjEtcoK615_uQNY5DUdzGobyfS_sgA1Cwz=w1200-h360-p-k-no" alt="Aerial view of the Punta Uvita sandbar, the whale's tail of Marino Ballena" width="100%">
 
@@ -16,7 +16,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Uvita: the beds, the Costanera bus stop, Catarata Uvita and Marino Ballena Restaurant](img/uvita-map-527b21d7.jpg)
 
-**In town:** ★ **[Hostel Cascada Verde](https://www.google.com/maps?ftid=0x8fa157a7e939cd1b:0x9895ba13d25b3c6a)** (the pick, [book](https://www.booking.com/hotel/cr/cascada-verde-hostel-at-the-waterfall.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921) · **1** [Shipwrecked Hostel](https://www.google.com/maps?ftid=0x8fa157c51f6107a5:0xb9534db3d7b3dcce) (backup, [book](https://www.booking.com/searchresults.html?ss=Shipwrecked+Hostel+&checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&selected_currency=USD)) · **2** [Hotel Sueños de María](https://www.google.com/maps?ftid=0x8fa1579695d26b37:0xf57a56eb6c7ae15f) (private alt, [book](https://www.booking.com/hotel/cr/cabinas-suenos-de-maria.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Catarata Uvita](https://www.google.com/maps?ftid=0x8fa157a63b503e57:0x9762e0d305b5270e) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=9.1788926,-83.7315213&destination=9.1786698,-83.7300983&travelmode=walking) · **4** [Marino Ballena Restaurant](https://www.google.com/maps?ftid=0x8fa157bb87aabd3d:0xe9b50a6f098d0315) [🚕 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=9.1788926,-83.7315213&destination=9.1652997,-83.7356418&travelmode=driving)
+**In town:** [Yuli Hotel](https://www.google.com/maps?ftid=0x8fa157e73f3e71a7:0x969eff65b20ec2b) (**the pick since 2 Dec**, not pinned: 450 m from the park's Uvita entrance, [book](https://www.booking.com/hotel/cr/yuli.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · ★ **[Hostel Cascada Verde](https://www.google.com/maps?ftid=0x8fa157a7e939cd1b:0x9895ba13d25b3c6a)** (dropped as the pick 2 Dec: location 8.9, no bed curtains; budget backup, [book](https://www.booking.com/hotel/cr/cascada-verde-hostel-at-the-waterfall.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921) · **1** [Shipwrecked Hostel](https://www.google.com/maps?ftid=0x8fa157c51f6107a5:0xb9534db3d7b3dcce) (backup, [book](https://www.booking.com/hotel/cr/shipwrecked-costa-rica.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel Sueños de María](https://www.google.com/maps?ftid=0x8fa1579695d26b37:0xf57a56eb6c7ae15f) (private alt, [book](https://www.booking.com/hotel/cr/cabinas-suenos-de-maria.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Catarata Uvita](https://www.google.com/maps?ftid=0x8fa157a63b503e57:0x9762e0d305b5270e) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=9.1788926,-83.7315213&destination=9.1786698,-83.7300983&travelmode=walking) · **4** [Marino Ballena Restaurant](https://www.google.com/maps?ftid=0x8fa157bb87aabd3d:0xe9b50a6f098d0315) [🚕 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=9.1788926,-83.7315213&destination=9.1652997,-83.7356418&travelmode=driving)
 
 ![Map of the area: Uvita, Marino Ballena and the whale's tail on the coast, Nauyaca to the north](img/uvita-area-map-50cb16f4.jpg)
 
@@ -42,9 +42,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the Costanera bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostel Cascada Verde** · basic 8-bed mixed dorm | **$23** | 9.0 | 🚕 ≈ 5 min (walk 27 min, 1.7 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1788926,-83.7315213&travelmode=driving) | [Booking](https://www.booking.com/hotel/cr/cascada-verde-hostel-at-the-waterfall.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/271637/hostel-cascada-verde/?from=2027-02-16&to=2027-02-18&guests=1) |
-| Backup | **Shipwrecked Hostel** · 8-bed mixed dorm in "cabins" | $50 | ⚠️ 8.8 | 🚶 13 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1641613,-83.7361981&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Shipwrecked+Hostel+&checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/317296/shipwrecked-hostel/?from=2027-02-16&to=2027-02-18&guests=1) |
-| Private alt | **Hotel Sueños de María** · ground-floor apartment (the $80 double is gone) | $125 ✅ 27 Nov | 9.6 | 🚶 13 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1666557,-83.7407691&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cabinas-suenos-de-maria.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Yuli Hotel** · bed in a 6-bed mixed dorm with its own bathroom and A/C; curtains to close each bed | **$90** ✅ 2 Dec | 9.3 | 🚶 32 min from the bus stop (take a taxi); 450 m from the park's Uvita entrance · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1589262,-83.7477402&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/yuli.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/316321/yuli-hostel/?from=2027-02-16&to=2027-02-18&guests=1) |
+| Backup | **Shipwrecked Hostel** · single bed in a mixed dorm in "cabins", blackout curtain on every bunk, full kitchen | $50 ✅ 2 Dec | ⚠️ 8.8 | 🚶 13 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1641613,-83.7361981&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/shipwrecked-costa-rica.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/317296/shipwrecked-hostel/?from=2027-02-16&to=2027-02-18&guests=1) |
+| Backup (budget) | **Hostel Cascada Verde** · basic 8-bed mixed dorm, **no bed curtains** (dropped as the pick 2 Dec) | $23 ✅ 2 Dec | ⚠️ 8.9 | 🚕 ≈ 5 min (walk 27 min, 1.7 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1788926,-83.7315213&travelmode=driving) | [Booking](https://www.booking.com/hotel/cr/cascada-verde-hostel-at-the-waterfall.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/271637/hostel-cascada-verde/?from=2027-02-16&to=2027-02-18&guests=1) |
+| Private alt | **Hotel Sueños de María** · double room with pool view (back on sale; ground-floor apartment $125) | $80 ✅ 2 Dec | 9.6 | 🚶 13 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1666557,-83.7407691&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cabinas-suenos-de-maria.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Value private | **Ballena Oasis Homes** · studio apartment with A/C | $55 ✅ 2 Dec | 9.5 | Not routed; "a 10-minute walk to the beach and the national park" (Booking review summary) | [Booking](https://www.booking.com/hotel/cr/ballena-oasis-homes-dep-estudio-con-ac.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -73,26 +75,35 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+Live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Cascada Verde's location score has slipped to 8.9 and its open-air dorms have no curtains, so it's now the budget backup.
 
-### ⭐ Pick: Hostel Cascada Verde
-- **Room:** basic 8-bed mixed dorm.
-- **Price:** **$23 for 2 nights on Booking** ("Cascada Verde Eco Lodge"; checked 25 Nov; IVA treatment unchecked) vs $26 on Hostelworld (tax included).
-- **Reviews:** HW **9.5 (738; 6.9 % < 7)**, newest reviews 91–100 (Sep–Nov 2026); Booking 9.0/954, 2% below 7, **location 9.0**.
-- **Where:** in the Bejuco hills above Uvita, ~1.7 km north of the Tracopa stop and ~3 km from the beach.
-- **Checks:** "really big, fully equipped communal kitchen" (cooker listed); "NO party hostel, lights off 10 pm"; open-air jungle building (wildlife noise at dawn); no curtains mentioned; no pool.
+### ⭐ Pick (since 2 Dec): Yuli Hotel
+- **Room:** bed in a 6-bed mixed dorm with its own bathroom and A/C.
+- **Price:** **$90 for 2 nights on Booking** (✅ 2 Dec; a second rate is $99). Plan B night (Day 70 → 71): $47. Hostelworld is dearer (≈ $60/night).
+- **Reviews:** Booking 8.7 (1,354; 11.6% below 7), location **9.3** ("a short walk to the national park entrance, beaches and restaurants", 115 mentions); Hostelworld 100% (39).
+- **Where:** in Bahía, ≈ 450 m from the park's Uvita entrance (the whale's tail walk), but 🚶 32 min from the Costanera bus stop, so take a taxi in.
+- **Checks:**
+  - **Curtains:** "very spacious, bathroom inside the room, A/C, curtains to close the bed" (Booking, 6-bed mixed dorm, Dec 2024); "each bed has its own power outlet and a curtain" (Hostelworld, Aug 2025). No newer mention either way.
+  - **Kitchen:** a small shared "co-kitchen" ("the kitchen was fab", Jun 2025; "quite basic", 2024).
+  - ⚠️ **Noise:** a hotel with a pool, bar and restaurant; Booking's summary flags thin walls and "loud restaurant music" (28 mentions). Not a party hostel, but bring earplugs.
 
-### Backup: Shipwrecked Hostel
-- **Room:** standard 8-bed mixed dorm in "cabins".
-- **Price:** **$50 on Booking** (9.6/132; card $25 × 2, check whether IVA is added at checkout) vs **$56.50 on Hostelworld** ($50 + 13 % IVA).
-- **Reviews:** HW **9.4 (133; 5.1 % < 7)**.
-- **Where:** on the main road, ~0.8 km from the Tracopa stop.
-- **Checks:** **blackout curtains on every bunk, A/C, reading lights**; "full kitchen with a stove and fridge" (review); chill; no pool.
-- **Other options:** Tucan Hotel (9.7/135, pods, but **pool + bar**, no kitchen, $64 + tax); Karandi (8.1, 16-bed).
+### Backup (curtains, ⚠️ location 8.8): Shipwrecked Hostel
+- **Room:** single bed in a mixed dorm in "cabins".
+- **Price:** **$50 on Booking** (✅ 2 Dec; 9.6/131) vs **$56.50 on Hostelworld** ($50 + 13 % IVA).
+- **Reviews:** HW **9.4 (134; 5.1 % < 7)**; Booking location 8.8, just under the floor, but it's only 13 min on foot from the bus stop.
+- **Checks:** **blackout curtain on every bunk** ("beds are cozy and private with the curtains", Hostelworld Feb 2026), A/C, reading lights; "full kitchen with a stove and fridge"; chill; no pool.
+
+### Backup (budget): Hostel Cascada Verde (dropped as the pick 2 Dec)
+- **Room:** basic 8-bed mixed dorm · **$23 for 2 nights on Booking** (✅ 2 Dec) vs $26 on Hostelworld.
+- **Reviews:** Booking 9.0 (942; 6% below 7), location **8.9**; HW **9.5 (738)**.
+- **Where:** in the Bejuco hills above Uvita, ~1.7 km north of the bus stop and ~3 km from the beach.
+- **Checks:** "large, clean, well-equipped kitchen" (44 mentions); "NO party hostel, lights off 10 pm"; open-air jungle building, and the hostel itself says "privacy is limited": **no bed curtains**.
+- **Other options:** Tucan Hotel (pods with curtains, but **pool + bar**, no kitchen; no beds on these dates on Hostelworld); Karandi (location 9.0, **no curtains**, Booking Aug 2026).
 
 ### Private alt (location first): Hotel Sueños de María
-- Ground-floor apartment · Booking location **9.6** (score 9.2, 65 reviews, 3 % bad) · **$125 for 2 nights** ✅ 27 Nov (room table; the $80 double is gone, +56 %) · Booking.com · 0.5 km from the centre (pool).
-- **Cheaper with a kitchen:** Apartamentos Equipados DMR #3, studio with kitchen, location 9.2 (123 reviews, 0 % bad), **$105** ✅ 27 Nov, now $20 less than Sueños de María ([Booking](https://www.booking.com/hotel/cr/apartamentos-equipados-dmr-3.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)).
+- Double room with pool view · Booking location **9.6** (score 9.2, 65 reviews, 15 % below 7) · **$80 for 2 nights** ✅ 2 Dec (room table; the double is back on sale; ground-floor apartment $125) · Booking.com · 0.5 km from the centre (pool).
+- **With a kitchen:** Apartamentos Equipados DMR #3, studio with kitchen, location 9.2 (123 reviews, 0 % bad), **$105** (27 Nov; dearer than Sueños de María's double now) ([Booking](https://www.booking.com/hotel/cr/apartamentos-equipados-dmr-3.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)).
+- **Value private (2 Dec): Ballena Oasis Homes**, a studio apartment with A/C, **$55 for 2 nights** on Booking. Location **9.5**, score 9.1 (128; 2% below 7). [Booking](https://www.booking.com/hotel/cr/ballena-oasis-homes-dep-estudio-con-ac.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)
 - **Hostelworld's cheapest private:** Cascada Verde double, shared bath, $84.
 
 ## 🌳 Things to do (free and outdoors first)

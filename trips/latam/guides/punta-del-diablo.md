@@ -4,12 +4,12 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 > **Stop 9 · Day 20 → 21 · 1 night · New Year week (peak)**<br>
 > 🏞️ A fishing village turned surf town on the Atlantic, next to Santa Teresa National Park; first night in Uruguay<br>
-> 🛏️ **Mar de Fondo Hostel**, a bed in a 4-bed dorm, $26 (location 9.6)<br>
+> 🛏️ **Mar de Fondo Hostel**, a bed in a 4-bed dorm, $26 (location 9.6; ⚠️ no bed curtains, and no hostel in town has them)<br>
 > 🚌 **In:** Planalto night bus to Chuí (09:00), border on foot, COT 11:30 Chuy → Punta del Diablo 12:15 · **Out:** Rutas del Sol 09:20 → Rocha, then 13:30 → Cabo Polonio gate 14:30
 
 ## 🗺️ Map
 
-**In town:** ★ **[Mar de Fondo Hostel](https://www.google.com/maps?ftid=0x95732d90822cad85:0xe9e27c7586034aa5)** (the pick, [book](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49) (backup) · **B** [bus terminal](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b) · [Playa de los Pescadores](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67) · [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) · [Playa de la Viuda](https://www.google.com/maps?ftid=0x95732deb52375ea3:0x5ac9b0721da95ecd) · [Kiosco Alba](https://www.google.com/maps?ftid=0x95732d250fbe5e79:0xd24b64a88b4ef880)
+**In town:** ★ **[Mar de Fondo Hostel](https://www.google.com/maps?ftid=0x95732d90822cad85:0xe9e27c7586034aa5)** (the pick, best available: no bed curtains in town, [book](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49) (backup) · **B** [bus terminal](https://www.google.com/maps?ftid=0x95732d7dc24b7a6b:0x23d52d3906c98a4b) · [Playa de los Pescadores](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67) · [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) · [Playa de la Viuda](https://www.google.com/maps?ftid=0x95732deb52375ea3:0x5ac9b0721da95ecd) · [Kiosco Alba](https://www.google.com/maps?ftid=0x95732d250fbe5e79:0xd24b64a88b4ef880)
 
 **Around:** [Santa Teresa National Park](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4) · [Fortaleza de Santa Teresa](https://www.google.com/maps?ftid=0x950d1dcb7cbb5fad:0xa812dbb5abe809) · [Invernáculo](https://www.google.com/maps?ftid=0x95732d52cd50c7d9:0x5fc9bb7448881183) · [Laguna Negra viewpoint](https://www.google.com/maps?ftid=0x950ccdd229dfb22f:0xc36ceafcc290fed5)
 
@@ -23,16 +23,18 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-sensitive: it is the start of peak season.
+Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds again on 2 Dec. ⚠️ = time-sensitive: it is the start of peak season.
+
+**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then verified bed privacy curtains.** ⚠️ **Nothing ≥ 9.0 with curtains on these dates:** Booking lists only 4 hostels here, and none shows or mentions bed curtains, so the pick stays the best available.
 
 **Beds** (Day 20 → 21, 1 night)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Mar de Fondo Hostel** · bed in a 4-bed dorm, kitchen | **$26** | 9.6 | | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Pueblo Arriba Hostel** · bed in an 8-bed mixed dorm, kitchen | $36 | 9.1 | | [Booking](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/341643/pueblo-arriba-hostel/?from=2026-12-27&to=2026-12-28&guests=1) ($35.30) |
-| Private alt | **Mar de Fondo Hostel** · double room, shared bathroom | $66 | 9.6 | same as the pick | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt 2 | **Bahía** · 1-bedroom apartment | $79 | 9.3 | | [Booking](https://www.booking.com/hotel/uy/bahia-punta-del-diablo.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (best available) | **Mar de Fondo Hostel** · bed in a 4-bed dorm, kitchen; ⚠️ open bunks, no curtains | **$26** ✅ 2 Dec | 9.6 | | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Pueblo Arriba Hostel** · bed in an 8-bed mixed dorm, kitchen; no curtain evidence | $30 ✅ 2 Dec | 9.1 | | [Booking](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/341643/pueblo-arriba-hostel/?from=2026-12-27&to=2026-12-28&guests=1) ($29.41) |
+| Private alt | **Mar de Fondo Hostel** · double room, shared bathroom | $66 ✅ 2 Dec | 9.6 | same as the pick | [Booking](https://www.booking.com/hotel/uy/mar-de-fondo-hostel.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt 2 | **Bahía** · 1-bedroom apartment | $79 ✅ 2 Dec | 9.3 | | [Booking](https://www.booking.com/hotel/uy/bahia-punta-del-diablo.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | 🎆 Peak-week backup | **Pura Vida**, **Chuy** · 1-bedroom apartment | $85 | 9.8 | in Chuy, near the terminal | [Booking](https://www.booking.com/hotel/uy/pura-vida-chuy.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -73,17 +75,19 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-s
 
 ## 🛏️ Where to sleep
 
-**Live-checked 27 Nov on Booking and Hostelworld for Day 20 → 21, 1 adult.** Booking had 30 properties rated 8+ in town; Hostelworld lists only 2.
+**Live-checked 27 Nov on Booking and Hostelworld for Day 20 → 21, 1 adult; the beds again on 2 Dec.** Booking had 30 properties rated 8+ in town but only 4 hostels; Hostelworld lists only 2. **Rule (user, 2 Dec): location ≥ 9.0, ideally ≥ 9.4, then verified bed curtains.** ⚠️ No hostel in town passes the curtain test (photos and reviews, 2 Dec), so Mar de Fondo stays as the best available.
 
-### ⭐ Pick: Mar de Fondo Hostel
-- **Unit:** a bed in a 4-bed dorm. **$26** on Booking (still on sale 27 Nov).
-- **Reviews:** Booking **9.2 (269; 1% below 7)**, **location 9.6**.
+### ⭐ Pick (best available): Mar de Fondo Hostel
+- **Unit:** a bed in a 4-bed dorm. **$26** on Booking (✅ 2 Dec).
+- **Reviews:** Booking **9.2 (269; 3% below 7)**, **location 9.6**.
 - **Kitchen:** "equipped kitchen" on Booking. Continental breakfast, 24-hour front desk, terrace and a small bar.
-- **Party check:** no review mentions party, loud, music or noise (English and Spanish keyword search, 27 Nov). Privacy curtains: not confirmed.
+- **Party check:** no review mentions party, loud, music or noise (English and Spanish keyword search, 27 Nov).
+- ❌ **No bed curtains:** the Booking dorm photos show open wooden bunks, and no review mentions curtains (2 Dec). Bring an eye mask.
 - Not on Hostelworld.
 
 ### Backup: Pueblo Arriba Hostel
-- A bed in an 8-bed mixed dorm, **$36** on Booking (Hostelworld $35.30). The 4-bed dorm is $60.
+- A bed in an 8-bed mixed dorm, **$30** on Booking (✅ 2 Dec; Hostelworld $29.41). The 4-bed dorm is $54.
+- No curtain evidence: the photos show private rooms only, and no review mentions curtains.
 - Booking 8.9 (81; 1% below 7), **location 9.1**.
 - **Kitchen:** "nice kitchen you can use" (Apr 2026 review); Hostelworld lists a kitchen. Also a pool, a bar and hammocks.
 - **Party check:** no hits for party, loud, music, noise, fiesta or ruido. The bathrooms are across the courtyard and the rooms have no key (Jan 2025 review).

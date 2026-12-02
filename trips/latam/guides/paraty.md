@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 3 · Day 7 → 8 · 1 night**<br>
 > 🏞️ A colonial port with cobbled streets, and Trindade's beaches and rock pools a local bus away<br>
-> 🛏️ **Girassol Hostel by Katita**, a bunk in a mixed dorm, $12 for 1 night<br>
+> 🛏️ **Hostel Morada do Sol**, a bed in an 8-bed mixed dorm with curtains around each bunk, $18 for 1 night (location 9.2)<br>
 > 🚌 **In:** Barcas ferry Abraão → Angra 10:00 + Colitur 12:40, Day 7 · **Out:** Reunidas 09:00 to São Paulo Tietê, Day 8
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwtHpJ8lzBhi6wqDH193aOqzLEHhqiSdfC5O9XAS42pNc6I56c3G4EUUfne_XLDcVrkakhqnbkINlAnFCKb8qs9sH4uwciqGU1BQB43f-F55Ilhfzc2vAfw5jBVsbUlm2KixAAfQ=w1200-h360-p-k-no" alt="Rua do Comércio in Paraty's historic centre at dusk: cobbles and whitewashed colonial houses" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of Paraty: the beds, the bus station, the historic centre, the Pontal and the food stops](img/paraty-map-29ebb922.jpg)
 
-**In town:** ★ **[Girassol Hostel by Katita](https://www.google.com/maps?ftid=0x9d6d72fe746f21:0x94bffe19faff2c27)** (the pick, [book](https://www.booking.com/hotel/br/girassol-hostel-by-katita.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel Morada do Sol](https://www.google.com/maps?ftid=0x9d6d1e14e50239:0xd9051a233611aee9) (backup, [book](https://www.booking.com/hotel/br/morada-do-sol-paraty1.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Oxê](https://www.google.com/maps?ftid=0x9d6d1932bbdb67:0x1c2d25ccbbed0f10) (backup 2, [book](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-14&to=2026-12-15&guests=1)) · **3** [Casa Nossa Hospedagem Centro](https://www.google.com/maps?ftid=0x9d6d21ab31dfd1:0xbba1e4bf0a72147d) (private alt, [book](https://www.booking.com/hotel/br/vintage-paraty.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal Rodoviário](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) · **4** [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2194982,-44.7129314&travelmode=walking) · **5** [Praia do Pontal](https://www.google.com/maps?ftid=0x9d6d3afb60987b:0x7767723b1e5eea23) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2147408,-44.7116967&travelmode=walking) · **6** [Caramujo](https://www.google.com/maps?ftid=0x9d6d215a72d781:0x90f7f9607a55fe04) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2195492,-44.7152641&travelmode=walking) · **7** [Fino Sabor](https://www.google.com/maps?ftid=0x9d6d6f734a71d7:0xbf231a6470b7e41a) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.222271,-44.7165614&travelmode=walking) · **8** [Cervejaria Caborê](https://www.google.com/maps?ftid=0x9d6d1b7f338b41:0x6ccd12d989f2f8bb) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2174932,-44.7205486&travelmode=walking)
+**In town:** ★ **[Girassol Hostel by Katita](https://www.google.com/maps?ftid=0x9d6d72fe746f21:0x94bffe19faff2c27)** (backup since 2 Dec: no sign of bed curtains, [book](https://www.booking.com/hotel/br/girassol-hostel-by-katita.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel Morada do Sol](https://www.google.com/maps?ftid=0x9d6d1e14e50239:0xd9051a233611aee9) (**the pick since 2 Dec**, [book](https://www.booking.com/hotel/br/morada-do-sol-paraty1.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Oxê](https://www.google.com/maps?ftid=0x9d6d1932bbdb67:0x1c2d25ccbbed0f10) (backup 2, [book](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-14&to=2026-12-15&guests=1)) · **3** [Casa Nossa Hospedagem Centro](https://www.google.com/maps?ftid=0x9d6d21ab31dfd1:0xbba1e4bf0a72147d) (private alt, [book](https://www.booking.com/hotel/br/vintage-paraty.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal Rodoviário](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) · **4** [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2194982,-44.7129314&travelmode=walking) · **5** [Praia do Pontal](https://www.google.com/maps?ftid=0x9d6d3afb60987b:0x7767723b1e5eea23) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2147408,-44.7116967&travelmode=walking) · **6** [Caramujo](https://www.google.com/maps?ftid=0x9d6d215a72d781:0x90f7f9607a55fe04) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2195492,-44.7152641&travelmode=walking) · **7** [Fino Sabor](https://www.google.com/maps?ftid=0x9d6d6f734a71d7:0xbf231a6470b7e41a) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.222271,-44.7165614&travelmode=walking) · **8** [Cervejaria Caborê](https://www.google.com/maps?ftid=0x9d6d1b7f338b41:0x6ccd12d989f2f8bb) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2174932,-44.7205486&travelmode=walking)
 
 ![Map of the area: Paraty, Trindade to the south and the Tobogã waterfall in Penha](img/paraty-area-map-d48b1be6.jpg)
 
@@ -40,10 +40,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Girassol Hostel by Katita** · bunk in a mixed dorm | **$12** | 9.7 | 🚶 4 min (260 m) from the bus station; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.220219,-44.719199&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/girassol-hostel-by-katita.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Hostel Morada do Sol Paraty** · bed in an 8-bed mixed dorm | $17 | 9.1 | 🚶 10 min (700 m) from the bus station; centre 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.219339,-44.722859&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/morada-do-sol-paraty1.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup 2 | **Hostel Oxê** · bed in a 7-bed mixed ensuite dorm | $15.96 + fee | 9.0 | ⚠️ 🚕 ≈ 8 min from the bus station (walk 31 min, 2.3 km); **30 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2083075,-44.7210864&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-14&to=2026-12-15&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=83072444&checkin=2026-12-14&checkout=2026-12-15&NumberofAdults=1&Rooms=1) |
-| Private alt | **Casa Nossa Hospedagem Centro** · economy double | $25 | 9.8 | 🚶 4 min (270 m) from the bus station; centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2208649,-44.7172209&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/vintage-paraty.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Hostel Morada do Sol** · bed in an 8-bed mixed dorm, curtains around each bunk, AC | **$18** ✅ 2 Dec | 9.2 | 🚶 10 min (700 m) from the bus station; centre 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.219339,-44.722859&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/morada-do-sol-paraty1.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Girassol Hostel by Katita** · bunk in a mixed dorm, **no bed curtains mentioned** | $12 ✅ 2 Dec | 9.7 | 🚶 4 min (260 m) from the bus station; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.220219,-44.719199&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/girassol-hostel-by-katita.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup 2 | **Hostel Oxê** · bed in a 7-bed mixed ensuite dorm, no bed curtains mentioned | $15.96 + fee | 9.0 | ⚠️ 🚕 ≈ 8 min from the bus station (walk 31 min, 2.3 km); **30 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2083075,-44.7210864&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-14&to=2026-12-15&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=83072444&checkin=2026-12-14&checkout=2026-12-15&NumberofAdults=1&Rooms=1) |
+| Private alt | **Casa Nossa Hospedagem Centro** · economy double | $26 ✅ 2 Dec | 9.8 | 🚶 4 min (270 m) from the bus station; centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2208649,-44.7172209&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/vintage-paraty.html?checkin=2026-12-14&checkout=2026-12-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -72,19 +72,24 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick: Girassol Hostel by Katita
-- **Unit:** a bunk in a mixed dorm. Live-checked 25 Nov, chosen for location.
-- **Price:** **$12 for 1 night on Booking** ("flexible to reschedule"; free cancellation costs $1 more). Not checked on Hostelworld or Agoda.
-- **Reviews:** Booking 9.0 (297; **2% below 7**), location **9.7**.
-- **Where:** 300 m (4 min on foot) from the rodoviária and 10 min from the historic centre.
-- **Checks:** ✅ "good kitchen facilities, very clean, spacious bedrooms"; host Katita praised. It's on a busy street, so bring earplugs; there's little common space. No party reports.
+Live-checked on 24–25 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** No Paraty hostel at 9.4+ has verified curtains (the 9.9 Livina is now women-only), so the pick is Morada do Sol at 9.2.
 
-### Backup: Hostel Morada do Sol Paraty
-- **Unit:** a bed in an 8-bed mixed dorm.
-- **Price:** **$17 for 1 night on Booking** ($18 with free cancellation).
-- **Reviews:** Booking 9.1 (453; **2% below 7**), location **9.1**; Wi-Fi 9.9.
+### ⭐ Pick (since 2 Dec): Hostel Morada do Sol Paraty
+- **Unit:** a bed in an 8-bed mixed dorm with AC (6-bed $20).
+- **Price:** **$18 for 1 night on Booking** (2 Dec; it was $17 on 24 Nov). Not on Hostelworld.
+- **Reviews:** Booking 9.1 (455; **5.5% below 7**), location **9.2**; Wi-Fi 9.9.
 - **Where:** 10 min on foot from the rodoviária, 15 min from the historic centre.
-- **Checks:** ✅ kitchen; "very quiet", silence kept after 22:00 (Nov 2026 reviews).
+- **Checks:**
+  - **Curtains ✅, one per bunk (not per bed):** "each set of bunk bed is separated by big curtains" (Mar 2026); "las camas cuchetas están separadas por cortinas… privacidad y oscuridad" (Jul 2026); "the bunk beds are divided by curtains" (Dec 2025). One Feb 2025 review said "no curtains", so ask for a curtained bunk.
+  - **Kitchen** "com tudo que precisa" (Nov 2026); small pool.
+  - Quiet: "silêncio mantido depois das 22 horas" (Nov 2026). Only two bathrooms.
+
+### Backup: Girassol Hostel by Katita
+- **Unit:** a bunk in a mixed dorm. The pick until 2 Dec.
+- **Price:** **$12 for 1 night on Booking** (2 Dec).
+- **Reviews:** Booking 9.0 (293; **6.5% below 7**), location **9.7**.
+- **Where:** 300 m (4 min on foot) from the rodoviária and 10 min from the historic centre.
+- **Checks:** ✅ well-equipped kitchen; host Katita praised; busy street, so bring earplugs. **No bed curtains:** none of its 293 Booking reviews mentions curtains, and it isn't on Hostelworld.
 
 ### Backup 2: Hostel Oxê
 - **Unit:** a bed in a 7-bed mixed ensuite dorm. R. Frei Henrique de Coimbra 40, Jabaquara. The pick until 25 Nov; ⚠️ a 30-min walk from the centre with no bus.
@@ -105,10 +110,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ### Private alt (location first): Casa Nossa Hospedagem Centro
 - Economy double. Booking 9.2 (89; 6% below 7), location 9.8.
-- **$25** from the room table, Booking (free cancellation to 26 Nov). ~300 m from the rodoviária and 500 m from the historic centre. No AC.
-- **Next best:** Pousada Caravelas, double, **$27**, location 9.7 (471 reviews; 4.5% below 7). Partly refundable, pay at the property. One Nov 2026 review complains about cleanliness.
+- **$26** from the room table, Booking (2 Dec). ~300 m from the rodoviária and 500 m from the historic centre. No AC.
+- **Next best:** Pousada Caravelas, double, **$29** (2 Dec), location 9.7 (472 reviews; 4.5% below 7). Partly refundable, pay at the property. One Nov 2026 review complains about cleanliness.
 
-**Not chosen:** Casa Viva ($35, happy hour), Che Lagarto (party), Vibe and Leo's Clan (Hostelworld 71–76), Remo (8 km out).
+**Not chosen:** Livina Hostel (location 9.9) is women-only; Che Lagarto (location 9.6, party, "missed curtains for the beds"); Casa do Rio (location 9.5, "camas não possuem cortinas", Oct 2026); Casa Viva ($35, happy hour, no curtains); Vibe and Leo's Clan (Hostelworld 71–76); Remo (8 km out).
 
 ## 🌳 Things to do (free and outdoors first)
 

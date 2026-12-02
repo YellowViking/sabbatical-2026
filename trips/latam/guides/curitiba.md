@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 5 · Day 10 → 11 · 1 night · then the Serra Verde train and a night bus**<br>
 > 🏞️ Brazil's craft-beer capital, then the train down the Serra do Mar's Atlantic forest to colonial Morretes<br>
-> 🛏️ **Hostel Residencial Botânico**, a bunk in a mixed dorm, $13 for 1 night<br>
+> 🛏️ **Bela Curitiba Hostel**, a bunk in a mixed dorm with privacy curtains, $17 for 1 night (location 9.4)<br>
 > 🚌 **In:** Penha 07:30 Tietê → Curitiba 14:00, Day 10 · 🚆 **Day 11:** Serra Verde Express 08:30 to Morretes, Graciosa bus back 16:10 · 🌙 **Out:** Catarinense night bus 21:00 to Foz, Day 11
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QboXr01sgcu37O2-5fvpMFAZLvGx8mzPT5PPo9vj4GzsfCD0C9XvMkyKvCNAT4QKaO-mUWtw3gPZvgS2j-4EtD8vxxmtAjl1B0xMdV0WxdjhyqtVXRegpIpugwo3vFwpY-twChBZY1WZEO=w1200-h360-p-k-no" alt="The Serra Verde Express train on a ledge above the forested Serra do Mar" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of central Curitiba: the beds, the Rodoferroviária, the Jardim Botânico, the Mercado Municipal and the craft-beer bars](img/curitiba-map-74d3d5bc.jpg)
 
-**Curitiba:** ★ **[Hostel Residencial Botânico](https://www.google.com/maps?ftid=0x94dce5cb2b0d2e1b:0xc5f8eeba78f09f76)** (the pick, [book](https://www.booking.com/hotel/br/residencial-botanico.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel Matilda](https://www.google.com/maps?ftid=0x94dce412337cc993:0x863e5e89897e6bdd) (backup), by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72) ([book](https://www.booking.com/hotel/br/hostel-matilda.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Studio Lifespace Batel](https://www.google.com/maps?ftid=0x94dce471225020b5:0x3f3ee47de6549030) (private alt, [book](https://www.booking.com/hotel/br/estudio-moderno-e-completo-no-batel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Rodoferroviária](https://www.google.com/maps?ftid=0x94dce45abc8fcacd:0xe97d288f3a0b65bc) (buses and the [Serra Verde Express](https://www.google.com/maps?ftid=0x94dce45addce8813:0x4dbd62c7e5c46e97)) · **3** [Jardim Botânico](https://www.google.com/maps?ftid=0x94dce500d5e96635:0x1a2d5ec5fddc5654) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4421565,-49.2413194&travelmode=walking) · **4** [Mercado Municipal](https://www.google.com/maps?ftid=0x94dce444ecd9879d:0x3555477b39ebc02a) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4345052,-49.2569728&travelmode=walking) · **5** [Hop'n Roll](https://www.google.com/maps?ftid=0x94dce41a5afbffff:0x763f21de7430bab7) [🚌 26 min (bus 466 + bus L71)](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4176513,-49.2710521&travelmode=transit) · **6** [We Are Bastards](https://www.google.com/maps?ftid=0x94dce4788e7fa543:0xeba6319a9f5ef2ec) [🚌 30 min (bus 010)](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4473291,-49.2833433&travelmode=transit)
+**Curitiba:** ★ **[Hostel Residencial Botânico](https://www.google.com/maps?ftid=0x94dce5cb2b0d2e1b:0xc5f8eeba78f09f76)** (backup since 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/br/residencial-botanico.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **[Bela Curitiba Hostel](https://www.google.com/maps?ftid=0x94dce50e3a2d4f45:0xb7c4e2c1685a3046)** (**the pick since 2 Dec**, not drawn on the map: 550 m east of the ★ on the Jardim Botânico side, so add ~7 min to the walks below, [book](https://www.booking.com/hotel/br/bela-curitiba-hostel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel Matilda](https://www.google.com/maps?ftid=0x94dce412337cc993:0x863e5e89897e6bdd) (also), by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72) ([book](https://www.booking.com/hotel/br/hostel-matilda.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Studio Lifespace Batel](https://www.google.com/maps?ftid=0x94dce471225020b5:0x3f3ee47de6549030) (private alt, [book](https://www.booking.com/hotel/br/estudio-moderno-e-completo-no-batel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Rodoferroviária](https://www.google.com/maps?ftid=0x94dce45abc8fcacd:0xe97d288f3a0b65bc) (buses and the [Serra Verde Express](https://www.google.com/maps?ftid=0x94dce45addce8813:0x4dbd62c7e5c46e97)) · **3** [Jardim Botânico](https://www.google.com/maps?ftid=0x94dce500d5e96635:0x1a2d5ec5fddc5654) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4421565,-49.2413194&travelmode=walking) · **4** [Mercado Municipal](https://www.google.com/maps?ftid=0x94dce444ecd9879d:0x3555477b39ebc02a) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4345052,-49.2569728&travelmode=walking) · **5** [Hop'n Roll](https://www.google.com/maps?ftid=0x94dce41a5afbffff:0x763f21de7430bab7) [🚌 26 min (bus 466 + bus L71)](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4176513,-49.2710521&travelmode=transit) · **6** [We Are Bastards](https://www.google.com/maps?ftid=0x94dce4788e7fa543:0xeba6319a9f5ef2ec) [🚌 30 min (bus 010)](https://www.google.com/maps/dir/?api=1&origin=-25.44275,-49.249636&destination=-25.4473291,-49.2833433&travelmode=transit)
 
 ![Map of the area: Curitiba's parks, and Morretes, Porto de Cima and the Estrada da Graciosa down the Serra do Mar](img/curitiba-area-map-4b471f7f.jpg)
 
@@ -40,9 +40,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the Rodoferroviária | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostel Residencial Botânico** · bunk in a mixed dorm | **$13** | 9.3 | 🚌 24 min from the Rodoferroviária: walk 12 min → bus 463 (taxi ≈ 8 min; walk 26 min); ℹ️ outside the centre (38 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.44275,-49.249636&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/residencial-botanico.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=46749238&checkin=2026-12-17&checkout=2026-12-18&NumberofAdults=1&Rooms=1) |
-| Backup | **Hostel Matilda** · bed in a 4-bed mixed dorm | $11 | 9.5 | 🚌 21 min from the Rodoferroviária: walk 10 min → bus 304 → walk 4 min (taxi ≈ 17 min; walk 34 min); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.4265717,-49.2715592&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/hostel-matilda.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/95733/hostel-matilda/?from=2026-12-17&to=2026-12-18&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=981227&checkin=2026-12-17&checkout=2026-12-18&NumberofAdults=1&Rooms=1) |
-| Private alt | **Studio Lifespace Batel** (Torre A) · whole studio flat | $50 | 9.9 | 🚌 27 min from the Rodoferroviária: walk 9 min → bus 472 → bus H01 (taxi ≈ 13 min; walk 36 min); centre 25 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.439798399999997,-49.2779236&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/estudio-moderno-e-completo-no-batel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Bela Curitiba Hostel** · bunk in a mixed dorm, privacy curtains, light and socket per bed | **$17** ✅ 2 Dec | 9.4 | 🚌 23 min from the Rodoferroviária: bus 463 (walk 34 min, 2.4 km); Jardim Botânico 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.442273,-49.244356&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/bela-curitiba-hostel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/317881/bela-curitiba-hostel/?from=2026-12-17&to=2026-12-18&guests=1) |
+| Backup | **Hostel Residencial Botânico** · bunk in a mixed dorm, **no bed curtains** (the pick until 2 Dec) | $14 ✅ 2 Dec | 9.3 | 🚌 24 min from the Rodoferroviária: walk 12 min → bus 463 (taxi ≈ 8 min; walk 26 min); ℹ️ outside the centre (38 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.44275,-49.249636&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/residencial-botanico.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=46749238&checkin=2026-12-17&checkout=2026-12-18&NumberofAdults=1&Rooms=1) |
+| Also | **Hostel Matilda** · bed in a 4-bed dorm, no bed curtains mentioned | $11 ✅ 2 Dec | 9.5 | 🚌 21 min from the Rodoferroviária: walk 10 min → bus 304 → walk 4 min (taxi ≈ 17 min; walk 34 min); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.4265717,-49.2715592&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/hostel-matilda.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/95733/hostel-matilda/?from=2026-12-17&to=2026-12-18&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=981227&checkin=2026-12-17&checkout=2026-12-18&NumberofAdults=1&Rooms=1) |
+| Private alt | **Studio Lifespace Batel** (Torre A) · whole studio flat | $53 ✅ 2 Dec | 9.9 | 🚌 27 min from the Rodoferroviária: walk 9 min → bus 472 → bus H01 (taxi ≈ 13 min; walk 36 min); centre 25 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.4368387,-49.2574368&destination=-25.439798399999997,-49.2779236&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/estudio-moderno-e-completo-no-batel.html?checkin=2026-12-17&checkout=2026-12-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -74,40 +75,42 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+All live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Botânico has no bed curtains, so Bela Curitiba, 550 m away, is the pick.
 
-### ⭐ Pick: Hostel Residencial Botânico
-- **Unit:** a bed in a mixed dorm (bunk), Jardim Botânico district.
-- **Price:** **$13 for 1 night on Booking** (non-refundable, dates changeable; other mixed dorms $14–17). Agoda $15.37.
-- **Reviews:** Booking 9.2 (334; **4% below 7**), location 9.3. Agoda 9.1 (333). Not on Hostelworld.
-- **Where:** **~1 km from the Rodoferroviária**, which serves the train, the bus back and the night bus to Foz. ~1.1 km from the Jardim Botânico.
+### ⭐ Pick (since 2 Dec): Bela Curitiba Hostel
+- **Unit:** a bunk in a mixed dorm (a men's dorm with a shared bathroom is $19). Jardim Botânico district, a quiet residential street.
+- **Price:** **$17 for 1 night on Booking** (2 Dec).
+- **Reviews:** Booking 9.0 (603; **9% below 7**), location **9.4**. Hostelworld 100% (3 ratings).
+- **Where:** 2.4 km from the Rodoferroviária (bus 463, 23 min, or a 34-min walk); 7 min on foot from the Jardim Botânico.
 - **Checks:**
-  - Big kitchen (Nov 2026 review).
-  - Residential and quiet; no bar.
-  - Curtains not mentioned.
+  - **Privacy curtains ✅:** "das camas terem cortinas" (Dec 2025); "quarto amplo, com cortinas, luz e tomadas" (May 2025); "a cama tem cortina para separar" (Dec 2024); the listing photos show bunks with blue curtains.
+  - Kitchen (Hostelworld facility list). Calm, with resident cats and a dog; no bar.
+  - No AC and thin mattresses with plastic covers (Booking summary, 14 mentions). Two Nov 2026 reviews scored it 3: a smelly room and nobody at reception for an early check-in, so tell them your arrival time.
 
-### Backup: Hostel Matilda
-- **Unit:** a bed in a 4-bed mixed dorm. R. Mateus Leme 120, by the Largo da Ordem (historic centre).
-- **Price:** **$11 on Booking** (free cancellation to 3 Dec, pay at the property). Agoda $11.24; Hostelworld $11.59.
-- **Reviews:** Booking 8.9 (690; **8% below 7**), location 9.5. Hostelworld 83% (332), the most-reviewed in Curitiba on Hostelworld.
-- **Where:** 1.9 km from the Rodoferroviária.
-- **Checks:**
-  - Kitchen.
-  - **Street-facing rooms hear traffic until ~2 am**, and an Apr 2026 review mentions late noise.
-  - The lockers don't lock (Nov 2026).
-  - Better for an evening in the old town.
+### Backup: Hostel Residencial Botânico (no bed curtains)
+- **Unit:** a bunk in a mixed dorm. The pick until 2 Dec.
+- **Price:** **$14 for 1 night on Booking** (2 Dec; other mixed dorms $15–18). Agoda $15.37 on 24 Nov.
+- **Reviews:** Booking 9.2 (336; **4% below 7**), location 9.3. Not on Hostelworld.
+- **Where:** **~1 km from the Rodoferroviária**, which serves the train, the bus back and the night bus to Foz.
+- **Checks:** big kitchen (Nov 2026); residential and quiet. **No curtains:** "las camas podrían tener cortinas para mejor privacidad" (Booking).
+
+### Also: Hostel Matilda
+- **Unit:** a bed in a 4-bed dorm. R. Mateus Leme 120, by the Largo da Ordem (historic centre).
+- **Price:** **$11 on Booking** (2 Dec). Hostelworld $12.39 a night.
+- **Reviews:** Booking 8.9 (692; **8% below 7**), location 9.5. Hostelworld 85% (333).
+- **Checks:** kitchen; **street-facing rooms hear traffic and bars late** (21 Booking mentions); the lockers don't lock (Nov 2026); no bed curtains mentioned.
 
 ### Also: Social Hostel Café e Bar
-- Booking 9.0 (1,016; 7% below 7).
+- Booking 9.0 (1,023; 7% below 7), location 9.3.
 - $11; has a bar. Batel, 2.4 km from the Rodoferroviária. No curtains.
 
 ### Private alt (location first): Studio Lifespace Batel (Torre A)
 - A whole studio flat in Batel. Booking 9.8 (60; **2% below 7**), location 9.9.
-- **$50** from the room table (non-refundable; $54 with free cancellation to 3 Dec), Booking.
+- **$53** from the room table, Booking (2 Dec).
 - 2 km from the Rodoferroviária. The avenue in front is noisy at night with the window open.
 - Matilda's single room with a shared bathroom is $17.19 on Hostelworld if you only want a door that locks.
 
-**Not chosen:** Gup Hostel (30 reviews; 30% below 7; mould in Apr 2026), Bela Curitiba (9% below 7, no AC), Joshua Tree (8.5).
+**Not chosen:** Gup Hostel (30 reviews; 30% below 7; mould in Apr 2026), Joshua Tree (8.4), Garibaldi (7.7, mould). Sottam Hostel (location 9.4, men-only) is 7 km south of the centre.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -127,7 +130,7 @@ All live-checked on 24 Nov.
 </table>
 
 **Day 10 afternoon in Curitiba (free first):**
-- **Jardim Botânico** (the glass greenhouse and French gardens): free, daily 06:00–19:30. "Free" ✅ curitiba.pr.gov.br; hours ≈ from a city-page snippet. It's ~1 km from the hostel.
+- **Jardim Botânico** (the glass greenhouse and French gardens): free, daily 06:00–19:30. "Free" ✅ curitiba.pr.gov.br; hours ≈ from a city-page snippet. It's 7 min on foot from the hostel.
 - **Largo da Ordem** and the historic centre at dusk: free.
 - **Parque Tanguá / Barigui:** free. Ópera de Arame is ≈ R$ 30, Tue–Sun 10:00–18:00 (local guide only), so skip it unless you have spare time.
 

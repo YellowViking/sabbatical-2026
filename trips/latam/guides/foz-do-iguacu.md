@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 6 · Day 12 → 14 · 2 nights · pre-Christmas weekend**<br>
 > 🏞️ The Iguaçu falls from both sides: the Brazilian panorama on Saturday, the Argentine walkways on Sunday<br>
-> 🛏️ **Hostel Bambu**, a bed in a 10-bed mixed ensuite dorm with privacy curtains, $33.60 + fee for 2 nights<br>
+> 🛏️ **The Lodge Iguassu**, a sleeping capsule in a shared room, breakfast included, $35 for 2 nights (location 9.7)<br>
 > 🚌 **In:** Catarinense night bus from Curitiba, arriving ~07:00 Day 12 · **Out:** Nordeste night bus 16:30 to Florianópolis, Day 14
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9ISDvIozMTtOgSuSEQmzPoPYDa3HcCB6u8gC2SQRiMU9cOKiBvmKm1SWNlqET2avsRhWSKYhDLadPTO4Lg-kFKtfAqD__rXZEQYVEYDZtH3PEfqMH1I5CUOTbPGnMm9AphOg=w1200-h360-p-k-no" alt="The Garganta do Diabo walkway on the Brazilian side, with the falls behind" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of central Foz do Iguaçu: the hostels, the TTU city-bus terminal, the international bus station and the food stops](img/foz-do-iguacu-map-3c8ab559.jpg)
 
-**In town:** ★ **[Hostel Bambu](https://www.google.com/maps?ftid=0x94f691b338faa2ed:0x40408d595f9c227)** (the pick, [book](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1)) · **1** [El Shaddai Hostel e Pousada](https://www.google.com/maps?ftid=0x94f69039ce8fdaa9:0xc1bab822912398f0) (backup, [book](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1)) · **T** [TTU city-bus terminal](https://www.google.com/maps?ftid=0x94f69047772d25c9:0xcf28e5399f55e525) (bus 120 to the park; the Argentina bus Thu–Sun) · **B** [Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) · **2** [Buffet Shami](https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-25.5447915,-54.5803912&destination=-25.536496,-54.5859972&travelmode=walking) and [Restaurante Treviso](https://www.google.com/maps?ftid=0x94f690480b4d68d7:0x3ca27abf17078125) · **3** [277 Craft Beer](https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-25.5447915,-54.5803912&destination=-25.5481357,-54.5840157&travelmode=walking)
+**In town:** ★ **[Hostel Bambu](https://www.google.com/maps?ftid=0x94f691b338faa2ed:0x40408d595f9c227)** (backup since 2 Dec: Hostelworld location 9.1 only, [book](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1)) · **[The Lodge Iguassu](https://www.google.com/maps?ftid=0x94f6912fae7489a5:0x991714f28a48ef62)** (**the pick since 2 Dec**, not drawn on the map: 450 m south-west of the ★, so the walk times below are within ~5 min, [book](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [El Shaddai Hostel e Pousada](https://www.google.com/maps?ftid=0x94f69039ce8fdaa9:0xc1bab822912398f0) (no bed curtains, [book](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1)) · **T** [TTU city-bus terminal](https://www.google.com/maps?ftid=0x94f69047772d25c9:0xcf28e5399f55e525) (bus 120 to the park; the Argentina bus Thu–Sun) · **B** [Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) · **2** [Buffet Shami](https://www.google.com/maps?ftid=0x94f6913d4e44c125:0x53f9e8b59a3f61a6) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-25.5447915,-54.5803912&destination=-25.536496,-54.5859972&travelmode=walking) and [Restaurante Treviso](https://www.google.com/maps?ftid=0x94f690480b4d68d7:0x3ca27abf17078125) · **3** [277 Craft Beer](https://www.google.com/maps?ftid=0x94f691a95fca61c3:0x92d11ca1bb9c48e5) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-25.5447915,-54.5803912&destination=-25.5481357,-54.5840157&travelmode=walking)
 
 ![Map of the falls: the Brazilian trail on the east bank, and the Argentine visitor centre, circuits, Garganta del Diablo and Sendero Macuco on the west bank](img/foz-do-iguacu-area-map-ea303fab.jpg)
 
@@ -41,8 +41,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostel Bambu** · bed in a 10-bed mixed ensuite dorm, privacy curtains | **$33.60** + fee | 9.1 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5447915,-54.580391199999994&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1) |
-| Backup | **El Shaddai Hostel e Pousada** · bed in a 6-bed mixed ensuite dorm | $30.24 + fee | 9.6 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5358505,-54.5905189&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=36757434&checkin=2026-12-19&checkout=2026-12-21&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** (2 Dec) | **The Lodge Iguassu** · capsule in a shared room (each pod closes for privacy), breakfast | **$35** ✅ 2 Dec | 9.7 | 🚕 taxi/rideshare ≈ 12 min (4.6 km) from the international bus terminal; centre, 2 min from the park-bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5473899,-54.5840551&travelmode=driving) | [Booking](https://www.booking.com/hotel/br/the-lodge-iguassu-foz-do-iguacu.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Hostel Bambu** · bed in a 10-bed mixed ensuite dorm, privacy curtains, big kitchen | $37.70 + fee ✅ 2 Dec | 9.1 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5447915,-54.580391199999994&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/15578/hostel-bambu/?from=2026-12-19&to=2026-12-21&guests=1) |
+| ~~Backup~~ | ~~**El Shaddai Hostel e Pousada**~~ · 6-bed mixed ensuite dorm, **no bed curtains** (dropped 2 Dec) | $30.24 + fee | 9.6 *(HW)* | 🚕 taxi/rideshare ≈ 11 min from the international bus terminal (walk 55 min, 4.1 km); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.5358505,-54.5905189&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/20622/el-shaddai-hostel-e-pousada/?from=2026-12-19&to=2026-12-21&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=36757434&checkin=2026-12-19&checkout=2026-12-21&NumberofAdults=1&Rooms=1) |
+| Private alt | **Village Iguassu Hotel** · deluxe double for one | $67 ✅ 2 Dec | 9.5 | 🚕 taxi/rideshare ≈ 11 min (3.8 km) from the international bus terminal; centre · [route](https://www.google.com/maps/dir/?api=1&origin=-25.520148799999998,-54.564011699999995&destination=-25.534752672759094,-54.58855792880058&travelmode=driving) | [Booking](https://www.booking.com/hotel/br/village-foz.html?checkin=2026-12-19&checkout=2026-12-21&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Park tickets**
 
@@ -74,43 +76,39 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Both live-checked on 24 Nov. Neither is on Booking, so the scores are Hostelworld's.
+Live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Bambu isn't on Booking, and its Hostelworld location score (9.1) skews high, so The Lodge (Booking 9.7, private capsules) is now the pick.
 
-### ⭐ Pick: Hostel Bambu
-- **Unit:** a bed in a 10-bed mixed ensuite dorm. R. Edmundo de Barros 621, centre.
-- **Price:** **Hostelworld $33.60** + fee for 2 nights.
-- **Reviews:** Hostelworld 89% (2,268); of the last 100 reviews the average is 94, with 3% below 60. Not found on Booking or Agoda.
-- **Where:** ~0.65 km from the centre; the TTU (bus 120 to the park, and the Argentina bus Thu–Sun) is in the centre.
+### ⭐ Pick (since 2 Dec): The Lodge Iguassu
+- **Unit:** a sleeping capsule in a shared room ("Standard Compartilhado Cápsulas"), breakfast included; a superior capsule is $40. A camping-themed capsule hostel in the centre, ~450 m from Bambu.
+- **Price:** **$35 for 2 nights on Booking** (2 Dec). Agoda was $33.25 on 24 Nov. Not on Hostelworld.
+- **Reviews:** Booking 8.8 (1,060; **9% below 7**), location **9.7**.
+- **Where:** taxi ≈ 12 min from the Rodoviária Internacional; "two minutes walk to the bus stop for the waterfalls and Argentina".
 - **Checks:**
-  - **Privacy curtains, shelf, light, sockets and a lockable cupboard per bed** (5+ reviews, 2025–26).
+  - **Privacy ✅:** enclosed fibreglass pods with a sliding cover, stacked two high (the listing photos, checked 2 Dec). "Não é tão diferente de uma beliche com a cortina bem fechada, mas as cápsulas… oferecem bastante privacidade" (Oct 2026); "privacy in the capsules" (Oct 2026); "die Betten boten viel Privatsphäre" (Dec 2026). Mood light and a fan in each pod.
+  - ⚠️ **No stove:** "a cozinha… não tem fogão" (Aug 2026); "the kitchen is very minimal" (Oct 2026). Eat out or use the microwave.
+  - Quiet: "muito silencioso mesmo com ocupação máxima". Bathrooms are small and damp (Booking summary, 113 mentions); capsule air is stuffy for some (Sep 2026).
+
+### Backup: Hostel Bambu
+- **Unit:** a bed in a 10-bed mixed ensuite dorm. R. Edmundo de Barros 621, centre. The pick until 2 Dec.
+- **Price:** **Hostelworld $37.70** + fee for 2 nights (2 Dec; it was $33.60 on 24 Nov). Not on Booking or Agoda.
+- **Reviews:** Hostelworld 89% (2,274), location 91 (Hostelworld's, which runs high).
+- **Checks:**
+  - **Privacy curtains ✅,** shelf, light, sockets and a lockable cupboard per bed (Hostelworld reviews Jan, Mar and Jul 2026; its listing: "each bunk bed features blackout curtains").
   - "Best hostel kitchen I've been in"; AC; free coffee.
-  - **⚠ Pool and bar:** free caipirinha at 20:00 and a Friday BBQ. Reviews call it "social, not a party hostel", and staff turn the music down on request. A Dec 2025 reviewer found the private room next to the pool noisy, so ask for a dorm away from the pool.
-  - Three 2026 reviews (Jun, Sep, Oct; all below 60) call the bathrooms dirty and the place run-down or damp.
+  - **⚠ Pool and bar:** free caipirinha at 20:00 and a Friday BBQ. "Social, not a party hostel"; ask for a dorm away from the pool.
+  - Three 2026 reviews call the bathrooms dirty and the place run-down or damp.
 
-### Backup: El Shaddai Hostel e Pousada
-- **Unit:** a bed in a 6-bed mixed ensuite dorm, or a **4-bed male ensuite dorm** at $18.48 a night. R. Eng. Rebouças 306.
-- **Price:** **Hostelworld $30.24** + fee for 2 nights. Not found on Booking or Agoda.
-- **Reviews:** Hostelworld 96% (1,586); of the last 100 the average is 94, with 1% below 60 (one bed-bug report, Jan 2026).
-- **Where:** ~1.5 km from Bambu and the centre.
-- **Checks:**
-  - **Quiet:** "more chill than wild", gated at night.
-  - Big breakfast included.
-  - **⚠ Small pool** (calm, not a party).
-  - **No bed curtains.** The kitchen is large but poorly equipped.
+### ~~Backup~~ Dropped 2 Dec: El Shaddai Hostel e Pousada (no bed curtains)
+- 6-bed mixed ensuite dorm, Hostelworld $30.24 + fee (24 Nov). Hostelworld 96% (1,587), location 96.
+- "No privacy in the rooms as no curtains" (Sep 2026). Quiet, gated, big breakfast, small pool; ~1.5 km from the centre.
 
-### Also: The Lodge Iguassu
-- A capsule hostel; each capsule is a private pod. [On Google Maps](https://www.google.com/maps?ftid=0x94f6912fae7489a5:0x991714f28a48ef62).
-- Booking 8.8 (1,042; **9% below 7**), location 9.7.
-- **Booking $35** (breakfast included, free cancellation to Day 7). Agoda $33.25.
-- Central. Recent reviews: thin breakfast and weak capsule AC. No stove.
+### Private alt (location first): Village Iguassu Hotel
+- A deluxe double for one, central. Booking 8.8 (1,289), location 9.5.
+- **$67 for 2 nights** from the room table, Booking (2 Dec). ⚠️ Reviewers mention "unexpected extra fees at check-in" (108 mentions), so check the total before paying.
+- **Inside the pick:** The Lodge's own private double ("Luxo Casal") is $88, location 9.7.
+- **A whole flat:** "Conforto e estilo na melhor localização de Foz", Booking 9.8 (49), location 9.8, was $129 on 24 Nov.
 
-### Private alt (location first): "Conforto e estilo na melhor localização de Foz"
-- A whole 1-bedroom flat in the centre, ~300 m from Bambu.
-- Booking 9.8 (49; **0% below 7**), location 9.8.
-- **$129 for 2 nights** from the room table (non-refundable; $141 with free cancellation to 5 Dec), Booking.
-- **Cheaper:** Residencial Marco Zero apartment. Booking 9.2 (113; 4% below 7), location 9.7. **$108** (free cancellation to Day 11). ~1 km north of the centre.
-
-**Not chosen:** Tetris (Hostelworld 94 overall, but 7 of its last 16 reviews are below 60: "abandoned", loud music), Concept Design ($51, 8% below 7, pool), Hostel Poesia (46%).
+**Not chosen:** Casa Faya (location 9.5, 8-bed $48) and Triana Guest House (location 9.4, 4-bed $42): no curtain evidence and pricier. Tetris (7 of its last 16 Hostelworld reviews below 60: "abandoned", loud music), Concept Design ($51, pool, "missing curtains"), Hostel Poesia (46%).
 
 ## 🌳 Things to do (free and outdoors first)
 

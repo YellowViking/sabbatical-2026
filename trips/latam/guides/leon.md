@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 36 · Day 87 → 90 · 3 nights**<br>
 > 🏞️ Hot colonial city below the Maribios volcano chain: board down Cerro Negro, camp on El Hoyo<br>
-> 🛏️ **Casa Lula León Hostal**, a quiet mixed dorm with a kitchen, $33 for 3 nights<br>
+> 🛏️ **Poco a Poco Hostel**, a bed in a 6-bed mixed dorm with privacy curtains, $36 for 3 nights (location 9.5)<br>
 > 🚌 **In:** microbuses from Granada via Managua, Day 87 · **Out:** 05:20 bus to Estelí, Day 90
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcH5WLMaFpde4oOhMsJpmuDERNgew-x4mKju3gQkP0G26hE9YMj8tLqZ9vmlvpBuHQzJm-5saVeEG2j_LKLoN37iWTHCs9Sv92GIKSE7fztZ-K4GTNBzJqMJowXom-3YWqXUdI=w1200-h360-p-k-no" alt="The black and red slopes of Cerro Negro" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of León: the beds, the bus terminal, Bigfoot and the market](img/leon-map-cdaf618e.jpg)
 
-**In town:** ★ **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)** (the pick, [book](https://www.booking.com/searchresults.html?ss=Casa+Lula+Le%C3%B3n+Hostal+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD)) · **1** [Hostal La Tortuga Booluda](https://www.google.com/maps?ftid=0x8f711fed1007e841:0x83d17344a5ade4fa) (backup, [book](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD)) · **2** [Hostal el Sol](https://www.google.com/maps?ftid=0x8f711f25d97530a5:0x44489995e3f15430) (private alt, [book](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa) (bus) · **3** [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4368418,-86.8760037&travelmode=walking) (volcano tours) · **4** [Mercado Central](https://www.google.com/maps?ftid=0x8f711f917ca4ede7:0x55f2fe9015de8377) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4350924,-86.8768164&travelmode=walking)
+**In town:** ★ **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)** (the pick until 2 Dec, no bed curtains; the new pick **[Poco a Poco Hostel](https://www.google.com/maps?ftid=0x8f711f935c1fdc75:0xfd37348865aed286)** isn't pinned on the map: it's ≈ 0.6 km north-west of ★, [book](https://www.booking.com/hotel/ni/poco-a-poco-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostal La Tortuga Booluda](https://www.google.com/maps?ftid=0x8f711fed1007e841:0x83d17344a5ade4fa) (Booking location 9.1, [book](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD)) · **2** [Hostal el Sol](https://www.google.com/maps?ftid=0x8f711f25d97530a5:0x44489995e3f15430) (private alt, [book](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa) (bus) · **3** [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4368418,-86.8760037&travelmode=walking) (volcano tours) · **4** [Mercado Central](https://www.google.com/maps?ftid=0x8f711f917ca4ede7:0x55f2fe9015de8377) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4350924,-86.8768164&travelmode=walking)
 
 ![Map of the area: León, the Maribios volcanoes to the north-east and the Pacific beaches to the west](img/leon-area-map-46760a5a.jpg)
 
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 87** | 🚌 Granada → Managua (UCA) → **León** (≈ 3 h). Taxi ≈ 11 min from the bus terminal to Casa Lula (or a 28-min walk). Book the Bigfoot tours (online or at the hostel). |
+| **Day 87** | 🚌 Granada → Managua (UCA) → **León** (≈ 3 h). Taxi ≈ 11 min from the bus terminal to Poco a Poco (or a 28-min walk). Book the Bigfoot tours (online or at the hostel). |
 | **Day 88** | 🌋 **Cerro Negro volcano boarding** with Bigfoot, **08:00 → ~13:00**. Take the morning tour: the black sand gets very hot. |
 | **Day 89** | 🏕️ **El Hoyo** with Bigfoot (sunset or sunrise $45, camping overnight $70), or 🏖️ **Las Peñitas / Poneloya** by city bus for a Pacific sunset (free). |
 | **Day 90** | 🚌 **05:20** bus to **Estelí** (C$110, ≈ 3 h). |
@@ -42,9 +42,13 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Casa Lula León Hostal** · bed in a mixed dorm | **$33** | 9.7 | 🚕 ≈ 11 min from the bus terminal (walk 28 min, 2.1 km); centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.432866599999999,-86.87722509999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Casa+Lula+Le%C3%B3n+Hostal+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD) |
-| Backup | **Hostal La Tortuga Booluda** · 4-bed mixed dorm | $39 | 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-03-04&to=2027-03-07&guests=1) |
-| Private alt | **Hostal el Sol** · double room | ≈ $43 | 9.5 | 🚕 ≈ 12 min from the bus terminal (walk 35 min, 2.6 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4327159,-86.8817871&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Poco a Poco Hostel** · bed in a 6-bed mixed dorm, privacy curtains | **$36** ✅ 2 Dec | 9.5 | 🚕 ≈ 11 min from the bus terminal (walk 28 min); cathedral 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.437022,-86.881232&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/273225/poco-a-poco-hostel/?from=2027-03-04&to=2027-03-07&guests=1) |
+| Backup | **Poco a Poco Junior** (across the street) · bed in a 10-bed mixed A/C dorm, privacy curtains | $35 ✅ 2 Dec | 9.3 | 🚕 ≈ 11 min from the bus terminal; cathedral 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4370982,-86.8816372&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-junior.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/319424/poco-a-poco-junior/?from=2027-03-04&to=2027-03-07&guests=1) |
+| ~~Pick~~ | ~~**Casa Lula León Hostal**~~ · mixed dorm, **no bed curtains** (dropped 2 Dec) | $33 | 9.7 | 🚕 ≈ 11 min from the bus terminal (walk 28 min, 2.1 km); centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.432866599999999,-86.87722509999999&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-lula-leon-hostal.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Hostal el Sol** · double room | $43 ✅ 2 Dec | 9.6 | 🚕 ≈ 12 min from the bus terminal (walk 35 min, 2.6 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4327159,-86.8817871&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Other | **Hostal La Tortuga Booluda** · 4-bed mixed dorm (curtains reported in the 8-bed) | $39 | 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-03-04&to=2027-03-07&guests=1) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then verified bed privacy curtains. Casa Lula has no bed curtains, so the pick moved to Poco a Poco (+$3).
 
 **Transport and tours**
 
@@ -71,28 +75,38 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick: Casa Lula León Hostal
-- **Unit:** bed in a mixed dorm.
-- **Price:** **$33 for 3 nights** (card $11 × 3) on Booking.com (not on Hostelworld).
-- **Reviews:** Booking **9.3 (354; 5 % bad)**; "quiet" in 16 and the kitchen in 25 recent reviews. Live-checked 24 Nov.
-- **Where:** ~0.3 km from the centre.
-- One review says no bed curtains. Not a party place.
+Live-checked 24 Nov; Poco a Poco, Poco a Poco Junior and Hostal el Sol again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### Backup: Hostal La Tortuga Booluda
-- Standard 4-bed mixed dorm. **$39 for 3 nights** (tax incl.) on Hostelworld. Booking lists it too (location 9.1) but it didn't show in Booking's hostel-filtered search, so its Booking link is a search.
-- HW **9.2 (335; 5.1 % < 7)**. ~0.6 km west of Parque Central.
-- "Relatively quiet… good chilled option away from the party hostels".
-- Good kitchen (cooker listed), honour bar, breakfast, a cool small pool (not a party pool). Curtains in some dorms (reviews disagree).
-
-### Curtain option: Poco a Poco Hostel
-- Standard 8-bed mixed dorm. **$30 for 3 nights on Booking** (8.8/230; card $10 × 3) vs ≈ $40 on Hostelworld.
-- HW **9.1 (1,928; 2.0 % < 7)**. ~0.3 km from the centre.
-- **Bunks with curtains**, A/C dorms, kitchen with stove, nightly activities (trivia, salsa), **pool** ("social without being an insane party hostel").
+### ⭐ Pick (since 2 Dec): Poco a Poco Hostel
+- **Unit:** a bed in the 6-bed mixed dorm (Hostelworld calls it "Deluxe 6 Bed Mixed Dorm"; there are no female-only dorms).
+- **Price:** **$36 for 3 nights on Booking** (✅ 2 Dec); Hostelworld $15.70 a night.
+- **Reviews:** Booking 8.8 (232; 2 % below 5), location **9.5**. Hostelworld 92 (1,929).
+- **Curtains:** "dorm beds have privacy curtains" (Booking, 6-bed dorm, Nov 2026); "AC dorms are nice and the curtains give the extra privacy" (Hostelworld, Jan 2026). The basic fan dorms (8-bed, $29) have none ("no curtains", Hostelworld, Jul 2025), so book the 6-bed.
+- **Where:** ≈ 0.6 km north-west of the cathedral (9 min on foot); taxi ≈ 11 min from the bus terminal.
+- **Checks:**
+  - Kitchen with a stove.
+  - "Social without being an insane party hostel" (Aug 2026): nightly activities (trivia, salsa), a small pool.
+  - Rooms by the road hear the traffic, so bring earplugs.
 - **Not as a base:** Bigfoot (party hostel: beer-pong tours, party bus). Book its volcano tours, don't sleep there.
 
+### Backup: Poco a Poco Junior (across the street)
+- A bed in the 10-bed mixed dorm, **$35 for 3 nights on Booking** (✅ 2 Dec).
+- Booking 8.7 (173; 1 % below 5), location **9.3**.
+- **Curtains:** "every bed had curtains and a tiny fan" (Jan 2025), "comfy mattress + privacy curtains" (Jan 2026); A/C at night.
+- Quiet ("no party hostel"); guests can use the main Poco a Poco's pool. The kitchen is big but short of equipment, and only two showers.
+
+### ~~Pick~~ Dropped 2 Dec: Casa Lula León Hostal (no bed curtains)
+- Bed in a mixed dorm, $33 for 3 nights on Booking. Booking 9.3 (349), location 9.7, quiet, good kitchen.
+- "Need curtains for beds" (Booking review); not on Hostelworld.
+
+### Other: Hostal La Tortuga Booluda
+- Standard 4-bed mixed dorm, **$39 for 3 nights**. Booking 9.1 (834), location **9.1**.
+- Curtains reported in the 8-bed dorm ("each bed had its own curtain", Jan 2026); not confirmed for the 4-bed.
+- Quiet, good kitchen, honour bar, small pool.
+
 ### Private alt (location first): Hostal el Sol
-- Double room. **≈ $43 for 3 nights** (room table) on Booking.com.
-- Booking location **9.5** (score 9.4, 108 reviews, 0 % bad). 0.5 km from the centre.
+- Double room. **$43 for 3 nights** (room table, ✅ 2 Dec) on Booking.com.
+- Booking location **9.6** (score 9.4, 110 reviews, 0 % bad). 0.5 km from the centre.
 - **Upgrade:** Hostal Fuente Castalia B&B (location 9.6, 95 reviews), single $163.
 
 ## 🌳 Things to do (free and outdoors first)
