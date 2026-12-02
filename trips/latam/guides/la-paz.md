@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 20 · Day 52 → 55 · 3 nights · Alasitas fair (from the 24th) is on**<br>
 > 🏞️ A canyon city at 3,640 m under Illimani: cable cars, markets, and big days out to Tiwanaku, Pico Austria or the Death Road<br>
-> 🛏️ **La Casa Bonita**, a bed in a 4-bed mixed dorm, $36 for 3 nights (✅ 27 Nov, Hostelworld = Agoda = Booking), 90 m from the bus terminal<br>
+> 🛏️ **Raven La Paz** (Sopocachi), a bed in an 8-bed mixed dorm with privacy curtains, $35 for 3 nights on Booking (location 9.4, ✅ 2 Dec)<br>
 > ✈ **In:** BoA Sucre → La Paz via Cochabamba, Day 52 09:05 → 11:25 · 🚌 **Out:** bus to Copacabana, Day 55 07:30
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEUOjBJJiBLPHdHpv87vFH3e8rDRiuPAG6orIH6GVaTuMcigV-qNi13xo8_n_cKzKuPdLjRlh0mi4StJWOuqKfYzrL8C6kBFBicy9T-eDJ4JL1ZukH6EvViMq_tuPDGP0hrbdXQ4BbgOvN=w1200-h360-p-k-no" alt="La Paz's high-rises with snow-capped Illimani behind, from Mirador Killi Killi" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ![Map of La Paz: the beds, the bus terminal, the teleférico, the markets and El Alto's feria](img/la-paz-map-4b2c2284.jpg)
 
-**In town:** ★ **[La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)** (the pick, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2027-01-28&checkout=2027-01-31&NumberofAdults=1&Rooms=1)) · **1** [Hotel Martí](https://www.google.com/maps?ftid=0x915f216b292d68e3:0xf4e1ff688aa626df) (backup, [book](https://www.hostelworld.com/hostels/p/335481/hotel-marti/?from=2027-01-28&to=2027-01-31&guests=1)) · **2** [Hotel Nuevo Sol](https://www.google.com/maps?ftid=0x915f2076ca3cdea9:0xcff01ab9c3f98623) (private alt, [book](https://www.booking.com/hotel/bo/nuevo-sol-la-paz.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) (Copacabana buses) · **3** [Mi Teleférico, Línea Roja, Estación Central](https://www.google.com/maps?ftid=0x915edff540c05e71:0x473363a5899d81ff) [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4912191,-68.1444456&travelmode=walking) · **4** [Feria 16 de Julio](https://www.google.com/maps?ftid=0x915edfb8a9cc93a1:0xfede2c30b92be122) [🚌 33 min (gondola lift Roja)](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4967763,-68.1714609&travelmode=transit), El Alto · **5** [Alasitas, Campo Ferial Bicentenario](https://www.google.com/maps?ftid=0x915f206f8a7e909b:0x2e293bc33c6fb345) [🚕 ≈ 14 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5020736,-68.1291681&travelmode=driving) · **6** [Cholitas wrestling](https://www.google.com/maps?ftid=0x915edf9ef816aa07:0xa37771021bcd72c5) [🚌 49 min (gondola lift Roja)](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5140651,-68.1632602&travelmode=transit), El Alto · **7** [Calle Sagárnaga](https://www.google.com/maps?ftid=0x915f2076f5291f01:0x48db720b94821c5e) [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4988841,-68.1398794&travelmode=walking) · **8** [Cementerio General](https://www.google.com/maps?ftid=0x915edf8c494106d9:0x6f1f19800540ccfd) (Tiwanaku minibuses) · **9** [Mercado Lanza](https://www.google.com/maps?ftid=0x915f20747f2c08ad:0xe0886b55d5ae0b05) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4946205,-68.1373658&travelmode=walking) · **10** [Mercado Rodríguez](https://www.google.com/maps?ftid=0x915f2077032c4643:0x4e25264c32849214) [🚕 ≈ 11 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5002761,-68.1385394&travelmode=driving) · **11** [DT Brew House Mirador](https://www.google.com/maps?ftid=0x915f217756ddf8a9:0xafb967aaa9118562) [🚕 ≈ 9 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4954213,-68.1270083&travelmode=driving)
+**In town:** ★ **[La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)** (backup since 2 Dec; the walk times below start here, [book](https://www.hostelworld.com/hostels/p/310839/casa-de-huespedes-la-casa-bonita/?from=2027-01-28&to=2027-01-31&guests=1)) · **[Raven La Paz](https://www.google.com/maps/search/?api=1&query=-16.5106,-68.125)** (**the pick since 2 Dec**, not on the map: Sopocachi, 2.3 km south of Plaza San Francisco, [book](https://www.booking.com/hotel/bo/raven-la-paz2.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hotel Martí](https://www.google.com/maps?ftid=0x915f216b292d68e3:0xf4e1ff688aa626df) (old backup) · **2** [Hotel Nuevo Sol](https://www.google.com/maps?ftid=0x915f2076ca3cdea9:0xcff01ab9c3f98623) (old private alt, no rooms on 2 Dec; the new one, [Hotel Sagarnaga](https://www.booking.com/hotel/bo/sagarnaga.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), is 300 m away) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) (Copacabana buses) · **3** [Mi Teleférico, Línea Roja, Estación Central](https://www.google.com/maps?ftid=0x915edff540c05e71:0x473363a5899d81ff) [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4912191,-68.1444456&travelmode=walking) · **4** [Feria 16 de Julio](https://www.google.com/maps?ftid=0x915edfb8a9cc93a1:0xfede2c30b92be122) [🚌 33 min (gondola lift Roja)](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4967763,-68.1714609&travelmode=transit), El Alto · **5** [Alasitas, Campo Ferial Bicentenario](https://www.google.com/maps?ftid=0x915f206f8a7e909b:0x2e293bc33c6fb345) [🚕 ≈ 14 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5020736,-68.1291681&travelmode=driving) · **6** [Cholitas wrestling](https://www.google.com/maps?ftid=0x915edf9ef816aa07:0xa37771021bcd72c5) [🚌 49 min (gondola lift Roja)](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5140651,-68.1632602&travelmode=transit), El Alto · **7** [Calle Sagárnaga](https://www.google.com/maps?ftid=0x915f2076f5291f01:0x48db720b94821c5e) [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4988841,-68.1398794&travelmode=walking) · **8** [Cementerio General](https://www.google.com/maps?ftid=0x915edf8c494106d9:0x6f1f19800540ccfd) (Tiwanaku minibuses) · **9** [Mercado Lanza](https://www.google.com/maps?ftid=0x915f20747f2c08ad:0xe0886b55d5ae0b05) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4946205,-68.1373658&travelmode=walking) · **10** [Mercado Rodríguez](https://www.google.com/maps?ftid=0x915f2077032c4643:0x4e25264c32849214) [🚕 ≈ 11 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.5002761,-68.1385394&travelmode=driving) · **11** [DT Brew House Mirador](https://www.google.com/maps?ftid=0x915f217756ddf8a9:0xafb967aaa9118562) [🚕 ≈ 9 min](https://www.google.com/maps/dir/?api=1&origin=-16.4869368,-68.1425539&destination=-16.4954213,-68.1270083&travelmode=driving)
 
 ![Map of the area: La Paz, El Alto airport, Muela del Diablo, Tiwanaku to the west, Pico Austria to the north and the Death Road to the north-east](img/la-paz-area-map-a82e6ea2.jpg)
 
@@ -32,7 +32,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 | **Day 52** | ✈ **BoA 09:05** Sucre → Cochabamba → El Alto **11:25**. Taxi Bs 80–150 to the hostel (≈ 40 min). Afternoon: it's Thursday, so 🚡 **Mi Teleférico** Roja up to El Alto's **Feria 16 de Julio** (Thu + Sun only; winds down mid-afternoon), then the Thursday **cholitas wrestling** show in El Alto *(lead)*. **Alasitas** (the miniatures fair, on since the 24th) moves to Fri or Sat. |
 | **Day 53** | 🏔️ One big day, chosen by the 48-h mountain forecast: **Pico Austria** (1-day) if it looks clear, or 🚵 **Death Road** if it's the wetter day. Or 🏛️ **Tiwanaku**. |
 | **Day 54** | The other big day, or ⛰️ **Muela del Diablo** in the morning (not alone). Alasitas is still on. Withdraw ≈ Bs 600 for Isla del Sol. |
-| **Day 55** | 🚌 **07:30 Vicuña Travel** to Copacabana from the main terminal, 90 m from the hostel ([next guide](copacabana-isla-del-sol.md)). |
+| **Day 55** | 🚌 **07:30 Vicuña Travel** to Copacabana from the main terminal, 🚕 ≈ 19 min from Raven; book the taxi the night before ([next guide](copacabana-isla-del-sol.md)). |
 
 ## 🔖 Book (one click)
 
@@ -42,9 +42,13 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From El Alto airport | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **La Casa Bonita** · bed in a 4-bed mixed dorm | **$36** ✅ 27 Nov | 9.2 | 🚕 ≈ 29 min from El Alto airport; Google has no bus data here, so local minibus/colectivo (ask locally); centre 18 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4869368,-68.1425539&travelmode=driving) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2027-01-28&checkout=2027-01-31&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/310839/casa-de-huespedes-la-casa-bonita/?from=2027-01-28&to=2027-01-31&guests=1) |
-| Backup | **Hotel Martí** · bed in a 10-bed ensuite dorm | $42.90 | ⚠️ 8.9 *(HW)* | ⚠️ 🚕 ≈ 33 min from El Alto airport; Google has no bus data here, so local minibus/colectivo (ask locally); **34 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.5071892,-68.1297937&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/335481/hotel-marti/?from=2027-01-28&to=2027-01-31&guests=1) |
-| Private alt | **Hotel Nuevo Sol** · Double or Twin, breakfast | $93 ✅ 27 Nov | 9.9 | 🚕 ≈ 32 min from El Alto airport; Google has no bus data here, so local minibus/colectivo (ask locally); centre 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4988642,-68.1375382&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/nuevo-sol-la-paz.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Raven La Paz** (Sopocachi) · bed in an 8-bed mixed dorm, bunks with privacy curtains | **$35** ✅ 2 Dec (Hostelworld shows $11.81, see below) | **9.4** | 🚕 ≈ 35 min (9.6 km) from El Alto airport; Google has no bus data here, so local minibus/colectivo (ask locally); centre (Plaza San Francisco) 38 min on foot, uphill back, or 🚕 · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.5106,-68.125&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/raven-la-paz2.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/326568/raven-la-paz/?from=2027-01-28&to=2027-01-31&guests=1) |
+| Backup | **La Casa Bonita** · bed in a 4-bed mixed dorm, bunks with cloth curtains (photos) | $36 ✅ 2 Dec | 9.2 | 🚕 ≈ 29 min from El Alto airport; **90 m from the main bus terminal**; centre 18 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4869368,-68.1425539&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/310839/casa-de-huespedes-la-casa-bonita/?from=2027-01-28&to=2027-01-31&guests=1) · [Booking](https://www.booking.com/hotel/bo/casa-bonita-y-moderna-en-el-centro-de-la-ciudad-la-paz.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2027-01-28&checkout=2027-01-31&NumberofAdults=1&Rooms=1) |
+| Private alt (2 Dec) | **Hotel Sagarnaga** · single room | $60 ✅ 2 Dec | 9.6 | 🚕 ≈ 32 min (8.7 km) from El Alto airport; Plaza San Francisco 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4976,-68.13871&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/sagarnaga.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Private alt~~ | ~~**Hotel Nuevo Sol**~~ · **no rooms on Booking** for these nights (dropped 2 Dec) | — | 9.9 | — | [Booking](https://www.booking.com/hotel/bo/nuevo-sol-la-paz.html?checkin=2027-01-28&checkout=2027-01-31&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Backup~~ | ~~**Hotel Martí**~~ · 10-bed ensuite dorm with curtains (replaced 2 Dec by La Casa Bonita) | $42.90 | 9.3 | 🚕 ≈ 33 min from El Alto airport; 34 min walk to the centre | [Hostelworld](https://www.hostelworld.com/hostels/p/335481/hotel-marti/?from=2027-01-28&to=2027-01-31&guests=1) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains, then kitchen, party check and price. Raven is the only La Paz hostel at 9.4+ with curtains confirmed by reviews.
 
 **Transport**
 
@@ -80,33 +84,33 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+Live-checked on 24 Nov; re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### ⭐ Pick: La Casa Bonita
+### ⭐ Pick (since 2 Dec): Raven La Paz, Sopocachi
+- **Unit:** a bed in an 8-bed mixed dorm (6-bed also free).
+- **Price:** **US$35 for 3 nights on Booking** ✅ 2 Dec. Hostelworld shows **US$11.81** for the same 3 nights (US$3.94 a night, a third of Booking's rate and of every other channel in La Paz). That looks like a rate-loading error: if you book it, expect the hostel may ask for the difference.
+- **Reviews:** Booking 9.2 (434; 3 below 5), location **9.4**. Hostelworld 9.8 (88).
+- **Where:** Av. 6 de Agosto at Pedro Salazar, Sopocachi: a safe, leafy district with supermarkets and cafés. **Further out than the old pick:** Plaza San Francisco / Sagárnaga is 38 min on foot (2.3 km, uphill on the way back), and the main bus terminal is 🚕 ≈ 19 min (4.3 km).
+- **Curtains:** ✅ Booking's review summary: "Beds: large and comfortable mattresses equipped with warm blankets, **privacy curtains**, and power outlets" (41 mentions); "comfortable beds with curtains and plugs, locker under bed" (Mar 2026).
+- **Checks:** ✅ kitchen "large and fully equipped" (Booking summary, 30 mentions) · quiet: "far from a party hostel", "less of a party vibe" (Hostelworld 2025–26) · Wi-Fi is weak (Booking 5.6) · one review mentions early risers from 3–5 am.
+
+### Backup: La Casa Bonita
+The pick until 2 Dec.
 - **Unit:** Casa de huéspedes; a bed in a 4-bed mixed dorm.
-- **Price:** **US$36 for 3 nights** ✅ 27 Nov on all three channels (Hostelworld US$36.00, Agoda US$36.03, Booking US$36, pay at the property). The cheaper Agoda rate (US$23.70 on 24 Nov, US$20.39 on 26 Nov) has gone (+77%), but it's still the cheapest dorm with Booking location ≥ 9.0 in Booking's hostel sweep for these dates.
-- **Reviews:** Hostelworld 9.5 (275; 5% below 70 in the last 12 months). Booking 161 reviews, **8.7% below 7**, location 9.2.
+- **Price:** **US$36 for 3 nights** ✅ 2 Dec (Hostelworld US$36 = Booking US$36, pay at the property; Agoda US$36.03 on 27 Nov).
+- **Reviews:** Hostelworld 9.5 (279). Booking 162 reviews, **8.7% below 7**, location **9.2**.
 - **Where:** **90 m from the main bus terminal** (the Copacabana buses leave from there on the 31st). 1.3 km from Sagárnaga, uphill on the way back.
-- **Checks:** ✅ full kitchen with stove · quiet, homely, social in the evenings ("not a party hostel") · roof terrace · curtains not mentioned.
-- ⚠️ The upstairs dorms are cold and there are only 2 showers.
-- ⚠️ One June 2026 review complains about the hostel's cash exchange rate and card surcharge: **pay in bolivianos**.
+- **Curtains:** ✅ by photo: the Hostelworld dorm photos show aguayo-cloth curtains on wires round each bunk. No review mentions them.
+- **Checks:** ✅ full kitchen with stove · quiet, homely ("not a party hostel") · roof terrace · ⚠️ cold upstairs dorms, 2 showers · pay in bolivianos (a June 2026 review complains about the cash rate and card surcharge).
 
-### Backup: Hotel Martí
-- **Unit:** hostel; 10-bed ensuite dorm. **US$42.90** on Hostelworld.
-- **Reviews:** Hostelworld 9.0 (53; 10% below 70).
-- **Where:** 1.4 km from Sagárnaga, near El Prado's south end.
-- **Checks:** ✅ **curtains, light and socket per bunk**; café/coworking; heated rooms.
-- ⚠️ Kitchen reports conflict ("best kitchen" vs "the stove doesn't work", Apr 2026), and street-side rooms are noisy.
-- Not on Booking under this name.
+**Also checked (2 Dec):** Hotel Martí (10-bed $36 on Booking, location 9.3, curtains, 80 reviews; the old backup) · ISKAY Boutique Hostel (male dorm $34, location 9.5, curtains, but 8.4 and street noise) · Lobo (location 9.4, late-night music) · **avoid** Wild Rover (location 8.9, *the* party hostel).
 
-**Avoid:** Wild Rover La Paz (9.2, but it is *the* party hostel, with 20-bed dorms and a bar).
-
-### Private alt (location first): Hotel Nuevo Sol
-- Double or Twin, breakfast. **US$93 for 3 nights** ✅ 27 Nov on Booking (Double Room; was US$120).
-- Booking location **9.9**, 89 reviews, 6.7% below 7.
-- 0.2 km from Sagárnaga.
-- ⚠️ Cash only (Apr 2026 review).
-- **Next:** La Casona Hotel Boutique, location 9.5, 249 reviews, US$192.
+### Private alt (location first): Hotel Sagarnaga
+Hotel Nuevo Sol (location 9.9, the old private alt) has **no rooms on Booking** for these nights (✅ 2 Dec).
+- Single room. **US$60 for 3 nights** ✅ 2 Dec on Booking.
+- Booking location **9.6**, 8.5 from **1,719 reviews**.
+- On Calle Sagárnaga, 3 min on foot from Plaza San Francisco.
+- **Next:** Hotel Condeza, standard single, location 9.7, 122 reviews, US$66.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -216,7 +220,7 @@ All live-checked on 24 Nov.
 - **Rain:** 21 rain days in January (afternoons).
 - **Altitude:** 3,640 m (El Alto 4,050 m). You're acclimatised by now.
 - **Safety:** pickpockets on the teleférico, at the Feria and at the bus terminal. Express-kidnap warnings apply to unofficial taxis, so use radio taxis or apps.
-  - LP: avoid **El Alto, San Pedro, the cemetery area and the higher neighbourhoods after dark**, and take extra care around the bus terminals. The hostel is next to the main terminal, so take a taxi there after ≈ 21:00 (LP).
+  - LP: avoid **El Alto, San Pedro, the cemetery area and the higher neighbourhoods after dark**, and take extra care around the bus terminals. Raven is in Sopocachi, away from the terminal; take a taxi back after dark, and to the terminal for the 07:30 bus (LP).
   - Use **radio taxis with a roof light** showing their phone number, and agree the fare first; Uber also works (LP).
   - **Fake police** scams are on the rise: real officers wear uniform and won't make you get into a taxi, show your passport on demand or be searched in the street (LP).
   - Street money changers on Colón, Camacho and Mariscal Santa Cruz can pass fake notes; use a casa de cambio or an ATM (LP).
@@ -226,7 +230,7 @@ All live-checked on 24 Nov.
 
 ## 🚌 Leaving: bus to Copacabana, Day 55
 
-- From the main bus terminal, 90 m from La Casa Bonita. **07:30 Vicuña Travel** (semi-cama, arr ≈ 11:30) is the pick; ≈ 4 h.
+- From the main bus terminal (🚕 ≈ 19 min, 4.3 km from Raven; 90 m from the backup, La Casa Bonita). **07:30 Vicuña Travel** (semi-cama, arr ≈ 11:30) is the pick; ≈ 4 h.
 - LP: tourist buses from the main terminal cost ≈ B$30 and are worth it; cheaper minibuses (≈ B$20–25) leave when full from the Cementerio area, which LP warns about after dark; watch your bags there (LP).
 - Full timetable, the Tiquina strait crossing and the Isla del Sol plan are in the [Copacabana + Isla del Sol guide](copacabana-isla-del-sol.md).
 

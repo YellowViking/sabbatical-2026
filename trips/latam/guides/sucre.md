@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 19 · Day 49 → 52 · 3 nights**<br>
 > 🏞️ The white colonial city, the warmest stop of the section, and the base for a 2-day Inca-trail hike into the Maragua crater<br>
-> 🛏️ **Villa Oropeza Hostel**, a bed in a 6-bed mixed dorm with curtains, US$16.95 for 3 nights<br>
+> 🛏️ **Villa Oropeza Hostel**, a bed in a 6-bed mixed dorm with privacy curtains, US$17 for 3 nights (location 9.8, ✅ 2 Dec)<br>
 > 🚌 **In:** bus from Potosí, Day 49 13:00 or 14:00 · **Out:** ✈ BoA to La Paz, Day 52 09:05 (see the [La Paz guide](la-paz.md))
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/20170805_Bolivia_1128%2B31_Pano_crop_Sucre_sRGB_%2837926300676%29.jpg/1280px-20170805_Bolivia_1128%2B31_Pano_crop_Sucre_sRGB_%2837926300676%29.jpg" alt="Sucre's red rooftops spread below the hills, seen from above the centre" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ![Map of Sucre: the beds, the bus terminal, the trufi stop for Chataquila, the plaza, the Recoleta, Churuquella, the market and Brewcraft](img/sucre-map-00b4bc6d.jpg)
 
-**In town:** ★ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)** (the pick, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1)) · **1** [Holis](https://www.google.com/maps?ftid=0x93fbcf15d2e851bd:0x8997dd622a82b885) (backup, [book](https://www.hostelworld.com/hostels/p/330736/holis/?from=2027-01-25&to=2027-01-28&guests=1)) · **2** [Los Balcones](https://www.google.com/maps?ftid=0x93fbcff17e3c212f:0x2f84f68e0188d1c0) (private alt, [book](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) (Av. Ostria Gutiérrez) · **T** trufis to Chataquila (Calle Tomás Frías, near [Plaza San Juanillo](https://www.google.com/maps?ftid=0x93fbc8cf344c6489:0x6a1a059edb4fca06)) · **3** [Plaza 25 de Mayo](https://www.google.com/maps?ftid=0x93fbcf36656fb06b:0x5e4f23584d3c808f) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0482651,-65.2600836&travelmode=walking) · **4** [Mirador de la Recoleta](https://www.google.com/maps?ftid=0x93fbcf3a4b73bf57:0xc81656ad53e4deaf) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0543297,-65.2542511&travelmode=walking) · **5** [Cerro Churuquella](https://www.google.com/maps?ftid=0x93fbcf19b5642f45:0x3e8a7e08508301fa) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.066122,-65.2486047&travelmode=driving) · **6** [Mercado Central](https://www.google.com/maps?ftid=0x93fbcf35b496e193:0x760cd620ffd463c2) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0450131,-65.2592749&travelmode=walking) · **7** [Brewcraft](https://www.google.com/maps?ftid=0x93fbcf08008594e5:0xb6f47aff8c42c48d) [🚶 15 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0531559,-65.2593121&travelmode=walking)
+**In town:** ★ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)** (the pick, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1)) · **1** [Holis](https://www.google.com/maps?ftid=0x93fbcf15d2e851bd:0x8997dd622a82b885) (dropped 2 Dec: no bed curtains; the new backup, [Santa Teresa Alley Hostel](https://www.booking.com/hotel/bo/santa-teresa-alley-hostel.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), is 600 m east of the pick, not on the map) · **2** [Los Balcones](https://www.google.com/maps?ftid=0x93fbcff17e3c212f:0x2f84f68e0188d1c0) (private alt, [book](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) (Av. Ostria Gutiérrez) · **T** trufis to Chataquila (Calle Tomás Frías, near [Plaza San Juanillo](https://www.google.com/maps?ftid=0x93fbc8cf344c6489:0x6a1a059edb4fca06)) · **3** [Plaza 25 de Mayo](https://www.google.com/maps?ftid=0x93fbcf36656fb06b:0x5e4f23584d3c808f) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0482651,-65.2600836&travelmode=walking) · **4** [Mirador de la Recoleta](https://www.google.com/maps?ftid=0x93fbcf3a4b73bf57:0xc81656ad53e4deaf) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0543297,-65.2542511&travelmode=walking) · **5** [Cerro Churuquella](https://www.google.com/maps?ftid=0x93fbcf19b5642f45:0x3e8a7e08508301fa) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.066122,-65.2486047&travelmode=driving) · **6** [Mercado Central](https://www.google.com/maps?ftid=0x93fbcf35b496e193:0x760cd620ffd463c2) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0450131,-65.2592749&travelmode=walking) · **7** [Brewcraft](https://www.google.com/maps?ftid=0x93fbcf08008594e5:0xb6f47aff8c42c48d) [🚶 15 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0531559,-65.2593121&travelmode=walking)
 
 ![Map of the area: Sucre, Parque Cretácico, Siete Cascadas and the Chataquila–Maragua–Potolo trek (terrain)](img/sucre-area-map-b3ad2d6a.jpg)
 
@@ -44,9 +44,12 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Villa Oropeza Hostel** · bed in a 6-bed mixed dorm, curtains on most beds | **US$16.95** | 9.8 | 🚕 ≈ 12 min (walk 31 min, 2.2 km); centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.0466826,-65.26266749999999&travelmode=driving) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/101313/villa-oropeza-hostel/?from=2027-01-25&to=2027-01-28&guests=1) |
-| Backup | **Holis** · 12-bed ensuite dorm | US$18.24 | 9.6 | 🚕 ≈ 13 min (walk 34 min, 2.5 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.048383899999997,-65.264147&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/330736/holis/?from=2027-01-25&to=2027-01-28&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=69299472&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) |
-| Private alt | **Los Balcones** · budget twin room | US$50 | 9.9 | 🚕 ≈ 13 min (walk 36 min, 2.6 km); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.0524884,-65.2626841&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/338257/los-balcones-de-moral-y-santa-catalina/?from=2027-01-25&to=2027-01-28&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78760415&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** | **Villa Oropeza Hostel** · bed in a 6-bed mixed dorm, privacy curtains (✅ 2 Dec) | **US$17** ✅ 2 Dec (Agoda US$16.95 on 24 Nov) | 9.8 | 🚕 ≈ 12 min (walk 31 min, 2.2 km); centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.0466826,-65.26266749999999&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/villa-oropeza-guest-house.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/101313/villa-oropeza-hostel/?from=2027-01-25&to=2027-01-28&guests=1) |
+| Backup (2 Dec) | **Santa Teresa Alley Hostel** · bed in a 4-bed dorm, privacy curtains | US$18 ✅ 2 Dec | 9.5 | 🚕 ≈ 8 min (walk 28 min, 1.9 km); Plaza 25 de Mayo 11 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.0396539,-65.2466877&destination=-19.04876,-65.25373&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/santa-teresa-alley-hostel.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/333998/santa-teresa-alley-hostel/?from=2027-01-25&to=2027-01-28&guests=1) (US$17.87) |
+| ~~Backup~~ | ~~**Holis**~~ · 12-bed ensuite dorm, **no bed curtains** (dropped 2 Dec) | US$18.24 | 9.7 | 🚕 ≈ 13 min (walk 34 min, 2.5 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.048383899999997,-65.264147&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/330736/holis/?from=2027-01-25&to=2027-01-28&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=69299472&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) |
+| Private alt | **Los Balcones** · budget twin room | US$50 ✅ 2 Dec | 9.9 | 🚕 ≈ 13 min (walk 36 min, 2.6 km); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.0524884,-65.2626841&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-01-25&checkout=2027-01-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/338257/los-balcones-de-moral-y-santa-catalina/?from=2027-01-25&to=2027-01-28&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78760415&checkin=2027-01-25&checkout=2027-01-28&NumberofAdults=1&Rooms=1) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains. Villa Oropeza passes both (9.8, curtains in Booking's review summary).
 
 **Transport**
 
@@ -79,27 +82,32 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-Live-checked 24 Nov.
+Live-checked 24 Nov; re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### ⭐ Pick: Villa Oropeza Hostel
+### ⭐ Pick: Villa Oropeza Hostel (passes, 2 Dec)
 - **Unit:** a bed in a 6-bed mixed dorm (8-bed also free).
-- **Price:** **US$16.95 for 3 nights on Agoda** (signed-in) ≈ Booking US$17 (pay at the property) ≈ Hostelworld US$17.46 (8-bed US$16.92) + Hostelworld's fee.
-- **Reviews:** Hostelworld 9.6 (1,179; 0% below 70 in the last 12 months); Booking 356 reviews, **2.8% below 7**, location 9.8.
+- **Price:** **US$17 for 3 nights on Booking** ✅ 2 Dec (pay at the property) ≈ Agoda US$16.95 (signed in, 24 Nov) ≈ Hostelworld US$17.46 (8-bed US$16.92) + Hostelworld's fee.
+- **Reviews:** Hostelworld 9.7 (1,182; 0% below 70 in the last 12 months); Booking 9.3 (354), **2.8% below 7**, location **9.8**.
 - **Where:** 0.3 km from Plaza 25 de Mayo.
 - **Checks:**
-  - ✅ **curtains on most beds** ("lots of the beds have curtains", Hostelworld).
+  - ✅ **privacy curtains**: Booking's review summary says "Beds: comfortable mattresses equipped with privacy curtains in the shared dormitories" (9 mentions); "lots of the beds have curtains" (Hostelworld, Apr 2026).
   - ✅ **two kitchens** (Apr 2026: only 2 of 5 hobs worked upstairs).
   - Big garden with hammocks.
   - **Not a party hostel** ("chill… the true social hostel in Sucre"); the yellow dorm by the hangout area and the street-side rooms are louder, so ask for an inner room.
 
-### Backup: Holis
-- **Unit:** 12-bed ensuite dorm. **US$18.24** on Hostelworld (Agoda US$18.89; Booking card ≈ US$6/night, Booking 9.3).
-- **Reviews:** Hostelworld 9.5 (207; 4% below 70 in the last 12 months).
-- **Where:** 0.5 km from the plaza.
-- **Checks:** spacious kitchen. Lively bar in the evening, which isn't a party but volunteers talk until late. ✗ no bunk curtains. One bed-bug report (Apr 2026).
+### Backup (since 2 Dec): Santa Teresa Alley Hostel
+- **Unit:** a bed in a 4-bed dorm. **US$18 for 3 nights on Booking** ✅ 2 Dec (Hostelworld US$17.87 + its fee).
+- **Reviews:** Booking 9.0 (79; 2 below 3), location **9.5**. Hostelworld 9.4 (16).
+- **Where:** Calle Camargo 125, 11 min on foot from Plaza 25 de Mayo; 🚕 ≈ 8 min from the bus terminal.
+- **Curtains:** ✅ "There are lockers for your valuables, and the beds are comfortable and come with **privacy curtains**" (Booking review, 22 Nov 2026). Photos show 3-bunk and 2-bunk rooms.
+- **Checks:** kitchen ✅ (Hostelworld). Small and quiet; a thin review record.
+
+### ~~Backup~~ Dropped 2 Dec: Holis (no bed curtains)
+- 12-bed ensuite dorm, US$18.24 on Hostelworld (24 Nov), Booking location 9.7.
+- Booking's review summary: "Beds: comfortable mattresses, but **lack privacy curtains** and have bedbug issues" (14 mentions).
 
 ### Private alt (location first): Los Balcones
-- **Budget Twin Room.** **US$50 for 3 nights** (room table; double US$59) on Booking (Agoda US$55.20).
+- **Budget Twin Room.** **US$50 for 3 nights** ✅ 2 Dec (room table) on Booking (Agoda US$55.20 on 24 Nov).
 - Booking location **9.9**, 54 reviews, 1.9% below 7.
 - 0.6 km from the plaza.
 - **Next:** Hospedaje Sarabia, location 9.8, 827 reviews, US$89 incl. breakfast.

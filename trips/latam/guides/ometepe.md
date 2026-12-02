@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 34 · Day 82 → 85 · 3 nights**<br>
 > 🏞️ Twin-volcano island in Lake Nicaragua; climb Volcán Concepción from Moyogalpa<br>
-> 🛏️ **Guest House Nena**, a private double 0.3 km from the port, $36 for 3 nights<br>
+> 🛏️ **Hospedaje Central**, a private single room with its own bathroom and a guest kitchen, 8 min on foot from the port, $45 for 3 nights (location 9.4)<br>
 > 🚌 **In:** bus to Rivas + ferry San Jorge → Moyogalpa, Day 82 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 85
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNqfuifD5gmjptUngsU_O0ULeSapCuKEa9JWQJFMe7HDfOXGj8PLM-EYeEqna80k5uetV3T8iBHGn98aYuDsTwjJGUIHyzUjOmXqbCKs8ygbT5OO3rGppz4BivqFArx8g02aPF=w1200-h360-p-k-no" alt="Volcán Concepción rising from Lake Nicaragua" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Moyogalpa: the beds, the ferry port and two places to eat](img/ometepe-map-cdefb68e.jpg)
 
-**Moyogalpa:** ★ **[Guest House Nena](https://www.google.com/maps?ftid=0x8f745bcc5724a087:0xafb963db0c8581fa)** (the pick, [book](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Nómadas Hostel](https://www.google.com/maps?ftid=0x8f745bfa77eaad6f:0x53da9ceed26216ac) (dorm backup, [book](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Life is Good](https://www.google.com/maps?ftid=0x8f745bcfd2c559b9:0x4207bebae83ae38c) (backup 2, [book](https://www.booking.com/searchresults.html?ss=Hostel+Life+is+Good+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD)) · **3** [Rancho Tranquillo](https://www.google.com/maps?ftid=0x8f745baf46250ecf:0x976ac37055c801b0) (backup 3, [book](https://www.booking.com/searchresults.html?ss=Rancho+Tranquillo+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD)) · **B** [ferry port](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) · **4** [El Picante](https://www.google.com/maps?ftid=0x8f745bcb7d30f2a7:0xe0bd6ad15ddb380c) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=11.541681,-85.6979299&destination=11.5405727,-85.699917&travelmode=walking) · **5** [The Cornerhouse](https://www.google.com/maps?ftid=0x8f745bcc8e46fc43:0x27b63ff86a15230c) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=11.541681,-85.6979299&destination=11.5405247,-85.698882&travelmode=walking)
+**Moyogalpa:** ★ **[Guest House Nena](https://www.google.com/maps?ftid=0x8f745bcc5724a087:0xafb963db0c8581fa)** (the pick until 2 Dec, now the backup; the new pick **[Hospedaje Central](https://www.google.com/maps?ftid=0x8f745bcce93561e1:0x9b66e3e0525cbde)** isn't pinned on the map: it's ≈ 250 m south of ★, [book](https://www.booking.com/hotel/ni/hospedaje-central.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); Nena: [book](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Nómadas Hostel](https://www.google.com/maps?ftid=0x8f745bfa77eaad6f:0x53da9ceed26216ac) (dorm option, [book](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hostel Life is Good](https://www.google.com/maps?ftid=0x8f745bcfd2c559b9:0x4207bebae83ae38c) (location ⚠️ 8.3, dropped 2 Dec, [book](https://www.booking.com/searchresults.html?ss=Hostel+Life+is+Good+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD)) · **3** [Rancho Tranquillo](https://www.google.com/maps?ftid=0x8f745baf46250ecf:0x976ac37055c801b0) (location ⚠️ 8.7, dropped 2 Dec, [book](https://www.booking.com/searchresults.html?ss=Rancho+Tranquillo+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD)) · **B** [ferry port](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) · **4** [El Picante](https://www.google.com/maps?ftid=0x8f745bcb7d30f2a7:0xe0bd6ad15ddb380c) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=11.541681,-85.6979299&destination=11.5405727,-85.699917&travelmode=walking) · **5** [The Cornerhouse](https://www.google.com/maps?ftid=0x8f745bcc8e46fc43:0x27b63ff86a15230c) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=11.541681,-85.6979299&destination=11.5405247,-85.698882&travelmode=walking)
 
 ![Map of the island: Moyogalpa, the two volcanoes, the beaches and the San Jorge port on the mainland](img/ometepe-area-map-617152f7.jpg)
 
@@ -42,10 +42,12 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the ferry port | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Guest House Nena** · private double | **$36** | 9.4 | 🚶 7 min (450 m) from Moyogalpa port; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5416810327774,-85.6979298591614&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup (dorm) | **Nómadas Hostel** · bed in a mixed dorm | $31 | 9.2 | 🚶 9 min (600 m) from the Moyogalpa ferry pier; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.537611,-85.698511&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup 2 (dorm) | **Hostel Life is Good** · 4-bed mixed dorm | $30 | ⚠️ 8.3 | 🚶 24 min (1.7 km) from Moyogalpa port; centre 21 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5512246,-85.69406459999999&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostel+Life+is+Good+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/270660/hostel-life-is-good/?from=2027-02-27&to=2027-03-02&guests=1) |
-| Backup 3 (dorm) | **Rancho Tranquillo** · bed in a 6-bed mixed dorm | $27 | ⚠️ 8.7 | 🚶 20 min (1.4 km) from Moyogalpa port; centre 18 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5507324,-85.6994522&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Rancho+Tranquillo+Ometepe&checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Hospedaje Central** · private single room with its own bathroom; guest kitchen | **$45** ✅ 2 Dec | 9.4 | 🚶 8 min from Moyogalpa port; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.539421,-85.6976708&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hospedaje-central.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (private) | **Guest House Nena** · private double (the pick until 2 Dec) | $36 ✅ 2 Dec | 9.3 | 🚶 7 min (450 m) from Moyogalpa port; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5416810327774,-85.6979298591614&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt (cheapest) | **Casa Caimana** · private double with bathroom | $26 ✅ 2 Dec | 9.0 | 🚶 14 min from Moyogalpa port · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5377779,-85.695512&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-caimana.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Dorm option | **Nómadas Hostel** · bed in a mixed dorm (curtains not verified) | $31 ✅ 2 Dec | 9.2 | 🚶 9 min (600 m) from the Moyogalpa ferry pier; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.537611,-85.698511&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then bed privacy (curtains, or a private room). Nena slipped to 9.3, so the pick moved to Hospedaje Central at 9.4 (+$9, and it has a kitchen). Life is Good (8.3) and Rancho Tranquillo (8.7) are below the 9.0 floor and were dropped.
 
 **Transport**
 
@@ -81,36 +83,36 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - Maderas is a long bus ride away, so do Maderas only if you skip Concepción.
 - If you'd rather do Maderas + Ojo de Agua, base in Balgüe at **La Urraca Loca** (HW **9.8/645, 0 % < 7**, kitchen, curtains on lower bunks, quiet; $36 for 3 nights).
 
-Beds live-checked 25 Nov, chosen for location.
+Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy (curtains, or a private room).**
 
-### ⭐ Pick: Guest House Nena (Moyogalpa)
-- **Unit:** private double room.
-- **Price:** **$36 for 3 nights** (room table) on Booking.com; free cancellation to Day 77; breakfast $3.50.
-- **Reviews:** Booking 8.6 (151 reviews; 4% below 7), location **9.4**.
+### ⭐ Pick (since 2 Dec): Hospedaje Central (Moyogalpa)
+- **Unit:** single room with a private bathroom.
+- **Price:** **$45 for 3 nights** on Booking.com (✅ 2 Dec; free cancellation, pay at the property).
+- **Reviews:** Booking 8.6 (162; 2 % below 5), location **9.4**: "a short walk to the ferry port, restaurants, and supermarkets".
+- **Where:** 8 min on foot from the port, 3 min from the centre.
+- **Why:** it meets the preferred 9.4 location, and it has a well-equipped guest kitchen (Nena has none). No breakfast, but plenty of places to eat nearby.
+- A 6-bed mixed dorm ($30) is also on sale; its curtains aren't verified.
+
+### Backup (private): Guest House Nena (Moyogalpa)
+- **Unit:** private double room. **$36 for 3 nights** on Booking.com (✅ 2 Dec); breakfast $3.50.
+- **Reviews:** Booking 8.5 (152; 4.6 % below 5), location **9.3** (9.4 until late Nov).
 - **Where:** 0.3 km from the port, 5 min on foot to the centre.
-- **Why it fits:** family-run, very clean, free Wi-Fi 10, bike rental. The private costs only $5–6 more than the dorms below.
-- ⚠️ A Jan 2026 review found the street-side room loud (motorbikes) and the family up from 6 am, so bring earplugs and ask for a back room.
-- **Other ≥ 9.0:** Ometepe House (location 9.5, 359 reviews, 1 % bad), economy triple with shared bath, $60; Casa Caimana (location 9.0, 177 reviews, 0 % bad), double $26–27.
-- **Nicer:** El Peregrino (9.5/310), $69, 1.5 km out.
+- Family-run, very clean, bike rental. No guest kitchen.
+- ⚠️ The street-side room is loud (motorbikes) and the family is up from 6 am, so bring earplugs and ask for a back room.
 
-### Backup (dorm, location 9.2, added 25 Nov): Nómadas Hostel (Moyogalpa)
+### Private alt (cheapest): Casa Caimana
+- Private double with bathroom. **$26 for 3 nights** on Booking.com (✅ 2 Dec).
+- Booking 9.2 (179; 0 % below 5), location **9.0**: quiet street, 14 min on foot from the port.
+- **Others ≥ 9.0:** Ometepe House (location 9.5, 358 reviews), economy triple with shared bath, $60. **Nicer:** El Peregrino (9.5/309, location 9.3), double $68, with a big guest kitchen.
+
+### Dorm option: Nómadas Hostel (Moyogalpa)
 - Bed in a mixed dorm. **$31 for 3 nights on Booking** (free cancellation).
-- Booking 9.6-level sub-scores but only **25 reviews** (0 % bad; opened 2026), location **9.2**.
-- 350 m from the centre.
-- ✅ Kitchen, hammocks; host Antonio gives island tips. A rooster and dogs nearby.
+- Booking 9.5 but only **25 reviews** (0 % bad; opened 2026), location **9.2**. Curtains not verified.
+- 350 m from the centre. Kitchen, hammocks; host Antonio gives island tips. A rooster and dogs nearby.
 
-### Backup 2 (dorm): Hostel Life is Good
-- ⚠️ **Location 8.3**; it was the pick until 25 Nov.
-- Standard 4-bed mixed dorm. **$30 for 3 nights** (tax incl.) on Hostelworld = **$30 on Booking** (9.0/45; card $10 × 3).
-- HW **10.0 (809; 8.6 % < 7)**, newest 100 (Nov 2026).
-- North of Moyogalpa: 24 min (1.7 km) on foot from the port and 21 min from the centre (Google Maps; the listing's "~600 m" understates it).
-- Owners praised, restaurant kitchen (no guest-kitchen flag), bar. **No curtains**, rooms close to the common area ("bring earplugs"). Not a party place.
-
-### Backup 3 (dorm): Rancho Tranquillo
-- ⚠️ **Location 8.7.** Bed in a 6-bed mixed dorm, **$27 for 3 nights** (card $9 × 3) on Booking.com.
-- Booking **9.6 (162; 3 % bad)**, "quiet" in 15 recent reviews.
-- ~1 km north of Moyogalpa (20-min walk, like Life is Good).
-- **In-town alternative:** Hospedaje Soma (HW 8.8/347, 3.4 % < 7; 5-bed dorm $34.50 incl. 15 % tax; quiet garden **pool**, restaurant, A/C).
+### Dropped 2 Dec (location below 9.0)
+- **Hostel Life is Good** (location 8.3; 1.7 km north of the port, no bed curtains) and **Rancho Tranquillo** (location 8.7; ~1 km north). Both are well reviewed but fail the 9.0 floor.
+- For a dorm with curtains on the island, the only verified one is **Raindance Hostel** in Santa Cruz (pod beds with privacy curtains; location 8.9), far from Concepción.
 
 ## 🌳 Things to do (free and outdoors first)
 

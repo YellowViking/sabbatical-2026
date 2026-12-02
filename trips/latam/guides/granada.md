@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 35 · Day 85 → 87 · 2 nights: 1 in Granada, 1 at Laguna de Apoyo**<br>
 > 🏞️ Colonial lake town, Masaya's crater at night, then a night on a warm crater lake<br>
-> 🛏️ **De Boca en Boca** (Granada) $14 + **Coco Bay** (Laguna de Apoyo, on the shore) $14<br>
+> 🛏️ **De Boca en Boca** (Granada), a dorm bed with a privacy curtain, $14 + **Coco Bay** (Laguna de Apoyo, on the shore), a private double, $40 (no lakeside dorm has bed curtains)<br>
 > 🚌 **In:** morning ferry from Ometepe + bus via Rivas, Day 85 · **Out:** microbus via Managua to León, Day 87
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDU7JG00K_QMAfW6cBaJUHGSXG1SDESL0CV3FNef88WDQphk18HAvqK1ugIdfIYA9jeH27PosJwqhhY838MqPyQRX8YuGQ74RBj4KoPqqG90MMukSgpZ3bXMmDY5oCpoTbONTsfw=w1200-h360-p-k-no" alt="Laguna de Apoyo from the crater rim" width="100%">
@@ -15,11 +15,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Granada: the beds, Parque Central, the market, La Pólvora and the malecón](img/granada-map-2783b80e.jpg)
 
-**Granada:** ★ **[De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)** (the pick, [book](https://www.booking.com/searchresults.html?ss=De+Boca+en+Boca+&checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&selected_currency=USD)) · **1** [Casa Gallo Pinto](https://www.google.com/maps?ftid=0x8f740d3cdc8226eb:0x273e92ba436198b4) (backup, [book](https://www.booking.com/hotel/ni/casa-gallo-pinto.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Oasis Hostel](https://www.google.com/maps?ftid=0x8f740ceb59d2d0fd:0x6cacff6a8c30027e) (private alt, [book](https://www.booking.com/hotel/ni/oasis-hostel.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Parque Central](https://www.google.com/maps?ftid=0x8f740c94c3cc6847:0xfa98b9ea49042ca0) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9299292,-85.9539254&travelmode=walking) · **4** [Malecón](https://www.google.com/maps?ftid=0x8f740cb812fb2207:0x572905761ac01e81) [🚶 24 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9293977,-85.9419626&travelmode=walking) on Lake Nicaragua · **5** [Fortaleza La Pólvora](https://www.google.com/maps?ftid=0x8f740ced47f22a79:0x9e2c1f8a4cfb9736) [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9286067,-85.9652586&travelmode=walking) · **6** [Mercado](https://www.google.com/maps?ftid=0x8f740ceb6e9d0b4d:0x194770eae10ba0f) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9265306,-85.9547329&travelmode=walking)
+**Granada:** ★ **[De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)** (the pick, [book](https://www.booking.com/hotel/ni/hostel-de-boca-en-boca-granada.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Casa Gallo Pinto](https://www.google.com/maps?ftid=0x8f740d3cdc8226eb:0x273e92ba436198b4) (budget option; the backup since 2 Dec, **[Hostal Azul](https://www.google.com/maps?ftid=0x8f740ceb2c2d89dd:0x66b361f1ea616204)**, isn't pinned on the map: it's ≈ 350 m south-east of ★, 3 min on foot from Parque Central, [book](https://www.booking.com/hotel/ni/hostal-azul-granada.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); Gallo Pinto: [book](https://www.booking.com/hotel/ni/casa-gallo-pinto.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Oasis Hostel](https://www.google.com/maps?ftid=0x8f740ceb59d2d0fd:0x6cacff6a8c30027e) (private alt, [book](https://www.booking.com/hotel/ni/oasis-hostel.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Parque Central](https://www.google.com/maps?ftid=0x8f740c94c3cc6847:0xfa98b9ea49042ca0) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9299292,-85.9539254&travelmode=walking) · **4** [Malecón](https://www.google.com/maps?ftid=0x8f740cb812fb2207:0x572905761ac01e81) [🚶 24 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9293977,-85.9419626&travelmode=walking) on Lake Nicaragua · **5** [Fortaleza La Pólvora](https://www.google.com/maps?ftid=0x8f740ced47f22a79:0x9e2c1f8a4cfb9736) [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9286067,-85.9652586&travelmode=walking) · **6** [Mercado](https://www.google.com/maps?ftid=0x8f740ceb6e9d0b4d:0x194770eae10ba0f) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9265306,-85.9547329&travelmode=walking)
 
 ![Map of the area: Granada, Laguna de Apoyo with Coco Bay and the Catarina mirador, and Volcán Masaya](img/granada-area-map-4b3bc8e4.jpg)
 
-**Around:** ★ Granada · **7** [Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8) (the Laguna de Apoyo bed) · **8** [Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4) [🚕 ≈ 9 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.918747,-86.036613&travelmode=driving) · **9** [Mirador de Catarina](https://www.google.com/maps?ftid=0x8f740f0c08f5c523:0xe2f0ef8ea8751edb) [🚕 ≈ 24 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9134,-86.069&travelmode=driving) · **10** [Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) [🚕 ≈ 44 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9852778,-86.1608333&travelmode=driving) (Santiago crater) · **E** [park entrance](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3) on the Managua road
+**Around:** ★ Granada · **7** [Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8) (the Laguna de Apoyo bed: a private double; backup [Laguna Beach Club](https://www.google.com/maps?ftid=0x8f740f1f824610e1:0x29a10f7ed75cbc56), 300 m south on the same shore) · **8** [Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4) [🚕 ≈ 9 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.918747,-86.036613&travelmode=driving) · **9** [Mirador de Catarina](https://www.google.com/maps?ftid=0x8f740f0c08f5c523:0xe2f0ef8ea8751edb) [🚕 ≈ 24 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9134,-86.069&travelmode=driving) · **10** [Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) [🚕 ≈ 44 min](https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9852778,-86.1608333&travelmode=driving) (Santiago crater) · **E** [park entrance](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3) on the Managua road
 
 🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
@@ -35,16 +35,21 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (De Boca en Boca and Coco Bay rechecked on 26 Nov). ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (all beds rechecked on 2 Dec). ⚠️ = time-sensitive.
 
 **Beds** (Granada Day 85 → 86, 1 night; Laguna de Apoyo Day 86 → 87, 1 night)
 
 | | Where | Total | Location | From Parque Central | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (Granada) | **De Boca en Boca** · 5- or 8-bed mixed dorm, breakfast | **$14** | 9.8 | 🚶 6 min (450 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.929784999999999,-85.95665699999999&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=De+Boca+en+Boca+&checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/268806/de-boca-en-boca/?from=2027-03-02&to=2027-03-03&guests=1) |
-| Backup | **Casa Gallo Pinto** · 8-bed mixed dorm | $11 | 9.6 | 🚶 6 min (400 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.9289382,-85.9564156&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-gallo-pinto.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332794/casa-gallo-pinto/?from=2027-03-02&to=2027-03-03&guests=1) |
-| Private alt | **Oasis Hostel** · private triple, shared bath | $20 | 9.6 | 🚶 6 min (400 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.927960899999999,-85.9559094&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/oasis-hostel.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Pick** (Apoyo) | **Coco Bay - Laguna de Apoyo** · bed in a 10-bed mixed dorm | **$14** | 9.6 | 🚕 ≈ 30–40 min from Granada by hostel shuttle or taxi; by bus, a Masaya-bound bus to the Apoyo turn-off, then a taxi down to the shore · [route](https://www.google.com/maps/dir/?api=1&origin=11.9298,-85.9539&destination=11.932151,-86.055246&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/coco-bay.html?checkin=2027-03-03&checkout=2027-03-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (Granada) | **De Boca en Boca** · bed in a 4- or 10-bed mixed dorm, privacy curtains, breakfast | **$14** ✅ 2 Dec | 9.8 | 🚶 6 min (450 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.929784999999999,-85.95665699999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostel-de-boca-en-boca-granada.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/268806/de-boca-en-boca/?from=2027-03-02&to=2027-03-03&guests=1) |
+| Backup (Granada) | **Hostal Azul** · bed in a mixed A/C dorm, privacy curtains, breakfast | $14 ✅ 2 Dec | 9.8 | 🚶 3 min from Parque Central · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.928426,-85.9538917&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostal-azul-granada.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/274782/hostal-azul/?from=2027-03-02&to=2027-03-03&guests=1) |
+| Budget (Granada) | **Casa Gallo Pinto** · 8-bed mixed dorm, curtains on some beds only | $11 ✅ 2 Dec | 9.6 | 🚶 6 min (400 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.9289382,-85.9564156&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-gallo-pinto.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332794/casa-gallo-pinto/?from=2027-03-02&to=2027-03-03&guests=1) |
+| Private alt (Granada) | **Oasis Hostel** · private single room, shared bath | $20 ✅ 2 Dec | 9.6 | 🚶 6 min (400 m) from Parque Central; centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.9299,-85.9539&destination=11.927960899999999,-85.9559094&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/oasis-hostel.html?checkin=2027-03-02&checkout=2027-03-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (Apoyo, 2 Dec) | **Coco Bay - Laguna de Apoyo** · private double with shared bathroom, breakfast | **$40** ✅ 2 Dec | 9.6 | 🚕 ≈ 30–40 min from Granada by hostel shuttle or taxi; by bus, a Masaya-bound bus to the Apoyo turn-off, then a taxi down to the shore · [route](https://www.google.com/maps/dir/?api=1&origin=11.9298,-85.9539&destination=11.932151,-86.055246&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/coco-bay.html?checkin=2027-03-03&checkout=2027-03-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/327117/coco-bay/?from=2027-03-03&to=2027-03-04&guests=1) |
+| Backup (Apoyo) | **Laguna Beach Club** · private double with shared bathroom, on the shore | $35 ✅ 2 Dec | 9.5 | 🚕 ≈ 29 min from Granada; 300 m south of Coco Bay · [route](https://www.google.com/maps/dir/?api=1&origin=11.9298,-85.9539&destination=11.9301697,-86.0552325&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/laguna-beach-club.html?checkin=2027-03-03&checkout=2027-03-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Pick~~ (Apoyo) | ~~**Coco Bay** dorm bed~~ · 10-bed mixed dorm, **no bed curtains** (dropped 2 Dec; the budget fallback) | $14 | 9.6 | same place | [Booking](https://www.booking.com/hotel/ni/coco-bay.html?checkin=2027-03-03&checkout=2027-03-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then verified bed privacy curtains. Granada's pick passes. ⚠️ At Laguna de Apoyo no lakeside dorm has bed curtains (Coco Bay and Paradiso both fail), so the pick there is a private double (+$26).
 
 **Transport**
 
@@ -72,31 +77,41 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick (Granada, Day 85 → 86): De Boca en Boca
-- **Unit:** standard 5- or 8-bed mixed dorm.
-- **Price:** **$14 for 1 night on Booking** (rechecked 26 Nov for Day 81 → 82; 9.1/748, breakfast included) vs $27.60 on Hostelworld ($24 + 15 % tax).
-- **Reviews:** HW **9.6 (2,090; 2.0 % < 7)**, newest 91–100 (Nov 2026). Live-checked 24 Nov.
-- **Where:** ~0.3 km from Parque Central.
-- **Why it fits:** **dorm beds with curtains, reading lights and a fan each** (reviews), open kitchen with cooker, bar, small plunge pool.
-- "Not a party hostel… still social": the Treehouse-party shuttle stops here, it isn't hosted here.
+All beds live-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### Backup: Casa Gallo Pinto
-- Standard 8-bed mixed dorm. **$11 for 1 night on Booking** (rechecked 26 Nov for Day 81 → 82; 100 reviews, 3 % below 7). It was $22.60 for 2 nights on Hostelworld when Granada was a 2-night stop.
-- HW **9.5 (59; 14 % < 7)**. ~0.3 km from the centre.
-- Full kitchen, "really comfy beds with curtains" (mixed reports), quiet, no pool.
-- **Alternative:** Hostal Azul (9.7/1,158, kitchen, curtains, but pool-side night noise reported; $14 for 1 night on Booking, 26 Nov).
+### ⭐ Pick (Granada, Day 85 → 86): De Boca en Boca
+- **Unit:** a bed in the 4- or 10-bed mixed dorm (the 6-bed is $16).
+- **Price:** **$14 for 1 night on Booking** (✅ 2 Dec; breakfast included, free cancellation) vs $14 + 15 % tax on Hostelworld.
+- **Reviews:** Booking 9.2 (743; 1 % below 5), location **9.8**. HW **9.6 (2,094)**.
+- **Where:** ~0.3 km from Parque Central.
+- **Curtains:** "Curtains for each bed for privacy" (Booking, 10-bed, Jul 2025); "each bed has a curtain, a fan, a locker and a shelf" (Hostelworld, Jun 2025); "reading lights + curtains for dorm beds" (Mar 2026).
+- **Checks:** open kitchen with cooker, small plunge pool, quiet time after 10 pm. "Not a party hostel… still social": the Friday Treehouse-party shuttle stops here, it isn't hosted here.
+
+### Backup (since 2 Dec): Hostal Azul
+- A bed in a mixed A/C dorm, **$14 for 1 night on Booking** (✅ 2 Dec; breakfast included).
+- Booking 9.1 (750; 1 % below 5), location **9.8**. HW 9.7 (1,163). 3 min on foot from Parque Central.
+- **Curtains:** "AC dorm with curtains on every bed" (Booking, Mar 2026); the dorm photos show curtained bunks.
+- Very well-equipped kitchen, pool. ⚠️ People sit around the pool late (a Nov 2026 review found the night noisy), so bring earplugs.
+
+### Budget: Casa Gallo Pinto
+- Bed in an 8-bed mixed dorm, **$11 on Booking** (✅ 2 Dec; breakfast included). Location 9.6; HW 9.5 (60).
+- Full kitchen, quiet, no pool. Curtains on some beds only: "really comfy beds with curtains" (Aug 2025) vs "curtains by all the beds would be nice" (Oct 2025).
 
 ### Private alt (location first): Oasis Hostel
-- Private triple, shared bath. **$20 for 1 night** on Booking.com (room table, rechecked 26 Nov; 853 reviews, 2 % below 7).
-- Booking location **9.6** (score 9.0, 853 reviews, 2 % bad). 0.2 km from Parque Central (pool, kitchen).
-- **Upgrade:** Hotel Casa del Consulado, queen room with breakfast, location 9.7 (280 reviews, 1 % bad), $51 for 1 night (26 Nov), on the square.
+- Private single room, shared bath. **$20 for 1 night** on Booking.com (✅ 2 Dec).
+- Booking location **9.6** (score 9.0, 847 reviews, 2 % bad). 0.2 km from Parque Central (pool, kitchen). Its dorms have no bed curtains.
+- **Same price, better spot:** De Boca en Boca's private triple room, **$20** (location 9.8).
+- **Upgrade:** Hotel Casa del Consulado, queen room with breakfast, location 9.7 (279 reviews), $49 for 1 night (2 Dec), on the square.
 
-### ⭐ Laguna de Apoyo, Day 86 → 87 (new 26 Nov): Coco Bay - Laguna de Apoyo
-- **Unit:** bed in a 10-bed mixed dorm. **$14 on Booking** (26 Nov).
-- **Reviews:** Booking 8.9 (298 reviews; 2% below 7), **location 9.6**.
+### ⭐ Laguna de Apoyo, Day 86 → 87: Coco Bay - Laguna de Apoyo, private double (since 2 Dec)
+- **Unit:** double room with a shared bathroom, breakfast included. **$40 on Booking** (✅ 2 Dec; Hostelworld $40).
+- **Reviews:** Booking 8.9 (301 reviews; 2 % below 5), **location 9.6**.
 - **Where:** right on the lake shore.
-- **Why:** swapped in for the 2nd Granada night. The Broke Backpacker's editor calls Laguna de Apoyo his favourite place in Central America, and a night lets you swim at sunset and sunrise instead of on a day pass.
-- Kitchen not confirmed; the lakeside hostels have restaurants.
+- **Why a private:** ⚠️ no lakeside dorm has bed curtains. Coco Bay's dorm: "the dorm is fine, unfortunately no curtains" (Hostelworld). Paradiso's: "curtains in the dorms would be nice" (Booking, May 2026).
+- Quiet time from 10 pm, a guest kitchen, a nightly shared dinner, free kayaks. The lake-view rooms below reception get "not much privacy" reviews, so ask for an upper room.
+- **Why stay here:** swapped in for the 2nd Granada night. The Broke Backpacker's editor calls Laguna de Apoyo his favourite place in Central America, and a night lets you swim at sunset and sunrise instead of on a day pass.
+- **Backup:** **Laguna Beach Club**, 300 m south on the same shore: double with a shared bathroom, **$35** (✅ 2 Dec; breakfast $5). Booking 8.5 (252; 3 % below 5), location 9.5.
+- **Budget fallback:** Coco Bay's 10-bed dorm, $14 (no bed curtains).
 
 ## 🌳 Things to do (free and outdoors first)
 

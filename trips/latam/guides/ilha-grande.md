@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 2 · Day 5 → 7 · 2 nights · weekend ferry timetable**<br>
 > 🏞️ A car-free island of beaches and forest; every trail starts in Vila do Abraão<br>
-> 🛏️ **Lila Limão Hostel**, a bed in a 6-bed mixed ensuite dorm, $45 for 2 nights<br>
+> 🛏️ **Balaio Hostel**, a bed in a mixed dorm with privacy curtains, $41 for 2 nights (location 9.7)<br>
 > 🚌 **In:** Costa Verde 07:00 to Conceição de Jacareí + Porto Real flex boat 09:30, Day 5 · **Out:** Barcas ferry Abraão → Angra 10:00, then Colitur to Paraty, Day 7
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXD7rjE0KvzYeZBi57Dl1dLxzE4WZEUcY2byXKqzD-wVefQZBBDNHK0HPimftt7O6YIzu2ocIisQ3Kwx03bgJBG99BmQQrAy33YcVDW9D4ew8f0GPZfRsU90tRjZ0cbuODXTdA=w1200-h360-p-k-no" alt="Praia do Abraão: rocks, boats and the forested hills of Ilha Grande" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of Vila do Abraão: the beds, the ferry pier and Manjericão](img/ilha-grande-map-dda58bc0.jpg)
 
-**In the village:** ★ **[Lila Limão Hostel](https://www.google.com/maps?ftid=0x9c5db95de9d34b:0x295b53fc7a024de2)** (the pick, [book](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Mahalo Hostel](https://www.google.com/maps?ftid=0x9c5de1b5a67389:0x12b07c8a0383747a) (backup, [book](https://www.booking.com/hotel/br/semente.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Pousada e Hostel Holandês](https://www.google.com/maps?ftid=0x9c5c05f8d09af5:0x962dc09e3e602a8d) (backup 2, [book](https://www.booking.com/hotel/br/holandes-hostel.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Blue Door Brasil](https://www.google.com/maps?ftid=0x9c5c0916dce8a3:0x9c3f5d31e1ae5795) (private alt, [book](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **P** [ferry pier](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) · **4** [Manjericão](https://www.google.com/maps?ftid=0x9c5d989db5a41b:0x39a95fc370fb1c84) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.1412827,-44.1702562&destination=-23.1413109,-44.1677656&travelmode=walking)
+**In the village:** ★ **[Lila Limão Hostel](https://www.google.com/maps?ftid=0x9c5db95de9d34b:0x295b53fc7a024de2)** (dropped 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **[Balaio Hostel](https://www.google.com/maps?ftid=0x9c5c09aa13622f:0xe7c021b83e1ceaea)** (**the pick since 2 Dec**, not drawn on the map: 75 m east of the ★, so the walk times below still hold, [book](https://www.booking.com/hotel/br/mambembe-hostel-ilha-grande.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Mahalo Hostel](https://www.google.com/maps?ftid=0x9c5de1b5a67389:0x12b07c8a0383747a) (no bed curtains, [book](https://www.booking.com/hotel/br/semente.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Pousada e Hostel Holandês](https://www.google.com/maps?ftid=0x9c5c05f8d09af5:0x962dc09e3e602a8d) (no bed curtains, [book](https://www.booking.com/hotel/br/holandes-hostel.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Blue Door Brasil](https://www.google.com/maps?ftid=0x9c5c0916dce8a3:0x9c3f5d31e1ae5795) (private alt, [book](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **P** [ferry pier](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) · **4** [Manjericão](https://www.google.com/maps?ftid=0x9c5d989db5a41b:0x39a95fc370fb1c84) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-23.1412827,-44.1702562&destination=-23.1413109,-44.1677656&travelmode=walking)
 
 ![Map of eastern Ilha Grande: Abraão, the Lopes Mendes trail, Pico do Papagaio and Dois Rios](img/ilha-grande-area-map-5615a7b1.jpg)
 
@@ -41,10 +41,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the ferry pier | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Lila Limão Hostel** · bed in a 6-bed mixed ensuite dorm | **$45** | 9.4 | 🚶 walk 7 min (500 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141282699999998,-44.1702562&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/314201/lila-limao-hostel/?from=2026-12-12&to=2026-12-14&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=32001446&checkin=2026-12-12&checkout=2026-12-14&NumberofAdults=1&Rooms=1) |
-| Backup | **Mahalo Hostel** · bed in a 7-bed mixed dorm, breakfast | $34 | 9.3 | 🚶 walk 6 min (450 m) from the Tourist Pier in Abraão; centre 1 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.142344,-44.169173&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/semente.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup 2 | **Pousada e Hostel Holandês** (HI) · bed in a 6-bed mixed ensuite dorm, breakfast | $48 | ⚠️ 8.5 | 🚶 walk 9 min (600 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1444326,-44.1655869&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/holandes-hostel.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **Blue Door Brasil** · standard double room | $95 | 9.6 | 🚶 walk 5 min (400 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141810644939,-44.168697831644&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Balaio Hostel** · bunk in a mixed dorm, privacy curtains, reading light and socket per bed | **$41** ✅ 2 Dec | 9.7 | 🚶 walk 6 min (450 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1420077,-44.1696934&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/mambembe-hostel-ilha-grande.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/284279/balaio-hostel-ilha-grande/?from=2026-12-12&to=2026-12-14&guests=1) ($44.54 + fee) |
+| Backup | **Ilha Grande Hostel** · bed in a 6-bed dorm with privacy curtains | $39 ✅ 2 Dec | 9.6 | 🚶 walk 4 min (290 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.142537,-44.166809&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/social-ilha-grande-hostel-angra-dos-reis.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Pick~~ | ~~**Lila Limão Hostel**~~ · 4-bed mixed dorm, **no bed curtains** (dropped 2 Dec) | $53 | 9.4 | 🚶 walk 7 min (500 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141282699999998,-44.1702562&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/314201/lila-limao-hostel/?from=2026-12-12&to=2026-12-14&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=32001446&checkin=2026-12-12&checkout=2026-12-14&NumberofAdults=1&Rooms=1) |
+| Private alt | **Blue Door Brasil** · standard triple room for 1 | $100 ✅ 2 Dec | 9.5 | 🚶 walk 5 min (400 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141810644939,-44.168697831644&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-12&checkout=2026-12-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -82,42 +82,43 @@ Web sweep and operator pages, 27 Nov. The cheap state ferry from Mangaratiba run
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick: Lila Limão Hostel
-- **Unit:** a bed in a 6-bed mixed ensuite dorm. R. Dona Romana 132, Abraão. Live-checked 24 Nov.
-- **Price:** **$45 for 2 nights on Booking** (free cancellation to 5 Dec, pay the property before arrival). Hostelworld $46.84 + fee; Agoda $50.90.
-- **Reviews:** Booking 9.4 (905 reviews; **1% below 7**), location 9.4. Hostelworld 95% (236); of the 66 written reviews since Dec 2023, none is below 60%.
-- **Where:** 3 min from the beach and the main street, on a quiet road.
+Live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lila Limão failed the curtain check, so Balaio is the pick.
+
+### ⭐ Pick (since 2 Dec): Balaio Hostel
+- **Unit:** a bunk in a mixed dorm (8-bed $46). Abraão village, 450 m from the pier.
+- **Price:** **$41 for 2 nights on Booking** (free cancellation; 2 Dec). Hostelworld $44.54 + fee.
+- **Reviews:** Booking 8.9 (393; **6% below 7**), location **9.7**. Hostelworld 92% (559).
 - **Checks:**
-  - Kitchen yes.
-  - Reviews: "chill, calm, but inviting" and "not a very social hostel" (both Nov 2026). Not a party hostel.
-  - **No bed curtains** (several reviews).
-  - The dorm windows face the small common area. AC runs at night only.
+  - **Privacy curtains ✅.** Booking's review summary: "Comfortable mattresses equipped with **privacy curtains**, individual reading lights, and power outlets" (13 mentions). "Todas as camas possuem luzes e cortinas" (Nov 2026); "the beds have curtains too!" (Oct 2026); 6 Hostelworld mentions.
+  - Kitchen: an outdoor, central kitchen "with everything you would need to prepare meals" (Jul 2026).
+  - Not a party hostel: "muy chill, no de fiestas" and "silencioso en la noche" (Sep 2026). It has a small bar, bonfires and group BBQs.
+  - ⚠️ One Nov 2026 review (1/10) reports mould and bugs, and an Oct 2026 one says the rooms are humid. Check the bed and locker on arrival.
+  - Bathrooms queue in the evening.
 
-### Backup: Mahalo Hostel
-- **Unit:** a bed in a 7-bed mixed dorm, in the village centre, 450 m from the pier. Added 25 Nov.
-- **Price:** **$34 for 2 nights on Booking**, breakfast included.
-- **Reviews:** Booking 8.6 (884; **2% below 7**), location **9.3**.
-- **Checks:** no guest kitchen in Booking's facility list; no bed curtains; some 3-tier bunks with little headroom; one bathroom per six in the dorm. Staff and volunteers praised.
-- Balaio Hostel (location 9.7, $39, curtains and lights) had a Nov 2026 review reporting mould and bugs, so it isn't the backup.
+### Backup: Ilha Grande Hostel
+- **Unit:** a bed in a 6-bed dorm. 290 m from the pier.
+- **Price:** **$39 for 2 nights on Booking** (2 Dec).
+- **Reviews:** Booking 8.5 (432; **13% below 7**), location **9.6**.
+- **Checks:**
+  - **Privacy curtains ✅:** "Equipped with privacy curtains and sockets, but the bunk frames are noisy and flimsy" (Booking summary, 22 mentions); "las camas tienen cortinas" (Oct 2026).
+  - Kitchen "large and fully equipped" (26 mentions). Quiet ("ambiente tranquilo", Nov 2026).
+  - ⚠️ **Bed-bug reports** in Feb 2026, Jul 2025 and Feb 2025, which is why it's only the backup. The newest reviews (Oct–Nov 2026) are clean.
 
-### Backup 2: Pousada e Hostel Holandês (HI)
-- **Unit:** a bed in a 6-bed mixed ensuite dorm. R. da Assembleia 162, in the forest ~8 min up from the pier. ⚠️ Location 8.5.
-- **Price:** **$48 for 2 nights on Booking**, breakfast included, free cancellation to 5 Dec. Hostelworld $49.72.
-- **Reviews:** Booking 9.1 (796; **4% below 7**), location 8.5. Hostelworld 91% (1,806); of the last 100, 2% are below 60%. One Nov 2026 review mentions a mould smell in the shared room.
-- **Checks:** kitchen; quiet; no curtains, no bedside sockets.
-
-### Cheaper alternative: Bela Casa Quartos e Hostel
-- 4-bed mixed dorm. Booking 8.7 (190; 6% below 7).
-- **$30 on Booking** (free cancellation to 28 Nov). Agoda $34.59; Hostelworld $34.10.
-- One 2025 Hostelworld review complains the owner charged extras.
+### ~~Pick~~ Dropped 2 Dec: Lila Limão Hostel (no bed curtains)
+- **Unit:** a bed in a 4-bed mixed dorm (the 6-bed has gone). R. Dona Romana 132, Abraão.
+- **Price:** **$53 for 2 nights on Booking** (2 Dec; it was $45 on 24 Nov). Hostelworld and Agoda were within a few dollars on 24 Nov.
+- **Reviews:** Booking 9.4 (908; **1% below 7**), location 9.4. Hostelworld 95% (236).
+- **Checks:** kitchen yes; calm, "not a very social hostel" (Nov 2026). **No bed curtains:** "Unfortunately no curtains for privacy in the beds" (Booking), "some curtains to beds would be nice" (Hostelworld, Dec 2025).
 
 ### Private alt (location first): Blue Door Brasil
-- Standard double room, Abraão centre.
-- Booking 9.2 (539; **4% below 7**), location 9.6.
-- **$95 for 2 nights** from the room table, Booking (free cancellation to 28 Nov, pay at the property).
-- The top location score (10) belongs to Buganville Loft, but it costs ≈ $174.
+- A standard triple room for one, Abraão centre.
+- Booking 9.2 (542; **4% below 7**), location 9.5.
+- **$100 for 2 nights** from the room table, Booking (2 Dec; a suite is $108).
+- **Same money, better location:** Suítes como uma onda, a suite opposite the pier, **$108**, location 9.8 (8.9, 90 reviews). Pousada Costa Verde, $112, location 9.5 (9.5, 334).
 
-**Not chosen:** Refúgio (Booking 8.6–8.7), Balaio (owner complaints), Aquário (a "Bar & Night Club") and Harmoni (51%). Mahalo (also 8.6–8.7 overall) was passed over at first, then became the backup on 25 Nov for its 9.3 location score.
+**Not chosen:**
+- **No bed curtains:** Mahalo (location 9.4, $35, 3-tier bunks), Pousada e Hostel Holandês (location 8.5: "dorms have no curtains"), Refúgio ("no curtains in the dorms", Jul 2026).
+- Maresia Hostel (location 9.9) is women-only. Aquário is a "Bar & Night Club"; Harmoni scores 51%.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -159,7 +160,7 @@ No cars on the island; every trail starts in Abraão.
 <table>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qq9nqCB2WPgDa81y1GSoyMEE0ZB4qjIt02JJxtpwCHOUQO3d5-1WZGRxn3xbqUvbMz5xX5AADeoXaKpGBRUXocA8I87xfLiq117HQ-awwgYrfEkp0JOA6BwOh36HPX5yngbIac=w640-h400-p-k-no" width="100%" alt="The salad buffet at Manjericão"><br><b><a href="https://www.google.com/maps?ftid=0x9c5d989db5a41b:0x39a95fc370fb1c84">Manjericão</a></b> · ≈ R$ 40 ($7) · <a href="https://www.google.com/maps/dir/?api=1&origin=-23.1412827,-44.1702562&destination=-23.1413109,-44.1677656&travelmode=walking">🚶 7 min</a><br>R. Buganville: an all-you-can-eat buffet.</td>
-<td width="50%" valign="top"><b>Cook in the hostel</b><br>Lila Limão has a kitchen. The minimarkets cost ~30% more than on the mainland.<br><br><b>Sunset can</b><br>No craft-beer bar found; have a can at a beach kiosk at sunset.</td>
+<td width="50%" valign="top"><b>Cook in the hostel</b><br>Balaio has a guest kitchen. The minimarkets cost ~30% more than on the mainland.<br><br><b>Sunset can</b><br>No craft-beer bar found; have a can at a beach kiosk at sunset.</td>
 </tr>
 </table>
 

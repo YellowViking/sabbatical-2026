@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Stop 27 · Day 64 → 67 · 3 nights · 🎭 Carnaval**<br>
 > 🏞️ Cool coffee-country town in the highlands, below Volcán Barú (3,474 m)<br>
-> 🛏️ **ONDA Boquete** ("Socialtel Boquete" on Booking), mixed dorm, $99.76 for 3 nights on Agoda (✅ 27 Nov; Booking $116)<br>
+> 🛏️ **ONDA Boquete** ("Socialtel Boquete" on Booking), a bunk in a mixed dorm with a privacy curtain, $99.76 for 3 nights on Agoda (27 Nov) or $112 on Booking (✅ 2 Dec), location 9.7<br>
 > ✈️ **In:** Air Panama Albrook → David, Day 64 07:15, then the bus up · **Out:** 🚌 05:30 bus to David and the Costa Rican border, Day 67 (Plan B, no Chirripó permit: 🚐 08:00 Hello Travel shuttle to [Bocas del Toro](bocas-del-toro.md), $30)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tc6P2WPKowahXr3-hkzcXJS1ahpDruNC06zsfEHPsQqANPejVt_ZqrU49T8g7ClxNoBXSeIAempdT9MaxrizIqdlPVHhMpXGg0WJHvrhwSoSUbokYG-dxhRpG-7kRDF6_lF-_W6XCniPkI=w1200-h360-p-k-no" alt="Sunrise above a sea of clouds from the summit of Volcán Barú" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ![Map of Boquete: the beds, the main park and bus stop, and Boquete Brewing](img/boquete-map-361bb5c7.jpg)
 
-**In town:** ★ **[ONDA Boquete](https://www.google.com/maps?ftid=0x8fa5edeb0f96a23f:0xae690fb789f58a8)** (the pick, [book](https://www.booking.com/hotel/pa/socialtel-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Parque Domingo Médica](https://www.google.com/maps?ftid=0x8fa5ecd8a998762b:0xad46ee985cc5ba40), the main park and the David-bus stop; **La Casa de Doña Cata** (budget backup) is right on it · **2** [Buena Vista Boquete](https://www.google.com/maps?ftid=0x8fa5ed1470d4ab81:0xe9edd7ce7f0af0c0) (private alt, [book](https://www.booking.com/searchresults.html?ss=Buena+Vista+Boquete+Boquete&checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&selected_currency=USD)) · **4** [Boquete Brewing Company](https://www.google.com/maps?ftid=0x8fa5ecdf89da0f2f:0x44fb66a6c7e3499c) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=8.7720958,-82.4330009&destination=8.7809639,-82.4323627&travelmode=walking)
+**In town:** ★ **[ONDA Boquete](https://www.google.com/maps?ftid=0x8fa5edeb0f96a23f:0xae690fb789f58a8)** (the pick, [book](https://www.booking.com/hotel/pa/socialtel-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Parque Domingo Médica](https://www.google.com/maps?ftid=0x8fa5ecd8a998762b:0xad46ee985cc5ba40), the main park and the David-bus stop; **La Casa de Doña Cata** (budget backup) is right on it · **2** [Buena Vista Boquete](https://www.google.com/maps?ftid=0x8fa5ed1470d4ab81:0xe9edd7ce7f0af0c0) (private alt, [book](https://www.booking.com/hotel/pa/buena-vista-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · [Bambuda Castle](https://www.google.com/maps?ftid=0x8fa5ecfda958963f:0xd104f575a12158b3) (curtained backup since 2 Dec, 2.2 km up the hill, not pinned) · **4** [Boquete Brewing Company](https://www.google.com/maps?ftid=0x8fa5ecdf89da0f2f:0x44fb66a6c7e3499c) [🚶 16 min](https://www.google.com/maps/dir/?api=1&origin=8.7720958,-82.4330009&destination=8.7809639,-82.4323627&travelmode=walking)
 
 ![Terrain map of the area: the waterfall trails and the Alto Chiquero ranger post to the north, Volcán Barú to the west](img/boquete-area-map-92157a3a.jpg)
 
@@ -42,10 +42,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the park bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **ONDA Boquete** ("Socialtel Boquete" on Booking and Agoda) · mixed dorm bunk | **$99.76** ✅ 27 Nov | 9.7 | 🚶 6 min (500 m) from the central park (bus from David) · [route](https://www.google.com/maps/dir/?api=1&origin=8.7763958,-82.4322826&destination=8.772095799999999,-82.4330009&travelmode=walking) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=35353686&checkin=2027-02-09&checkout=2027-02-12&NumberofAdults=1&Rooms=1) · [Booking](https://www.booking.com/hotel/pa/socialtel-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup (budget) | **La Casa de Doña Cata** · 8-bed mixed dorm | $42 | 9.4 | 🚶 1 min (8 m) from the central park (bus from David) · [route](https://www.google.com/maps/dir/?api=1&origin=8.7763958,-82.4322826&destination=8.7762121,-82.4322037&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=La+Casa+de+Do%C3%B1a+Cata+Boquete&checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/310314/la-casa-de-dona-cata/?from=2027-02-09&to=2027-02-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23738460&checkin=2027-02-09&checkout=2027-02-12&NumberofAdults=1&Rooms=1) |
-| Private alt | **Buena Vista Boquete** · classic room (sleeps 4), non-refundable | $173 ✅ 27 Nov | 9.5 | Not routed. 0.43 km from the park | [Booking (search)](https://www.booking.com/searchresults.html?ss=Buena+Vista+Boquete+Boquete&checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&selected_currency=USD) |
-| Value private | **Hostal Casa Pedro Boquete** · twin, private bathroom | $94 | 9.2 | Not routed. 2.8 km out (taxi ≈ $3) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+Casa+Pedro+Boquete&checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&selected_currency=USD) |
+| ⭐ **Pick** | **ONDA Boquete** ("Socialtel Boquete" on Booking and Agoda) · bunk in a mixed dorm, curtain in front of each bunk | **$99.76** Agoda (27 Nov) · $112 Booking ✅ 2 Dec | 9.7 | 🚶 6 min (500 m) from the central park (bus from David) · [route](https://www.google.com/maps/dir/?api=1&origin=8.7763958,-82.4322826&destination=8.772095799999999,-82.4330009&travelmode=walking) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=35353686&checkin=2027-02-09&checkout=2027-02-12&NumberofAdults=1&Rooms=1) · [Booking](https://www.booking.com/hotel/pa/socialtel-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (curtains) | **Bambuda Castle** · bed in a 6-bed dorm with privacy curtains, light and socket; ⚠️ no guest kitchen | $104 ✅ 2 Dec | 9.1 | 🚕 ≈ 11 min from the park (🚶 1 h 2 min uphill, 2.2 km) · [route](https://www.google.com/maps/dir/?api=1&origin=8.7763958,-82.4322826&destination=8.7963607,-82.4342759&travelmode=driving) | [Booking](https://www.booking.com/hotel/pa/bambuda-castle.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/272945/bambuda-castle/?from=2027-02-09&to=2027-02-12&guests=1) |
+| Backup (budget) | **La Casa de Doña Cata** · 8-bed mixed dorm, **no bed curtains**; bar noise next door | $42 ✅ 2 Dec | 9.4 | 🚶 1 min (8 m) from the central park (bus from David) · [route](https://www.google.com/maps/dir/?api=1&origin=8.7763958,-82.4322826&destination=8.7762121,-82.4322037&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/la-casa-de-dona-cata.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/310314/la-casa-de-dona-cata/?from=2027-02-09&to=2027-02-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23738460&checkin=2027-02-09&checkout=2027-02-12&NumberofAdults=1&Rooms=1) |
+| Private alt | **Buena Vista Boquete** · comfort quadruple room (the classic room is gone) | $191 ✅ 2 Dec | 9.5 | Not routed. 0.43 km from the park | [Booking](https://www.booking.com/hotel/pa/buena-vista-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Value private | **Hostal Casa Pedro Boquete** · twin, private bathroom | $93 ✅ 2 Dec | 9.2 | Not routed. 2.8 km out (taxi ≈ $3) | [Booking](https://www.booking.com/hotel/pa/hostel-casa-pedro-boquete.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | 🎭 Carnaval backup | **Penny House**, **David** (alt town) · single bed in a mixed dorm | $41 for 3 nights | 9.4 | 🚶 17 min (1.2 km) from David's bus terminal (taxi 3 min); Boquete buses leave the same terminal (≈ 1 h) · [route](https://www.google.com/maps/dir/?api=1&origin=8.4347139,-82.421874&destination=8.442252,-82.419783&travelmode=walking) | [Booking](https://www.booking.com/hotel/pa/penny-house-hostal-david.html?checkin=2027-02-09&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -82,31 +83,37 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov. **Carnaval Sat 6 → Tue 9 Feb fills the town, so book the bed now.**
+All live-checked on 24 Nov; the beds again on 2 Dec. **Carnaval Sat 6 → Tue 9 Feb fills the town, so book the bed now.** **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** ONDA passes both.
 
 ### ⭐ Pick: ONDA Boquete (listed as "Socialtel Boquete" on Booking and Agoda)
-- **Room:** mixed dorm bunk.
-- **Price:** **US$99.76 for 3 nights on Agoda** (✅ 27 Nov, signed-in cheapest offer; the room type wasn't returned, so confirm it's the dorm bunk) vs **US$116 on Booking** (dorm bunk, ✅ 27 Nov). On 24 Nov: Agoda $124.65, **Hostelworld $184.62**, so don't book it there.
-- **Reviews:** Booking 9.2 (1,384 reviews; **5.7% below 7**); Hostelworld 9.7 (162); location 9.7.
+- **Room:** bunk in a mixed dorm ("Bunk Bed in Mixed Dormitory Room").
+- **Price:** **US$112 for 3 nights on Booking** (✅ 2 Dec). **US$99.76 on Agoda** (27 Nov, signed-in cheapest offer; the room type wasn't returned, so confirm it's the dorm bunk). On 24 Nov: Agoda $124.65, **Hostelworld $184.62**, so don't book it there.
+- **Reviews:** Booking 9.2 (1,391 reviews; **5.7% below 7**), location **9.7** ("central, close to the town centre, supermarkets and restaurants", 179 mentions); Hostelworld 9.7 (165).
 - **Where:** Av. Fundadores, 0.7 km from the park and the David-bus stop.
 - **Checks:**
-  - Dorms "good privacy with the curtains" (Jan 2026).
-  - Kitchen: "could be bigger and better equipped". It's small but has a cooker.
+  - **Curtains verified:** "good privacy with the curtain" (Booking, mixed dorm, Jan 2026); "a private seat curtain in front of each bunk" (Dec 2024); a dorm photo on Booking shows the curtain on the bunk.
+  - Kitchen: "could be bigger and better equipped". It's small but has a cooker; Booking's summary: "well-equipped, but frequently dirty" (50 mentions).
   - Free breakfast and coffee; daily activities; a free beer at night. One Jul 2026 review found the live-music night very loud, but reviews generally call it "social without being a party hostel" (Hostelworld, Oct–Nov 2026).
   - No pool. Card-only payment.
 
+### Backup (curtains, since 2 Dec): Bambuda Castle
+- **Room:** bed in a 6-bed dorm · **US$104 for 3 nights on Booking** (✅ 2 Dec; deluxe 6-bed $114).
+- **Reviews:** Booking 9.1 (1,083; 9% below 7), location **9.1**; Hostelworld 93% (822).
+- **Curtains verified:** "comfortable beds, privacy curtains, giant lockers" (Booking, Mar 2026); "each bed had its own curtains for privacy, outlet, lamp and fan" (Dec 2025).
+- ⚠️ **No guest kitchen** ("there's no kitchen so we had to eat at the restaurant", "kitchen is closed", Hostelworld 2025), so meals cost more.
+- **Where:** a castle-style hostel on the hill 2.2 km north of the park: 🚕 ≈ 11 min, or 1 h uphill on foot.
+
 ### Backup (budget): La Casa de Doña Cata
-- **Room:** 8-bed mixed dorm · **US$42 for 3 nights on Booking** (Hostelworld $48.30, Agoda $46.20).
-- **Reviews:** Hostelworld 8.6 (318); Booking 425 reviews, **16% below 7**.
+- **Room:** 8-bed mixed dorm · **US$42 for 3 nights on Booking** (✅ 2 Dec; Hostelworld $48.30, Agoda $46.20).
+- **Reviews:** Booking 7.9 (428; **16% below 7**), location 9.4; Hostelworld 8.6 (318).
 - **Where:** right on the main park (bus stop).
-- **Checks:** "well equipped" kitchen; no curtains.
-- ⚠️ **The bar/club next door plays loud music and karaoke until about 2 am at weekends** (6 Booking reviews). Your nights are Carnaval Tuesday, Ash Wednesday and Thursday, and you need sleep before the Barú start, so use it only if ONDA sells out.
-- **Skip Bambuda Castle:** $140 for 3 nights, 2 km out of town, kitchen closed in 2025 reviews, renovations.
+- **Checks:** "well equipped" kitchen; **no bed curtains** ("the beds don't have a curtain", Hostelworld Jul 2025).
+- ⚠️ **The bar/club next door plays loud music and karaoke until about 2 am at weekends** (Booking: "loud music from the adjacent bar", 19 mentions). Your nights are Carnaval Tuesday, Ash Wednesday and Thursday, and you need sleep before the Barú start, so use it only if ONDA sells out.
 
 ### Private alt (location first): Buena Vista Boquete
-- Classic room (sleeps 4) · **US$173 for 3 nights** (✅ 27 Nov; $160 non-refundable on 24 Nov) · Booking.
-- Location 9.5, score 8.6, 327 reviews, **6% below 7**, 0.43 km from the park.
-- **Value:** Hostal Casa Pedro Boquete · twin with private bathroom · **US$94** · Booking. Location 9.2, score 9.3, 72 reviews, 8% below 7; 2.8 km out (taxi ≈ $3).
+- Comfort quadruple room · **US$191 for 3 nights** (✅ 2 Dec; the classic room, $173 on 27 Nov, is gone) · Booking.
+- Location 9.5, score 8.6, 327 reviews, **6% below 7**, 0.43 km from the park. Shared kitchen "well-equipped" (17 mentions).
+- **Value:** Hostal Casa Pedro Boquete · twin with private bathroom · **US$93** (✅ 2 Dec) · Booking. Location 9.2, score 9.3, 72 reviews, 8% below 7; 2.8 km out (taxi ≈ $3).
 - Doña Cata's private (double, shared bath) is $114 on Booking, but it has the same club-noise problem.
 
 ### 🎭 Carnaval backups

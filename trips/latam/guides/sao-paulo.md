@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 4 · Day 8 → 10 · 2 nights · MASP's free Tuesday**<br>
 > 🏞️ Brazil's biggest city: art, a forest peak on the city edge and craft beer, with a base in Pinheiros<br>
-> 🛏️ **Lamparina Hostel**, a bed in a 10-bed mixed dorm with privacy curtains, $27 for 2 nights<br>
+> 🛏️ **Lamparina Hostel**, a bed in a 10-bed mixed dorm with privacy curtains, $29 for 2 nights (location 9.5)<br>
 > 🚌 **In:** Reunidas from Paraty 09:00 → Tietê 15:40, Day 8 · **Out:** Penha 07:30 Tietê → Curitiba 14:00, Day 10
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QDmM6zwvD5v6n4S4X4wNG0cT-xGhxl_wsvR7iwcMY2ITb-rb5QLB_7DWjZP96x8zJ8HaZtB73HEDseOeDoCvRtuVMngBvSwp0MNTE8J_DiN0BLLV4bL06EAyrH95QjItDWMF4AMg=w1200-h360-p-k-no" alt="The lake in Parque Ibirapuera with São Paulo's towers behind" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 ![Map of Pinheiros and Vila Madalena: the beds, Sumaré metro, Beco do Batman and the craft-beer bars](img/sao-paulo-map-45e9bffa.jpg)
 
-**Pinheiros / Vila Madalena:** ★ **[Lamparina Hostel](https://www.google.com/maps?ftid=0x94ce5783fa866b7f:0x548c44590aac730a)** (the pick, [book](https://www.booking.com/searchresults.html?ss=Lamparina+Hostel+S%C3%A3o+Paulo&checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&selected_currency=USD)) · **1** [O de Casa Hostel Bar](https://www.google.com/maps?ftid=0x94ce57a27c618cf9:0xc6e6302994c4db64) (backup, [book](https://www.booking.com/searchresults.html?ss=O+de+Casa+Hostel+Bar+S%C3%A3o+Paulo&checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&selected_currency=USD)) · **2** [Zen Hostel Brasil](https://www.google.com/maps?ftid=0x94ce57bff617bb65:0x3140b77de7631091) (private alt, [book](https://www.booking.com/hotel/br/zen-hostel-brasil.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **M** [Sumaré metro](https://www.google.com/maps?ftid=0x94ce578ef82bb161:0xc2abad00ecdf5009) (L2) · **3** [Beco do Batman](https://www.google.com/maps?ftid=0x94ce575858b6a5b9:0xc5b1a9636043ff22) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5566009,-46.686579&travelmode=walking) · **4** [Hocus Pocus SP](https://www.google.com/maps?ftid=0x94ce572f97f8a5bd:0x146e29efffa504ec) [🚌 14 min (bus 778J-41)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.567134,-46.6956496&travelmode=transit) · **5** [Ambar](https://www.google.com/maps?ftid=0x94ce57a008afe231:0x7e0fb44700acfd83) [🚌 15 min (bus 778J-41)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5672239,-46.6905498&travelmode=transit) · **6** [Bráz Pizzaria, Pinheiros](https://www.google.com/maps?ftid=0x94ce57ba988914f5:0xda326d2de19c90ff) [🚌 22 min (bus 209P-1)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5601089,-46.698589&travelmode=transit)
+**Pinheiros / Vila Madalena:** ★ **[Lamparina Hostel](https://www.google.com/maps?ftid=0x94ce5783fa866b7f:0x548c44590aac730a)** (the pick, [book](https://www.booking.com/hotel/br/lamparina-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [O de Casa Hostel Bar](https://www.google.com/maps?ftid=0x94ce57a27c618cf9:0xc6e6302994c4db64) (dropped as backup 2 Dec: no bed curtains, [book](https://www.booking.com/hotel/br/a-de-casa-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · [Hostel Pinheiros SP](https://www.google.com/maps/search/?api=1&query=Hostel+Pinheiros+SP+S%C3%A3o+Paulo) (**the backup since 2 Dec**, not drawn on the map: 1.5 km south-west of Ô de Casa, by Faria Lima metro, [book](https://www.booking.com/hotel/br/hostel-pinheiros-sp.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Zen Hostel Brasil](https://www.google.com/maps?ftid=0x94ce57bff617bb65:0x3140b77de7631091) (private alt, [book](https://www.booking.com/hotel/br/zen-hostel-brasil.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **M** [Sumaré metro](https://www.google.com/maps?ftid=0x94ce578ef82bb161:0xc2abad00ecdf5009) (L2) · **3** [Beco do Batman](https://www.google.com/maps?ftid=0x94ce575858b6a5b9:0xc5b1a9636043ff22) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5566009,-46.686579&travelmode=walking) · **4** [Hocus Pocus SP](https://www.google.com/maps?ftid=0x94ce572f97f8a5bd:0x146e29efffa504ec) [🚌 14 min (bus 778J-41)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.567134,-46.6956496&travelmode=transit) · **5** [Ambar](https://www.google.com/maps?ftid=0x94ce57a008afe231:0x7e0fb44700acfd83) [🚌 15 min (bus 778J-41)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5672239,-46.6905498&travelmode=transit) · **6** [Bráz Pizzaria, Pinheiros](https://www.google.com/maps?ftid=0x94ce57ba988914f5:0xda326d2de19c90ff) [🚌 22 min (bus 209P-1)](https://www.google.com/maps/dir/?api=1&origin=-23.5526464,-46.6778234&destination=-23.5601089,-46.698589&travelmode=transit)
 
 ![Map of São Paulo: the hostel, Tietê bus terminal, MASP, the Mercadão, Liberdade, Ibirapuera and Pico do Jaraguá](img/sao-paulo-area-map-6497a143.jpg)
 
@@ -41,9 +41,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Lamparina Hostel** · bed in a 10-bed mixed dorm, privacy curtains | **$27** | 9.5 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 6 min; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5526464,-46.6778234&travelmode=transit) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Lamparina+Hostel+S%C3%A3o+Paulo&checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/308736/lamparina-hostel/?from=2026-12-15&to=2026-12-17&guests=1) |
-| Backup | **O de Casa Hostel Bar** · bed in a fan dorm | $37 | 9.6 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → walk 3 min → subway Linha 4 → walk 4 min → bus 847P-42; ℹ️ outside the centre (37 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5606513,-46.690293499999996&travelmode=transit) | [Booking (search)](https://www.booking.com/searchresults.html?ss=O+de+Casa+Hostel+Bar+S%C3%A3o+Paulo&checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/46144/o-de-casa-hostel-bar/?from=2026-12-15&to=2026-12-17&guests=1) |
-| Private alt | **Zen Hostel Brasil** · economy private room, shared bathroom | $42 | 9.7 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 4 min; centre 28 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5487057,-46.6907425&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/zen-hostel-brasil.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **Lamparina Hostel** · bed in a 10-bed mixed dorm, privacy curtains | **$29** ✅ 2 Dec | 9.5 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 6 min; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5526464,-46.6778234&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/lamparina-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/308736/lamparina-hostel/?from=2026-12-15&to=2026-12-17&guests=1) |
+| Backup (2 Dec) | **Hostel Pinheiros SP** · bed in a 10-bed mixed dorm, privacy curtains, reading light and socket per bed | $20 ✅ 2 Dec | 9.6 | 🚌 39 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 4 to Faria Lima, then a short walk · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5660432,-46.6981699&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/hostel-pinheiros-sp.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Backup~~ | ~~**Ô de Casa Hostel Bar**~~ · 8-bed dorm, **no bed curtains**, bar noise (dropped 2 Dec) | $42 | 9.6 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → walk 3 min → subway Linha 4 → walk 4 min → bus 847P-42; ℹ️ outside the centre (37 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5606513,-46.690293499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/a-de-casa-hostel.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/46144/o-de-casa-hostel-bar/?from=2026-12-15&to=2026-12-17&guests=1) |
+| Private alt | **Zen Hostel Brasil** · economy private room, shared bathroom | $45 ✅ 2 Dec | 9.7 | 🚌 42 min by public transport from Tietê bus terminal: subway Linha 1 → subway Linha 2 → walk 4 min; centre 28 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.5162053,-46.6247707&destination=-23.5487057,-46.6907425&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/zen-hostel-brasil.html?checkin=2026-12-15&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -70,34 +71,39 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+All live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lamparina passes both; Ô de Casa (no curtains) is replaced as the backup.
 
 ### ⭐ Pick: Lamparina Hostel
-- **Unit:** a bed in a 10-bed mixed dorm. R. Galeno de Almeida 166, Pinheiros.
-- **Price:** **$27 for 2 nights on Booking** (non-refundable, dates changeable; $35 with free cancellation to Day 1; pay the property before arrival). Hostelworld $28.22 + fee. Not on Agoda's first results page.
-- **Reviews:** Booking 9.4 (470; **4% below 7**), location 9.5. Hostelworld 98% (309); of the last 100, 3% are below 60% (dirty bathrooms in Mar–Apr 2026, before a renovation that Nov 2026 reviews praise).
+- **Unit:** a bed in a 10-bed mixed dorm (6-bed $43). R. Galeno de Almeida 166, Pinheiros.
+- **Price:** **$29 for 2 nights on Booking** (2 Dec; it was $27 on 24 Nov). Hostelworld was $28.22 + fee on 24 Nov.
+- **Reviews:** Booking 9.4 (469; **4% below 7**), location **9.5**. Hostelworld 97% (318); dirty bathrooms in Mar–Apr 2026, before a renovation that Nov 2026 reviews praise.
 - **Where:** 250 m from Sumaré metro (L2). Av. Paulista and MASP are 2 stops away.
-- **Checks:** the only bed in Brazil that ticks every box.
-  - **Privacy curtains** that block light (8 Hostelworld mentions, latest Nov 2026).
+- **Checks:**
+  - **Privacy curtains ✅** that block light: "good curtains that block the light" (Hostelworld, Nov 2026; 8 mentions in 2026); "camas com cortinas e tomadas individuais" (Booking, Apr 2026).
   - AC.
   - **Kitchen with a gas stove** (Nov 2026 review).
-  - Social but calm; not a party hostel.
+  - "Not a party place, it's pretty quiet actually" (Jun 2026); the staff run free walks and events.
 
-### Backup: O de Casa Hostel Bar
-- **Unit:** a bed in a fan dorm. R. Inácio Pereira da Rocha 385, Vila Madalena edge.
-- **Price:** **$37 for 2 nights on Booking** (economy fan dorm, non-refundable); an 8-bed with AC is $41–43. Hostelworld $46.78.
-- **Reviews:** Booking 1,626 reviews (**6% below 7**), location 9.6. Hostelworld 97% (4,994).
+### Backup (since 2 Dec): Hostel Pinheiros SP
+- **Unit:** a bed in a 10-bed mixed dorm (8-bed $23). Pinheiros, by Faria Lima metro (L4).
+- **Price:** **$20 for 2 nights on Booking** (2 Dec).
+- **Reviews:** Booking 9.0 (207; **6% below 7**), location **9.6**.
 - **Checks:**
-  - **It has a bar and a small heated pool.** It's social, but not a pool-party place.
-  - No stove.
-  - One Nov 2025 review reports cash stolen inside.
+  - **Privacy curtains ✅:** "Cozy mattresses equipped with privacy curtains, individual reading lights, and power sockets" (Booking review summary, 18 mentions).
+  - Kitchen: "well-equipped and organized, but the space is small and the electric stove heats slowly" (16 mentions). AC.
+  - Quiet street, near markets and the metro. One Dec 2026 review reports a jumper stolen, so use the locker.
+
+### ~~Backup~~ Dropped 2 Dec: Ô de Casa Hostel Bar (no bed curtains)
+- 8-bed dorm, **$42 for 2 nights on Booking** (2 Dec). Booking 9.1 (1,618; 6% below 7), location 9.6. Vila Madalena edge.
+- **No curtains:** "there are not even curtains on the dorms for privacy" (Hostelworld, Aug 2026). Thin walls let the bar noise in late at night (30 mentions). No stove.
 
 ### Private alt (location first): Zen Hostel Brasil
 - Economy private room with a shared bathroom, Vila Madalena, ~225 m from Vila Madalena metro (L2).
-- Booking 9.3 (745; **2% below 7**), location 9.7.
-- **$42 for 2 nights** from the room table, Booking (free cancellation to Day 6, pay at the property). Reviewers call it "an oasis of calm".
-- The v4 pick (Quarto individual na Vila Madalena) shows no rooms for Days 8–10.
-- Lamparina's own double is $83.
+- Booking 9.3 (743; **2% below 7**), location 9.7.
+- **$45 for 2 nights** from the room table, Booking (2 Dec). Reviewers call it "an oasis of calm".
+- Lamparina's own double is $88.
+
+**Not chosen:** Hostel Distrito 011 also passes (location 9.7, 9.2 from 851 reviews, curtains in 42 review mentions, $21) but sits by the Allianz Parque stadium in Barra Funda, away from Pinheiros. Soul Hostel Paulista (bunks "lacking privacy curtains"), Viva Hostel Design ("lack privacy curtains").
 
 ## 🌳 Things to do (free and outdoors first)
 

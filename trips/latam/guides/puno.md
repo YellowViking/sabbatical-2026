@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Stop 22 · Day 56 → 57 · 1 night · transit · Candelaria festival weeks**<br>
 > 🏞️ One evening on Lake Titicaca's Peruvian shore at 3,830 m, between the border and the Colca bus<br>
-> 🛏️ **Kantaya Hostel**, a bed in a 10-bed mixed ensuite dorm, $10.50 (✅ 27 Nov; ⚠️ book now: Candelaria is selling Puno out)<br>
+> 🛏️ **Kantaya Hostel**, a bed in a 10-bed mixed ensuite dorm, $10.50 (✅ 2 Dec; ⚠️ book now: Candelaria is selling Puno out)<br>
 > 🚌 **In:** Titicaca Bolivia Bus from Copacabana, Day 56 13:30 · **Out:** 4M Express to Chivay, Day 57 pickup 05:50–06:10
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tw8MPIKRoB42wPDFklfHkSJZpvl0af4XAIeME-DEL7N3zN57BzZsaqrBL0xiLNqbULgJ_OXYzcOyySgWmGUV7gqMKYAIs4LtgmCOslhuDk9m4JSHwrVxGwrvM-1uwsFxTSRW79=w1200-h360-p-k-no" alt="Puno's rooftops and the bay of Lake Titicaca from the Kuntur Wasi viewpoint" width="100%">
@@ -36,11 +36,14 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Kantaya Hostel** · bed in a 10-bed mixed ensuite dorm | **$10.50** · ⚠️ book now | 9.6 *(HW)* | 🚕 ≈ 10 min from the bus terminal (walk 28 min, 1.9 km); centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-15.8437497,-70.0173287&destination=-15.8375858,-70.0294303&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/84925/kantaya-hostel/?from=2027-02-01&to=2027-02-02&guests=1) |
-| Backup | **Iguana Hostel Puno** · bed in a 10-bed mixed ensuite dorm | $10.35 ✅ 27 Nov | 10.0 *(HW)* | 🚕 ≈ 10 min from the bus terminal; **the same building as Kantaya** (Jr. Santiago Giraldo 222), sold as a separate listing · [route](https://www.google.com/maps/dir/?api=1&origin=-15.8437497,-70.0173287&destination=-15.8375858,-70.0294303&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/101428/iguana-hostel-puno/?from=2027-02-01&to=2027-02-02&guests=1) |
+| ⭐ **Pick** | **Kantaya Hostel** · bed in a 10-bed mixed ensuite dorm, curtains (one 2026 review) | **$10.50** ✅ 2 Dec · ⚠️ book now | 9.5 *(HW)* | 🚕 ≈ 10 min from the bus terminal (walk 28 min, 1.9 km); centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-15.8437497,-70.0173287&destination=-15.8375858,-70.0294303&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/84925/kantaya-hostel/?from=2027-02-01&to=2027-02-02&guests=1) |
+| Backup | **Iguana Hostel Puno** · bed in a 10-bed mixed ensuite dorm | $10.35 ✅ 2 Dec | 10.0 *(HW)* | 🚕 ≈ 10 min from the bus terminal; **the same building as Kantaya** (Jr. Santiago Giraldo 222), sold as a separate listing · [route](https://www.google.com/maps/dir/?api=1&origin=-15.8437497,-70.0173287&destination=-15.8375858,-70.0294303&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/101428/iguana-hostel-puno/?from=2027-02-01&to=2027-02-02&guests=1) |
 | Old backup | **Urpi Wasi Backpackers** · bed in an 8-bed mixed dorm | **SOLD OUT** ✅ 27 Nov (Booking, HW and Agoda; Candelaria) | 9.1 | 🚕 ≈ 8 min from the bus terminal (walk 26 min, 1.6 km); centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-15.8437497,-70.0173287&destination=-15.8427017,-70.0299885&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/urpi-wasi.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/320986/urpi-wasi-backpackers/?from=2027-02-01&to=2027-02-02&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=46704468&checkin=2027-02-01&checkout=2027-02-02&NumberofAdults=1&Rooms=1) |
-| Private alt | **Tierra Viva Puno Plaza** · standard single, breakfast | $61 ✅ 27 Nov | 9.5 | 0.06 km from the Plaza | [Booking](https://www.booking.com/hotel/pe/tierra-viva-puno-plaza.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private value | **Hotel T'ika** · twin, private bathroom | **SOLD OUT** ✅ 27 Nov (Candelaria; $39 on 25 Jan) | 9.3 | 0.38 km | [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **Tierra Viva Puno Plaza** · standard single, breakfast | $61 ✅ 2 Dec | 9.5 | 0.06 km from the Plaza | [Booking](https://www.booking.com/hotel/pe/tierra-viva-puno-plaza.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private value (2 Dec) | **Hostal Milagros Inn** · deluxe double | **$20** ✅ 2 Dec | 9.6 | ≈ 0.2 km from the Plaza | [Booking](https://www.booking.com/hotel/pe/samary-inn.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Private value~~ | ~~**Hotel T'ika**~~ · twin, private bathroom | **SOLD OUT** ✅ 2 Dec (Candelaria; $39 on 25 Jan) | 9.3 | 0.38 km | [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains. Booking has **no hostel beds** in Puno that night (✅ 2 Dec), so the dorms are Hostelworld-only and use Hostelworld's location score (it skews high). Kantaya's curtains rest on one Mar 2026 review.
 
 **Transport**
 
@@ -74,13 +77,15 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 Live-checked on 24 Nov (Hostelworld API).
 
-⚠️ **Book Kantaya now.** Re-checked 27 Nov for 1 → 2 Feb, inside the Candelaria: Kantaya is still $10.50, but Booking shows **no hostel with beds** in Puno that night, Hostelworld has **10 bookable places against 18 on 25 Jan**, and both old backups (Urpi Wasi, Hotel T'ika) are sold out.
+⚠️ **Book Kantaya now.** Re-checked 27 Nov and again 2 Dec for 1 → 2 Feb, inside the Candelaria: Kantaya is still $10.50, but Booking shows **no hostel with beds** in Puno that night, Hostelworld has **10 bookable places against 18 on 25 Jan**, and both old backups (Urpi Wasi, Hotel T'ika) are sold out.
 
-### ⭐ Pick: Kantaya Hostel
+### ⭐ Pick: Kantaya Hostel (passes, weakly, 2 Dec)
+**Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Kantaya isn't on Booking, so its location is Hostelworld's **9.5** (skews high).
 - **Unit and price:** 10-bed mixed ensuite dorm · **US$10.50** for the night · Hostelworld. Add Hostelworld's small booking fee.
 - **Rating:** 9.2 (1,300 reviews); 6% of the last 107 reviews are below 7.
 - **Where:** Jr. Santiago Giraldo 220, 0.33 km from the Plaza de Armas.
-- **Checks:** a Mar 2026 review says "dorms have lockers and curtains on beds" (a 2024 review said none, so they were probably added). Full kitchen ("fully functional"). Pool table; free breakfast; reviews call it calm and warm. Not a party hostel.
+- **Curtains:** a Mar 2026 Hostelworld review says "dorms have lockers and curtains on beds"; two Oct 2024 reviews said none, so they were probably added. The Hostelworld photos are older and show no bunks. ✅ 2 Dec: no newer review contradicts it.
+- **Checks:** Full kitchen ("fully functional"). Pool table; free breakfast; reviews call it calm and warm. Not a party hostel.
 - **Pickup:** it's central, so it should be inside 4M Express's pickup zone. Confirm when you book 4M.
 - **Channels:** Kantaya isn't on Booking (a name search returns Urpi Wasi) and isn't among Agoda's first 49 Puno results, so Hostelworld is the only channel found.
 - ⚠️ Kantaya, Koala and Iguana are **one hostel under three Hostelworld listings** (Jr. Santiago Giraldo 220/222; reviews from 2024 to Jan 2026 say so). Each listing sells its own beds, so Iguana still works as the backup when Kantaya's listing fills, but it's the same building.
@@ -93,8 +98,9 @@ Live-checked on 24 Nov (Hostelworld API).
 - **Old backup Urpi Wasi Backpackers:** **sold out** on Booking, Hostelworld and Agoda for Day 56 (✅ 27 Nov; still $9 on Booking on Day 49).
 
 ### Private alt (location first, Booking room table)
-- **Tierra Viva Puno Plaza** · standard single · **US$61** ✅ 27 Nov incl. breakfast (was US$53) · Booking. Location 9.5, 855 reviews, **3% below 7**, 0.06 km from the Plaza.
-- **Value:** Hotel T'ika · twin with private bathroom · **sold out** for Day 56 (✅ 27 Nov; US$39 on Day 49) · [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.3, 237 reviews, 3% below 7, 0.38 km.
+- **Tierra Viva Puno Plaza** · standard single · **US$61** ✅ 2 Dec incl. breakfast (was US$53) · Booking. Location 9.5, 855 reviews, **3% below 7**, 0.06 km from the Plaza.
+- **Value (2 Dec):** **Hostal Milagros Inn** · deluxe double · **US$20** ✅ 2 Dec · [Booking](https://www.booking.com/hotel/pe/samary-inn.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.6, 8.9 from 437 reviews, ≈ 0.2 km from the Plaza.
+- ~~Value~~: Hotel T'ika · twin with private bathroom · **sold out** for Day 56 (✅ 27 Nov; US$39 on Day 49) · [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.3, 237 reviews, 3% below 7, 0.38 km.
 
 ## 🌳 Things to do (free first; you have one evening)
 

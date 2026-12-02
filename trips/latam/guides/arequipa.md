@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Stop 24 · Day 59 → 61 · 2 nights (1 under options B and C)**<br>
 > 🏞️ The white-stone city under Misti, Chachani and Pichu Pichu, and the driest stop of the week<br>
-> 🛏️ **Econunay**, a bed in an 8-bed mixed ensuite dorm, $18.94 for 2 nights<br>
+> 🛏️ **Way Kap Hostel**, a bed in a mixed dorm with capsule bunks and privacy curtains, $25 for 2 nights on Booking (location 9.8, ✅ 2 Dec)<br>
 > 🚌 **In:** bus from Cabanaconde, Day 59 09:30 · **Out:** three open options (A: fly Day 61 06:50 · B: fly to Lima on the Day 60 afternoon · C: night bus on Day 60 to Huacachina + Paracas)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SPTx4F42BX0lvY1Lmm26GsgtT8z0Y2nWCnvCEyQx_xSSUVKNPNQsDRvq4N3OslIabt2I1eCzJBrq9kDeY17GiCCZVgtg1zf-SBNfdYVTV0Mm1kn2GVGnLFTVJd_qRUs3qoGoW_=w1200-h360-p-k-no" alt="The cone of El Misti volcano above Arequipa's green river valley" width="100%">
@@ -15,11 +15,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ![Map of central Arequipa: the beds, Puente Grau, the Plaza de Armas, Mundo Alpaca, the Juanita museum, Mercado San Camilo and Chelawasi](img/arequipa-map-8fcb675a.jpg)
 
-**In town:** ★ **[Econunay](https://www.google.com/maps?ftid=0x91424a504bc605c3:0x4ddee7bc10971d8c)** (the pick, [book](https://www.hostelworld.com/hostels/p/101496/econunay/?from=2027-02-04&to=2027-02-06&guests=1)) · **1** [Friendly AQP](https://www.google.com/maps?ftid=0x91424a58e0d7a8f3:0x959fee4f9a896087) (backup, [book](https://www.hostelworld.com/hostels/p/81894/friendly-aqp/?from=2027-02-04&to=2027-02-06&guests=1)) · **2** [Hotel Tierrasur](https://www.google.com/maps?ftid=0x91424a59cb4a9c3d:0xf78814ab63d38e1d) (private alt, [book](https://www.booking.com/hotel/pe/tierrasur-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Puente Grau](https://www.google.com/maps?ftid=0x91424a4534523b1f:0x25dbcc5ab752753a) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3927786,-71.5387761&travelmode=walking) (start of the riverside walk and the way to Yanahuara) · **4** [Plaza de Armas](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270) [🚶 12 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3988146,-71.5368919&travelmode=walking) · **5** [Mundo Alpaca](https://www.google.com/maps?ftid=0x91424a4fe1ae2d85:0x84aa1c7593f13cce) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3929231,-71.5354539&travelmode=walking), in the [San Lázaro](https://www.google.com/maps?ftid=0x91424a502cc27acb:0xb98105c5ac052250) lanes · **6** [Museo Santuarios Andinos](https://www.google.com/maps?ftid=0x91424a59e57eb765:0x1727dfb603fb649f) [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3999611,-71.537755&travelmode=walking) (Juanita) · **7** [Mercado San Camilo](https://www.google.com/maps?ftid=0x91424b4db3ab1345:0xaa3d6655a1e51714) [🚶 17 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.403028,-71.5349841&travelmode=walking) · **8** [Chelawasi Public House](https://www.google.com/maps?ftid=0x91424a51ce085917:0x6c82a877b74d0fc2) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3935367,-71.5334405&travelmode=walking) (Lonko is ≈ 60 m from it)
+**In town:** ★ **[Econunay](https://www.google.com/maps?ftid=0x91424a504bc605c3:0x4ddee7bc10971d8c)** (backup since 2 Dec; the walk times below start here, [book](https://www.booking.com/hotel/pe/macondo.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **[Way Kap Hostel](https://www.google.com/maps/search/?api=1&query=-16.39794,-71.53914)** (**the pick since 2 Dec**, not on the map: 350 m west of the Plaza de Armas, [book](https://www.booking.com/hotel/pe/way-kap-hostel-arequipa-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Friendly AQP](https://www.google.com/maps?ftid=0x91424a58e0d7a8f3:0x959fee4f9a896087) (old backup, [book](https://www.hostelworld.com/hostels/p/81894/friendly-aqp/?from=2027-02-04&to=2027-02-06&guests=1)) · **2** [Hotel Tierrasur](https://www.google.com/maps?ftid=0x91424a59cb4a9c3d:0xf78814ab63d38e1d) (private, next after [Los Andes B&B](https://www.booking.com/hotel/pe/los-andes-bed.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), 150 m away; [book](https://www.booking.com/hotel/pe/tierrasur-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Puente Grau](https://www.google.com/maps?ftid=0x91424a4534523b1f:0x25dbcc5ab752753a) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3927786,-71.5387761&travelmode=walking) (start of the riverside walk and the way to Yanahuara) · **4** [Plaza de Armas](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270) [🚶 12 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3988146,-71.5368919&travelmode=walking) · **5** [Mundo Alpaca](https://www.google.com/maps?ftid=0x91424a4fe1ae2d85:0x84aa1c7593f13cce) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3929231,-71.5354539&travelmode=walking), in the [San Lázaro](https://www.google.com/maps?ftid=0x91424a502cc27acb:0xb98105c5ac052250) lanes · **6** [Museo Santuarios Andinos](https://www.google.com/maps?ftid=0x91424a59e57eb765:0x1727dfb603fb649f) [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3999611,-71.537755&travelmode=walking) (Juanita) · **7** [Mercado San Camilo](https://www.google.com/maps?ftid=0x91424b4db3ab1345:0xaa3d6655a1e51714) [🚶 17 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.403028,-71.5349841&travelmode=walking) · **8** [Chelawasi Public House](https://www.google.com/maps?ftid=0x91424a51ce085917:0x6c82a877b74d0fc2) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3935367,-71.5334405&travelmode=walking) (Lonko is ≈ 60 m from it)
 
 ![Map of the area: the centre, the bus terminal to the south, the airport and the Ruta del Sillar to the north-west, Yanahuara, Chilina and Carmen Alto to the north](img/arequipa-area-map-58f45eea.jpg)
 
-**Around:** ★ Econunay · **B** [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) · **A** [airport (AQP)](https://www.google.com/maps?ftid=0x914249e032f4992d:0xabb659ad8a6db57c) · **9** [Mirador de Yanahuara](https://www.google.com/maps?ftid=0x91424a44bd6cfa61:0xd753b23611dea7e0) [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3874472,-71.5417323&travelmode=walking) ([La Nueva Palomino](https://www.google.com/maps?ftid=0x91424a467ba03683:0xc3959e972da3e0d4) is nearby) · **10** [Chilina valley](https://www.google.com/maps?ftid=0x91424b0012d07a2b:0x81e70a720f6a70f6) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3814272,-71.5458294&travelmode=driving) · **11** [Mirador de Carmen Alto](https://www.google.com/maps?ftid=0x91424a20bc1b67b5:0x14f6794741e938c6) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.370079,-71.5366562&travelmode=driving) · **12** [Ruta del Sillar](https://www.google.com/maps?ftid=0x91423775db85c4d7:0x1c3b5509192fd864) [🚕 ≈ 35 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3597362,-71.6065002&travelmode=driving) (Añashuayco quarry)
+**Around:** ★ Econunay (backup; the pick, Way Kap, is 350 m west of the Plaza) · **B** [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) · **A** [airport (AQP)](https://www.google.com/maps?ftid=0x914249e032f4992d:0xabb659ad8a6db57c) · **9** [Mirador de Yanahuara](https://www.google.com/maps?ftid=0x91424a44bd6cfa61:0xd753b23611dea7e0) [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3874472,-71.5417323&travelmode=walking) ([La Nueva Palomino](https://www.google.com/maps?ftid=0x91424a467ba03683:0xc3959e972da3e0d4) is nearby) · **10** [Chilina valley](https://www.google.com/maps?ftid=0x91424b0012d07a2b:0x81e70a720f6a70f6) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3814272,-71.5458294&travelmode=driving) · **11** [Mirador de Carmen Alto](https://www.google.com/maps?ftid=0x91424a20bc1b67b5:0x14f6794741e938c6) [🚕 ≈ 13 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.370079,-71.5366562&travelmode=driving) · **12** [Ruta del Sillar](https://www.google.com/maps?ftid=0x91423775db85c4d7:0x1c3b5509192fd864) [🚕 ≈ 35 min](https://www.google.com/maps/dir/?api=1&origin=-16.3927766,-71.5328378&destination=-16.3597362,-71.6065002&travelmode=driving) (Añashuayco quarry)
 
 🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
@@ -41,10 +41,14 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Econunay** · bed in an 8-bed mixed ensuite dorm | **$18.94** | 9.1 | 🚕 taxi/rideshare ≈ 17 min from the bus terminal (walk 1 hr 3 min, 4.2 km); centre 12 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.423054699999998,-71.5448284&destination=-16.392776599999998,-71.5328378&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/101496/econunay/?from=2027-02-04&to=2027-02-06&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=81309105&checkin=2027-02-04&checkout=2027-02-06&NumberofAdults=1&Rooms=1) |
-| Backup | **Friendly AQP** · bed in a 4-bed mixed ensuite dorm | $20.40 | 9.0 | 🚕 taxi/rideshare ≈ 13 min from the bus terminal (walk 48 min, 3.3 km); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.423054699999998,-71.5448284&destination=-16.400574499999998,-71.5404465&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/81894/friendly-aqp/?from=2027-02-04&to=2027-02-06&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=37917604&checkin=2027-02-04&checkout=2027-02-06&NumberofAdults=1&Rooms=1) |
-| Private alt | **Hotel Tierrasur** · single room, breakfast | $79 | 9.7 | 0.29 km from the Plaza | [Booking](https://www.booking.com/hotel/pe/tierrasur-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private value | **Olespier Hostel** · private double | $54 | 9.5 | 0.53 km from the Plaza | Booking |
+| ⭐ **Pick** (2 Dec) | **Way Kap Hostel** · bed in a mixed dorm, capsule bunks with privacy curtains | **$25** ✅ 2 Dec | **9.8** | 🚕 taxi/rideshare ≈ 12 min from the bus terminal (walk 53 min, 3.6 km); Plaza de Armas 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.4230547,-71.5448284&destination=-16.39794,-71.53914&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/way-kap-hostel-arequipa-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/295558/way-kap-hostel-arequipa/?from=2027-02-04&to=2027-02-06&guests=1) ($32.05, 12-bed) |
+| Backup | **Econunay** · bed in an 8-bed mixed ensuite dorm, curtains | $18 ✅ 2 Dec | 9.1 | 🚕 taxi/rideshare ≈ 17 min from the bus terminal (walk 1 hr 3 min, 4.2 km); centre 12 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.423054699999998,-71.5448284&destination=-16.392776599999998,-71.5328378&travelmode=driving) | [Booking](https://www.booking.com/hotel/pe/macondo.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/101496/econunay/?from=2027-02-04&to=2027-02-06&guests=1) ($18.40) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=81309105&checkin=2027-02-04&checkout=2027-02-06&NumberofAdults=1&Rooms=1) |
+| Private alt (2 Dec) | **Los Andes Bed & Breakfast** · single room, shared bathroom | $47 ✅ 2 Dec | **9.9** | Plaza de Armas 3 min on foot (170 m) | [Booking](https://www.booking.com/hotel/pe/los-andes-bed.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private, next | **Hotel Tierrasur** · single room, breakfast | $79 ✅ 2 Dec | 9.7 | 0.29 km from the Plaza | [Booking](https://www.booking.com/hotel/pe/tierrasur-arequipa.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Pick~~ | ~~**Econunay**~~ as the pick: location 9.1, below Way Kap's 9.8 (now the backup, 2 Dec) | | | | |
+| ~~Backup~~ | ~~**Friendly AQP**~~ · 4-bed ensuite dorm, curtains (replaced 2 Dec: location 9.0) | $20.40 | 9.0 | 🚕 ≈ 13 min from the bus terminal; centre 9 min on foot | [Hostelworld](https://www.hostelworld.com/hostels/p/81894/friendly-aqp/?from=2027-02-04&to=2027-02-06&guests=1) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains, then kitchen, party check and price. Way Kap has the best location of any Arequipa hostel with curtains confirmed by reviews.
 
 **Transport**
 
@@ -71,30 +75,32 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24 Nov.
+Live-checked on 24 Nov; re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
-### ⭐ Pick: Econunay
-- **Unit and price:** 8-bed mixed ensuite dorm · **US$18.94** for 2 nights · Hostelworld = Agoda ($18.94), Booking $19.
-- **Rating:** Hostelworld 9.3 (1,125 reviews); 4% of the last 150 reviews are below 7. Booking 279 reviews, 8% below 7. Agoda 10 (283).
+### ⭐ Pick (since 2 Dec): Way Kap Hostel
+- **Unit and price:** a bed in a mixed dorm · **US$25 for 2 nights on Booking** ✅ 2 Dec · Hostelworld US$32.05 (12-bed). The female dorm is excluded.
+- **Rating:** Booking 9.2 (480; 4 below 5), location **9.8**. Hostelworld 9.5 (380).
+- **Where:** 0.35 km (5 min on foot) from the Plaza de Armas.
+- **Curtains:** ✅ Booking's review summary: "Cozy **capsule-style bunks equipped with privacy curtains**, individual reading lights, and power sockets" (48 mentions); "Each bed had curtains, a plug and a light" (Hostelworld, May 2026).
+- **Kitchen:** ✅ "great kitchen and rooftop" (2025); small, so busy if many cook.
+- **Vibe:** quiet, "not a social hostel" (Hostelworld, Nov and May 2026). A 2024 review warns the big dorm hears the street.
+- **Why it won:** location 9.8 against Econunay's 9.1, with curtains confirmed by far more reviews, for US$6 more.
+
+### Backup: Econunay
+The pick until 2 Dec.
+- **Unit and price:** 8-bed mixed ensuite dorm · **US$18 on Booking** ✅ 2 Dec (Hostelworld US$18.40; Agoda US$18.94 on 24 Nov).
+- **Rating:** Booking 8.7 (277), location **9.1**. Hostelworld 9.4 (1,127).
 - **Where:** Jerusalén 605, 0.74 km from the Plaza de Armas.
-- **Curtains:** most 2025–26 reviews say "beds have curtains" (one in May 2026 said not).
-- **Kitchen** with cooker. A 2025 review says it's locked 21:00–06:00.
-- **Vibe:** rooftop sunset yoga. One 2025 complaint about daytime music; reviews call it "friendly vibe without being loud".
+- **Curtains:** ✅ Booking summary "comfortable mattresses equipped with privacy curtains and individual reading lights" (11 mentions); one May 2026 review said none.
+- **Kitchen** with cooker (a 2025 review says it's locked 21:00–06:00). Rooftop sunset yoga; "friendly vibe without being loud".
 
-### Backup: Friendly AQP
-- **Unit and price:** 4-bed mixed ensuite dorm · **US$20.40** · Hostelworld (Booking $22, Agoda $25.96).
-- **Rating:** 9.2 (1,328 reviews); 5% of the last 111 below 7.
-- **Where:** Calle Consuelo 418, 0.41 km.
-- **Checks:** family-run; beds with curtains (2025–26 reviews); "reasonably well equipped" kitchen with cooker; rooftop terrace with volcano views; not a party place.
+**Also checked (2 Dec):** Friendly AQP (the old backup: location 9.0, curtains, $20.40 on Hostelworld) · Mango Hostel (location 9.7, $16, no curtain evidence) · Lonko (rooftop bar, 3 am tour departures wake the dorms) · Flying Dog (no curtains).
 
-**Also fine: Lonko** (6-bed dorm, **$21 on Booking**, Hostelworld $24, Agoda $23.40; 9.3 on 1,237 reviews). It has a rooftop bar, and reviews mention 3 am tour departures waking the dorms.
-
-### Private alt (location first): Hotel Tierrasur
-- Single room · **US$79** for 2 nights incl. breakfast · Booking.
-- Location 9.7, score 9.1, 536 reviews, **2% below 7**, 0.29 km from the Plaza.
-- **Value:** Olespier Hostel · private double · **US$54** · Booking (card price × 2; room table not opened). Location 9.5, 129 reviews, 2% below 7, 0.53 km.
-- **Or** La Compañía de Jerusalén · single with private bath · **US$50** · Booking. Location 9.5, 109 reviews, 7% below 7, 0.71 km.
-- **Agoda value lead (unchecked):** Los Andes Bed & Breakfast, Agoda 9.5 (2,615 reviews), $28 for 2 nights signed in. A Booking name search matched a different property, so the room type and location score aren't confirmed.
+### Private alt (location first): Los Andes Bed & Breakfast
+- Single room with shared bathroom · **US$47 for 2 nights** ✅ 2 Dec · Booking.
+- Booking location **9.9**, 9.2 from **2,570 reviews**. 170 m (3 min) from the Plaza de Armas.
+- **Next:** Hotel Tierrasur · single room incl. breakfast · **US$79** ✅ 2 Dec · Booking. Location 9.7, 9.1, 533 reviews, 0.29 km.
+- **Or** La Compañía de Jerusalén · single with private bath · US$50 (24 Nov) · location 9.5, 109 reviews.
 
 ## 🌳 Things to do (free and outdoors first)
 

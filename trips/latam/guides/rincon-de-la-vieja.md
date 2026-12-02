@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 32 · Day 78 → 80 · 2 nights**<br>
 > 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of Rincón de la Vieja<br>
-> 🛏️ **Hostel Pura Vida en Liberia**, 10-bed mixed dorm, $28 for 2 nights<br>
+> 🛏️ **Hostel Pura Vida en Liberia**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
 > 🚌 **In:** La Fortuna → Tilarán → Cañas → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqj1Pap7uwjknMvXUBRXk34BPZkW1XMxEac1YcjgBMmV1vViSKB54mdhoVu7rBq7DXNwdqEOTUVOplkRuvTCxVthcehrpIq8uQh7Kfo-CX-3QHnqKZkqgfqiOpKK2EebU2s0Gqtg=w1200-h360-p-k-no" alt="A mud pool and dry forest in Rincón de la Vieja National Park" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Liberia: the beds, the bus terminal and the central market](img/rincon-de-la-vieja-map-420c312a.jpg)
 
-**In town:** ★ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** (the pick, [book](https://www.booking.com/searchresults.html?ss=Hostel+Pura+Vida+en+Liberia+&checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&selected_currency=USD)) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) (Terminal Municipal, where the Cañas bus arrives) · **1** [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375) (backup, [book](https://www.booking.com/searchresults.html?ss=Hospedaje+Dodero+&checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&selected_currency=USD)) · **2** [Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6) (private alt, [book](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Mercado Municipal de Liberia](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17) [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.6308963,-85.4435211&travelmode=walking)
+**In town:** ★ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** (the pick, [book](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) (Terminal Municipal, where the Cañas bus arrives) · **1** [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375) (backup, [book](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6) (private alt, [book](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Mercado Municipal de Liberia](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17) [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.6308963,-85.4435211&travelmode=walking)
 
 ![Map of the area: Liberia, Curubandé and the Las Pailas sector of Rincón de la Vieja](img/rincon-de-la-vieja-area-map-195666b4.jpg)
 
@@ -41,9 +41,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostel Pura Vida en Liberia** · mixed 10-bed dorm | **$28** | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostel+Pura+Vida+en+Liberia+&checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&selected_currency=USD) |
-| Backup | **Hospedaje Dodero** · standard 6-bed mixed dorm, ensuite | $30 | 9.1 *(HW)* | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hospedaje+Dodero+&checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
-| Private alt | **Hotel Liberia** · single room | $151 | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **Hostel Pura Vida en Liberia** · bed in a mixed dorm; bunks with privacy curtains | **$28** ✅ 2 Dec | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Hospedaje Dodero** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ 2 Dec | 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
+| Private alt | **Hotel Liberia** · single room | $152 ✅ 2 Dec | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
@@ -77,26 +77,29 @@ No direct bus.
 
 **Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 80) and supermarkets. The lodges near the park (Curubandé, Hacienda Guachipelín, Rinconcito) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
 
-All live-checked on 24 Nov.
+All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Pura Vida passes both; no other Liberia hostel does.
 
 ### ⭐ Pick: Hostel Pura Vida en Liberia
-- **Room:** mixed 10-bed dorm.
-- **Price:** **$28 for 2 nights** (card $14 × 2; IVA treatment unchecked) · Booking.com (not on Hostelworld).
-- **Reviews:** Booking **9.0 (347; 9 % bad)**.
+- **Room:** bed in a mixed dorm ("Mixed Dormitory Room").
+- **Price:** **$28 for 2 nights** (✅ 2 Dec; IVA treatment unchecked) · Booking.com (not on Hostelworld).
+- **Reviews:** Booking **9.0 (348; 9 % below 7)**, location **9.5** ("short walk to supermarkets, restaurants, banks and the town centre", 34 mentions).
 - **Where:** ~1 km from downtown.
-- **Checks:** kitchen mentioned in 14 recent reviews; **no party mentions**; a couple of curtain mentions; the hall A/C unit is loud for some.
+- **Checks:**
+  - **Curtains verified:** "there is a curtain for privacy" (Booking, mixed dorm, Apr 2025); "comes with a lil curtain for privacy" (Feb 2024); Booking's photo of the 3-bunk dorm shows curtains on the bunks (a Google Maps photo of a 2-bunk room shows none, so ask for a curtained bed).
+  - Kitchen: "had everything we needed to make dinner and breakfast" (May 2026); the fridge was broken in Jul 2025.
+  - **No party mentions**; the hall A/C unit is loud for some.
 
 ### Backup: Hospedaje Dodero
 - **Room:** standard 6-bed mixed dorm, ensuite.
-- **Price:** **$30 on Booking** (8.3/903; card $15 × 2) vs **$33.90 on Hostelworld** ($30 + IVA).
+- **Price:** **$30 on Booking** (✅ 2 Dec; 8.4/896, location 9.0) vs **$33.90 on Hostelworld** ($30 + IVA).
 - **Reviews:** HW **8.7 (2,456; 12.4 % < 7)**, newest 94–100 (Nov 2026).
 - **Where:** 100 m north of the main bus terminal.
-- **Checks:** shared kitchen with cooker; A/C rooms; **no bed curtains**; road noise on the street side.
+- **Checks:** shared kitchen with cooker; A/C rooms; **no bed curtains** ("the bunks didn't have curtains for privacy", Hostelworld Mar 2026); road noise on the street side.
 - **Hostelworld's other Liberia hostels:** Casa Mar (8.3/68, $45.20 incl. IVA), Sunset House (9.4 but 23 reviews, pool, 2.6 km out).
 
 ### Private alt (location first): Hotel Liberia
-- Single room · Booking location **9.6** (score 8.8, 239 reviews, 3 % bad) · **$151 for 2 nights** (room table) · Booking.com · 0.65 km from the centre.
-- **Cheaper:** Casa Binisa, whole 2-bedroom townhouse with kitchen, location 9.1 (114 reviews, 1 % bad), **$119**, 1.7 km out; Hospedaje Dodero's single (shared bath) $45.20 incl. IVA on Hostelworld.
+- Single room · Booking location **9.6** (score 8.7, 243 reviews, 8 % below 7) · **$152 for 2 nights** (room table, ✅ 2 Dec) · Booking.com · 0.65 km from the centre.
+- **Cheaper:** Casa Binisa, whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120** (✅ 2 Dec), 1.7 km out; Hospedaje Dodero's single (shared bath) $45.20 incl. IVA on Hostelworld.
 
 ## 🌳 Things to do (outdoors first)
 

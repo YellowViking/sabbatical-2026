@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 > **Stop 25 · Day 61 → 64 · 2 nights (Day 61 → 62 and Day 63 → 64), with San Blas in between · 🎭 Carnaval weekend**<br>
 > 🏞️ The canal, Casco Viejo and a bayside skyline, with rainforest a short ride out<br>
-> 🛏️ **El Machico Hostel**, 10-bed mixed dorm, $19 a night × 2 (✅ 27 Nov); it keeps your big pack during San Blas<br>
+> 🛏️ **El Machico Hostel**, a bed in a mixed dorm with privacy curtains, $19 a night × 2 (✅ 2 Dec, location 9.2); it keeps your big pack during San Blas<br>
 > ✈️ **In:** Sky + Copa from Arequipa via Lima, Day 61 (lands 17:08) · **Out:** Air Panama Albrook → David, Day 64 07:15
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QsiSmJT2coXgxzg64ERGJB8fCnnFiAm5K5zst8W9_p_AVzF3SZJn8m4mJodqXno-hI2wCjEm1aVTzgtb1LiX7mbVf9NovPEvFtXk-iphQXj0o6tB5kCi3a541aMOZZnToK3FFQUQ=w1200-h360-p-k-no" alt="The Panama City skyline from the Cinta Costera sea wall" width="100%">
@@ -42,10 +42,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From Tocumen airport | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick**, Day 61 → 62 | **El Machico Hostel** · 10-bed mixed dorm | **$19** ✅ 27 Nov | 9.2 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 from the airport ($0.85, see below) · ℹ️ outside the centre (56 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.9780616,-79.5207519&travelmode=driving) | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Pick**, Day 63 → 64 | **El Machico Hostel** · the same dorm, after San Blas | **$19** ✅ 27 Nov | 9.2 | back from San Blas by the tour van | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Bodhi Panama City** · 16-bed mixed ensuite dorm | $35.70 | 9.0 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 ($0.85) · ℹ️ outside the centre (1 hr on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.980063699999999,-79.5208425&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/313726/bodhi-panama-city/?from=2027-02-06&to=2027-02-09&guests=1) · [Booking (search)](https://www.booking.com/searchresults.html?ss=Bodhi+Panama+City+Panama+City&checkin=2027-02-06&checkout=2027-02-09&group_adults=1&no_rooms=1&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=5867381&checkin=2027-02-06&checkout=2027-02-09&NumberofAdults=1&Rooms=1) |
-| Private alt | **Greg's Place in Albrook** · queen room, shared bath | $92 ✅ 27 Nov | 9.4 | Not routed. 1.3 km from the Albrook bus terminal and Albrook airport (PAC) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Greg%27s+Place+in+Albrook+Panama+City&checkin=2027-02-06&checkout=2027-02-09&group_adults=1&no_rooms=1&selected_currency=USD) |
+| ⭐ **Pick**, Day 61 → 62 | **El Machico Hostel** · bed in a mixed dorm; bunks with privacy curtains | **$19** ✅ 2 Dec | 9.2 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 from the airport ($0.85, see below) · ℹ️ outside the centre (56 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.9780616,-79.5207519&travelmode=driving) | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick**, Day 63 → 64 | **El Machico Hostel** · the same dorm, after San Blas | **$19** ✅ 2 Dec | 9.2 | back from San Blas by the tour van | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **Bodhi Panama City** · 16-bed mixed ensuite dorm; curtains on the bottom bunks only | $34 ✅ 2 Dec ($16 + $18, Booking) | 9.0 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 ($0.85) · ℹ️ outside the centre (1 hr on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.980063699999999,-79.5208425&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/313726/bodhi-panama-city/?from=2027-02-06&to=2027-02-09&guests=1) · [Booking Day 61 → 62](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 63 → 64](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=5867381&checkin=2027-02-06&checkout=2027-02-09&NumberofAdults=1&Rooms=1) |
+| Private alt | **Greg's Place in Albrook** · queen room, shared bath (Day 61 → 62, $53) + queen room with garden view (Day 63 → 64, $61) | $114 ✅ 2 Dec | 9.4 | Not routed. 1.3 km from the Albrook bus terminal and Albrook airport (PAC) | [Booking Day 61 → 62](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-02-06&checkout=2027-02-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 63 → 64](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-02-08&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
@@ -161,29 +161,29 @@ No award exists from Arequipa itself. Checked 24 Nov: United/Star (0 results; Co
 
 ## 🛏️ Where to sleep
 
-All live-checked on 24 Nov.
+Live-checked on 24 Nov and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** El Machico passes both (re-checked 2 Dec).
 
 ### ⭐ Pick: El Machico Hostel
-- **Room:** 10-bed mixed dorm.
-- **Price:** **US$38 for 2 nights on Booking** (Hostelworld $42, Agoda $46.20).
-- **Reviews:** Hostelworld 8.9 (2,384 reviews; 6% of the last 146 below 7); Booking 570 reviews, 6% bad.
+- **Room:** bed in a mixed dorm ("Single Bed in Mixed Dormitory Room").
+- **Price:** **US$38 for the 2 nights on Booking** ($19 + $19, ✅ 2 Dec; Hostelworld $21 a night).
+- **Reviews:** Booking 8.7 (574; 6% below 7), location **9.2** ("safe, central, walking distance to the Cinta Costera", 125 mentions); Hostelworld 89% (2,388).
 - **Where:** Bella Vista, near the Cinta Costera, 3.2 km in a straight line from Casco Viejo; about 1 km from Line 1.
 - **Checks:**
-  - Beds with **privacy curtains, lights and sockets** (2026 reviews; one late-2025 review said a dorm had none).
-  - **Big kitchen** ("the big kitchen and free breakfast"; cooking class).
+  - **Curtains verified (since late 2025):** "Pod kind of system with block out curtains and a store box inside each bunk" (Booking, Dec 2025); "bunk beds have good storage and blackout curtains" (Feb 2026); "curtains in the beds with AC" (Nov 2026); Hostelworld Jan–Aug 2026 the same. Reviews from before Dec 2025 say there were none, so ignore those.
+  - **Big kitchen** ("great kitchen", "a shared kitchen and two large refrigerators", 2026; cooking class).
   - Free breakfast; AC.
-  - **Pool (flagged)**: reviews say "pool is nice for a dip, bit quiet", so it's not a pool-party place.
-  - One review mentions road noise in the front room.
+  - **Pool (flagged)**: reviews say "pool is nice for a dip, bit quiet", and no party mentions on Booking, so it's not a pool-party place.
+  - One review mentions road noise in the front room; Nov 2026: "facilities worn down".
 
 ### Backup: Bodhi Panama City
-- **Room:** 16-bed mixed ensuite dorm · **US$35.70** on Hostelworld (Booking $36, Agoda $44.42).
+- **Room:** 16-bed mixed ensuite dorm · **US$34 for the 2 nights on Booking** ($16 + $18, ✅ 2 Dec; Hostelworld $35.70, Agoda $44.42).
 - **Reviews:** Hostelworld 9.0 (236 reviews; 8% of the last 64 below 7); Agoda 9.1 (1,213).
 - **Where:** Calle 50, Bella Vista/Marbella, 3.4 km from Casco.
 - **Checks:** **bottom bunks have curtains, top bunks don't**; "very functional", big kitchen; pool (calm, "not a social hostel"); one complaint about early-morning music.
 - **Avoid: Viajero Casco Viejo.** It has the best location, but it's a party hostel (rooftop bar and pool; "party from 5 PM until late", Nov 2026 reviews; $63.80 for 2 nights).
 
 ### Private alt (location first): Greg's Place in Albrook
-- **Best fit:** queen room, shared bath · **US$92 for 2 nights** · Booking (✅ 27 Nov, Carnaval weekend; $76 on 24 Nov). Location 9.4, score 9.2, 52 reviews, **1 review below 7 (2%)**.
+- **Best fit:** queen room, shared bath on Day 61 → 62 ($53); only the queen room with garden view is left for Day 63 → 64 ($61) · **US$114 for 2 nights** · Booking (✅ 2 Dec, Carnaval weekend; $92 on 27 Nov, $76 on 24 Nov). Location 9.4, score 9.2, 54 reviews, **1 review below 7 (2%)**.
 - It's **1.3 km from the Albrook bus terminal and Albrook airport (PAC)**, ideal for the 07:15 flight to David.
 - Casco Viejo itself is $145+/night: Las Clementinas suite $310 for 2 nights (location 9.5, 594 reviews, 5% below 7); Hotel San Felipe $350 (location 9.7, 1,187 reviews, 6% below 7).
 - Self-catering studios in the "zona turística" (El Cangrejo) cost ≈ $150 for 2 nights, but the one that met the location score has 14% bad reviews, so I'm not recommending it.

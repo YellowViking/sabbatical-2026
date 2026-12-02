@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 33 · Day 80 → 82 · 2 nights · border crossing**<br>
 > 🏞️ Surf town on a horseshoe Pacific bay, with Playa Maderas 20 min north<br>
-> 🛏️ **Hostel SaltWater**, a quiet 6-bed dorm a block from the beach, $25 for 2 nights (Nalu Nalu sold out, 27 Nov)<br>
+> 🛏️ **Lobolira**, a whole 1-bedroom cabin 3 blocks from the beach, $44 for 2 nights (location 9.6; no in-town dorm passes location ≥ 9.0 with bed curtains and good reviews)<br>
 > 🚌 **In:** buses from Liberia via the Peñas Blancas border, Day 80 (leave by ~08:00) · **Out:** bus to Rivas and the ferry to Ometepe, Day 82
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S59ePt0-NQslO000JBRfnXJTRHL5-f1HVoYbsxtN4nrVou3k0_FBJI7VUllNcydLTFBYWI8E5ZokPPByFf4kJg3g9Q1YlXjNVx-Mz3Btt19zmhcwhFrk840nIQuEzNing1QpRmXWyTTUyO=w1200-h360-p-k-no" alt="The bay of San Juan del Sur from the hill above town" width="100%">
@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of San Juan del Sur: the beds, the market bus stop, the beach and the brewery](img/san-juan-del-sur-map-504959be.jpg)
 
-**In town:** (the map's ★ is Nalu Nalu, now sold out; the pick is **1** SaltWater) · ★ ~~[Nalu Nalu Hostal](https://www.google.com/maps?ftid=0x8f75b5e1ef27a9c5:0x22b324eed8db03b3)** ~~ (sold out Day 80 → 82, [watch](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel SaltWater](https://www.google.com/maps?ftid=0x8f75b442fac2282d:0x424671b5cdf21e7a) (⭐ the pick since 27 Nov, [book](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1)) · **2** [ORÍGENES Guest House](https://www.google.com/maps?ftid=0x8f75b5b6dc377521:0x6fc43e59f23969fc) (private alternative; the private alt Lobolira isn't on Google Maps, [book](https://www.booking.com/hotel/ni/horizonte-nica-guest-house.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [market bus stop](https://www.google.com/maps?ftid=0x8f75b4424012c647:0x87bd573724e67f42) · **3** [Playa San Juan del Sur](https://www.google.com/maps?ftid=0x8f75b4451cc4d32d:0xfc2b50e17b970570) [🚶 18 min](https://www.google.com/maps/dir/?api=1&origin=11.2530333,-85.8711678&destination=11.2589739,-85.8758082&travelmode=walking) · **4** [San Juan del Sur Cervecería](https://www.google.com/maps?ftid=0x8f75b442150eed3f:0x573fe8233f326a84) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=11.2530333,-85.8711678&destination=11.2534245,-85.870146&travelmode=walking)
+**In town:** (the map's ★ is Nalu Nalu, now sold out; since 2 Dec the pick is **[Lobolira](https://www.google.com/maps/search/?api=1&query=11.24832,-85.87341)**, not pinned: ≈ 0.6 km south-west of ★, [book](https://www.booking.com/hotel/ni/cabanas-lobolira-lobito.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); the dorm backup **[Casa Oro](https://www.google.com/maps?ftid=0x8f75b4422bc027f3:0x5c08e0fc22a149ff)** is a block south of ★) · ★ ~~[Nalu Nalu Hostal](https://www.google.com/maps?ftid=0x8f75b5e1ef27a9c5:0x22b324eed8db03b3)** ~~ (sold out Day 80 → 82, [watch](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Hostel SaltWater](https://www.google.com/maps?ftid=0x8f75b442fac2282d:0x424671b5cdf21e7a) (the pick 27 Nov – 2 Dec, dropped: location 8.7, no curtains on top bunks, [book](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1)) · **2** [ORÍGENES Guest House](https://www.google.com/maps?ftid=0x8f75b5b6dc377521:0x6fc43e59f23969fc) (private upgrade, [book](https://www.booking.com/hotel/ni/horizonte-nica-guest-house.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [market bus stop](https://www.google.com/maps?ftid=0x8f75b4424012c647:0x87bd573724e67f42) · **3** [Playa San Juan del Sur](https://www.google.com/maps?ftid=0x8f75b4451cc4d32d:0xfc2b50e17b970570) [🚶 18 min](https://www.google.com/maps/dir/?api=1&origin=11.2530333,-85.8711678&destination=11.2589739,-85.8758082&travelmode=walking) · **4** [San Juan del Sur Cervecería](https://www.google.com/maps?ftid=0x8f75b442150eed3f:0x573fe8233f326a84) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=11.2530333,-85.8711678&destination=11.2534245,-85.870146&travelmode=walking)
 
 ![Map of the area: San Juan del Sur and the beaches to the north, Marsella and Maderas](img/san-juan-del-sur-area-map-76eb91a0.jpg)
 
@@ -35,15 +35,19 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (the beds were live-checked again on 25 Nov). ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (the beds were live-checked again on 2 Dec). ⚠️ = time-sensitive.
 
 **Beds** (Day 80 → 82, 2 nights)
 
 | | Where | Total | Location | From the bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (since 27 Nov) | **Hostel SaltWater** · basic 6-bed mixed dorm, ensuite, breakfast | **$25** ✅ 27 Nov | ⚠️ 8.7 | 🚶 7 min (500 m) from the market bus stop; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2556725,-85.8711053&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1) |
-| ~~Pick~~ | ~~**Nalu Nalu Hostal**~~ · ❌ sold out Day 80 → 82 on Booking and Hostelworld (27 Nov; on sale again from Day 87) | — | 9.6 | 🚶 2 min (130 m) from the market bus stop; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2530333,-85.8711678&travelmode=walking) | [Booking (watch for cancellations)](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332428/nalu-nalu-hostal/?from=2027-02-25&to=2027-02-27&guests=1) |
-| Private alt | **Lobolira** · whole 1-bedroom cabin | $44 | 9.6 | 📍 not found on Google Maps (the listing says "3 blocks from the beach") | [Booking (search)](https://www.booking.com/searchresults.html?ss=Lobolira+San+Juan+del+Sur&checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **Lobolira** · whole 1-bedroom cabin, 3 blocks from the beach | **$44** ✅ 2 Dec | 9.6 | 🚶 ≈ 10 min (≈ 0.7 km) from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.24832,-85.87341&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/cabanas-lobolira-lobito.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (dorm) | **Casa Oro Eco Hostel** · bed in an 8-bed dorm with privacy curtains | $23 ✅ 2 Dec | 9.0 | 🚶 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.25246,-85.871214&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-oro.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/281370/casa-oro/?from=2027-02-25&to=2027-02-27&guests=1) |
+| ~~Pick~~ | ~~**Hostel SaltWater**~~ · 6-bed dorm, location ⚠️ 8.7 and **no curtains on the top bunks** (dropped 2 Dec) | $25 | ⚠️ 8.7 | 🚶 7 min (500 m) from the market bus stop; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2556725,-85.8711053&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1) |
+| ~~Pick~~ | ~~**Nalu Nalu Hostal**~~ · ❌ sold out Day 80 → 82 on Booking and Hostelworld (27 Nov, still on 2 Dec; on sale again from Day 87) | — | 9.6 | 🚶 2 min (130 m) from the market bus stop; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2530333,-85.8711678&travelmode=walking) | [Booking (watch for cancellations)](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332428/nalu-nalu-hostal/?from=2027-02-25&to=2027-02-27&guests=1) |
+| Private alt | **Hostal Brisas y Olas** · private double | $36 ✅ 2 Dec | 9.6 | 🚶 ≈ 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.252155,-85.871857&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostal-brisa-y-olas.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+
+**Rule (user, 2 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), then verified bed privacy curtains. ⚠️ Nothing in town passes both with decent reviews: SaltWater is 8.7, Nalu Nalu is sold out, and the only ≥ 9.0 dorm with curtains (Casa Oro) scores 7.1. So the pick is the whole cabin (+$19).
 
 **Transport and border**
 
@@ -91,32 +95,37 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked 25 Nov, chosen for location.
+Live-checked 25 Nov and again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** ⚠️ No dorm in town passes both with decent reviews on these dates, so the pick is a whole cabin.
 
-### ~~Pick~~: Nalu Nalu Hostal (❌ sold out Day 80 → 82, 27 Nov)
-- **Unit:** standard 6-bed mixed dorm.
-- **Price:** **$18 for 2 nights on Booking** (breakfast included, free cancellation to Day 75, pay at the property) vs $20 on Hostelworld.
-- **Reviews:** Booking **8.2 (231; 5% below 7)**, location **9.6**; HW 8.4 (59; 9.5 % < 7).
-- **Where:** one street from the beach, ~0.1 km from the centre.
-- **Why it fits:** ✅ shared kitchen ("equipped kitchen"), "nice quiet hostel", "definitely isn't a party hostel".
-- Thin walls: noise carries up from the social area.
-- ⚠️ A Nov 2026 review says the 6-bed dorm has no AC and almost no airflow ("so hot I couldn't sleep"), so consider the **4-bed mixed dorm ($24)** and ask for a fan.
+### ⭐ Pick (since 2 Dec): Lobolira cabin
+- **Unit:** a whole 1-bedroom cabin ("1 bedroom cabin, 3 blocks from beach and center of San Juan").
+- **Price:** **$44 for 2 nights** on Booking.com (✅ 2 Dec; free cancellation, pay at the property).
+- **Reviews:** Booking 9.4 (30; 0 % below 5), location **9.6**.
+- **Where:** ≈ 0.7 km (≈ 10 min on foot) south-west of the market bus stop, on a quiet street. It isn't listed on Google Maps; the link uses Booking's map pin.
+- Only $19 more than the SaltWater dorm, for a place of your own. Eating out is cheap here anyway.
 
-### ⭐ Pick (since 27 Nov): Hostel SaltWater
-- Town, calm; ⚠️ **location 8.7**. It was the pick until 25 Nov, and is again since Nalu Nalu sold out.
-- Basic 6-bed mixed dorm, ensuite. **$25 for 2 nights** on Hostelworld (✅ 27 Nov), breakfast included.
-- Recent reviews (Hostelworld, 2026): "relaxing vibes", "they don't host any social events", free hot breakfast, community kitchen; one says the A/C costs extra and another found the kitchen small.
-- HW **8.9 (151; 13.2 % < 7)**. ~0.2 km from the centre and the bus stop.
-- "Great chill hostel… a good place to get some rest away from the partying". Hammocks and a sunset deck, fully equipped shared kitchen (property text), A/C.
-- **Only partial curtains** (top bunks have none). No pool.
-- **Avoid as a base:** Pachamama (party, pool), Hola Ola (party, pool), Surf Town (pool, many noise mentions; **Wednesday-night events with loud music until midnight**, Nov 2026 review), Sohla Rooftop (24.5 % < 7, party/pool), Casa Oro (32.6 % < 7).
-- **Playa Maderas option:** **Hush Maderas** (HW 9.7/116, 6-bed ensuite $70 for 2 nights, pool + bar, jungle lodge right above the beach).
+### Backup (dorm with curtains): Casa Oro Eco Hostel
+- Bed in an 8-bed mixed dorm, **$23 for 2 nights on Booking** (✅ 2 Dec, non-refundable; $24 with free cancellation). The 4-bed is $44.
+- Booking location **9.0**, a block from the bus stop. **Curtains:** "I REALLY APPRECIATED the CURTAINS around the bunk beds" (Mar 2025); the dorm photos show curtained bunks.
+- ⚠️ Booking **7.1 (331; 13 % below 5)**: rude reception staff in some reviews, street noise through open windows, and people up late on the rooftop and hammocks (Aug 2025). Kitchen, free breakfast. Bring earplugs.
 
-### Private alt (location first): Lobolira
-- **Lobolira cabin ("1 bedroom cabin, 3 blocks from beach")**, a whole cabin. **$44 for 2 nights** (room table) on Booking.com.
-- Booking location **9.6** (score 9.4, 32 reviews, 0 % bad).
-- 0.6 km from the centre, on a quiet street.
-- Alternative: **ORÍGENES Guest House** double, location 9.4 (79 reviews, 3 % bad), $60 on [Booking](https://www.booking.com/hotel/ni/horizonte-nica-guest-house.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), 0.4 km.
+### Private alt: Hostal Brisas y Olas
+- Private double, **$36 for 2 nights** on Booking.com (✅ 2 Dec). Booking 8.3 (101; 9 % below 5), location **9.6**, central.
+- Its 8-bed dorm ($14) is basic: a fan per bed, no curtains mentioned.
+- **Upgrade:** **ORÍGENES Guest House** double, location 9.4 (80 reviews, 2 % bad), $60 on [Booking](https://www.booking.com/hotel/ni/horizonte-nica-guest-house.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), 0.4 km.
+
+### ~~Pick~~ Dropped 2 Dec: Hostel SaltWater
+- Basic 6-bed mixed dorm, ensuite, $25 for 2 nights on Hostelworld (HW 8.9/151). Not on Booking; ⚠️ **location 8.7** is below the floor.
+- Calm ("they don't host any social events"), breakfast, kitchen. But **only the bottom bunks have curtains** ("the top bunks don't have curtains", Mar 2026).
+
+### ~~Pick~~: Nalu Nalu Hostal (❌ sold out Day 80 → 82, 27 Nov and still on 2 Dec)
+- Standard 6-bed mixed dorm, $18 for 2 nights on Booking when it was on sale. Booking 8.2 (234), location **9.6**, one street from the beach. Thin walls; no bed curtains mentioned.
+- Watch for cancellations with the Booking link in the table.
+
+### Avoid as a base
+- Pachamama (party, pool), Hola Ola (party, pool; location 7.8), Surf Town (pool, **Wednesday-night events with loud music until midnight**, curtains on some beds only), Sohla Rooftop (party/pool; top bunks have no curtains).
+- Monkey House Hostel and Casa Medusa show up in Booking's San Juan del Sur search but are 30 km north, near Playa Gigante.
+- **Playa Maderas option:** **Hush Maderas** (HW 9.7/116, Booking location 9.0; dorm $54 for 2 nights, pool + bar, jungle lodge above the beach; no bed curtains).
 
 ## 🌳 Things to do (free and outdoors first)
 
