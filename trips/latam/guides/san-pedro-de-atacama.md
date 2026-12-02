@@ -79,6 +79,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 ## 🛏️ Where to sleep
 
 ### ⭐ Pick: Hostal Lackuntur (⚠️ no bed curtains: nothing ≥ 9.0 has them, 2 Dec)
+> **Judgement (2 Dec, user asked for a call):** Lackuntur stays. It wins on location (9.4) and reviews (9.3, 1.8% below 7, chilled). The curtains option, Casa Voyage, is below the location floor (8.8) and had **bed-bug reports in March and September 2026**. The private single at Ayni would cost $107 more for the one missing feature. Bring an eye mask for the early starts.
 Live-checked 25 Nov, chosen for location; re-checked 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 - **Unit:** a bed in a 4-bed mixed dorm.
 - **Price:** **US$73 for 4 nights on Booking** ✅ 2 Dec (pay the property before arrival). Not on Hostelworld.

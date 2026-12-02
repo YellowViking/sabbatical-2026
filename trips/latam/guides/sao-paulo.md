@@ -74,6 +74,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 All live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lamparina passes both; Ô de Casa (no curtains) is replaced as the backup.
 
 ### ⭐ Pick: Lamparina Hostel
+> **Judgement (2 Dec, user asked for a call):** Lamparina stays at $29, with Hostel Pinheiros SP ($20) as the budget backup. Both pass location and curtains. The extra $4.50 a night buys clearly better reviews (9.4 vs 9.0; 3.6% vs 6.3% below 7), a full gas-stove kitchen and staff-run group activities: the small atmosphere premium the ranking allows.
 - **Unit:** a bed in a 10-bed mixed dorm (6-bed $43). R. Galeno de Almeida 166, Pinheiros.
 - **Price:** **$29 for 2 nights on Booking** (2 Dec; it was $27 on 24 Nov). Hostelworld was $28.22 + fee on 24 Nov.
 - **Reviews:** Booking 9.4 (469; **4% below 7**), location **9.5**. Hostelworld 97% (318); dirty bathrooms in Mar–Apr 2026, before a renovation that Nov 2026 reviews praise.
