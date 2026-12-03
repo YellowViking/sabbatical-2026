@@ -81,38 +81,25 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest.
 
 ## 🛏️ Where to sleep
 
-**Rule (user, 2–3 Dec):** Booking location ≥ 9.0 (ideally ≥ 9.4), reachable by public transport with the bag, and good reviews must pass; then the cheapest bed. Curtains only break ties.
+**How the beds were picked (3 Dec):**
+- **Source:** every hostel Google Hotels lists for the dates and 1 guest.
+- **Must pass:** Booking location ≥ 9.0, good reviews, and an easy metro ride with the bag.
+- **Then:** the cheapest bed, weighed against the hours of travel this plan takes from it.
 
-**How the pick was found (3 Dec, from scratch):** all 62 Rio hostels on Booking (score ≥ 8) for Day 1 → 5, every room type read, and the full review distribution pulled for the 15 cheapest with location ≥ 9.0. Out on reviews or reach: Maracanã Hostel Sport Bar $34 (13% below 7, far from the beaches), Longboard Paradise $48 (Recreio, 14%), a Tijuca guesthouse $49 (14%, ants), Favela Hostel $59 (Rocinha's alleys: no way up with a pack), Bits & Bossa $60 (24%). **Copacabana Central ($52) is the cheapest bed that passes, then Discovery ($64).** Discovery stays the pick: its +$12 buys breakfast every morning (≈ $3–4 a day at a padaria), curtains, a 9.6 location and 1,001 reviews against 114.
+![The four options on Google Maps, each labelled with its 4-night price and the hours of travel the Rio plan takes from it; orange diamonds are the plan's stops](img/rio-de-janeiro-beds-b19e91d0.jpg)
 
-**Google Hotels and Maps as the index (3 Dec):** Google Hotels' "hostels in Rio" list for the dates and 1 guest (354 properties) turned up three cheap ones the Booking sweep had missed or mispriced. All three fail: Hostel Maresias do Leme ($56 on Hostelworld; Booking 7.2, location 7.6), Bella Ciao ($48; Booking 7.3, location 8.1, in Tijuca), and Mango Tree Ipanema ($40 on its own Cloudbeds site against $152 on Booking; 14% of reviews below 7, with mould and dirt complaints).
-
-**Location measured as travel time:** every candidate was routed on Google Maps to each stop in the day plan: transit, Uber to the two trailheads, plus the GIG arrival and the Day 5 bus. Discovery needs the least: **11.3 h** over the stay. Copacabana Central and Cocos come to 11.9 h and 11.8 h. Vila Urca's 9.7 location score hides 14.6 h, because it has no metro.
-
-![Candidate beds on Google Maps, each labelled with its 4-night price and the hours of travel the Rio plan takes from it; orange diamonds are the plan's stops](img/rio-de-janeiro-beds-f6f93188.jpg)
-
-**Neighbourhood first, then hostels near its metro stop (3 Dec):**
-1. **Rank the metro stops.** Each stop was scored the same way, as hours of travel for the whole plan. Botafogo comes to 10.1 h, Largo do Machado 10.2, Siqueira Campos 10.5, Glória 11.3 and Santa Teresa 16.3 (a hill with no metro).
-2. **Search around the best stops.** Google Hotels was searched around Botafogo, Largo do Machado, Siqueira Campos and Glória: hostels only, 1 adult, sorted by distance. That gave 105 places within 1 km.
-3. **Walk each hostel to its stop.** Every minute of walking costs about a quarter of an hour over the stay, because the plan has 14 metro or bus trips. So a hostel 2 min from Glória beats one 7 min from Botafogo: Discovery 11.3 h, Gaia 11.9 h.
-
-The cheap hostels near the best stops all fail:
-- Bits & Bossa $60: 24% of reviews below 7.
-- Villa 25 $67: 12% below 7.
-- Hostel da Bruna $42: Booking 7.0.
-- Tavares Bastos $35: up a favela hill, 26 min on foot.
-- Near Glória, Por el Mundo $36 (Booking 6.9) and Mambembe $47 (18 min uphill) fail too.
-
-The pick stands.
-
-![Rio's metro stops labelled with the plan's hours of travel from each, ringed at about 10 min on foot; nearby hostels labelled with the 4-night price, the walk to the stop and their own plan hours; grey ones fail](img/rio-de-janeiro-neighbourhoods-685d5c0a.jpg)
-
-- **⭐ Discovery Hostel**, Rua Benjamin Constant 26, Glória. Breakfast included; every dorm photo shows wooden bunks with white curtains; lounge, patio and a big kitchen. Booking 9.2 from 1,001 reviews (8% below 7); Hostelworld 94% (1,899), atmosphere 91: social ("a good size to make friends"), not a party hostel. Rooms next to the bar area are noisy until the 23:00 quiet hour, and showers are small with queues. Flexible rates $84 (9-bed) / $99 (6-bed); Hostelworld ≈ $82.
-- **Copacabana Central Hostel**, Travessa Santa Margarida 23. Opened 2025–26: Booking 9.2 (114 reviews, 5% below 7), Hostelworld 96% (18). Kitchen, no bar; some street noise at night, so bring earplugs. ~700 m to the beach; 10-bed $54.
-- **Cocos Hostel Rio**, Copacabana. Capsule bunks, "half box, half curtain", each with a light, fan and socket; no parties. Booking 9.4, Hostelworld 98% (33). Bathrooms queue at busy times. 4-bed $127.
-- **Studio da Lu**, a whole 1-bedroom flat ~160 m from Cantagalo metro. Booking 9.8 (69 reviews, none below 7); non-refundable. Cheaper private: Brazil Cozy and Comfortable, a double in a hosted flat near Siqueira Campos, $140 (9.0, location 9.5).
-- **Also passing (3 Dec):** Hostel Vila Urca $67 (location 9.7, quiet, no metro), Gaia $68 (Botafogo; street-side rooms are noisy), Rio Vibes $70 (Glória), Rio Waves Copacabana $78.
-- **Not chosen:** Bamboo Rio (pool parties, a 2026 bed-bug report), CabanaCopa (26% of reviews below 7), Books Hostel and Castelo dos Tucanos (party hostels).
+- **⭐ Discovery Hostel**, Rua Benjamin Constant 26, Glória: **8.9 h**, the least travel of the four.
+  - Breakfast included; wooden bunks with curtains; a lounge, a patio and a big kitchen.
+  - Booking 9.2 from 1,001 reviews; Hostelworld 94%. Social, not a party hostel.
+  - Rooms by the bar are noisy until the 23:00 quiet hour, and the showers are small.
+- **Copacabana Central Hostel**, Travessa Santa Margarida 23: **10.1 h**.
+  - New: Booking 9.2 from 114 reviews.
+  - Kitchen, no bar. Some street noise at night, so bring earplugs. ~700 m to the beach.
+- **Cocos Hostel Rio**, Copacabana: **9.6 h**.
+  - Capsule bunks ("half box, half curtain"), each with a light, a fan and a socket.
+  - No parties. Booking 9.4. Bathrooms queue at busy times.
+- **Studio da Lu**, a whole 1-bedroom flat ~160 m from Cantagalo metro: **9.2 h**.
+  - Booking 9.8 from 69 reviews, none below 7. Non-refundable.
 
 ## 🌳 Things to do (free and outdoors first)
 
