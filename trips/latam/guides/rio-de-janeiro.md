@@ -90,6 +90,22 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest.
 
 ![Candidate beds on Google Maps, each labelled with its 4-night price and the hours of travel the Rio plan takes from it; orange diamonds are the plan's stops](img/rio-de-janeiro-beds-f6f93188.jpg)
 
+**Neighbourhood first, then hostels near its metro stop (3 Dec):**
+1. **Rank the metro stops.** Each stop was scored the same way, as hours of travel for the whole plan. Botafogo comes to 10.1 h, Largo do Machado 10.2, Siqueira Campos 10.5, Glória 11.3 and Santa Teresa 16.3 (a hill with no metro).
+2. **Search around the best stops.** Google Hotels was searched around Botafogo, Largo do Machado, Siqueira Campos and Glória: hostels only, 1 adult, sorted by distance. That gave 105 places within 1 km.
+3. **Walk each hostel to its stop.** Every minute of walking costs about a quarter of an hour over the stay, because the plan has 14 metro or bus trips. So a hostel 2 min from Glória beats one 7 min from Botafogo: Discovery 11.3 h, Gaia 11.9 h.
+
+The cheap hostels near the best stops all fail:
+- Bits & Bossa $60: 24% of reviews below 7.
+- Villa 25 $67: 12% below 7.
+- Hostel da Bruna $42: Booking 7.0.
+- Tavares Bastos $35: up a favela hill, 26 min on foot.
+- Near Glória, Por el Mundo $36 (Booking 6.9) and Mambembe $47 (18 min uphill) fail too.
+
+The pick stands.
+
+![Rio's metro stops labelled with the plan's hours of travel from each, ringed at about 10 min on foot; nearby hostels labelled with the 4-night price, the walk to the stop and their own plan hours; grey ones fail](img/rio-de-janeiro-neighbourhoods-685d5c0a.jpg)
+
 - **⭐ Discovery Hostel**, Rua Benjamin Constant 26, Glória. Breakfast included; every dorm photo shows wooden bunks with white curtains; lounge, patio and a big kitchen. Booking 9.2 from 1,001 reviews (8% below 7); Hostelworld 94% (1,899), atmosphere 91: social ("a good size to make friends"), not a party hostel. Rooms next to the bar area are noisy until the 23:00 quiet hour, and showers are small with queues. Flexible rates $84 (9-bed) / $99 (6-bed); Hostelworld ≈ $82.
 - **Copacabana Central Hostel**, Travessa Santa Margarida 23. Opened 2025–26: Booking 9.2 (114 reviews, 5% below 7), Hostelworld 96% (18). Kitchen, no bar; some street noise at night, so bring earplugs. ~700 m to the beach; 10-bed $54.
 - **Cocos Hostel Rio**, Copacabana. Capsule bunks, "half box, half curtain", each with a light, fan and socket; no parties. Booking 9.4, Hostelworld 98% (33). Bathrooms queue at busy times. 4-bed $127.

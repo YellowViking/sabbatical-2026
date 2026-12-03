@@ -4,7 +4,7 @@
 export default async (page) => {
   const ids = JSON.parse(process.env.IDS); const out = [];
   for (const id of ids) {
-    await page.setViewportSize({ width: 1300, height: 900 });
+    await page.setViewportSize({ width: +(process.env.VW || 1300), height: +(process.env.VH || 900) });
     await page.goto(`file://${process.env.DIR}/${id}.html`, { waitUntil: 'load' });
     await page.waitForFunction(() => [...document.images].every(i => i.complete), null, { timeout: 30000 }).catch(() => {});
     await page.waitForTimeout(+(process.env.WAIT || 500));

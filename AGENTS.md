@@ -124,6 +124,13 @@ Booking.com is not always the cheapest. In Białystok (6 Oct 2026), Chase Travel
    - **Location = travel time to the stop's plan, not only the score.** `tpl/bed-plan-map.py`: list the candidate beds and the plan's stops (mode, departure time, how many one-way trips). Route them all with `tpl/maps-directions-run.mjs`. You get each bed's total hours of travel over the stay, and a Google Maps image with each bed labelled "name · $price · hours".
      - Rio example: Discovery 11.3 h, Copacabana Central 11.9 h, Vila Urca 14.6 h. Vila Urca's 9.7 location score hid that it has no metro.
      - Put the map in the guide's *Where to sleep* section.
+   - **Neighbourhood first, then hostels near its stop** (user, 3 Dec 2026: "identify a neighbourhood … use transit stop / landmark or centre as guidance to search for hostels nearby"). Steps, in order (the method is described in `tpl/anchor-map.py`):
+     1. **Rank the anchors.** Score each candidate anchor (metro stop, landmark, centre) with `bed-plan-map.py`, passing the anchors as the "beds".
+     2. **Search Google Hotels around each good anchor.** `gh-anchor-url.sh '<fid>' '<name>' CI CO` builds the search URL: a `ts` (`gh-ts.py`) anchors it on the place with the dates and 1 adult, and `&qs=CAE4DQ` turns on the Hostels filter. Then run `U='[[label,url],…]' MAXMI=0.6 node pw.mjs tpl/gh-anchor-list.mjs`; cards are sorted by distance and say "X mi away". A free-text `q=hostels near …` returns "No results" and resets the search to 2 travellers.
+     3. **Walk each hostel to its anchor.** Route it with `maps-directions-run.mjs`, mode 2. Each walk minute costs about as many minutes as the plan has transit trips.
+     4. **Vet and draw.** Vet as above, then draw with `python3 tpl/anchor-map.py CFG DIR` and the `stop_map_shot.mjs` screenshot (`VH=1100` for tall maps).
+     - Rio, 3 Dec: Botafogo was the best stop at 10.1 h, but its passing hostels are 7 min away (Gaia 11.9 h). Discovery, 2 min from Glória (11.3 h), stayed the pick.
+     - Google Hotels' map also has a walk/drive reachability layer ("Toggle reachability layer", 15-min slider) for a quick look.
 2. **Booking.com** (with Genius) is the source for review distribution and the location score, which are the quality filters.
 3. **Chase Travel** (while the $100 hotel credit lasts). Create the search with **1 adult**, because the UI defaults to 2.
 4. **Expedia / Hotels.com / Priceline / Agoda** where Google omits them.
