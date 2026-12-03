@@ -3,8 +3,8 @@
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna / Arenal](la-fortuna.md) · [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) →
 
 > **Stop 32 · Day 78 → 80 · 2 nights**<br>
-> 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of Rincón de la Vieja<br>
-> 🛏️ **Hostel Pura Vida en Liberia**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
+> 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)<br>
+> 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
 > 🚌 **In:** La Fortuna → Tilarán → Cañas → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqj1Pap7uwjknMvXUBRXk34BPZkW1XMxEac1YcjgBMmV1vViSKB54mdhoVu7rBq7DXNwdqEOTUVOplkRuvTCxVthcehrpIq8uQh7Kfo-CX-3QHnqKZkqgfqiOpKK2EebU2s0Gqtg=w1200-h360-p-k-no" alt="A mud pool and dry forest in Rincón de la Vieja National Park" width="100%">
@@ -30,7 +30,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 | Day | Plan |
 |---|---|
 | **Day 78** | 🚌 La Fortuna → Tilarán → Cañas → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
-| **Day 79** | 🌋 **Rincón de la Vieja, Sector Las Pailas.** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop**, then the **La Cangreja waterfall** or the Cataratas Escondidas. Carry 3 L of water. |
+| **Day 79** | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090).** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m), then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja): 10.1 km return, +339 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m). Carry 3 L of water. |
 | **Day 80** | 🚌 Bus to the Nicaraguan border; pay the **$8 exit tax online** first. |
 
 ## 🔖 Book (one click)
@@ -41,16 +41,16 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **Hostel Pura Vida en Liberia** · bed in a mixed dorm; bunks with privacy curtains | **$28** ✅ 2 Dec | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **Hospedaje Dodero** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ 2 Dec | 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
-| Private alt | **Hotel Liberia** · single room | $152 ✅ 2 Dec | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** · bed in a mixed dorm; bunks with privacy curtains | **$28** ✅ 2 Dec | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ 2 Dec | 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
+| Private alt | **[Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6)** · single room | $152 ✅ 2 Dec | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | La Fortuna → Tilarán → Cañas → Liberia (no direct bus) | **Day 78**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the La Fortuna terminal (check the day before) |
-| ⚠️ Ticket | **Rincón de la Vieja, Las Pailas** (SINAC, online only; no cash or card at the gate) | **Day 79** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
+| In | La Fortuna → Tilarán → Cañas → Liberia (no direct bus) | **Day 78**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
+| ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 79** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
 | Park | Round-trip shuttle Liberia → the park gate | Day 79, leave by 07:00 | ≈ $25–40 | Liberia hostels/agencies |
 | ⚠️ Out | **Costa Rica land exit tax** | online, before leaving Liberia | $8 | see the [San Juan del Sur guide](san-juan-del-sur.md) |
 
@@ -69,15 +69,15 @@ No direct bus.
 - **Tilarán → Cañas:** weekdays 9 a day, 06:00–19:45; 1 h, ₡830 / $1.90.
 - **Cañas → Liberia (Reyna del Campo, route 524):** weekdays about every 30 min, 04:30–21:30; 1½ h, ₡1,990 / $4.50.
 - Both Cañas legs ≈ buscobus.co.cr (read 27 Nov), with the ARESEP fares in force since 28 Oct 2026.
-- **In all:** ≈ 4½–5½ h and $12–14 (AI lead + LP route; check the La Fortuna terminal the day before).
+- **In all:** ≈ 4½–5½ h and $12–14 (AI lead + LP route; check the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) the day before).
 - **Shuttle:** shared La Fortuna → Liberia ≈ $45–65, ~3 h (≈).
 - **Río Celeste on the way:** see the [La Fortuna guide](la-fortuna.md) (Cañas → Bijagua, long).
 
 ## 🛏️ Where to sleep
 
-**Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 80) and supermarkets. The lodges near the park (Curubandé, Hacienda Guachipelín, Rinconcito) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
+**Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 80) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
 
-All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Pura Vida passes both; no other Liberia hostel does.
+All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does.
 
 ### ⭐ Pick: Hostel Pura Vida en Liberia
 - **Room:** bed in a mixed dorm ("Mixed Dormitory Room").
@@ -95,28 +95,28 @@ All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booki
 - **Reviews:** HW **8.7 (2,456; 12.4 % < 7)**, newest 94–100 (Nov 2026).
 - **Where:** 100 m north of the main bus terminal.
 - **Checks:** shared kitchen with cooker; A/C rooms; **no bed curtains** ("the bunks didn't have curtains for privacy", Hostelworld Mar 2026); road noise on the street side.
-- **Hostelworld's other Liberia hostels:** Casa Mar (8.3/68, $45.20 incl. IVA), Sunset House (9.4 but 23 reviews, pool, 2.6 km out).
+- **Hostelworld's other Liberia hostels:** [Casa Mar](https://www.google.com/maps?ftid=0x8f757daf8b59f209:0x6b91813b3decd31a) (8.3/68, $45.20 incl. IVA), [Sunset House](https://www.google.com/maps?ftid=0x8f757da228970a19:0x1812289a56803f40) (9.4 but 23 reviews, pool, 2.6 km out).
 
 ### Private alt (location first): Hotel Liberia
 - Single room · Booking location **9.6** (score 8.7, 243 reviews, 8 % below 7) · **$152 for 2 nights** (room table, ✅ 2 Dec) · Booking.com · 0.65 km from the centre.
-- **Cheaper:** Casa Binisa, whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120** (✅ 2 Dec), 1.7 km out; Hospedaje Dodero's single (shared bath) $45.20 incl. IVA on Hostelworld.
+- **Cheaper:** Casa Binisa, whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120** (✅ 2 Dec), 1.7 km out; [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)'s single (shared bath) $45.20 incl. IVA on Hostelworld.
 
 ## 🌳 Things to do (outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoGxFjIP6m8X1NNQ7NdTwuDuf4tjo_5rlje58tz6esY0wqimp0rkAbFxYOu_RhTfrcRt-TmuuAg8crKvk5En6uW-gcaiPpv0c6Hd-WQbRRJhbeICHynq10pcSXNd9-hYOOUcL0=w640-h400-p-k-no" width="100%" alt="A grey mud pool below forested slopes on the Las Pailas loop"><br><b><a href="https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090">Las Pailas loop</a></b> · ≈ $16.95 · ~3.5–4 km · <a href="https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.7739423,-85.3499813&travelmode=driving">🚕 ≈ 1 h</a><br>Mud pots, fumaroles and the Volcancito. Tue–Sun 08:00–15:00; tickets online only.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPNRRmQAmD4dskouxc8VZfz2UbF5NoruDmM38BtdJXCwddKPSJob11RmTchI6u8Cl0nLsUPW_AnjjADnw1qRxgbrV9ay8DJjslfqwcitThFWahMmnzf3Qf-MTmg_rFquFskDGk=w640-h400-p-k-no" width="100%" alt="La Cangreja waterfall falling into a blue pool"><br><b><a href="https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c">La Cangreja waterfall</a></b> · same ticket · ≈ 10 km return<br>The longer trail after the loop; or the Cataratas Escondidas.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoGxFjIP6m8X1NNQ7NdTwuDuf4tjo_5rlje58tz6esY0wqimp0rkAbFxYOu_RhTfrcRt-TmuuAg8crKvk5En6uW-gcaiPpv0c6Hd-WQbRRJhbeICHynq10pcSXNd9-hYOOUcL0=w640-h400-p-k-no" width="100%" alt="A grey mud pool below forested slopes on the Las Pailas loop"><br><b><a href="https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090">Las Pailas loop</a></b> · ≈ $16.95 · 4 km · <a href="https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.7739423,-85.3499813&travelmode=driving">🚕 ≈ 1 h</a><br>Mud pots, fumaroles and the Volcancito. Tue–Sun 08:00–15:00; tickets online only. <a href="https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop">AllTrails</a> ★ 4.7: 4 km loop, +103 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPNRRmQAmD4dskouxc8VZfz2UbF5NoruDmM38BtdJXCwddKPSJob11RmTchI6u8Cl0nLsUPW_AnjjADnw1qRxgbrV9ay8DJjslfqwcitThFWahMmnzf3Qf-MTmg_rFquFskDGk=w640-h400-p-k-no" width="100%" alt="La Cangreja waterfall falling into a blue pool"><br><b><a href="https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c">La Cangreja waterfall</a></b> · same ticket · 10.1 km return<br>The longer trail after the loop; or the <a href="https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd">Cataratas Escondidas</a>. <a href="https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja">AllTrails</a> ★ 4.7: 10.1 km return, +339 m; Escondidas <a href="https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas">AllTrails</a> ★ 4.7: 8.5 km return, +476 m.</td>
 </tr>
 </table>
 
-- **Parque Nacional Rincón de la Vieja, Sector Las Pailas** (Day 79): **$15 + IVA ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's SICORE (no cash or card at the gate; LP).
-  - The **Las Pailas loop (~3.5–4 km)**: mud pots, fumaroles, the Volcancito.
-  - Then the **La Cangreja waterfall** trail (≈ 10 km return) or the Cataratas Escondidas.
+- **[Parque Nacional Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (Day 79): **$15 + IVA ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's SICORE (no cash or card at the gate; LP).
+  - The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m): mud pots, fumaroles, the Volcancito.
+  - Then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** trail (10.1 km return, +339 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja)) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m).
   - The crater trail is closed (active volcano; hike backlog + LP).
 - **Getting to the gate without a car:**
-  - Public bus Liberia → Curubandé (Tranbasa), weekdays **06:45**, 12:00, 17:15 (25 min, ₡1,130 / $2.50; ≈ buscobus.co.cr, read 27 Nov), stops ~10 km short of the gate (LP: "your accommodation can arrange further transport").
-  - Hacienda Guachipelín charges $1.60/person to use its private road (LP).
+  - Public bus Liberia → [Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440) (Tranbasa), weekdays **06:45**, 12:00, 17:15 (25 min, ₡1,130 / $2.50; ≈ buscobus.co.cr, read 27 Nov), stops ~10 km short of the gate (LP: "your accommodation can arrange further transport").
+  - [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193) charges $1.60/person to use its private road (LP).
   - **Practical:** a **round-trip shuttle from Liberia** (≈ $25–40, sold by Liberia hostels/agencies) or a taxi (≈ $40–50 each way). Leave by 07:00 to be at the gate at opening.
 
 ## 🍽️ Eat and drink
@@ -128,8 +128,8 @@ All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booki
 </tr>
 </table>
 
-- **Sodas** around the Liberia central market: casado ≈ ₡3,500–5,000 ($8–11) ≈.
-- **Soda Curubanda** in Curubandé (casados, tacos, fresh juices; LP) if you stop there.
+- **Sodas** around the [Liberia central market](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17): casado ≈ ₡3,500–5,000 ($8–11) ≈.
+- **[Soda Curubanda](https://www.google.com/maps?ftid=0x8f75651d584d014f:0x3b3b3cff32a451a5)** in [Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440) (casados, tacos, fresh juices; LP) if you stop there.
 - **Craft beer:** check nearer the time.
 
 ## ℹ️ Good to know

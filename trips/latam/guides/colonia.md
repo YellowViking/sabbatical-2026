@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 > **Day 25 · no night in Colonia · New Year's Day**<br>
 > 🏞️ A 4½-hour stopover in Colonia's UNESCO old town, then the ferry across the Río de la Plata and a night bus to Córdoba<br>
 > 🛏️ No bed: you sleep on the night bus (cama, ≈ $44–48)<br>
-> 🚌 **In:** COT from Montevideo, 09:30 → 12:20 · **Out:** Colonia Express 18:00 → Buenos Aires 19:15, then Retiro → Córdoba 21:00 or 22:20
+> 🚌 **In:** COT from Montevideo, 09:30 → 12:20 · **Out:** Colonia Express 18:00 → Buenos Aires 19:15, then [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba 21:00 or 22:20
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R9vabzSWFp7OTXiuNiB8kfc39X2Ex0-Lgw5oA31WWQjOX-EmMVu92N5yy0aRRe7rK1WfoIl8HIk8rMRu0dPh1HuVR-e7KC48yUOZ1pMCwwgV5yECXe7wLbMD6ayu0AiVNl28mNW0KI0wl1=w1200-h360-p-k-no" alt="The Río de la Plata and Colonia's port seen from the top of the lighthouse" width="100%">
 
@@ -19,7 +19,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 ![Map of central Buenos Aires: the Buquebus terminal at Dársena Norte and the Retiro bus terminal](img/colonia-buenos-aires-map-6abaaa3c.jpg)
 
-**Buenos Aires:** **N** [Buquebus, Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa) (15-min walk to Retiro) · **R** [Retiro bus terminal. Colonia Express lands at **Dársena Sur](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321)** (Av. Pedro de Mendoza, at the La Boca edge), towards the bottom of this map, ≈ 20 min by taxi to Retiro.
+**Buenos Aires:** **N** [Buquebus, Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa) (15-min walk to Retiro) · **R** [Retiro bus terminal](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321). Colonia Express lands at **[Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)** (Av. Pedro de Mendoza, at the La Boca edge), towards the bottom of this map, ≈ 20 min by taxi to Retiro.
 
 **Open the live map:** [Colonia old town](https://www.google.com/maps/@-34.4720,-57.8480,16z) · [Rambla to Real de San Carlos](https://www.google.com/maps/@-34.4560,-57.8560,14z) · [Buenos Aires port](https://www.google.com/maps/@-34.6050,-58.3700,13z)
 
@@ -27,12 +27,12 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 | Time | Plan |
 |---|---|
-| **Before 09:30** | 🚶 Walk the 2.5 km (30 min) from MedioMundo to Tres Cruces: there are no city buses on Day 25. |
-| **09:30 → 12:20** | 🚌 **COT** Tres Cruces → Colonia. |
-| **12:20 → 17:00** | 🏛️ **Barrio Histórico** walk (all free), a picnic on the Rambla, the lighthouse if you like. ⚠ Sort out the bag first (see Good to know). |
+| **Before 09:30** | 🚶 Walk the 2.5 km (30 min) from [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) to [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36): there are no city buses on Day 25. |
+| **09:30 → 12:20** | 🚌 **COT** [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia. |
+| **12:20 → 17:00** | 🏛️ **[Barrio Histórico](https://www.google.com/maps?ftid=0x95a3125cfa088505:0x5ba54b84897c4e68)** walk (all free), a picnic on the [Rambla](https://www.google.com/maps?ftid=0x95a312f1d7b062fd:0xe096ed9cf6f8b48e), the [lighthouse](https://www.google.com/maps?ftid=0x95a3125cb88d65e7:0x677c7ec2aa26e4c8) if you like. ⚠ Sort out the bag first (see Good to know). |
 | **≈ 17:00** | ⛴️ Check in and clear joint immigration ≈ 1 h before the ferry. |
-| **18:00 → 19:15** | ⛴️ **Colonia Express** to Buenos Aires (Dársena Sur), then a taxi or Uber to Retiro (≈ 20 min). |
-| **21:00 or 22:20** | 🚌 **Night bus** Retiro → Córdoba (Betel 21:00 → 06:00, or El Práctico 22:20 → 07:10). |
+| **18:00 → 19:15** | ⛴️ **Colonia Express** to Buenos Aires ([Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)), then a taxi or Uber to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) (≈ 20 min). |
+| **21:00 or 22:20** | 🚌 **Night bus** [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba (Betel 21:00 → 06:00, or El Práctico 22:20 → 07:10). |
 
 ## 🔖 Book (one click)
 
@@ -42,21 +42,21 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **COT** · Tres Cruces → Colonia | **Day 25 09:30 → 12:20** (or 11:30 → 14:20) | UYU 579 ≈ **$14** | [COT](https://www.cot.com.uy/) |
-| ⛴️ Ferry | **Colonia Express** · Colonia → Buenos Aires (Dársena Sur), "Super Económica" | **18:00 → 19:15** (or 20:15 if you take the later COT) | UYU 1,943 ≈ **$48** ✅ | [Colonia Express](https://book.coloniaexpress.com/) |
-| ⛴️ Ferry, alt | **Buquebus** · Colonia → Buenos Aires (Dársena Norte) | 17:01 → 18:16 | UYU 2,198 ≈ $54 ✅ | [Buquebus](https://www.buquebus.com/uy) |
+| In | **COT** · [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia | **Day 25 09:30 → 12:20** (or 11:30 → 14:20) | UYU 579 ≈ **$14** | [COT](https://www.cot.com.uy/) |
+| ⛴️ Ferry | **Colonia Express** · Colonia → Buenos Aires ([Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)), "Super Económica" | **18:00 → 19:15** (or 20:15 if you take the later COT) | UYU 1,943 ≈ **$48** ✅ | [Colonia Express](https://book.coloniaexpress.com/) |
+| ⛴️ Ferry, alt | **Buquebus** · Colonia → Buenos Aires ([Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa)) | 17:01 → 18:16 | UYU 2,198 ≈ $54 ✅ | [Buquebus](https://www.buquebus.com/uy) |
 | ⚠️ Fallback | **Colonia Express through-ticket** (bus + ferry) · Montevideo → Buenos Aires, no Colonia stopover | 12:45 → 17:30 | UYU 2,143 ≈ $53 ✅ | [Colonia Express](https://book.coloniaexpress.com/) |
-| 🚌 Night bus | **Betel** · Retiro → Córdoba, Cama Ejecutivo | 21:00 → 06:00 | ARS 75,000 ≈ **$48** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
-| 🚌 Night bus | **El Práctico** · Retiro → Córdoba, Cama Low Cost (the cheapest cama) | 22:20 → 07:10 | ARS 70,000 ≈ **$44** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
-| 🚌 Night bus | **General Urquiza** · Retiro → Córdoba, full Cama | 21:31 → 06:30 | ARS 116,400 ≈ $74 ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
+| 🚌 Night bus | **Betel** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Ejecutivo | 21:00 → 06:00 | ARS 75,000 ≈ **$48** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
+| 🚌 Night bus | **El Práctico** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Low Cost (the cheapest cama) | 22:20 → 07:10 | ARS 70,000 ≈ **$44** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
+| 🚌 Night bus | **General Urquiza** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, full Cama | 21:31 → 06:30 | ARS 116,400 ≈ $74 ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
 | 🎆 Shift | Night bus Buenos Aires → Córdoba **Day 26** (38 departures on Plataforma10 on 25 Nov; 30 on Day 25) | 21:00–23:05 | same fares | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/02-01-2027/_/1/0/0) |
 
 **Beds** (only if the day slips)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| 🎆 If Day 25 doesn't work | **MedioMundo Hostel**, Montevideo · Day 25 → 26, then this plan on Day 26 | $25.24 (HW) ✅ | 9.4 | see the [Montevideo guide](montevideo.md) | Hostelworld |
-| 🎆 New Year in Colonia instead | **Casarão Sacramento Hostel**, Colonia · bed in an 8-bed mixed dorm, 30 Dec → 1 Jan (replaces Montevideo's New Year and this morning's bus) | $40 | 9.8 | 🚶 7 min (450 m) from Colonia's bus terminal; old town 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.4726414,-57.8425142&destination=-34.472580,-57.847469&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/casarao-sacramento-hostel-amp-suites.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| 🎆 If Day 25 doesn't work | **[MedioMundo Hostel](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b)**, Montevideo · Day 25 → 26, then this plan on Day 26 | $25.24 (HW) ✅ | 9.4 | see the [Montevideo guide](montevideo.md) | Hostelworld |
+| 🎆 New Year in Colonia instead | **[Casarão Sacramento Hostel](https://www.google.com/maps?ftid=0x95a313af76225f29:0xb265d8d82ca13cd9)**, Colonia · bed in an 8-bed mixed dorm, 30 Dec → 1 Jan (replaces Montevideo's New Year and this morning's bus) | $40 | 9.8 | 🚶 7 min (450 m) from Colonia's bus terminal; old town 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.4726414,-57.8425142&destination=-34.472580,-57.847469&travelmode=walking) | [Booking](https://www.booking.com/hotel/uy/casarao-sacramento-hostel-amp-suites.html?checkin=2026-12-30&checkout=2027-01-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 <details><summary>How to read these tables</summary>
 
@@ -69,8 +69,8 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 
 ## 🚌 Getting here: Montevideo → Colonia, Day 25
 
-- **COT 09:30 Tres Cruces → Colonia 12:20** · UYU 579 ≈ **$14**.
-- **Walk the 2.5 km to Tres Cruces,** because there are no city buses on Day 25.
+- **COT 09:30 [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia 12:20** · UYU 579 ≈ **$14**.
+- **Walk the 2.5 km to [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36),** because there are no city buses on Day 25.
 - **If holiday service has cut the morning buses,** take the 11:30 → 14:20 and the 20:15 ferry.
 - **If COT isn't running at all,** use the **Colonia Express through-ticket** (Montevideo 12:45 → Buenos Aires 17:30, UYU 2,143 ≈ $53, ✅ on sale for Day 25). That loses the stopover but keeps the night bus.
 
@@ -80,20 +80,20 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 
 ### 🎆 Holiday backups
 - **Shift the whole day to Sat 2 Jan** if 1 Jan doesn't work (e.g. the holiday bus doesn't run).
-  - It costs **one more Montevideo night**: MedioMundo has beds on Day 25 at **$25.24 on HW** ✅.
+  - It costs **one more Montevideo night**: [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) has beds on Day 25 at **$25.24 on HW** ✅.
   - You arrive in Córdoba on Day 27, eating a day of the 12 spare.
-- **New Year in Colonia** instead of Montevideo: Casarão Sacramento, dorm, location 9.8, $40. It removes the 1 Jan bus (see the [Montevideo guide](montevideo.md)).
+- **New Year in Colonia** instead of Montevideo: [Casarão Sacramento](https://www.google.com/maps?ftid=0x95a313af76225f29:0xb265d8d82ca13cd9), dorm, location 9.8, $40. It removes the 1 Jan bus (see the [Montevideo guide](montevideo.md)).
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNTqc7LYmn58JDtQnUCEQ2lUPe-lUTlCOOTbupNJciULFoH1fJms0UayUfqkn4558EoKDgLw_BwUY3JcaUs1VEQf_frgaBzrScPhTfJ3dawV_CtVFxAnyF23hSGlgxJsbo2gaxuISClySg=w640-h400-p-k-no" width="100%" alt="The Portón de Campo, the stone gate in Colonia's old walls"><br><b><a href="https://www.google.com/maps?ftid=0x95a313e7eb031f6d:0x962d5ee292ed96e4">Portón de Campo</a></b> and the old walls · free<br>The way into the Barrio Histórico (UNESCO), 500 m from the terminals.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNTqc7LYmn58JDtQnUCEQ2lUPe-lUTlCOOTbupNJciULFoH1fJms0UayUfqkn4558EoKDgLw_BwUY3JcaUs1VEQf_frgaBzrScPhTfJ3dawV_CtVFxAnyF23hSGlgxJsbo2gaxuISClySg=w640-h400-p-k-no" width="100%" alt="The Portón de Campo, the stone gate in Colonia's old walls"><br><b><a href="https://www.google.com/maps?ftid=0x95a313e7eb031f6d:0x962d5ee292ed96e4">Portón de Campo</a></b> and the old walls · free<br>The way into the <a href="https://www.google.com/maps?ftid=0x95a3125cfa088505:0x5ba54b84897c4e68">Barrio Histórico</a> (UNESCO), 500 m from the terminals.</td>
 <td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Calle_de_los_Suspiros_towards_the_sea.JPG/500px-Calle_de_los_Suspiros_towards_the_sea.JPG" width="100%" alt="The cobbled Calle de los Suspiros running down to the river"><br><b><a href="https://www.google.com/maps?ftid=0x95a3125cd6d25039:0x212db478dc6ff074">Calle de los Suspiros</a></b> · free<br>The old town's famous cobbled lane.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBs73qCrBD34QyYOWuQAv0VIzGJY2pp29wzRzdHRbO263ArhOcen_ZNZ5aUA_MXkJ2VVSFIWkfx0jTvBEnRMeelk7OnZmnQVTNW7DTh-cczgzl2BYvwO9Bytb3j-6uAfj3QdM3ziuOM5vm=w640-h400-p-k-no" width="100%" alt="Plaza Mayor with its trees and the lighthouse behind"><br><b><a href="https://www.google.com/maps?ftid=0x95a3125cdcbfffff:0xdb753d8f7a0375eb">Plaza Mayor</a></b> · free<br>The main square of the Barrio Histórico.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TREsm-e-VSl0LUtVZG3RVzYTTT3Hiw3_irFBaXMzjVcg2oxi9eXxOwUbflijbbl7S-u5ckMA2-WMgYwqlMu7TjffzrddrMV6DoQ1H4GuEKqoSXTHowaPUViJJ9kPPhScLMLtlEaNTb1zY7=w640-h400-p-k-no" width="100%" alt="Colonia's white lighthouse"><br><b><a href="https://www.google.com/maps?ftid=0x95a3125cb88d65e7:0x677c7ec2aa26e4c8">Lighthouse climb</a></b> · small fee<br>Optional. The hero photo above is the view from the top. It stands in the San Francisco convent ruins; ≈ 10:30–13:00 and 14:00–sunset (LP).</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TBs73qCrBD34QyYOWuQAv0VIzGJY2pp29wzRzdHRbO263ArhOcen_ZNZ5aUA_MXkJ2VVSFIWkfx0jTvBEnRMeelk7OnZmnQVTNW7DTh-cczgzl2BYvwO9Bytb3j-6uAfj3QdM3ziuOM5vm=w640-h400-p-k-no" width="100%" alt="Plaza Mayor with its trees and the lighthouse behind"><br><b><a href="https://www.google.com/maps?ftid=0x95a3125cdcbfffff:0xdb753d8f7a0375eb">Plaza Mayor</a></b> · free<br>The main square of the <a href="https://www.google.com/maps?ftid=0x95a3125cfa088505:0x5ba54b84897c4e68">Barrio Histórico</a>.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TREsm-e-VSl0LUtVZG3RVzYTTT3Hiw3_irFBaXMzjVcg2oxi9eXxOwUbflijbbl7S-u5ckMA2-WMgYwqlMu7TjffzrddrMV6DoQ1H4GuEKqoSXTHowaPUViJJ9kPPhScLMLtlEaNTb1zY7=w640-h400-p-k-no" width="100%" alt="Colonia's white lighthouse"><br><b><a href="https://www.google.com/maps?ftid=0x95a3125cb88d65e7:0x677c7ec2aa26e4c8">Lighthouse climb</a></b> · small fee<br>Optional. The hero photo above is the view from the top. It stands in the <a href="https://www.google.com/maps?ftid=0x95a3125cc716267d:0xfb207e586da1d8f8">San Francisco convent ruins</a>; ≈ 10:30–13:00 and 14:00–sunset (LP).</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rv7zDsRPFMqHOecucfoqjDJSGrmehR2SWmnACInHZlc-cUtGzKGwzvJ4bHkM3ITmwbHE9XIEoy6KwlszmqQCIEL0ch85ykYnNwbxmsWZdavmGWlPYNK30EZ-d0fKndJM0oLE6-=w640-h400-p-k-no" width="100%" alt="The rocky shore of the Río de la Plata along Colonia's Rambla"><br><b><a href="https://www.google.com/maps?ftid=0x95a312f1d7b062fd:0xe096ed9cf6f8b48e">The Rambla</a></b> · free<br>The waterfront Rambla; eating is dear here, so picnic on it.</td>
@@ -102,27 +102,27 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 </table>
 
 **Barrio Histórico walk (UNESCO, all free):**
-- Portón de Campo and the old walls.
-- Calle de los Suspiros.
-- Plaza Mayor.
-- The ruins of the San Francisco convent.
-- The waterfront Rambla.
-- Also on LP's list: the **Paseo de San Gabriel** along the western waterfront, the **Puerto Viejo** (old port) and shady **Plaza de Armas** (Plaza Manuel Lobo) (LP).
-- Optional: the lighthouse climb (small fee; ≈ 10:30–13:00 and 14:00–sunset, closed over lunch (LP)).
-- If there's time, the Rambla walk (4–5 km) to the restored Plaza de Toros at Real de San Carlos ≈.
-  - Faster: **rent a bike** (LP: Thrifty, Av General Flores 172, by the hour), or take a local **COTUC bus** from Av General Flores to Real de San Carlos' beaches and bullring (LP).
+- [Portón de Campo](https://www.google.com/maps?ftid=0x95a313e7eb031f6d:0x962d5ee292ed96e4) and the old walls.
+- [Calle de los Suspiros](https://www.google.com/maps?ftid=0x95a3125cd6d25039:0x212db478dc6ff074).
+- [Plaza Mayor](https://www.google.com/maps?ftid=0x95a3125cdcbfffff:0xdb753d8f7a0375eb).
+- The [ruins of the San Francisco convent](https://www.google.com/maps?ftid=0x95a3125cc716267d:0xfb207e586da1d8f8).
+- The waterfront [Rambla](https://www.google.com/maps?ftid=0x95a312f1d7b062fd:0xe096ed9cf6f8b48e).
+- Also on LP's list: the **[Paseo de San Gabriel](https://www.google.com/maps?ftid=0x95a3125c7e44e9af:0x499f7d47a1796baf)** along the western waterfront, the **[Puerto Viejo](https://www.google.com/maps?ftid=0x95a3125ea7eb3019:0xf9dd48ba2799d74)** (old port) and shady **[Plaza de Armas](https://www.google.com/maps?ftid=0x95a3125d1d7382e7:0x5ee6672f132bbcc5)** (Plaza Manuel Lobo) (LP).
+- Optional: the [lighthouse](https://www.google.com/maps?ftid=0x95a3125cb88d65e7:0x677c7ec2aa26e4c8) climb (small fee; ≈ 10:30–13:00 and 14:00–sunset, closed over lunch (LP)).
+- If there's time, the [Rambla](https://www.google.com/maps?ftid=0x95a312f1d7b062fd:0xe096ed9cf6f8b48e) walk (4–5 km) to the restored [Plaza de Toros](https://www.google.com/maps?ftid=0x95a312d0b33bb5ff:0x70ccaa876da3e19b) at [Real de San Carlos](https://www.google.com/maps?ftid=0x95a3129410490909:0x38730ffad244294) ≈.
+  - Faster: **rent a bike** (LP: Thrifty, Av General Flores 172, by the hour), or take a local **COTUC bus** from Av General Flores to [Real de San Carlos](https://www.google.com/maps?ftid=0x95a3129410490909:0x38730ffad244294)' beaches and bullring (LP).
 
 **From Lonely Planet (not live-checked; New Year's Day hours may differ):**
-- **Museums:** one cheap combined ticket, sold at the Museo Municipal, covers the town's eight small historical museums, ≈ 11:15–16:30. Each closes one weekday: the **Museo Portugués is shut on Fridays**, so on Day 25; the Museo Municipal (whale skeleton, a 1762 scale model of the town) is open on Fridays (LP).
-- **Walking tours** leave from the municipal tourist office (Manuel Lobo 224) with local guides; paid, cheaper in Spanish (LP).
+- **Museums:** one cheap combined ticket, sold at the [Museo Municipal](https://www.google.com/maps?ftid=0x95a3125c95080c49:0x85d6146b77fea088), covers the town's eight small historical museums, ≈ 11:15–16:30. Each closes one weekday: the **[Museo Portugués](https://www.google.com/maps?ftid=0x95a3125cdac816d7:0xe63e0271ab7d6b4e) is shut on Fridays**, so on Day 25; the Museo Municipal (whale skeleton, a 1762 scale model of the town) is open on Fridays (LP).
+- **Walking tours** leave from the [municipal tourist office](https://www.google.com/maps?ftid=0x95a3138538ac2f91:0xb229dc43eda6d273) (Manuel Lobo 224) with local guides; paid, cheaper in Spanish (LP).
 
 ## 🍽️ Eat and drink
 
-- **Eating is dear here,** so picnic on the Rambla.
+- **Eating is dear here,** so picnic on the [Rambla](https://www.google.com/maps?ftid=0x95a312f1d7b062fd:0xe096ed9cf6f8b48e).
 - **If you do sit down (LP; all may close on Day 25 ≈):**
-  - **Lentas Maravillas** (Santa Rita 61; ≈ Wed–Mon 12:30–19:30): a cosy café with river views; soups, sandwiches and homemade lemonade (LP).
-  - **Buen Suspiro** (Calle de los Suspiros 92; ≈ Wed–Mon from 11:00): *picadas*, boards of local cheese and cold cuts, with Uruguayan wine by the glass (LP).
-  - **Barbot** (Washington Barbot 160; ≈ from noon Fri–Sun): a brewpub with ≈ 15 house beers and a four-beer tasting set (LP).
+  - **[Lentas Maravillas](https://www.google.com/maps?ftid=0x95a3125c1205fe83:0xe208a8332a292bec)** (Santa Rita 61; ≈ Wed–Mon 12:30–19:30): a cosy café with river views; soups, sandwiches and homemade lemonade (LP).
+  - **[Buen Suspiro](https://www.google.com/maps?ftid=0x95a3125cd81e66af:0x846de6cc2a4dd0aa)** (Calle de los Suspiros 92; ≈ Wed–Mon from 11:00): *picadas*, boards of local cheese and cold cuts, with Uruguayan wine by the glass (LP).
+  - **[Barbot](https://www.google.com/maps?ftid=0x95a3125d5fa94ab1:0x6fe490a74013acfb)** (Washington Barbot 160; ≈ from noon Fri–Sun): a brewpub with ≈ 15 house beers and a four-beer tasting set (LP).
   - **Don Joaquín** (Neapolitan pizza) opens only in the evening, after the ferry leaves (LP).
 
 ## ℹ️ Good to know
@@ -130,12 +130,12 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
   - A Tripadvisor report (Dec 2022) says the bus terminal's guardaequipaje has closed.
   - An independent port guide (3 Nov 2026) finds no official storage in the ferry terminal.
   - Pre-book a **Radical Storage / Qeepl** partner near the terminals (from ≈ $4/day, bookable online), or carry only a light pack.
-  - LP (2019) lists **left-luggage lockers at the BIT Welcome Center** (Odriozola 434, opposite the port, ≈ 09:00–18:00; also tourist information) and storage at the bus terminal (LP). The terminal one is reportedly gone, so ask at BIT first ≈.
+  - LP (2019) lists **left-luggage lockers at the [BIT Welcome Center](https://www.google.com/maps?ftid=0x95a312685f20e893:0x93a11a9c409f1ea5)** (Odriozola 434, opposite the port, ≈ 09:00–18:00; also tourist information) and storage at the bus terminal (LP). The terminal one is reportedly gone, so ask at BIT first ≈.
 - **The bus and ferry terminals are next to each other,** 500 m from the old town. ATMs line Av General Flores (LP).
 - **Ferry check-in:** check in and clear joint immigration ≈ 1 h before.
 - **Which ferry:**
-  - Buquebus lands at **Dársena Norte**, a 15-min walk to Retiro.
-  - Colonia Express lands at **Dársena Sur** (Av. Pedro de Mendoza, La Boca edge), ≈ 20 min by taxi or Uber to Retiro (≈ ARS 9–12k, $6–8 ≈).
+  - Buquebus lands at **[Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa)**, a 15-min walk to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321).
+  - Colonia Express lands at **[Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)** (Av. Pedro de Mendoza, La Boca edge), ≈ 20 min by taxi or Uber to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) (≈ ARS 9–12k, $6–8 ≈).
   - The two cost about the same once you add the taxi, so pick Colonia Express for the extra hour in Colonia, or Buquebus for less hassle.
 
 ## 🚌 Leaving: Buenos Aires → Córdoba, Day 25 → 26
@@ -151,8 +151,8 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 
 - **When:** e.g. the holiday bus doesn't run.
 - **Ferries on Day 26:** Colonia Express sails at 10:00, 12:55, 15:30, 18:00, 19:30, 22:00 and 23:30 (UYU 1,943–2,508); Buquebus at 11:20, 13:30, 17:01 and 22:40.
-- **Night buses on Day 26:** Plataforma10 shows Retiro → Córdoba buses at 21:00–23:05 at the same fares ([Plataforma10, Day 26](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/02-01-2027/_/1/0/0)).
-- **Cost:** one more Montevideo night (MedioMundo has beds on Day 25 at $25.24 on HW ✅), and you arrive in Córdoba on Day 27, eating a day of the 12 spare.
+- **Night buses on Day 26:** Plataforma10 shows [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba buses at 21:00–23:05 at the same fares ([Plataforma10, Day 26](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/02-01-2027/_/1/0/0)).
+- **Cost:** one more Montevideo night ([MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) has beds on Day 25 at $25.24 on HW ✅), and you arrive in Córdoba on Day 27, eating a day of the 12 spare.
 
 </details>
 

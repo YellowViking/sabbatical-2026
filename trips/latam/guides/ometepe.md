@@ -4,8 +4,8 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 34 · Day 82 → 85 · 3 nights**<br>
 > 🏞️ Twin-volcano island in Lake Nicaragua; climb Volcán Concepción from Moyogalpa<br>
-> 🛏️ **Casa Caimana**, a private double with its own bathroom in a family guesthouse with a garden, 14 min on foot from the port, $26 for 3 nights (location 9.0, ✅ 2 Dec)<br>
-> 🚌 **In:** bus to Rivas + ferry San Jorge → Moyogalpa, Day 82 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 85
+> 🛏️ **[Casa Caimana](https://www.google.com/maps?ftid=0x8f745b4ce9054d81:0x6e1b38f1437d5b)**, a private double with its own bathroom in a family guesthouse with a garden, 14 min on foot from the port, $26 for 3 nights (location 9.0, ✅ 2 Dec)<br>
+> 🚌 **In:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) + ferry [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a), Day 82 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 85
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNqfuifD5gmjptUngsU_O0ULeSapCuKEa9JWQJFMe7HDfOXGj8PLM-EYeEqna80k5uetV3T8iBHGn98aYuDsTwjJGUIHyzUjOmXqbCKs8ygbT5OO3rGppz4BivqFArx8g02aPF=w1200-h360-p-k-no" alt="Volcán Concepción rising from Lake Nicaragua" width="100%">
 
@@ -29,10 +29,10 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 82** | 🚌 San Juan del Sur → Rivas → San Jorge → ⛴️ ferry to **Moyogalpa** (≈ 3 h). Walk 7 min to the guest house. **Book the Concepción guide today** for tomorrow (Day 83, a Sunday). 🌅 Sunset at **Punta Jesús María** (free). |
-| **Day 83** | 🌋 **Volcán Concepción** with a guide: meet ~04:00–05:00, 8–10 h return. Take 3 L of water. |
-| **Day 84** | 🛵 Scooter day: **Ojo de Agua** spring pool (small fee) and **Playa Santo Domingo** (free). |
-| **Day 85** | ⛴️ Morning ferry (≤ 09:00) to San Jorge → 🚌 Rivas → **Granada**. |
+| **Day 82** | 🚌 San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ⛴️ ferry to **[Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** (≈ 3 h). Walk 7 min to the guest house. **Book the Concepción guide today** for tomorrow (Day 83, a Sunday). 🌅 Sunset at **[Punta Jesús María](https://www.google.com/maps?ftid=0x8f745a63e35d0e15:0xbee2a3aa7c785c12)** (free). |
+| **Day 83** | 🌋 **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)** ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion): 13.5 km return, +1,475 m) with a guide: meet ~04:00–05:00, 8–10 h return. Take 3 L of water. |
+| **Day 84** | 🛵 Scooter day: **[Ojo de Agua](https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286)** spring pool (small fee) and **[Playa Santo Domingo](https://www.google.com/maps?ftid=0x8f74f7731750dd33:0x35d7eef1139f9226)** (free). |
+| **Day 85** | ⛴️ Morning ferry (≤ 09:00) to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → 🚌 [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → **Granada**. |
 
 ## 🔖 Book (one click)
 
@@ -42,20 +42,20 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the ferry port | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec, ranking v2) | **Casa Caimana** · private double with its own bathroom (fan); garden with hammocks, kitchen use on request | **$26** ✅ 2 Dec (Genius price; $29 without) | 9.0 | 🚶 14 min (850 m) from Moyogalpa port; centre ≈ 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5377779,-85.695512&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-caimana.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup (A/C, kitchen) | **Hospedaje Central** · private single room with its own bathroom and A/C; guest kitchen, big communal area (the pick until the v2 re-rank) | $45 ✅ 2 Dec | 9.4 | 🚶 8 min (500 m) from Moyogalpa port; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.539421,-85.6976708&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hospedaje-central.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup 2 | **Guest House Nena** · private double (the pick until 2 Dec) | $36 ✅ 2 Dec | 9.3 | 🚶 7 min (450 m) from Moyogalpa port; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5416810327774,-85.6979298591614&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Dorm option | **Nómadas Hostel** · bed in a mixed dorm (curtains not verified) | $31 ✅ 2 Dec | 9.2 | 🚶 9 min (600 m) from the Moyogalpa ferry pier; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.537611,-85.698511&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec, ranking v2) | **[Casa Caimana](https://www.google.com/maps?ftid=0x8f745b4ce9054d81:0x6e1b38f1437d5b)** · private double with its own bathroom (fan); garden with hammocks, kitchen use on request | **$26** ✅ 2 Dec (Genius price; $29 without) | 9.0 | 🚶 14 min (850 m) from Moyogalpa port; centre ≈ 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5377779,-85.695512&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-caimana.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup (A/C, kitchen) | **[Hospedaje Central](https://www.google.com/maps?ftid=0x8f745bcce93561e1:0x9b66e3e0525cbde)** · private single room with its own bathroom and A/C; guest kitchen, big communal area (the pick until the v2 re-rank) | $45 ✅ 2 Dec | 9.4 | 🚶 8 min (500 m) from Moyogalpa port; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.539421,-85.6976708&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hospedaje-central.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup 2 | **[Guest House Nena](https://www.google.com/maps?ftid=0x8f745bcc5724a087:0xafb963db0c8581fa)** · private double (the pick until 2 Dec) | $36 ✅ 2 Dec | 9.3 | 🚶 7 min (450 m) from Moyogalpa port; centre 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5416810327774,-85.6979298591614&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/guest-house-nena.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Dorm option | **[Nómadas Hostel](https://www.google.com/maps?ftid=0x8f745bfa77eaad6f:0x53da9ceed26216ac)** · bed in a mixed dorm (curtains not verified) | $31 ✅ 2 Dec | 9.2 | 🚶 9 min (600 m) from the Moyogalpa ferry pier; centre 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.537611,-85.698511&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/nomadas-hostel.html?checkin=2027-02-27&checkout=2027-03-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and curtains are only a tie-breaker. Casa Caimana's private double ($26, 9.2 reviews) is still cheaper than every passing dorm in Moyogalpa (Hospedaje Central and Soma $30, Nómadas $31), so it stays. Hostal Siero's dorm ($24) has 14 % of reviews below 7; Mamacita Cafe House's 10-bed dorm ($18, location 9.0) has only 7 reviews, outdoor cold showers and toilets, so it's a budget fallback, not the pick.
+**Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and curtains are only a tie-breaker. Casa Caimana's private double ($26, 9.2 reviews) is still cheaper than every passing dorm in Moyogalpa (Hospedaje Central and [Soma](https://www.google.com/maps?ftid=0x8f745bce6c8a46c3:0x640c82cb649bc7c9) $30, Nómadas $31), so it stays. [Hostal Siero](https://www.google.com/maps?ftid=0x8f745bccf8d620b3:0x2b79f5a871673620)'s dorm ($24) has 14 % of reviews below 7; [Mamacita Cafe House](https://www.google.com/maps?ftid=0x8f745a32e3272973:0x418717ff16d70286)'s 10-bed dorm ($18, location 9.0) has only 7 reviews, outdoor cold showers and toilets, so it's a budget fallback, not the pick.
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Bus San Juan del Sur → Rivas, taxi to San Jorge, **ferry San Jorge → Moyogalpa** | **Day 82**, ferries 07:00–17:45 (~70 min) | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
-| ⚠️ Tour | **Volcán Concepción**, guide mandatory | **Day 83**, meet ~04:00–05:00 | ≈ $25–35 + ≈ $3 | hostels / local guides in Moyogalpa (book on arrival) |
-| Out | **Ferry Moyogalpa → San Jorge**, then Rivas → Granada | **Day 85**, a morning ferry (≤ 09:00) | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| In | Bus San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), **ferry San Jorge → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** | **Day 82**, ferries 07:00–17:45 (~70 min) | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| ⚠️ Tour | **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)**, guide mandatory | **Day 83**, meet ~04:00–05:00 | ≈ $25–35 + ≈ $3 | hostels / local guides in Moyogalpa (book on arrival) |
+| Out | **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)**, then [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → Granada | **Day 85**, a morning ferry (≤ 09:00) | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
 
 <details><summary>How to read these tables</summary>
 
@@ -67,22 +67,22 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🚌 Getting here: San Juan del Sur → Rivas → San Jorge → Moyogalpa, Day 82
 
-- **San Juan del Sur → Rivas** bus: frequent, ~45 min, ≈ C$30–40.
-- **Rivas → San Jorge port:** taxi or colectivo, 5 km (≈ C$20–30 shared).
-- **Ferry San Jorge → Moyogalpa,** ~70 min:
+- **San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac)** bus: frequent, ~45 min, ≈ C$30–40.
+- **[Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge port](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b):** taxi or colectivo, 5 km (≈ C$20–30 shared).
+- **Ferry [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a),** ~70 min:
   - **07:00, 07:45, 08:30, 09:00, 10:30, 11:00 (lancha), 12:00, 12:30 (lancha), 13:30, 14:30, 15:30 (lancha), 16:00, 17:00 (lancha), 17:45**.
   - **C$50 ferry / C$35–45 lancha** (≈ $1–1.40) + a small port tax.
   - ≈ Source: ometepeislandinfo.com (third-party but detailed). A couple of lanchas don't run on Sundays.
   - Prefer the big ferries if the lake is windy (February afternoons).
-- **To the bed:** Casa Caimana is 🚶 14 min (850 m) from the Moyogalpa ferry pier ([route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5377779,-85.695512&travelmode=walking)).
+- **To the bed:** [Casa Caimana](https://www.google.com/maps?ftid=0x8f745b4ce9054d81:0x6e1b38f1437d5b) is 🚶 14 min (850 m) from the [Moyogalpa ferry pier](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) ([route](https://www.google.com/maps/dir/?api=1&origin=11.540645,-85.7013423&destination=11.5377779,-85.695512&travelmode=walking)).
 - **Total ≈ 3 h, ≈ $4–5.**
 
 ## 🛏️ Where to sleep
 
 **Base: Moyogalpa (or just north of it), not Balgüe/Mérida.**
-- The ferry lands there, and Concepción's trailhead (La Flor / La Concepción hamlet) is ~15 min away (LP; Epic Hikes says stay in Moyogalpa for Concepción).
-- Maderas is a long bus ride away, so do Maderas only if you skip Concepción.
-- If you'd rather do Maderas + Ojo de Agua, base in Balgüe at **La Urraca Loca** (HW **9.8/645, 0 % < 7**, kitchen, curtains on lower bunks, quiet; $36 for 3 nights).
+- The ferry lands there, and [Concepción's trailhead](https://www.google.com/maps?ftid=0x8f7459efa47b0a6d:0x18dd6fb9550b6b61) (La Flor / La Concepción hamlet) is ~15 min away (LP; Epic Hikes says stay in Moyogalpa for Concepción).
+- [Maderas](https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae) is a long bus ride away, so do Maderas only if you skip [Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7).
+- If you'd rather do [Maderas](https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae) + [Ojo de Agua](https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286), base in Balgüe at **[La Urraca Loca](https://www.google.com/maps?ftid=0x8f74f0a9e7b911f3:0x3772949ae9da7ed4)** (HW **9.8/645, 0 % < 7**, kitchen, curtains on lower bunks, quiet; $36 for 3 nights).
 
 Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
 
@@ -90,7 +90,7 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 - **Unit:** private double room with its own bathroom, garden view and a patio (fan, no A/C).
 - **Price:** **$26 for 3 nights on Booking** with the Genius discount (✅ 2 Dec; $29 without it; breakfast $3 extra; free cancellation, pay at the property). Only one room was left at this price.
 - **Reviews:** Booking 9.2 (179; 2 % below 7), location **9.0**: "a short walk to the ferry terminal, supermarkets and restaurants in a quiet area".
-- **Where:** a quiet street on the east side of Moyogalpa, 🚶 14 min (850 m) from the port and 🚶 5 min from Hospedaje Central.
+- **Where:** a quiet street on the east side of Moyogalpa, 🚶 14 min (850 m) from the port and 🚶 5 min from [Hospedaje Central](https://www.google.com/maps?ftid=0x8f745bcce93561e1:0x9b66e3e0525cbde).
 - **Atmosphere:** a family guesthouse: "nice outdoor space with garden, hammocks and chairs" (Feb 2026); the family lets guests use the kitchen (Jul 2025, Aug 2026; "not always the cleanest").
 - ⚠️ **Heat:** the rooms have fans, not A/C, and one Aug 2026 review found the room "verrry hot". Roosters at dawn, like everywhere in town.
 
@@ -108,7 +108,7 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 - **Where:** 0.3 km from the port, 5 min on foot to the centre.
 - Family-run, very clean, bike rental. No guest kitchen.
 - ⚠️ The street-side room is loud (motorbikes) and the family is up from 6 am, so bring earplugs and ask for a back room.
-- **Others ≥ 9.0:** Hostal Siero (location 9.1, 8.3 with 14 % below 7), double with bathroom $32, roof terrace with volcano views; Ometepe House (location 9.5, 358 reviews), economy triple with shared bath, $60. **Nicer:** El Peregrino (9.5/309, location 9.3), double $68, with a big guest kitchen.
+- **Others ≥ 9.0:** [Hostal Siero](https://www.google.com/maps?ftid=0x8f745bccf8d620b3:0x2b79f5a871673620) (location 9.1, 8.3 with 14 % below 7), double with bathroom $32, roof terrace with volcano views; [Ometepe House](https://www.google.com/maps?ftid=0x8f745b8abf5b9977:0x3cdcbfc888ecf332) (location 9.5, 358 reviews), economy triple with shared bath, $60. **Nicer:** [El Peregrino](https://www.google.com/maps?ftid=0x8f745bdac4bc7faf:0x72958b32f788c371) (9.5/309, location 9.3), double $68, with a big guest kitchen.
 
 ### Dorm option: Nómadas Hostel (Moyogalpa)
 - Bed in a mixed dorm. **$31 for 3 nights on Booking** (free cancellation).
@@ -116,8 +116,8 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 - 350 m from the centre. Kitchen, hammocks; host Antonio gives island tips. A rooster and dogs nearby.
 
 ### Dropped 2 Dec (location below 9.0)
-- **Hostel Life is Good** (location 8.3; 1.7 km north of the port, no bed curtains) and **Rancho Tranquillo** (location 8.7; ~1 km north). Both are well reviewed but fail the 9.0 floor.
-- For a dorm with curtains on the island, the only verified one is **Raindance Hostel** in Santa Cruz (pod beds with privacy curtains; location 8.9), far from Concepción.
+- **[Hostel Life is Good](https://www.google.com/maps?ftid=0x8f745bcfd2c559b9:0x4207bebae83ae38c)** (location 8.3; 1.7 km north of the port, no bed curtains) and **[Rancho Tranquillo](https://www.google.com/maps?ftid=0x8f745baf46250ecf:0x976ac37055c801b0)** (location 8.7; ~1 km north). Both are well reviewed but fail the 9.0 floor.
+- For a dorm with curtains on the island, the only verified one is **[Raindance Hostel](https://www.google.com/maps?ftid=0x8f74f949b408139b:0xce39cd2a45d839d8)** in Santa Cruz (pod beds with privacy curtains; location 8.9), far from Concepción.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -128,25 +128,25 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QmXCuOIk846qQbef40YeTrVaRU3fKSWHNm9r2bnoErWH9eR8UcP-N-6QsaWpRRO1bRrv2aSEQxj5w0bf25-uEGJlgrkGP0j_6xK5mztoHWCzKAnhNDlEmzrKNCPudZYWNA5uNuIg=w640-h400-p-k-no" width="100%" alt="The Ojo de Agua spring pool in the forest"><br><b><a href="https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286">Ojo de Agua</a></b> · small fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5190588,-85.5669624&travelmode=driving">🚕 ≈ 35 min</a><br>A spring pool, on a scooter day.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ts1iPPwdz8FBGMdimd97oqdh1t8IQcYl3shZ3l3bkPZVIzTj8pKOVnmlj4ThFEUjzlzH2Np_w_Tc1JcNgvI_URk857ghV7pUvGf8hnvXdhHgmunj0zi8PuIf5kWKv3_uzKYN70-sePSdd5=w640-h400-p-k-no" width="100%" alt="The upper cone of Volcán Concepción"><br><b><a href="https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7">Volcán Concepción</a></b> (1,610 m) · ≈ $25–35 + ≈ $3 fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5397222,-85.6213889&travelmode=driving">🚕 ≈ 40 min</a><br>Guide mandatory. 8–10 h return, steep loose scree at the top. <b>Day 83.</b></td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ts1iPPwdz8FBGMdimd97oqdh1t8IQcYl3shZ3l3bkPZVIzTj8pKOVnmlj4ThFEUjzlzH2Np_w_Tc1JcNgvI_URk857ghV7pUvGf8hnvXdhHgmunj0zi8PuIf5kWKv3_uzKYN70-sePSdd5=w640-h400-p-k-no" width="100%" alt="The upper cone of Volcán Concepción"><br><b><a href="https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7">Volcán Concepción</a></b> (1,610 m) · ≈ $25–35 + ≈ $3 fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5397222,-85.6213889&travelmode=driving">🚕 ≈ 40 min</a><br>Guide mandatory. 8–10 h return, steep loose scree at the top. <b>Day 83.</b> <a href="https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion">AllTrails</a> ★ 4.7: 13.5 km return, +1,475 m.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Laguna_de_Maderas_by_ET.jpg/500px-Laguna_de_Maderas_by_ET.jpg" width="100%" alt="The crater lagoon of Volcán Maderas"><br><b><a href="https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae">Volcán Maderas</a></b> (1,394 m) · ≈ $20–30 + C$100 · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.446,-85.515&travelmode=driving">🚕 ≈ 1 h 16 min</a><br>The alternative: cloud forest and a crater lagoon (in the photo), muddy. 6–8 h.</td>
+<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Laguna_de_Maderas_by_ET.jpg/500px-Laguna_de_Maderas_by_ET.jpg" width="100%" alt="The crater lagoon of Volcán Maderas"><br><b><a href="https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae">Volcán Maderas</a></b> (1,394 m) · ≈ $20–30 + C$100 · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.446,-85.515&travelmode=driving">🚕 ≈ 1 h 16 min</a><br>The alternative: cloud forest and a crater lagoon (in the photo), muddy. 6–8 h. <a href="https://www.alltrails.com/trail/nicaragua/rivas/volcan-maderas-ruta-alternativa">AllTrails</a> ★ 4.4: 10.6 km return, +1,140 m.</td>
 <td width="50%" valign="top"></td>
 </tr>
 </table>
 
-**Volcán Concepción (1,610 m), guide mandatory:**
+**[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7) (1,610 m), guide mandatory:**
 - **Price:** ≈ **$25–35 per person** in a small group from Moyogalpa (hostels/local guides; AI lead) + a small reserve fee (≈ $3).
-- **Time:** **meet ~04:00–05:00**, 8–10 h return. Steep loose scree at the top.
+- **Time:** **meet ~04:00–05:00**, 8–10 h return ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion): 13.5 km return, +1,475 m). Steep loose scree at the top.
 - Guides check volcanic activity before leaving (Epic Hikes).
 - **Book the day you arrive** for Day 83. Take 3 L of water.
 
-**Volcán Maderas (1,394 m), the alternative:**
-- Cloud forest and a crater lagoon, muddy. 6–8 h.
+**[Volcán Maderas](https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae) (1,394 m), the alternative:**
+- Cloud forest and a crater lagoon, muddy. 6–8 h ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-maderas-ruta-alternativa): 10.6 km return, +1,140 m).
 - Guide required, ≈ $20–30 pp in a group + C$100 trail fee (AI lead); Hola Hola Tours $50 pp, min 2 (LP).
 
-**Free:** **Punta Jesús María** sandbar sunset (near Moyogalpa), Playa Santo Domingo. **Ojo de Agua** spring pool (small fee) on a scooter day.
+**Free:** **[Punta Jesús María](https://www.google.com/maps?ftid=0x8f745a63e35d0e15:0xbee2a3aa7c785c12)** sandbar sunset (near Moyogalpa), [Playa Santo Domingo](https://www.google.com/maps?ftid=0x8f74f7731750dd33:0x35d7eef1139f9226). **[Ojo de Agua](https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286)** spring pool (small fee) on a scooter day.
 
 ## 🍽️ Eat and drink
 
@@ -165,12 +165,12 @@ Craft beer: none known.
 
 ## ℹ️ Good to know
 - **Carry cash:** ATMs are only in Moyogalpa and Altagracia, and unreliable.
-- **Take 3 L of water** up Concepción.
+- **Take 3 L of water** up [Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7).
 - **Windy lake:** prefer the big ferries to the lanchas on February afternoons.
 
 ## 🚌 Leaving: Moyogalpa → San Jorge → Rivas → Granada, Day 85
 
-- **Ferry Moyogalpa → San Jorge:** 05:30, 06:00, 06:30 (lancha), 06:45, 07:00 (lancha), 09:00, 10:00, 11:00, 11:30, 12:30, 13:00 (lancha), 14:00, 15:00 (lancha), 16:00, 17:30 (≈ ometepeislandinfo.com).
+- **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b):** 05:30, 06:00, 06:30 (lancha), 06:45, 07:00 (lancha), 09:00, 10:00, 11:00, 11:30, 12:30, 13:00 (lancha), 14:00, 15:00 (lancha), 16:00, 17:30 (≈ ometepeislandinfo.com).
 - Take a **morning ferry (≤ 09:00)** for the better bus connections. Bus details are in the [Granada](granada.md) guide.
 
 ---
