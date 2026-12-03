@@ -118,6 +118,12 @@ A search card (Booking, Chase, Agoda) shows only the property's **cheapest unit*
 Booking.com is not always the cheapest. In Białystok (6 Oct 2026), Chase Travel was €30 cheaper on the same property. For each city, before recommending a bed:
 
 1. **Google Hotels first, as the index.** It lists Booking, Expedia, Hotels.com, Priceline, Agoda and the property's own site. Follow "Visit website" for direct rates.
+   - **Do this step; don't start from a Booking sweep (user, 3 Dec 2026: "why didn't you use google maps/hotel to index hostel selections?").** A Booking-only sweep misses properties that aren't on Booking, or that sit outside its price bands and score filter, and it misses cheaper own-site rates.
+   - **Tool:** `~/.local/share/cdp-tools/tpl/gh-hotels-list.mjs` (`Q='hostels in <city>' CI= CO= PAGES=20 HARD=400000`). Dates go in the URL; it clicks the traveller count down to 1 adult and pages the list. For each property it returns the per-night price for 1 guest, the Google rating and review count, and Google's location label. Rio, 3 Dec: 354 properties in about 4 min; three cheap hostels the Booking sweep had missed or mispriced, including Mango Tree's $40 Cloudbeds rate against $152 on Booking.
+   - Then price every seller with `tpl/mhp-run.mjs` (Google Maps; it also returns direct Cloudbeds links), and vet each property on Booking (`tpl/bk-names.mjs`, plus its review distribution).
+   - **Location = travel time to the stop's plan, not only the score.** `tpl/bed-plan-map.py`: list the candidate beds and the plan's stops (mode, departure time, how many one-way trips). Route them all with `tpl/maps-directions-run.mjs`. You get each bed's total hours of travel over the stay, and a Google Maps image with each bed labelled "name · $price · hours".
+     - Rio example: Discovery 11.3 h, Copacabana Central 11.9 h, Vila Urca 14.6 h. Vila Urca's 9.7 location score hid that it has no metro.
+     - Put the map in the guide's *Where to sleep* section.
 2. **Booking.com** (with Genius) is the source for review distribution and the location score, which are the quality filters.
 3. **Chase Travel** (while the $100 hotel credit lasts). Create the search with **1 adult**, because the UI defaults to 2.
 4. **Expedia / Hotels.com / Priceline / Agoda** where Google omits them.
