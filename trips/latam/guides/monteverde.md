@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 > **Stop 30 · Day 73 → 75 · 2 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal<br>
 > 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in an 8-bed mixed dorm with privacy curtains, $43 for 2 nights (location 9.7, ✅ 2 Dec)<br>
-> 🚌 **In:** Uvita → Quepos → Puntarenas → Santa Elena, Day 73 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 75 08:00
+> 🚌 **In:** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → Puntarenas → Santa Elena, Day 73 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 75 08:00
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGvQ0r7-N2u7WFd8k2tWQfCM52ZF02PP1qSYSdx31e1xj6Uk65Jaix1tOM5MCCVnIHnhY5X7d9NnqenS-IhRjbD2Ejm5Eiz5lJP33nQkpctiDvE8iYrICXWsO5R9qOh3oZOcZLhOModGsD=w1200-h360-p-k-no" alt="Mist in the canopy of the Santa Elena cloud forest" width="100%">
 
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 73** | 🚌 **05:15** Uvita → Quepos, **07:30** → Puntarenas, **13:20 Transmonteverde** → Santa Elena ~16:30. Book the jeep-boat-jeep the day you arrive. |
+| **Day 73** | 🚌 **05:15** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), **07:30** → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), **13:20 Transmonteverde** → Santa Elena ~16:30. Book the jeep-boat-jeep the day you arrive. |
 | **Day 74** | 🥾 **07:00 [Reserva Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/sendero-del-bajo-sendero-encantado): 4.7 km loop, +186 m) for birds and fewer people. Then the free **Ficus tree** and **[Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66)** (a view toward Arenal on clear days; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/sendero-cerro-amigos): 5.3 km return, +417 m). |
 | **Day 75** | 🚐 **08:00 jeep-boat-jeep** to La Fortuna. |
 
@@ -52,8 +52,8 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Grupo Blanco** · Uvita → Quepos | **Day 73 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | on the bus |
-| In | **Transportes Quepos–Puntarenas** · Quepos → Puntarenas | **07:30** → ~10:30 | ₡2,965 ($6.64) | tqpcr.com |
+| In | **Grupo Blanco** · Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) | **Day 73 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | on the bus |
+| In | **Transportes Quepos–Puntarenas** · [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) | **07:30** → ~10:30 | ₡2,965 ($6.64) | tqpcr.com |
 | ⚠️ In | **Transmonteverde route 625** · Puntarenas → Santa Elena | **13:20** (via Guacimal) → ~16:30 | ≈ ₡2,700–3,900 ($6–9) | [Transmonteverde](https://transmonteverde.com/) (seats sold online) |
 | Out | **Green Road** jeep-boat-jeep · Santa Elena → La Fortuna | **Day 75 08:00** | $45 | greenroadcr.com, details in the [La Fortuna guide](la-fortuna.md) |
 | Sight | [Reserva Bosque Nuboso Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9) | no booking needed for self-guided walks | ₡10,000 ($22.40) | [reservasantaelena.org](https://reservasantaelena.org/) |
@@ -70,8 +70,8 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 A long day: ~11–12 h door to door, ≈ $15.
 
-1. **Uvita 05:15 → Quepos ~07:15** (Grupo Blanco; other departures 11:30, 14:30, 16:00; ≈ ₡1,745 / $3.90) ✅ times on uvita.info (2026 schedule).
-2. **Quepos 07:30 → Puntarenas ~10:30** (Transportes Quepos–Puntarenas; also 04:35, 05:30, 11:00, 14:00, 15:30, 16:30, 18:00; **₡2,965 / $6.64**) ✅ tqpcr.com. If you miss the 07:30, the 11:00 arrives ~14:00.
+1. **Uvita 05:15 → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) ~07:15** (Grupo Blanco; other departures 11:30, 14:30, 16:00; ≈ ₡1,745 / $3.90) ✅ times on uvita.info (2026 schedule).
+2. **[Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) 07:30 → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ~10:30** (Transportes Quepos–Puntarenas; also 04:35, 05:30, 11:00, 14:00, 15:30, 16:30, 18:00; **₡2,965 / $6.64**) ✅ tqpcr.com. If you miss the 07:30, the 11:00 arrives ~14:00.
 3. **Puntarenas → Santa Elena (Monteverde), Transmonteverde route 625:** 08:30 (via Las Juntas), 13:20 (via Guacimal), 14:30 (via Las Juntas), 15:45 (via Lagartos), ~3–3½ h.
    - Seats sold online ✅ transmonteverde.com booking engine. Read again 27 Nov: the 13:20 via Guacimal runs midweek (listed for Wed 2 Dec, and Sat 5 / Sun 6 Dec too); Feb 2027 dates are not bookable yet.
    - Fare ≈ ₡2,700–3,900 ($6–9).

@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 > **Stop 32 · Day 78 → 80 · 2 nights**<br>
 > 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)<br>
 > 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
-> 🚌 **In:** La Fortuna → Tilarán → Cañas → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80
+> 🚌 **In:** La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqj1Pap7uwjknMvXUBRXk34BPZkW1XMxEac1YcjgBMmV1vViSKB54mdhoVu7rBq7DXNwdqEOTUVOplkRuvTCxVthcehrpIq8uQh7Kfo-CX-3QHnqKZkqgfqiOpKK2EebU2s0Gqtg=w1200-h360-p-k-no" alt="A mud pool and dry forest in Rincón de la Vieja National Park" width="100%">
 
@@ -29,7 +29,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 78** | 🚌 La Fortuna → Tilarán → Cañas → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
+| **Day 78** | 🚌 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
 | **Day 79** | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090).** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m), then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja): 10.1 km return, +339 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m). Carry 3 L of water. |
 | **Day 80** | 🚌 Bus to the Nicaraguan border; pay the **$8 exit tax online** first. |
 
@@ -49,7 +49,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | La Fortuna → Tilarán → Cañas → Liberia (no direct bus) | **Day 78**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
+| In | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (no direct bus) | **Day 78**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
 | ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 79** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
 | Park | Round-trip shuttle Liberia → the park gate | Day 79, leave by 07:00 | ≈ $25–40 | Liberia hostels/agencies |
 | ⚠️ Out | **Costa Rica land exit tax** | online, before leaving Liberia | $8 | see the [San Juan del Sur guide](san-juan-del-sur.md) |
@@ -65,9 +65,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ## 🚌 Getting here: La Fortuna → Tilarán → Cañas → Liberia, Day 78
 
 No direct bus.
-- **La Fortuna → Tilarán (Transpisa):** weekdays **08:00**, 12:15, 17:30; ≈ 2–2¾ h, ≈ ₡3,500 / $7.80 (times ≈ yoviajocr.com, read 27 Nov for a weekday).
-- **Tilarán → Cañas:** weekdays 9 a day, 06:00–19:45; 1 h, ₡830 / $1.90.
-- **Cañas → Liberia (Reyna del Campo, route 524):** weekdays about every 30 min, 04:30–21:30; 1½ h, ₡1,990 / $4.50.
+- **La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) (Transpisa):** weekdays **08:00**, 12:15, 17:30; ≈ 2–2¾ h, ≈ ₡3,500 / $7.80 (times ≈ yoviajocr.com, read 27 Nov for a weekday).
+- **[Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4):** weekdays 9 a day, 06:00–19:45; 1 h, ₡830 / $1.90.
+- **[Cañas](https://www.google.com/maps?ftid=0x8f9ffb4712e3a9fd:0x692ce8d63ea32d73) → Liberia (Reyna del Campo, route 524):** weekdays about every 30 min, 04:30–21:30; 1½ h, ₡1,990 / $4.50.
 - Both Cañas legs ≈ buscobus.co.cr (read 27 Nov), with the ARESEP fares in force since 28 Oct 2026.
 - **In all:** ≈ 4½–5½ h and $12–14 (AI lead + LP route; check the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) the day before).
 - **Shuttle:** shared La Fortuna → Liberia ≈ $45–65, ~3 h (≈).
@@ -99,7 +99,7 @@ All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booki
 
 ### Private alt (location first): Hotel Liberia
 - Single room · Booking location **9.6** (score 8.7, 243 reviews, 8 % below 7) · **$152 for 2 nights** (room table, ✅ 2 Dec) · Booking.com · 0.65 km from the centre.
-- **Cheaper:** Casa Binisa, whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120** (✅ 2 Dec), 1.7 km out; [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)'s single (shared bath) $45.20 incl. IVA on Hostelworld.
+- **Cheaper:** [Casa Binisa](https://www.google.com/maps/search/?api=1&query=10.6331567,-85.4218905), whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120** (✅ 2 Dec), 1.7 km out; [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)'s single (shared bath) $45.20 incl. IVA on Hostelworld.
 
 ## 🌳 Things to do (outdoors first)
 
