@@ -118,7 +118,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking l
 
 **Not chosen:**
 - **No bed curtains:** [Mahalo](https://www.google.com/maps?ftid=0x9c5de1b5a67389:0x12b07c8a0383747a) (location 9.4, $35, 3-tier bunks), [Pousada e Hostel Holandês](https://www.google.com/maps?ftid=0x9c5c05f8d09af5:0x962dc09e3e602a8d) (location 8.5: "dorms have no curtains"), [Refúgio](https://www.google.com/maps?ftid=0x9c5c0f3abbec0b:0xc7c94aab1d69c83c) ("no curtains in the dorms", Jul 2026).
-- Maresia Hostel (location 9.9) is women-only. [Aquário](https://www.google.com/maps?ftid=0x9c5c125c560767:0xa5fe173a891a0a5e) is a "Bar & Night Club"; [Harmoni](https://www.google.com/maps?ftid=0x9c5c0ed96d54b5:0x5ef04f591cd998bb) scores 51%.
+- [Aquário](https://www.google.com/maps?ftid=0x9c5c125c560767:0xa5fe173a891a0a5e) is a "Bar & Night Club"; [Harmoni](https://www.google.com/maps?ftid=0x9c5c0ed96d54b5:0x5ef04f591cd998bb) scores 51%.
 
 ## 🌳 Things to do (free and outdoors first)
 
