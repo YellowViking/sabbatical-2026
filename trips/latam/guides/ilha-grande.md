@@ -50,7 +50,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Costa Verde** Rio–Paraty bus, Novo Rio → Conceição de Jacareí (ask to get off) | **Day 5 07:00** → ≈ 09:00 (also 08:00, 09:00) | ≈ R$ 60 (fare to Jacareí not published) | [Costa Verde timetable](https://www.costaverdetransportes.com.br/linhas-horarios) · buy at Novo Rio |
+| In | **Costa Verde** Rio–Paraty bus, Novo Rio → Conceição de Jacareí (ask to get off) | **Day 5 07:00** → ≈ 09:00 (also 08:00, 09:00) | ≤ R$ 55 (Rio → Angra is R$ 55.40 with the boarding fee ✅ 3 Dec; Jacareí is short of Angra) | [Costa Verde timetable](https://www.costaverdetransportes.com.br/linhas-horarios) · buy at Novo Rio |
 | ⚠️ In | **Porto Real** flex boat, Cais Porto Real (Conceição de Jacareí) → Abraão | **09:30** → 09:50 (also 12:30, 14:00, 17:00) | R$ 65 one way (+ ≈ R$ 10.30 boarding fee) | [Porto Real](https://portorealilhagrande.com.br/travessias-flex-boat) · WhatsApp +55 24 99225 4922 |
 | Cheapest | Costa Verde 05:00 → Mangaratiba + **Barcas Rio** ferry 08:00 → Abraão 09:50 | Day 5 | R$ 78.49 ($13) | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
 | Out | **Barcas Rio** ferry Abraão → Angra | **Day 7 10:00** → ~11:45 | R$ 20.50 | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
