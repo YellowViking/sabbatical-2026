@@ -80,7 +80,7 @@ Live-checked on 24 Nov; again on 2 Dec. **Rule (user, 2 Dec, ranking v3): locati
 
 ### ⭐ Pick (v3, 2 Dec): El Shaddai Hostel e Pousada
 - **Unit:** a bed in a 6-bed mixed ensuite dorm, breakfast buffet included (a men's 4-bed ensuite dorm is $19.75 a night). R. Engenheiro Rebouças 306, Centro.
-- **Price:** **Hostelworld $32.32 for 2 nights** + Hostelworld's booking fee (2 Dec; taxes included; 15% deposit, the rest at the hostel, free cancellation to 17 Dec). Not on Booking; Agoda's lowest room was $42.
+- **Price:** **Hostelworld $32.32 for 2 nights** + Hostelworld's booking fee (2 Dec; taxes included; 15% deposit, the rest at the hostel, free cancellation to Day 10). Not on Booking; Agoda's lowest room was $42.
 - **Reviews:** Hostelworld 96% (1,587); location 96, cleanliness 98, atmosphere 85. None of its 40 newest reviews (Feb–Nov 2026) is below 70%.
 - **Where:** 🚶 10 min (650 m) from the TTU; 3.8 km from the Rodoviária Internacional (bus 45 to the TTU, or 🚕 ≈ 11 min). Village Iguassu is next door; The Lodge and 277 Craft Beer are 30 min on foot.
 - **Checks:**

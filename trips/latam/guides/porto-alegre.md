@@ -99,7 +99,7 @@ Porto Alegre has few hostels: 7 on Booking and 3 on Hostelworld with beds on the
 - Check-in 14:00–20:00 (tell the host your bus; it lands 14:25), out 08:00–11:00.
 
 ### Cheaper dorm option (−$3): Pousada&Hostellar
-- **Unit:** a bed in a 6-bed mixed dorm with single beds, not bunks; the room has its own kitchenette, a balcony and air-conditioning. **$27 for 2 nights on Booking** + 5% VAT (2 Dec; free cancellation until 23 Dec).
+- **Unit:** a bed in a 6-bed mixed dorm with single beds, not bunks; the room has its own kitchenette, a balcony and air-conditioning. **$27 for 2 nights on Booking** + 5% VAT (2 Dec; free cancellation until Day 16).
 - **Reviews:** only **21 on Booking**: 19 of them 9+, none below 7. Location **9.8**, cleanliness 9.7, staff 10; the host, Dona Ivone, is praised in most of them.
 - **Where:** off Av. Benjamin Constant in São Geraldo, between the airport and the centre. From the Rodoviária: 🚌 bus 6372 (22 min, ≈ 12 min of it on foot) or 🚕 10 min.
 - **Why not the pick:** Redenção, the Mercado and Cidade Baixa are each ≈ 20–30 min by bus. At R$5.30 (≈ $0.90) a ride, 3–4 extra rides cancel the saving, and buses run the Sunday timetable on Christmas Day. One review (Aug 2026) says the host must open the door herself; Wi-Fi is weak.

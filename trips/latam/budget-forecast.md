@@ -38,15 +38,15 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 | Brazil (Rio → Foz) | Day 1 → 14 | 13 | $196 | $17 | $6.0 | $5.5 | **$567** | 12 bed nights + 1 night bus; 2 Dec picks: Discovery $70, Balaio $41, Girassol $12, Lamparina $29, Matilda $11, El Shaddai ≈ $33 (Hostelworld, incl. fee) |
 | Brazil's south coast | Day 14 → 19 | 5 | $57 | $17 | $6.0 | $5.5 | **$200** | Night bus from Foz; Florianópolis (Mama Africa $27) and Porto Alegre over Christmas (private single at Espaço Semente $30: the cheaper dorm is out by the airport road) |
 | Uruguay | Day 19 → 25 | 6 | $150 | $22 | $9.0 | $6.5 | **$375** | Day 19 on the night bus to Chuí; Punta del Diablo Pueblo Arriba dorm $30, Cabo Polonio Albatros $70, New Year at MedioMundo $50 (no surcharge); + a taxi to Tres Cruces on 1 Jan |
-| Argentina | Day 25 → 41 | 16 | $265 | $17 | $6.6 | $4 | **$707** | 2 night buses; refuges ≈ $15 + ≈ $30 a night assumed + La Resolana $22; 2 Dec: Salta Marilian $24; privates in Cafayate $29 (same as a dorm bed), Tilcara flat $23, Purmamarca $31 and Iruya $37 (no dorm passes on reviews) |
+| Argentina | Day 25 → 41 | 16 | $264 | $17 | $6.6 | $4 | **$706** | 2 night buses; refuges ≈ $15 + ≈ $30 a night assumed + La Resolana $22; 3 Dec: Salta Casa Puka $22.88 + Hostelworld fee (atmosphere 100); privates in Cafayate $29 (same as a dorm bed), Tilcara flat $23, Purmamarca $31 and Iruya $37 (no dorm passes on reviews) |
 | Chile (San Pedro) | Day 41 → 45 | 4 | $73 | $24 | $9.5 | $7.5 | **$237** | desert-town markup; buy staples in Salta |
 | Uyuni jeep tour | Day 45 → 47 | 2 | — | — | $3.7 | $1 | **$9** | beds and meals are in the tour price |
 | Bolivia | Day 47 → 56 | 9 | $127 | $9 | $3.7 | $3 | **$268** | Potosí 2 nights ($57), Isla del Sol 1 night; La Paz pick now Raven $35 (2 Dec) |
-| Peru | Day 56 → 61 | 5 | $79 | $10.5 | $5.2 | $4 | **$178** | Puno is in Candelaria week: book Kantaya early; Arequipa now Way Kap $25 (2 Dec) |
+| Peru | Day 56 → 61 | 5 | $75 | $10.5 | $5.2 | $4 | **$174** | Puno is in Candelaria week: book Kantaya early; Arequipa now Lonko $21 (3 Dec; Way Kap $25 is the curtains option) |
 | Panama | Day 61 → 67 | 6 | $138 | $17 | $5.0 | $5.5 | **$286** | Carnaval in all three stops; El Machico $19 × 2, ONDA Boquete $99.76 on Agoda; the San Blas night and its meals are in the tour (above), so food counts 5 days |
 | Costa Rica | Day 67 → 80 | 13 | $294 | $22 | $7.5 | $7 | **$769** | San Gerardo $127 + ≈ $45 Base Crestones bunk (if a permit appears); 2 Dec picks: Uvita Karandi dorm $24, OutBox Inn $43, Alpha Arenal $27 |
 | Nicaragua | Day 80 → 94 | 14 | $190 | $10 | $3.1 | $3 | **$415** | 2 Dec: San Juan del Sur cabin $44 (no dorm passes), Ometepe double $26 (cheaper than any passing dorm); dorms at Apoyo (Coco Bay $14), Estelí (Melody 78 $42) and León (Casa Lula $33); Granada $14, airport $17 |
-| **Total** | | **93** | **$1,569** (≈ $17/night) | **$1,451** | **$543** | **$447** | **≈ $4,010** (≈ $43/day) | |
+| **Total** | | **93** | **$1,564** (≈ $17/night) | **$1,451** | **$543** | **$447** | **≈ $4,005** (≈ $43/day) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md), checked live on 24–25 Nov for the exact dates and 1 adult. Seven picks were swapped on 25 Nov for a location score ≥ 9.0, and Uvita is now booked via Booking (net +$25). Hostelworld adds a small booking fee, and Costa Rican and Nicaraguan prices on Booking may exclude 13% / 15% tax.
 - **26 Nov changes (net +$8 in beds, +1 day):** Iruya added (+$37), San Pedro down to 3 nights (−$19), Granada split with a Laguna de Apoyo night (+$4), Estelí added (+$14), and the Managua airport night is a $17 homestay instead of ≈ $45 (−$28).

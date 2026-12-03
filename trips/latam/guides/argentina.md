@@ -35,7 +35,7 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Córdoba + Los Gigantes]
 | Item | USD |
 |---|---|
 | Buses: COATA return $20, Sarmiento return $24, Córdoba → Tucumán $30 (Flecha cama $55), Aconquija $27, Cafayate → Salta $18, Salta → Jujuy → Tilcara $18, Tilcara ↔ Humahuaca → Purmamarca $7, **Andesmar to San Pedro $73** | ≈ **$217** |
-| Beds (re-checked 2 Dec: location ≥ 9.0, then curtains): Aldea 3 nights $41, Hostel Alelí private $33, Marilian $24, Casa Atelier private $35, MiskyPacha private $31 | **$164** + the refugio (2 nights, price unknown) |
+| Beds (re-checked 2 Dec: location ≥ 9.0, then curtains): Aldea 3 nights $41, Hostel Alelí private $33, Casa Puka $22.88 + fee (3 Dec, atmosphere 100; Marilian $24 is the Booking option), Casa Atelier private $35, MiskyPacha private $31 | **$164** + the refugio (2 nights, price unknown) |
 | Fees and rentals: Río Colorado guide $12–18, bike $27, Hornocal 4x4 + fee ≈ $13, Garganta ≈ $3–4, Los Gigantes land ≈ $9, MAAM (unknown) | ≈ $65–75 |
 
 ## Money tips (26 Nov, Worldly Adventurer)

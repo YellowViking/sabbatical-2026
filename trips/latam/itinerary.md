@@ -35,7 +35,7 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 | Day 26 → 33 | **Córdoba** (2 + 1) + **Los Gigantes refugio** (2) + **Cerro Champaquí** (2, added 27 Nov) | Aldea Hostel, 3 nights $41, Booking; Club Andino refugio Day 28 → 30 (price on request); Champaquí: Valle del Tabaquillo refuge 7 → 8 (WhatsApp) + Hostel La Resolana, Villa Alpina, 8 → 9, $22 | | Free Condorito day trip Day 27 by COATA; Sarmiento bus to Los Gigantes Mon/Wed only; Champaquí: Lep to Villa General Belgrano + remís, free online declaration (guide optional) | [→](guides/cordoba.md) |
 | Day 33 → 34 | night bus + Aconquija bus | — | — | Córdoba → Tucumán overnight; Aconquija 06:00 → Cafayate via Tafí | [→](guides/cafayate.md) |
 | Day 34 → 36 | **Cafayate** (2) | Hostel Alelí private room, shared bath (location 9.8; same price as a dorm bed; the host gives lifts from the bus), $29, Booking | La Montaña B&B, $86 | | [→](guides/cafayate.md) |
-| Day 36 → 38 | **Salta** (2) | Hostel Marilian (location 9.4, curtains), $24, Booking | Casa Puka (curtains), $22.94 (backup) | ✅ Flecha Bus 11:30 → 15:20, ≈ $18 | [→](guides/salta.md) |
+| Day 36 → 38 | **Salta** (2) | Casa Puka (Hostelworld location 99, atmosphere 100, curtains), $22.88 + fee, Hostelworld | Hostel Marilian (location 9.4, curtains), $24 (Booking option) | ✅ Flecha Bus 11:30 → 15:20, ≈ $18 | [→](guides/salta.md) |
 | Day 38 → 41 | **Tilcara** (1) + **Iruya** (1, new 26 Nov) + **Purmamarca** (1) | Hospedaje Familiar Tilcara, 1-bedroom flat $23 + Hospedaje Ale (private; Iruya has no dorms) $37 + MiskyPacha double $31 (no dorm in these villages passes on reviews), Booking | Nido de Cóndores (quiet), $65 | Humahuaca → Iruya 08:20 (≈ 3 h, gravel road; can wash out in January); go to Iruya with a daypack and leave the big bag at the Humahuaca terminal | [→](guides/quebrada-de-humahuaca.md) |
 | Day 41 | over the Andes | — | — | ✅ **Andesmar Purmamarca 03:40 → San Pedro 11:30**, ARS 120,000 (Plataforma10, 26 Nov) | [→](guides/san-pedro-de-atacama.md) |
 | Day 41 → 45 | **San Pedro de Atacama** (4; +1 on 27 Nov) | Two picks, book on price nearer the date: Hostal Lackuntur (location 9.4, quiet, kitchen), $73, Booking · or Backpackers San Pedro (social, Hostelworld atmosphere 97), ≈ $84, Hostelworld (4 nights) | Hostal Ayni, $180 (4 nights) | Cerro Toco Day 44, Vulcano CLP 85,000 ≈ $83 (Day 43 is the weather buffer) | [→](guides/san-pedro-de-atacama.md) |
@@ -47,7 +47,7 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 | Day 55 → 56 | **Isla del Sol** (1; the Copacabana night went to Potosí) | Inti Wasi Lodge, $18, Booking | Hostal Inti Wayra, $26 | La Paz → Copacabana 07:30, $7; boat 13:30; back Mon for the **18:00** Puno bus (or the 10:30 boat + 13:30 bus) | [→](guides/copacabana-isla-del-sol.md) |
 | Day 56 → 57 | **Puno** (1) | Kantaya Hostel (location 9.5 on HW; curtains per one review), $10.50, Hostelworld | | ✅ Titicaca Bolivia Bus 18:00 → ≈ 21:00, $9 (13:30 if you skip the ridge walk) | [→](guides/puno.md) |
 | Day 57 → 59 | **Chivay** (1) + **Sangalle oasis** (1) | Samay Lodge $12 + Paraíso Las Palmeras $32, Booking | | ✅ 4M Express Puno 06:15 → Chivay ~12:30, $54; boleto turístico S/70 | [→](guides/colca-canyon.md) |
-| Day 59 → 61 | **Arequipa** (2) | Way Kap (location 9.8, capsule curtains), $25, Booking | Los Andes B&B, $47 | Climb out of the canyon 05:00, 09:30 bus from Cabanaconde, S/35 | [→](guides/arequipa.md) |
+| Day 59 → 61 | **Arequipa** (2) | Lonko Hostel (location 9.5, rooftop terrace, social), $21, Booking | Los Andes B&B, $47 | Climb out of the canyon 05:00, 09:30 bus from Cabanaconde, S/35 | [→](guides/arequipa.md) |
 | Day 61 | ✈ ✈ (**3 open options**) | — | — | **A:** Sky 06:50 + Copa CM760 13:20, $326 cash (two tickets, 4 h 45 gap). **B:** Lima night + Copa 10:30 on 17,500 United miles. **C:** overland via Huacachina + Paracas, award from Lima on Day 65 (+3 days) | [→](guides/panama-city.md) |
 | Day 61 → 64 | **Panama City** (1 + 1, around San Blas) | El Machico (curtains, big kitchen; keeps the pack), $19 + $19, Booking | | Tocumen → city by Metro, $0.85 | [→](guides/panama-city.md) |
 | Day 62 → 63 | **San Blas** (1, island tour; added 27 Nov) | Panama San Blas Tours, **Isla Perro Chico** private room (shared bath), meals + boat trip, $192.85 + ≈ $25 cash fees | | 🚙 4×4 pickup 05:20 at El Machico → back ≈ 12:00 next day | [→](guides/san-blas.md) |
@@ -145,7 +145,7 @@ Every guide's booking table now has a **Getting there** column: the property fou
 | [Montevideo](guides/montevideo.md) | Dorm pick: MedioMundo Hostel | 🚌 13 min by bus 407 from Tres Cruces (walk 30 min); Day 25 (New Year's Day, no buses): 🚕 taxi/Uber ≈ 10 min back to Tres Cruces; ℹ️ outside the centre (46 min on foot, buses run) |
 | [Córdoba](guides/cordoba.md) | Dorm pick: Aldea Hostel Córdoba | 🚌 14 min (bus 29) from the bus terminal (walk 32 min, too far with the pack); centre 16 min on foot |
 | [Cafayate](guides/cafayate.md) | Pick (private, same price as a dorm bed): Hostel Alelí | 🚕 ≈ 4 min from the Aconquija bus stop, or the host's lift (19 min, 1.3 km on foot); plaza 1 block away |
-| [Salta](guides/salta.md) | Dorm pick: Hostel Marilian | 🚕 ≈ 5 min from the bus terminal (18 min, 1.3 km on foot); 2 blocks from Plaza 9 de Julio |
+| [Salta](guides/salta.md) | Dorm pick: Casa Puka | 🚕 ≈ 8 min (2.1 km) or 🚌 bus 2E, 17 min from the bus terminal (28 min, 2.0 km on foot); Plaza 9 de Julio 10 min on foot |
 | [Tilcara](guides/quebrada-de-humahuaca.md) | Pick (private, no dorm passes on reviews): Hospedaje Familiar Tilcara | 🚶 4 min (270 m, flat) from the bus terminal; plaza ≈ 5 min |
 | [Iruya](guides/quebrada-de-humahuaca.md) | Pick (private): Hospedaje Ale | 🚶 7 min (450 m) up steep cobbled lanes from the Iruya bus terminal: go with a daypack, big bag in the Humahuaca terminal's left-luggage (Day 39 → 40) |
 | [Purmamarca](guides/quebrada-de-humahuaca.md) | Pick (private): MiskyPacha | 🚶 3 min (240 m) from the bus terminal; 🚶 11 min (700 m) to the 03:40 Andesmar stop on RN52 (or a remís via the host) |
@@ -155,7 +155,7 @@ Every guide's booking table now has a **Getting there** column: the property fou
 | [Isla del Sol](guides/copacabana-isla-del-sol.md) | Isla del Sol, Day 55 → 56: Inti Wasi Lodge | ⛴️ boat to Yumani pier, then 🥾 13 min (600 m) up the stairway with a daypack (the big bag stays in Copacabana) |
 | [Puno](guides/puno.md) | Dorm pick: Kantaya Hostel | 🚕 ≈ 10 min from the bus terminal (walk 28 min, 1.9 km); centre 6 min on foot |
 | [Colca](guides/colca-canyon.md) | Sangalle oasis, Day 58 → 59: Paraíso Las Palmeras | 🚌 bus Cruz del Cóndor → Cabanaconde, big bag left on the plaza (ask at Cabanaconde Backpackers), then 🥾 trail down with a daypack (1 h 34 min, 5.1 km on Google; ≈ 2–3 h down, 3–4 h back up at dawn) |
-| [Arequipa](guides/arequipa.md) | Dorm pick: Way Kap Hostel | 🚕 ≈ 12 min from the Terminal Terrestre (walk 53 min, 3.6 km); Plaza de Armas 5 min on foot |
+| [Arequipa](guides/arequipa.md) | Dorm pick: Lonko Hostel | 🚕 ≈ 14 min from the Terminal Terrestre (walk 1 h 2 min, 4.1 km); Plaza de Armas 11 min on foot |
 | [Panama City](guides/panama-city.md) | Dorm pick: El Machico Hostel | 🚇 Metro L2 → L1 from Tocumen to Iglesia del Carmen ($0.85, ≈ 60–75 min), then 🚶 16 min (1.2 km); or 🚕 ≈ 33 min; ℹ️ 56 min on foot to the centre, buses run |
 | [Uvita](guides/uvita.md) | Dorm pick: Karandi Hostel | 🚕 ≈ 3 min from the Costanera bus stop with the bag (walk 28 min, 2.1 km); park entrance 17 min on foot |
 | Laguna de Apoyo ([Granada guide](guides/granada.md)) | Dorm pick: Coco Bay | 🚐 Coco Bay's daily shuttle from Granada (≈ 30–40 min, door to door); no public bus to the shore (Masaya bus + taxi down) |
@@ -199,8 +199,8 @@ Every bed in the guides' **Book** tables shows its **location** score: Booking.c
 Each guide's private alternative was already chosen location-first, and all of them score 9.2 or higher (San Gerardo's El Pelícano isn't scored).
 
 ## Money
-**Expected spend ≈ $7.1–7.7k** (≈ $76–82/day all-in). **Carry ≈ $8.7k**, which includes a ≈ $1k private-room buffer. *(27 Nov: +6 hub nights, the San Blas tour ($193 + $25 fees) and its extra night, home Day 94. 2 Dec: every bed re-checked (location ≥ 9.0, curtains, reviews, then the cheapest passing bed), +$199; later that day re-ranked with curtains only as a tie-breaker and reachability with the bag as a must, −$166.)*
-- **Living ≈ $4.01k** (≈ $43/day). Beds at the picks come to ≈ $1.57k for Day 1 → 94.
+**Expected spend ≈ $7.1–7.7k** (≈ $76–82/day all-in). **Carry ≈ $8.7k**, which includes a ≈ $1k private-room buffer. *(27 Nov: +6 hub nights, the San Blas tour ($193 + $25 fees) and its extra night, home Day 94. 2 Dec: every bed re-checked (location ≥ 9.0, curtains, reviews, then the cheapest passing bed), +$199; later that day re-ranked with curtains only as a tie-breaker and reachability with the bag as a must, −$166. 3 Dec: Hostelworld atmosphere check swapped Salta to Casa Puka and Arequipa to Lonko, −$5.)*
+- **Living ≈ $4.01k** (≈ $43/day). Beds at the picks come to ≈ $1.56k for Day 1 → 94.
 - **Transport ≈ $1.33–1.68k.**
 - **Uyuni tour ≈ $0.3k.**
 - **Fees and admin ≈ $0.72–0.86k** (incl. Cerro Toco and the Somoto tour).
