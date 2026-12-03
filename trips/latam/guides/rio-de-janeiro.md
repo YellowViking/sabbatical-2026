@@ -4,8 +4,8 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 > **Stop 1 · Day 1 → 5 · 4 nights · first stop**<br>
 > 🏞️ Granite peaks, rainforest trails and city beaches, with a base in Glória, by Flamengo beach and the metro<br>
-> 🛏️ **Discovery Hostel** (Glória), a bed in the 9-bed mixed dorm with privacy curtains, $64 for 4 nights with breakfast (location 9.6; the most social pick, next to Glória metro)<br>
-> ✈️ **In:** Alaska award SEA → GIG (AA lands 09:25), then BRT + metro to Glória · 🚌 **Out:** Costa Verde bus 07:00 to Conceição de Jacareí + flex boat 09:30 to Ilha Grande, Day 5
+> 🛏️ **[Discovery Hostel](https://www.google.com/maps?ftid=0x997f7c27e22c4d:0x22cd36b3c257cfc4)** (Glória), a bed in the 9-bed mixed dorm with privacy curtains, $64 for 4 nights with breakfast (location 9.6; the most social pick, next to Glória metro)<br>
+> ✈️ **In:** Alaska award SEA → [GIG](https://www.google.com/maps?ftid=0x99798f3b16364f:0xcfa9dfbf2f584512) (AA lands 09:25), then BRT + metro to [Glória](https://www.google.com/maps?ftid=0x997f7dcdbe39b5:0xe4877c8b56161102) · 🚌 **Out:** Costa Verde bus 07:00 from [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) to [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8) + flex boat 09:30 to Ilha Grande, Day 5
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q4cmSDPhUEH5Xs-tSW_Zic82n3Ztrh-WAkgPPglpCl5wQVpuUaMgfmxa1Jk-vYDs5ntrn2Ho-4anQ2MoFvGcHD4lpFnyG0SXG0WtOmVWtszPBdyHl0Dl82nlkpvBxnzatYPwYSyA=w1200-h360-p-k-no" alt="The Lagoa Rodrigo de Freitas and Ipanema from Mirante do Sacopã" width="100%">
 
@@ -47,18 +47,18 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest.
 
 | | Where | Total | Location | From the metro | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **Discovery Hostel** (Glória) · single bed in the **9-bed** mixed dorm, curtained wooden bunks (all dorm photos), breakfast included; the social one (lounge, patio, big kitchen) | **$64** ✅ 3 Dec (non-refundable; 6-bed $75) | 9.6 | 🚶 2 min (130 m) from Glória metro (Copacabana 15 min by metro; Flamengo beach 10 min on foot) · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9205585,-43.1764864&destination=-22.9204996,-43.1777581&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/discovery-hostel.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/70667/discovery-hostel/?from=2026-12-08&to=2026-12-12&guests=1) |
-| Cheaper option (−$12) | **Copacabana Central Hostel** · 8-bed mixed dorm, no bed curtains, **no breakfast**, free cancellation | $52 ✅ 3 Dec | 9.4 | 🚶 6 min (400 m) from Siqueira Campos metro; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9655401,-43.1882969&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/339185/copacabana-central-hostel/?from=2026-12-08&to=2026-12-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=85737944&checkin=2026-12-08&checkout=2026-12-12&NumberofAdults=1&Rooms=1) |
-| Upgrade (beach, capsule bunks) | **Cocos Hostel Rio** (Copacabana) · bed in a 6-bed mixed dorm, capsule bunks with privacy curtains | $111 ✅ 2 Dec | 9.8 | 🚶 7 min (500 m) from Siqueira Campos metro; centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9704156,-43.188045699999996&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/336326/cocos-hostel-rio/?from=2026-12-08&to=2026-12-12&guests=1) |
-| Private alt | **Studio da Lu** · whole 1-bedroom flat | $154 | 9.9 | 🚶 17 min (1.2 km) from Siqueira Campos metro (taxi ≈ 4 min); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9754926,-43.192932&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/studio-da-lu.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** (2 Dec) | **[Discovery Hostel](https://www.google.com/maps?ftid=0x997f7c27e22c4d:0x22cd36b3c257cfc4)** (Glória) · single bed in the **9-bed** mixed dorm, curtained wooden bunks (all dorm photos), breakfast included; the social one (lounge, patio, big kitchen) | **$64** ✅ 3 Dec (non-refundable; 6-bed $75) | 9.6 | 🚶 2 min (130 m) from [Glória metro](https://www.google.com/maps?ftid=0x997f7dcdbe39b5:0xe4877c8b56161102) (Copacabana 15 min by metro; Flamengo beach 10 min on foot) · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9205585,-43.1764864&destination=-22.9204996,-43.1777581&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/discovery-hostel.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/70667/discovery-hostel/?from=2026-12-08&to=2026-12-12&guests=1) |
+| Cheaper option (−$12) | **[Copacabana Central Hostel](https://www.google.com/maps?ftid=0x9bd5d66a7fa1a9:0xd0ae10b9943f7a49)** · 8-bed mixed dorm, no bed curtains, **no breakfast**, free cancellation | $52 ✅ 3 Dec | 9.4 | 🚶 6 min (400 m) from [Siqueira Campos metro](https://www.google.com/maps?ftid=0x9bd55b012ed4c7:0xf761ab206b7d8270); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9655401,-43.1882969&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/copacabana-central-hostel-1.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/339185/copacabana-central-hostel/?from=2026-12-08&to=2026-12-12&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=85737944&checkin=2026-12-08&checkout=2026-12-12&NumberofAdults=1&Rooms=1) |
+| Upgrade (beach, capsule bunks) | **[Cocos Hostel Rio](https://www.google.com/maps?ftid=0x9bd550d30d78ff:0x53532bb3c686d821)** (Copacabana) · bed in a 6-bed mixed dorm, capsule bunks with privacy curtains | $111 ✅ 2 Dec | 9.8 | 🚶 7 min (500 m) from [Siqueira Campos metro](https://www.google.com/maps?ftid=0x9bd55b012ed4c7:0xf761ab206b7d8270); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9704156,-43.188045699999996&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/cocos-hostel-rio.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/336326/cocos-hostel-rio/?from=2026-12-08&to=2026-12-12&guests=1) |
+| Private alt | **[Studio da Lu](https://www.google.com/maps?ftid=0x9bd5403609603f:0x3cd17fa909632393)** · whole 1-bedroom flat | $154 | 9.9 | 🚶 17 min (1.2 km) from [Siqueira Campos metro](https://www.google.com/maps?ftid=0x9bd55b012ed4c7:0xf761ab206b7d8270) (taxi ≈ 4 min); centre 19 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.96727,-43.18711&destination=-22.9754926,-43.192932&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/studio-da-lu.html?checkin=2026-12-08&checkout=2026-12-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
 | | What | When | Price | Book |
 |---|---|---|---:|---|
-| In | ✈ **Alaska award** SEA → GIG | **Day 0** (AA lands 09:25) | 60k miles, business | [Alaska](https://www.alaskaair.com/search/results?A=1&O=SEA&D=GIG&OD=2026-12-07&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
-| Out | 🚌 **Costa Verde** Novo Rio → Conceição de Jacareí (the Rio–Paraty bus) | **Day 5 07:00** → ≈ 09:00 | ≤ R$ 55 ($9; Rio → Angra is R$ 55.40 with the boarding fee ✅ 3 Dec) | [Costa Verde](https://www.costaverdetransportes.com.br/linhas-horarios) or at Novo Rio |
-| Out | 🚤 **Porto Real flex boat** → Abraão | **Day 5 09:30** → 09:50 | R$ 65 ($11) ✅ 3 Dec | [Porto Real](https://portorealilhagrande.com.br/travessias-flex-boat) (online, Pix or card) |
+| In | ✈ **Alaska award** SEA → [GIG](https://www.google.com/maps?ftid=0x99798f3b16364f:0xcfa9dfbf2f584512) | **Day 0** (AA lands 09:25) | 60k miles, business | [Alaska](https://www.alaskaair.com/search/results?A=1&O=SEA&D=GIG&OD=2026-12-07&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
+| Out | 🚌 **Costa Verde** [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) → [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8) (the Rio–Paraty bus) | **Day 5 07:00** → ≈ 09:00 | ≤ R$ 55 ($9; Rio → Angra is R$ 55.40 with the boarding fee ✅ 3 Dec) | [Costa Verde](https://www.costaverdetransportes.com.br/linhas-horarios) or at Novo Rio |
+| Out | 🚤 **[Porto Real flex boat](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8)** → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) | **Day 5 09:30** → 09:50 | R$ 65 ($11) ✅ 3 Dec | [Porto Real](https://portorealilhagrande.com.br/travessias-flex-boat) (online, Pix or card) |
 | Optional | 🚡 Sugarloaf cable car | any day, last boarding 19:30 | R$ 205 ($34) | [bondinho.com.br](https://bondinho.com.br/) |
 | Day 3 | 🚐 **Paineiras official van** → Christ the Redeemer, statue included | **Day 3 08:00** | R$ 87 ($15) ✅ 3 Dec | [paineirascorcovado.com.br](https://www.paineirascorcovado.com.br/) |
 | Backup | 🚞 Trem do Corcovado from Cosme Velho | if the van is full | R$ 139 ($23) ✅ 3 Dec | [tremdocorcovado.rio](https://www.tremdocorcovado.rio/) |
@@ -73,8 +73,8 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest.
 ## ✈️ Getting here: GIG airport → Glória, Day 1
 
 - **BRT + metro, R$ 9.70 ($1.63) ✅ riogaleao.com, about 1 h 30 door to door** ([🚌 GIG T2 → hostel](https://www.google.com/maps/dir/?api=1&origin=-22.8146903,-43.2461371&destination=-22.9204996,-43.1777581&travelmode=transit)):
-  - **BRT TransCarioca** (Galeão service) from the T1/T2 stations to **Vicente de Carvalho**. It runs 04:00–00:00.
-  - Then **Metrô L2** straight through to **Glória**, no change ([🚌 41 min](https://www.google.com/maps/dir/?api=1&origin=-22.8539451,-43.312876&destination=-22.9204996,-43.1777581&travelmode=transit) to the door).
+  - **BRT TransCarioca** (Galeão service) from the T1/T2 stations to **[Vicente de Carvalho](https://www.google.com/maps?ftid=0x997cbc5a853855:0x75d459d980386e16)**. It runs 04:00–00:00.
+  - Then **Metrô L2** straight through to **[Glória](https://www.google.com/maps?ftid=0x997f7dcdbe39b5:0xe4877c8b56161102)**, no change ([🚌 41 min](https://www.google.com/maps/dir/?api=1&origin=-22.8539451,-43.312876&destination=-22.9204996,-43.1777581&travelmode=transit) to the door).
   - MetrôRio takes contactless bank cards. Whether the BRT gate takes a foreign card is ≈, so carry R$ 20 in cash.
 - **Uber/99:** about R$ 60–100 ($10–17) ≈, 35–60 min. The pickup point is on the arrivals level, turn left ✅.
 - **Premium bus 2018** (LP) runs along the beachfront to Copacabana and Ipanema every 30–40 min, so it suits the Copacabana beds, not Glória.
@@ -88,17 +88,17 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest.
 
 ![The four options on Google Maps, each labelled with its 4-night price and the hours of travel the Rio plan takes from it; orange diamonds are the plan's stops](img/rio-de-janeiro-beds-b19e91d0.jpg)
 
-- **⭐ Discovery Hostel**, Rua Benjamin Constant 26, Glória: **8.9 h**, the least travel of the four.
+- **⭐ [Discovery Hostel](https://www.google.com/maps?ftid=0x997f7c27e22c4d:0x22cd36b3c257cfc4)**, Rua Benjamin Constant 26, Glória: **8.9 h**, the least travel of the four.
   - Breakfast included; wooden bunks with curtains; a lounge, a patio and a big kitchen.
   - Booking 9.2 from 1,001 reviews; Hostelworld 94%. Social, not a party hostel.
   - Rooms by the bar are noisy until the 23:00 quiet hour, and the showers are small.
-- **Copacabana Central Hostel**, Travessa Santa Margarida 23: **10.1 h**.
+- **[Copacabana Central Hostel](https://www.google.com/maps?ftid=0x9bd5d66a7fa1a9:0xd0ae10b9943f7a49)**, Travessa Santa Margarida 23: **10.1 h**.
   - New: Booking 9.2 from 114 reviews.
   - Kitchen, no bar. Some street noise at night, so bring earplugs. ~700 m to the beach.
-- **Cocos Hostel Rio**, Copacabana: **9.6 h**.
+- **[Cocos Hostel Rio](https://www.google.com/maps?ftid=0x9bd550d30d78ff:0x53532bb3c686d821)**, Copacabana: **9.6 h**.
   - Capsule bunks ("half box, half curtain"), each with a light, a fan and a socket.
   - No parties. Booking 9.4. Bathrooms queue at busy times.
-- **Studio da Lu**, a whole 1-bedroom flat ~160 m from Cantagalo metro: **9.2 h**.
+- **[Studio da Lu](https://www.google.com/maps?ftid=0x9bd5403609603f:0x3cd17fa909632393)**, a whole 1-bedroom flat ~160 m from [Cantagalo metro](https://www.google.com/maps?ftid=0x9bd540221fad57:0x664398077fd38c35): **9.2 h**.
   - Booking 9.8 from 69 reviews, none below 7. Non-refundable.
 
 ## 🌳 Things to do (free and outdoors first)
@@ -191,7 +191,7 @@ Opening hours are the park's own rules ([PNT visiting protocol](https://parquena
   - Hiking alone: see *Hiking alone* under Things to do. Skip Dois Irmãos via Vidigal (a police shootout trapped hikers on top in Apr 2026), and ask the hostel before any favela visit.
   - **Beaches:** take nothing of value; gangs sometimes sweep a stretch of sand (*arrastão*). Don't walk on the beach late at night.
   - If you are robbed, hand things over calmly. Reports for insurance go to the 24-h tourist police in Leblon (LP).
-- **Money:** cards work almost everywhere; Pix needs a Brazilian account. Use ATMs inside a bank branch: LP reports card cloning and singles out **Bradesco** ATMs; **Banco do Brasil** is the safe default (Copacabana: Av. N. S. de Copacabana 1274).
+- **Money:** cards work almost everywhere; Pix needs a Brazilian account. Use ATMs inside a bank branch: LP reports card cloning and singles out **Bradesco** ATMs; **Banco do Brasil** is the safe default ([Copacabana: Av. N. S. de Copacabana 1274](https://www.google.com/maps?ftid=0x9bd53c27cd2c99:0x57c1c18fb405aa41)).
 - **Getting around:** Uber is ≈ 30% cheaper than a yellow taxi (LP).
 - **Medical:** Clínica Galdino Campos, Av. N. S. de Copacabana 492, open 24 h with multilingual doctors (LP).
 - **Events:** Henrique & Juliano play Maracanã on Day 5 ≈ (sold out); you leave that morning. Nothing else big on Days 1–4.
@@ -200,9 +200,9 @@ Opening hours are the park's own rules ([PNT visiting protocol](https://parquena
 ## 🚌 Leaving: Rio → Ilha Grande, Day 5
 
 - **Plan (option A in the [Ilha Grande guide](ilha-grande.md)), ≈ R$ 120 ($20):**
-  1. Leave the hostel at 06:00: metro L1 to Central + bus 750D to Novo Rio, 06:03 → 06:34 ([🚌 route](https://www.google.com/maps/dir/?api=1&origin=-22.9204996,-43.1777581&destination=-22.8989994,-43.2084408&travelmode=transit), Google Maps, 3 Dec). LP calls the area around the terminal run-down, so an Uber to the door is the easy alternative at that hour; wait inside.
-  2. **Costa Verde 07:00**, the Rio–Paraty bus: ask to get off at **Conceição de Jacareí**, ≈ 2 h.
-  3. **Porto Real flex boat 09:30** from its private pier, 20 min to Abraão (~09:50). Book it online ahead.
+  1. Leave the hostel at 06:00: metro L1 to Central + bus 750D to [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492), 06:03 → 06:34 ([🚌 route](https://www.google.com/maps/dir/?api=1&origin=-22.9204996,-43.1777581&destination=-22.8989994,-43.2084408&travelmode=transit), Google Maps, 3 Dec). LP calls the area around the terminal run-down, so an Uber to the door is the easy alternative at that hour; wait inside.
+  2. **Costa Verde 07:00**, the Rio–Paraty bus: ask to get off at **[Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8)**, ≈ 2 h.
+  3. **Porto Real flex boat 09:30** from its [private pier](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8), 20 min to [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) (~09:50). Book it online ahead.
 - **Cheapest:** the 05:00 bus to Mangaratiba + the 08:00 state ferry, R$ 78.49 ($13), about the same arrival, but it needs an Uber at 04:15.
 - **Easiest:** Top Transfer's shared van + speedboat from the hostel door, $44. Details and the Angra option are in the Ilha Grande guide.
 

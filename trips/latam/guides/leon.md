@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 > **Stop 36 · Day 87 → 90 · 3 nights**<br>
 > 🏞️ Hot colonial city below the Maribios volcano chain: board down Cerro Negro, camp on El Hoyo<br>
-> 🛏️ **Casa Lula León Hostal**, a bed in a mixed dorm, $33 for 3 nights (location 9.7; the cathedral is 4 min on foot)<br>
+> 🛏️ **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)**, a bed in a mixed dorm, $33 for 3 nights (location 9.7; the cathedral is 4 min on foot)<br>
 > 🚌 **In:** microbuses from Granada via Managua, Day 87 · **Out:** 05:20 bus to Estelí, Day 90
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcH5WLMaFpde4oOhMsJpmuDERNgew-x4mKju3gQkP0G26hE9YMj8tLqZ9vmlvpBuHQzJm-5saVeEG2j_LKLoN37iWTHCs9Sv92GIKSE7fztZ-K4GTNBzJqMJowXom-3YWqXUdI=w1200-h360-p-k-no" alt="The black and red slopes of Cerro Negro" width="100%">
@@ -29,9 +29,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 87** | 🚌 Granada → Managua (UCA) → **León** (≈ 3 h). Taxi ≈ 11 min from the bus terminal to Casa Lula (or a 28-min walk). Book the Bigfoot tours (online or at the hostel). |
-| **Day 88** | 🌋 **Cerro Negro volcano boarding** with Bigfoot, **08:00 → ~13:00**. Take the morning tour: the black sand gets very hot. |
-| **Day 89** | 🏕️ **El Hoyo** with Bigfoot (sunset or sunrise $45, camping overnight $70), or 🏖️ **Las Peñitas / Poneloya** by city bus for a Pacific sunset (free). |
+| **Day 87** | 🚌 Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)) → **León** (≈ 3 h). Taxi ≈ 11 min from the bus terminal to [Casa Lula](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f) (or a 28-min walk). Book the [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) tours (online or at the hostel). |
+| **Day 88** | 🌋 **[Cerro Negro](https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478) volcano boarding** ([AllTrails](https://www.alltrails.com/trail/nicaragua/leon/cerro-negro-volcano-trail): 3.5 km return, +208 m) with [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e), **08:00 → ~13:00**. Take the morning tour: the black sand gets very hot. |
+| **Day 89** | 🏕️ **[El Hoyo](https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917)** ([AllTrails](https://www.alltrails.com/trail/nicaragua/leon/sendero-cerro-negro-el-hoyo): 11.1 km return, +536 m) with [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) (sunset or sunrise $45, camping overnight $70), or 🏖️ **[Las Peñitas](https://www.google.com/maps?ftid=0x8f70dcf0b3f38e1d:0xbc0a871b800095e6) / [Poneloya](https://www.google.com/maps?ftid=0x8f70dd1fe18e8327:0xcbc6e2ae82b370be)** by city bus for a Pacific sunset (free). |
 | **Day 90** | 🚌 **05:20** bus to **Estelí** (C$110, ≈ 3 h). |
 
 ## 🔖 Book (one click)
@@ -42,11 +42,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (v3, 2 Dec) | **Casa Lula León Hostal** · bed in a mixed dorm (fan; no bed curtains) | **$33** ✅ 2 Dec | 9.7 | 🚕 ≈ 11 min from the bus terminal (walk 28 min, 2.1 km); cathedral 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4328666,-86.8772251&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-lula-leon-hostal.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Curtains option | **Poco a Poco Junior** · bed in a 10-bed mixed dorm, privacy curtains, A/C at night | $35 (+$2) ✅ 2 Dec | 9.3 | 🚕 ≈ 11 min from the bus terminal; cathedral 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4370982,-86.8816372&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-junior.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/319424/poco-a-poco-junior/?from=2027-03-04&to=2027-03-07&guests=1) |
-| ~~Pick~~ | ~~**Poco a Poco Hostel**~~ · 6-bed mixed dorm, curtains, **bed bugs reported Aug and Oct 2026** (dropped 2 Dec, v3) | $36 | 9.5 | across from Junior | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **Hostal el Sol** · double room | $43 ✅ 2 Dec | 9.6 | 🚕 ≈ 12 min from the bus terminal (walk 35 min, 2.6 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4327159,-86.8817871&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Other | **Hostal La Tortuga Booluda** · 4-bed mixed dorm (curtains reported in the 8-bed) | $39 | 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-03-04&to=2027-03-07&guests=1) |
+| ⭐ **Pick** (v3, 2 Dec) | **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)** · bed in a mixed dorm (fan; no bed curtains) | **$33** ✅ 2 Dec | 9.7 | 🚕 ≈ 11 min from the bus terminal (walk 28 min, 2.1 km); cathedral 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4328666,-86.8772251&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-lula-leon-hostal.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Curtains option | **[Poco a Poco Junior](https://www.google.com/maps?ftid=0x8f711f7ec8f254a9:0x5a1d4ffa53ff6ca0)** · bed in a 10-bed mixed dorm, privacy curtains, A/C at night | $35 (+$2) ✅ 2 Dec | 9.3 | 🚕 ≈ 11 min from the bus terminal; cathedral 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4370982,-86.8816372&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-junior.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/319424/poco-a-poco-junior/?from=2027-03-04&to=2027-03-07&guests=1) |
+| ~~Pick~~ | ~~**[Poco a Poco Hostel](https://www.google.com/maps?ftid=0x8f711f94a0ad6c91:0xfd37348865aed286)**~~ · 6-bed mixed dorm, curtains, **bed bugs reported Aug and Oct 2026** (dropped 2 Dec, v3) | $36 | 9.5 | across from Junior | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **[Hostal el Sol](https://www.google.com/maps?ftid=0x8f711f25d97530a5:0x44489995e3f15430)** · double room | $43 ✅ 2 Dec | 9.6 | 🚕 ≈ 12 min from the bus terminal (walk 35 min, 2.6 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4327159,-86.8817871&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Other | **[Hostal La Tortuga Booluda](https://www.google.com/maps?ftid=0x8f711fed1007e841:0x83d17344a5ade4fa)** · 4-bed mixed dorm (curtains reported in the 8-bed) | $39 | 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-03-04&checkout=2027-03-07&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-03-04&to=2027-03-07&guests=1) |
 
 **Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Poco a Poco fails on reviews (bed bugs reported on Hostelworld in Aug and Oct 2026), so the pick is Casa Lula again, the cheapest dorm that passes (−$3).
 
@@ -54,10 +54,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Microbus Granada → Managua (UCA), then a León microbus or bus | **Day 87**, ≈ 3 h | ≈ $3–4 | — (door-to-door shuttle ≈ $15–25) |
-| ⚠️ Tour | **Cerro Negro volcano boarding** (Bigfoot) | **Day 88 08:00** → ~13:00 | **$39.90** + $10 park fee | [Bigfoot volcano tours](https://www.bigfoothostelleon.com/volcano-boarding) |
-| Tour | **El Hoyo** sunset/sunrise or camping (Bigfoot) | while Telica is shut | $45 / $70 | [Bigfoot volcano tours](https://www.bigfoothostelleon.com/volcano-boarding) |
-| Out | **León → Estelí** direct bus, La Terminal → COTRAN Sur | **Day 90 05:20** (also 12:40, 15:00), ≈ 3 h | C$110, pay on board | [NicaBuses timetable](https://www.nicabuses.com/rutas/leon-esteli-ruteado) |
+| In | Microbus Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)), then a León microbus or bus | **Day 87**, ≈ 3 h | ≈ $3–4 | — (door-to-door shuttle ≈ $15–25) |
+| ⚠️ Tour | **[Cerro Negro](https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478) volcano boarding** ([Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)) | **Day 88 08:00** → ~13:00 | **$39.90** + $10 park fee | [Bigfoot volcano tours](https://www.bigfoothostelleon.com/volcano-boarding) |
+| Tour | **[El Hoyo](https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917)** sunset/sunrise or camping ([Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)) | while [Telica](https://www.google.com/maps?ftid=0x8f7103357fbcfb09:0xf6e5cbdbe2ff2cb5) is shut | $45 / $70 | [Bigfoot volcano tours](https://www.bigfoothostelleon.com/volcano-boarding) |
+| Out | **León → Estelí** direct bus, [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa) → [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) | **Day 90 05:20** (also 12:40, 15:00), ≈ 3 h | C$110, pay on board | [NicaBuses timetable](https://www.nicabuses.com/rutas/leon-esteli-ruteado) |
 
 <details><summary>How to read these tables</summary>
 
@@ -69,9 +69,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🚌 Getting here: Granada → Managua → León, Day 87
 
-- **Microbus Granada → Managua (UCA),** ~1 h, ≈ C$40–60.
-- **León microbus or bus from Managua** (UCA or Mercado Israel Lewites), ~1½–2¼ h, ≈ C$55–80.
-- **To the bed:** from La Terminal, Casa Lula is 🚕 ≈ 11 min (3.4 km) or 🚶 28 min (2.1 km) ([route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4328666,-86.8772251&travelmode=walking)). With luggage take the taxi (≈ C$40–60; Google has no bus data for León's city buses).
+- **Microbus Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)),** ~1 h, ≈ C$40–60.
+- **León microbus or bus from Managua** ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e) or [Mercado Israel Lewites](https://www.google.com/maps?ftid=0x8f715432770315cb:0xcc87bb4146b01261)), ~1½–2¼ h, ≈ C$55–80.
+- **To the bed:** from [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa), [Casa Lula](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f) is 🚕 ≈ 11 min (3.4 km) or 🚶 28 min (2.1 km) ([route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4328666,-86.8772251&travelmode=walking)). With luggage take the taxi (≈ C$40–60; Google has no bus data for León's city buses).
 - **Total ≈ 3 h, ≈ $3–4.** A door-to-door shuttle is ≈ $15–25 (≈).
 
 ## 🛏️ Where to sleep
@@ -82,7 +82,7 @@ Live-checked 24 Nov; Casa Lula, Poco a Poco, Poco a Poco Junior and Hostal el So
 - **Unit:** a bed in the mixed dorm (bunk beds, garden view; 4 beds left on 2 Dec).
 - **Price:** **$33 for 3 nights on Booking** (✅ 2 Dec). Not on Hostelworld.
 - **Reviews:** Booking 9.3 (349; 5 % below 7, 5 of the newest 100), **location 9.7**. No bed-bug, mould, dirt or party complaints in the newest 100 reviews.
-- **Where:** 🚶 4 min (280 m) from the cathedral, 5 min from the Mercado Central, 9 min from Bigfoot. From La Terminal 🚕 ≈ 11 min (walk 28 min, 2.1 km).
+- **Where:** 🚶 4 min (280 m) from the cathedral, 5 min from the [Mercado Central](https://www.google.com/maps?ftid=0x8f711f917ca4ede7:0x55f2fe9015de8377), 9 min from [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e). From [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa) 🚕 ≈ 11 min (walk 28 min, 2.1 km).
 - **Checks:** a well-equipped shared kitchen ("la cuisine était très bien équipée"), a lounge, sun terrace and garden; quiet, "no party-hostel like other places" (Apr 2025). Owner lives on site.
 - **Downsides:** fans only (A/C costs ≈ $10 extra in the privates), no hot water (normal in León), **no bed curtains** ("need curtains for beds", Booking).
 
@@ -90,12 +90,12 @@ Live-checked 24 Nov; Casa Lula, Poco a Poco, Poco a Poco Junior and Hostal el So
 - A bed in the 10-bed mixed dorm, **$35 for 3 nights on Booking** (+$2, ✅ 2 Dec).
 - Booking 8.7 (173; 4 % below 7), location **9.3** (below the 9.4 preferred).
 - **Curtains:** "every bed had curtains and a tiny fan" (Jan 2025), "comfy mattress + privacy curtains" (Jan 2026); A/C at night.
-- Quiet ("no party hostel"), but the street-side dorm hears the traffic, the kitchen is short of equipment and there are only two showers. Its own reviews show no bed bugs, but it shares owners with Poco a Poco across the street (below), so check the newest reviews before booking.
+- Quiet ("no party hostel"), but the street-side dorm hears the traffic, the kitchen is short of equipment and there are only two showers. Its own reviews show no bed bugs, but it shares owners with [Poco a Poco](https://www.google.com/maps?ftid=0x8f711f94a0ad6c91:0xfd37348865aed286) across the street (below), so check the newest reviews before booking.
 
 ### ~~Pick~~ Dropped 2 Dec (v3): Poco a Poco Hostel (bed bugs)
 - 6-bed mixed dorm with curtains, $36; location 9.5, Booking 8.8 (232).
 - **Recent bed-bug reports on Hostelworld:** "woke up with the typical bites in a line… they have bed bugs but kept denying it" (Oct 2026), "we found bed bugs in the dorm and had to sleep outside for one night" (Aug 2026); also "black mould on ceilings" in the bathrooms (Oct 2026).
-- **Not as a base either:** Bigfoot (party hostel: beer-pong tours, party bus). Book its volcano tours, don't sleep there.
+- **Not as a base either:** [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) (party hostel: beer-pong tours, party bus). Book its volcano tours, don't sleep there.
 
 ### Other: Hostal La Tortuga Booluda
 - Standard 4-bed mixed dorm, **$39 for 3 nights**. Booking 9.1 (834), location **9.1**.
@@ -105,42 +105,42 @@ Live-checked 24 Nov; Casa Lula, Poco a Poco, Poco a Poco Junior and Hostal el So
 ### Private alt (location first): Hostal el Sol
 - Double room. **$43 for 3 nights** (room table, ✅ 2 Dec) on Booking.com.
 - Booking location **9.6** (score 9.4, 110 reviews, 0 % bad). 0.5 km from the centre.
-- **Upgrade:** Hostal Fuente Castalia B&B (location 9.6, 95 reviews), single $163.
+- **Upgrade:** [Hostal Fuente Castalia B&B](https://www.google.com/maps?ftid=0x8f711f967925f6e1:0xcfb3f7976ad62c1d) (location 9.6, 95 reviews), single $163.
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RTKPmBK-ZW_GVDjGuUB7S0zGlCHLKOnLqyH-YzCn0kMeQwzfRivzY_jMFbcDbI4dEoUGmkPTAWotSmjIRdDhsYxl9c4g-qTkmC4q5ixA-T3CV-nEcNOJFC9C19RjYFLW0THeSRfg=w640-h400-p-k-no" width="100%" alt="Sunset over the Pacific at Las Peñitas"><br><b><a href="https://www.google.com/maps?ftid=0x8f70dcf0b3f38e1d:0xbc0a871b800095e6">Las Peñitas</a> / <a href="https://www.google.com/maps?ftid=0x8f70dd1fe18e8327:0xcbc6e2ae82b370be">Poneloya</a></b> · free + city bus ≈ C$15–20<br>The beach 30 min away, with a sunset over the Pacific.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJieOkZE4cS0fc6yJj3dSluD8Z-4xY1KAMxOKimCSNym6epAOY7v4m04ROiNHzhv5ec8CymbnKXUr5HoKD_-26K4F4tpJ_rwMVuBwjXQoXpCwOuYPsGQ2WjkEtAA_et0OJXhRD6m6sKfx6=w640-h400-p-k-no" width="100%" alt="The black cone of Cerro Negro"><br><b><a href="https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478">Cerro Negro volcano boarding</a></b> · <b>$39.90</b> + $10 cash · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.5077778,-86.7022222&travelmode=driving">🚕 ≈ 53 min</a><br>45–60 min hike up with the board, then slide down. <b>Day 88, 08:00.</b></td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RJieOkZE4cS0fc6yJj3dSluD8Z-4xY1KAMxOKimCSNym6epAOY7v4m04ROiNHzhv5ec8CymbnKXUr5HoKD_-26K4F4tpJ_rwMVuBwjXQoXpCwOuYPsGQ2WjkEtAA_et0OJXhRD6m6sKfx6=w640-h400-p-k-no" width="100%" alt="The black cone of Cerro Negro"><br><b><a href="https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478">Cerro Negro volcano boarding</a></b> · <b>$39.90</b> + $10 cash · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.5077778,-86.7022222&travelmode=driving">🚕 ≈ 53 min</a><br>45–60 min hike up with the board, then slide down. <b>Day 88, 08:00.</b> <a href="https://www.alltrails.com/trail/nicaragua/leon/cerro-negro-volcano-trail">AllTrails</a> ★ 4.8: 3.5 km return, +208 m.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpNQNURuYDRgHCh_UW3KY1XWI9PgB8uB5scnVYJjz2vaILjNlAifFHMDUFdBb8jEIUXXpJbO9CaWbAKi1vbX_p7iOEXavsPdeEOvhDxa0gEvkhasy65QBJBRpfNCxr8CGUi4vSpg=w640-h400-p-k-no" width="100%" alt="Laguna Asososca below a volcanic cone"><br><b><a href="https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917">El Hoyo</a></b> · $45, camping $70 · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4894444,-86.6675&travelmode=driving">🚕 ≈ 50 min</a><br>A ridge over the Maribios chain. The camping tour swims in <a href="https://www.google.com/maps?ftid=0x8f71160bd1534a99:0xbb655caa8c368172">Laguna Asososca</a> (in the photo).</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFEnDnsV7qNae1g2EkwOelrpUknsunvoDIReM8Ls4fe2lxjXttAXcec1S2xdC0KTM2XuSRJdHYHXjCgkMthh2_ZyINJrkmdOCfJMnuRfk1jTnGFhbqMzbiCzGaGF7HGJ8vwguC=w640-h400-p-k-no" width="100%" alt="The cone of Volcán San Cristóbal"><br><b><a href="https://www.google.com/maps?ftid=0x8f70f95d75881db9:0x66b0cda723e45a97">San Cristóbal</a></b> (1,745 m) · ≈ $80–95 · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.7052778,-87.0013889&travelmode=driving">🚗 ≈ 1 h 37 min by road</a><br>Nicaragua's highest volcano. A full day with a 3–4 am start.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpNQNURuYDRgHCh_UW3KY1XWI9PgB8uB5scnVYJjz2vaILjNlAifFHMDUFdBb8jEIUXXpJbO9CaWbAKi1vbX_p7iOEXavsPdeEOvhDxa0gEvkhasy65QBJBRpfNCxr8CGUi4vSpg=w640-h400-p-k-no" width="100%" alt="Laguna Asososca below a volcanic cone"><br><b><a href="https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917">El Hoyo</a></b> · $45, camping $70 · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.4894444,-86.6675&travelmode=driving">🚕 ≈ 50 min</a><br>A ridge over the Maribios chain. The camping tour swims in <a href="https://www.google.com/maps?ftid=0x8f71160bd1534a99:0xbb655caa8c368172">Laguna Asososca</a> (in the photo). <a href="https://www.alltrails.com/trail/nicaragua/leon/sendero-cerro-negro-el-hoyo">AllTrails</a> ★ 4.9: 11.1 km return, +536 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFEnDnsV7qNae1g2EkwOelrpUknsunvoDIReM8Ls4fe2lxjXttAXcec1S2xdC0KTM2XuSRJdHYHXjCgkMthh2_ZyINJrkmdOCfJMnuRfk1jTnGFhbqMzbiCzGaGF7HGJ8vwguC=w640-h400-p-k-no" width="100%" alt="The cone of Volcán San Cristóbal"><br><b><a href="https://www.google.com/maps?ftid=0x8f70f95d75881db9:0x66b0cda723e45a97">San Cristóbal</a></b> (1,745 m) · ≈ $80–95 · <a href="https://www.google.com/maps/dir/?api=1&origin=12.4328666,-86.8772251&destination=12.7052778,-87.0013889&travelmode=driving">🚗 ≈ 1 h 37 min by road</a><br>Nicaragua's highest volcano. A full day with a 3–4 am start. <a href="https://www.alltrails.com/trail/nicaragua/chinandega/volcan-san-cristobal">AllTrails</a> ★ 4.5: 21.1 km return, +1,570 m.</td>
 </tr>
 </table>
 
 **Volcano tours with Bigfoot:**
-- **Bigfoot** runs good volcano tours, but its León hostel is a party hostel (The Broke Backpacker): take the tours and sleep elsewhere, as planned.
-- **Cerro Negro volcano boarding: $39.90** + **$10 (or C$370) park fee in cash** ✅ bigfoothostelleon.com.
+- **[Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)** runs good volcano tours, but its León hostel is a party hostel (The Broke Backpacker): take the tours and sleep elsewhere, as planned.
+- **[Cerro Negro](https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478) volcano boarding: $39.90** + **$10 (or C$370) park fee in cash** ✅ bigfoothostelleon.com.
   - Day tour daily **08:00 → ~13:00** (min 4 people, otherwise moved to the 12:30 sunset tour, which comes with a party bus and dinner); **sunrise tour 03:15**.
-  - 45–60 min hike up with the board. Book online or at the hostel. Suggest **Day 88, 08:00**.
-- **El Hoyo** (ridge over the Maribios chain; the camping tour swims in Laguna Asososca): Bigfoot sunset or sunrise **$45**, **camping overnight $70** ✅ bigfoothostelleon.com. This is the overnight to do while Telica is shut.
+  - 45–60 min hike up with the board ([AllTrails](https://www.alltrails.com/trail/nicaragua/leon/cerro-negro-volcano-trail): 3.5 km return, +208 m). Book online or at the hostel. Suggest **Day 88, 08:00**.
+- **[El Hoyo](https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917)** (ridge over the Maribios chain; the camping tour swims in [Laguna Asososca](https://www.google.com/maps?ftid=0x8f71160bd1534a99:0xbb655caa8c368172); [AllTrails](https://www.alltrails.com/trail/nicaragua/leon/sendero-cerro-negro-el-hoyo): 11.1 km return, +536 m): [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e) sunset or sunrise **$45**, **camping overnight $70** ✅ bigfoothostelleon.com. This is the overnight to do while [Telica](https://www.google.com/maps?ftid=0x8f7103357fbcfb09:0xf6e5cbdbe2ff2cb5) is shut.
 
-**Telica overnight: currently closed.**
-- ⚠️ Bigfoot's Telica page says **"government authorities have temporarily prohibited access to Telica Volcano until further notice"** due to increased activity ✅ bigfoothostelleon.com (read 24 Nov 2026).
+**[Telica](https://www.google.com/maps?ftid=0x8f7103357fbcfb09:0xf6e5cbdbe2ff2cb5) overnight: currently closed.** ([AllTrails](https://www.alltrails.com/trail/nicaragua/leon/volcano-telica): 20.9 km return, +801 m)
+- ⚠️ [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)'s Telica page says **"government authorities have temporarily prohibited access to Telica Volcano until further notice"** due to increased activity ✅ bigfoothostelleon.com (read 24 Nov 2026).
 - INETER reported tremor and restricted crater access, and Infobae reported new explosive activity on 29 Jul 2026 (Google results; not opened).
-- Bigfoot's Telica sunset/sunrise $45 and camping $70 are on hold.
-- **Re-check in mid-February;** if it reopens, the overnight replaces El Hoyo.
+- [Bigfoot](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)'s [Telica](https://www.google.com/maps?ftid=0x8f7103357fbcfb09:0xf6e5cbdbe2ff2cb5) sunset/sunrise $45 and camping $70 are on hold.
+- **Re-check in mid-February;** if it reopens, the overnight replaces [El Hoyo](https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917).
 
-**San Cristóbal (1,745 m, Nicaragua's highest volcano):** full day, 3–4 am start, ≈ $80–95 with local operators (AI lead; e.g. Volcano Day ≈ $95). Check whether it is open (Maribios activity).
+**[San Cristóbal](https://www.google.com/maps?ftid=0x8f70f95d75881db9:0x66b0cda723e45a97) (1,745 m, Nicaragua's highest volcano; [AllTrails](https://www.alltrails.com/trail/nicaragua/chinandega/volcan-san-cristobal): 21.1 km return, +1,570 m):** full day, 3–4 am start, ≈ $80–95 with local operators (AI lead; e.g. [Volcano Day](https://www.google.com/maps?ftid=0x8f711f96bc3f741b:0x9301d1f5134bb520) ≈ $95). Check whether it is open (Maribios activity).
 
-**Quetzaltrekkers León** (volunteer-run non-profit; profits fund programmes for at-risk kids): ⚠️ **looks inactive.**
+**[Quetzaltrekkers León](https://www.google.com/maps?ftid=0x8f711f948c3d39fd:0x88a0b7bdcdb8040f)** (volunteer-run non-profit; profits fund programmes for at-risk kids): ⚠️ **looks inactive.**
 - quetzaltrekkers.com now shows only the Xela (Guatemala) branch, and the old León domain (quetzaltrekkers.org) redirects to an unrelated site.
 - The @qt_leon Instagram bio still says the crises "challenge the very existence of Quetzaltrekkers León" (Google snippet; its recent posts are from Xela).
-- Ask in town; if it has reopened, it ran small groups to El Hoyo, Telica and Cerro Negro (two board runs).
+- Ask in town; if it has reopened, it ran small groups to [El Hoyo](https://www.google.com/maps?ftid=0x8f7116a3b5a3ed39:0x85c56c3b0f0a7917), [Telica](https://www.google.com/maps?ftid=0x8f7103357fbcfb09:0xf6e5cbdbe2ff2cb5) and [Cerro Negro](https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478) (two board runs).
 
-**Free:** Las Peñitas / Poneloya beach by city bus (≈ C$15–20, 30 min), sunset over the Pacific.
+**Free:** [Las Peñitas](https://www.google.com/maps?ftid=0x8f70dcf0b3f38e1d:0xbc0a871b800095e6) / [Poneloya](https://www.google.com/maps?ftid=0x8f70dd1fe18e8327:0xcbc6e2ae82b370be) beach by city bus (≈ C$15–20, 30 min), sunset over the Pacific.
 
 ## 🍽️ Eat and drink
 
@@ -159,13 +159,13 @@ Craft beer: check nearer the time.
 
 ## ℹ️ Good to know
 - **León is the hottest stop** (mid-30s °C).
-- **Cerro Negro's black sand gets very hot:** go on the morning tour.
+- **[Cerro Negro](https://www.google.com/maps?ftid=0x8f71172a910fb813:0xdf7b6a6ec825a478)'s black sand gets very hot:** go on the morning tour.
 - León is 3 nights (Day 83 → 86).
 
 ## 🚌 Leaving: León → Estelí, Day 90
 
-- **Take the 05:20 bus to Estelí** (C$110, ≈ 3 h; also 12:40 and 15:00; [NicaBuses](https://www.nicabuses.com/rutas/leon-esteli-ruteado), checked 26 Nov), from La Terminal to COTRAN Sur. Pay on board.
-- Then Managua's airport on Day 93 for the Day 94 07:00 flight home (see [Estelí](esteli.md) and [Flight home](flight-home.md)).
+- **Take the 05:20 bus to Estelí** (C$110, ≈ 3 h; also 12:40 and 15:00; [NicaBuses](https://www.nicabuses.com/rutas/leon-esteli-ruteado), checked 26 Nov), from [La Terminal](https://www.google.com/maps?ftid=0x8f711fa20700e937:0x9b4a6a79b346edaa) to [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84). Pay on board.
+- Then [Managua's airport](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) on Day 93 for the Day 94 07:00 flight home (see [Estelí](esteli.md) and [Flight home](flight-home.md)).
 
 ---
 <sub>Photos: Google Maps contributors (Cerro Negro, Las Peñitas, Laguna Asososca, San Cristóbal, Mercado Central de León). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Nicaraguan_Nacatamal.jpg">Nicaraguan Nacatamal</a> (MiguelRamirez77, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:VIGORON.JPG">Vigorón</a> (Nicaraguan food, public domain).</sub>
