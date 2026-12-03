@@ -17,7 +17,7 @@ Route and reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [int
 
 | Dates | Stop (nights) | Dorm pick: total, channel | Private alt (location first) | Getting there | Guide |
 |---|---|---|---|---|---|
-| Day 1 → 5 | **Rio de Janeiro** (4) | Discovery Hostel, Glória, 9-bed dorm (location 9.6, curtains, social, breakfast), $70, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Copacabana by BRT + metro | [→](guides/rio-de-janeiro.md) |
+| Day 1 → 5 | **Rio de Janeiro** (4) | Discovery Hostel, Glória, 9-bed dorm (location 9.6, curtains, social, breakfast), $64, Booking | Studio da Lu, $154 | ✈ Alaska award; GIG → Glória by BRT + metro | [→](guides/rio-de-janeiro.md) |
 | Day 5 → 7 | **Ilha Grande** (2) | Balaio Hostel (location 9.7, curtains), $41, Booking | Blue Door Brasil, $95 | 07:00 Costa Verde to Conceição de Jacareí + 09:30 Porto Real flex boat → Abraão 09:50, ≈ $23 (05:00 bus + 08:00 state ferry is $13; door-to-door van $44) | [→](guides/ilha-grande.md) |
 | Day 7 → 8 | **Paraty** (1) | Girassol Hostel by Katita (location 9.7, 1 block from the bus station; street noise, bring earplugs), $12, Booking | Morada do Sol (curtains), $18 | Ferry + Colitur bus | [→](guides/paraty.md) |
 | Day 8 → 10 | **São Paulo** (2) | Lamparina (location 9.5, curtains, stove), $29, Booking | Zen Hostel Brasil, $42 | ✅ Reunidas 09:00 → 15:40, $19.89 (MASP is free on Tuesdays) | [→](guides/sao-paulo.md) |
@@ -200,7 +200,7 @@ Each guide's private alternative was already chosen location-first, and all of t
 
 ## Money
 **Expected spend ≈ $7.1–7.7k** (≈ $76–82/day all-in). **Carry ≈ $8.7k**, which includes a ≈ $1k private-room buffer. *(27 Nov: +6 hub nights, the San Blas tour ($193 + $25 fees) and its extra night, home Day 94. 2 Dec: every bed re-checked (location ≥ 9.0, curtains, reviews, then the cheapest passing bed), +$199; later that day re-ranked with curtains only as a tie-breaker and reachability with the bag as a must, −$166. 3 Dec: Hostelworld atmosphere check swapped Salta to Casa Puka and Arequipa to Lonko, −$5.)*
-- **Living ≈ $4.01k** (≈ $43/day). Beds at the picks come to ≈ $1.56k for Day 1 → 94.
+- **Living ≈ $4.00k** (≈ $43/day). Beds at the picks come to ≈ $1.56k for Day 1 → 94.
 - **Transport ≈ $1.33–1.68k.**
 - **Uyuni tour ≈ $0.3k.**
 - **Fees and admin ≈ $0.72–0.86k** (incl. Cerro Toco and the Somoto tour).
