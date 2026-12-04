@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Monteverde](monteverde.md) · [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) →
 
-> **Stop 31 · Day 75 → 78 · 3 nights**<br>
+> **Stop 28 · Day 75 → 78 · 3 nights**<br>
 > 🏞️ Town under the [Arenal volcano](https://www.google.com/maps?ftid=0x8fa00ee98d6d7bd1:0x14dee7247a268963): a [free hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42), lava-flow trails and a day trip to [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53)<br>
 > 🛏️ **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)**, a bed in an 8-bed mixed dorm with privacy curtains, $27 for 3 nights (✅ 2 Dec, location 9.4)<br>
 > 🚐 **In:** jeep-boat-jeep from Monteverde, Day 75 08:00 · **Out:** buses via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) to Liberia, Day 78 morning

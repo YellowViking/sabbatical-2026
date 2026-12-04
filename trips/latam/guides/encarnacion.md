@@ -1,11 +1,11 @@
-# 🇵🇾 Encarnación (Plan A, dropped)
+# 🇵🇾 Encarnación (dropped)
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Asunción](asuncion.md) · [Montevideo](montevideo.md) →
 
-> ⏸️ **Plan A, dropped 27 Nov.** Christmas week now goes down Brazil's coast instead: [Florianópolis](florianopolis.md) → [Porto Alegre](porto-alegre.md) → [Punta del Diablo](punta-del-diablo.md). This guide is kept in case Paraguay comes back; its dates, prices and bookings were checked 24–26 Nov and haven't been rechecked.
+> ⏸️ **Dropped 27 Nov, still out after the 4 Dec change.** [Asunción](asuncion.md) is back on the route (4 Dec), but the trip now flies from Asunción straight to [Montevideo](montevideo.md), where Christmas is. Encarnación stays out. This guide is kept as an alternative; its days, prices and bookings were checked 24–26 Nov and haven't been rechecked.
 
 
-> **Plan A (dropped) · Day 16 → 19 · 3 nights · Christmas**<br>
+> **Dropped (old plan) · Day 16 → 19 · 3 nights · Christmas**<br>
 > 🏞️ River town and beach on the Paraná, with Jesuit ruins nearby<br>
 > 🛏️ **[Departamentos De La Costa](https://www.google.com/maps?ftid=0x945795699ab5dc7b:0x3e6f9f4223b75d26)**, a whole flat with a kitchen, $76 for 3 nights<br>
 > 🚌 **In:** La Encarnacena from Asunción, Day 16 08:30 · **Out:** EGA overnight to Montevideo, Day 19 13:30

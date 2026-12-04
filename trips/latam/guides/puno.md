@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) · [Colca Canyon](colca-canyon.md) →
 
-> **Stop 22 · Day 56 → 57 · 1 night · transit · Candelaria festival weeks**<br>
+> **Stop 19 · Day 56 → 57 · 1 night · transit · Candelaria festival weeks**<br>
 > 🏞️ One evening on Lake Titicaca's Peruvian shore at 3,830 m, between the border and the Colca bus<br>
 > 🛏️ **[Kantaya Hostel](https://www.google.com/maps?ftid=0x915d69ea8a067b63:0x9f5f42eee31642e6)**, a bed in a 10-bed mixed ensuite dorm, $10.50 (✅ 2 Dec; ⚠️ book now: Candelaria is selling Puno out)<br>
 > 🚌 **In:** Titicaca Bolivia Bus from Copacabana, Day 56 13:30 · **Out:** 4M Express to Chivay, Day 57 pickup 05:50–06:10

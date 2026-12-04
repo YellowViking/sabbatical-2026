@@ -2,8 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Punta del Diablo](punta-del-diablo.md) · [Montevideo](montevideo.md) →
 
-> **Stop 10 · Day 21 → 23 · 2 nights · New Year week (peak)**<br>
-> 🏞️ An off-grid village on a cape inside a national park: sea lions, a lighthouse and big moving dunes<br>
+> ⏸️ **Dropped 4 Dec.** Christmas is now in [Montevideo](montevideo.md) (a big city with plenty of beds), and Uruguay's east coast is out of the plan. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
+
+> **Dropped 4 Dec (was Stop 10) · Day 21 → 23 · 2 nights · New Year week (peak)**<br>
+> 🏞️ An off-grid village on a cape inside a national park: big moving dunes, a lighthouse and dark skies (it also has a sea-lion colony, a common sight in the Pacific Northwest)<br>
 > 🛏️ **[Hostel Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680)**, a bed in a 6-bed dorm, $70 for 2 nights (location 9.5; the cheapest dorm in the village that passes the location and review checks)<br>
 > 🚌 **In:** from Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → the [gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30), then the 4x4 truck (the only practical way in with luggage) · **Out:** truck 14:00 + Rutas del Sol 15:10, Day 23
 
@@ -29,7 +31,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 | Day | Plan |
 |---|---|
-| **Day 21** | 🚌 Rutas del Sol 09:20 Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00, then 13:30 Rocha → the [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30 (the Montevideo bus), then the 4x4 truck (≈ 20 min). Walk 3 min to the hostel. 🦭 **[Sea-lion colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20)** below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). 🌅 Sunset at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10) / [La Calavera](https://www.google.com/maps?ftid=0x95736a62637eb3b9:0x367a7dd2c3642a0e), then ✨ stargazing. |
+| **Day 21** | 🚌 Rutas del Sol 09:20 Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00, then 13:30 Rocha → the [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30 (the Montevideo bus), then the 4x4 truck (≈ 20 min). Walk 3 min to the hostel. Walk past the [sea-lion colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20) below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7) (nothing new after the Pacific Northwest). 🌅 Sunset at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10) / [La Calavera](https://www.google.com/maps?ftid=0x95736a62637eb3b9:0x367a7dd2c3642a0e), then ✨ stargazing. |
 | **Day 22** | 🥾 Early: **dune walk to [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97)** and back (≈ 2–3 h each way; [AllTrails](https://www.alltrails.com/trail/uruguay/rocha/barra-de-valizas-cabo-polonio): 8.2 km one way, +65 m). Afternoon: 🏖️ swim at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10); climb the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). |
 | **Day 23** | 🚚 Truck 14:00 → 🚌 **Rutas del Sol 15:10 → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) 20:10**, for New Year in [Montevideo](montevideo.md). |
 
@@ -126,8 +128,8 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RdBTFu83w4rQoiVPVbtgjtxxPgC2kW4RDxSNuhCvOkUGiCvIztGw0AmHyCFYpCJi6IBQQdDrdl-LciEkHU1EIsGdytqm0pVjENLEzPcFtv0Z67UUcbgKQ1kqkygLbL4-SYxGsC=w640-h400-p-k-no" width="100%" alt="Sea lions resting on the rocks at Cabo Polonio"><br><b><a href="https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20">Sea-lion and fur-seal colony</a></b> · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-34.4008775,-53.7830908&destination=-34.4061805,-53.7776997&travelmode=walking">🚶 12 min</a><br>On the rocks below the <a href="https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7">lighthouse</a>, and always there.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeRQhic8ufiXdWIJ9A3WVIeZJApL9a8wMrNWE2KcFo3h8H6ewqrxHIDK9-_8wTb8c09RoU6yGfX7JFVr5icVAjWWTJcbC-GhuXSnG_DgupdUec96k5U2ybXxiJo7EEA_KF1qC9hw=w640-h400-p-k-no" width="100%" alt="The bare sand dunes of Cabo Polonio"><br><b><a href="https://www.google.com/maps?ftid=0x957341d823e8af43:0x363f24e0c545e80f">Dune walk to Barra de Valizas</a></b> · free · ≈ 2–3 h each way · <a href="https://www.google.com/maps/dir/?api=1&origin=-34.4008775,-53.7830908&destination=-34.3853,-53.7856725&travelmode=walking">🚶 14 min</a><br>8.2 km over the big moving dunes, or 12 km along the beach. The area's best outdoor half-day. <a href="https://www.alltrails.com/trail/uruguay/rocha/barra-de-valizas-cabo-polonio">AllTrails</a> ★ 4.9: 8.2 km one way, +65 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RdBTFu83w4rQoiVPVbtgjtxxPgC2kW4RDxSNuhCvOkUGiCvIztGw0AmHyCFYpCJi6IBQQdDrdl-LciEkHU1EIsGdytqm0pVjENLEzPcFtv0Z67UUcbgKQ1kqkygLbL4-SYxGsC=w640-h400-p-k-no" width="100%" alt="Sea lions resting on the rocks at Cabo Polonio"><br><b><a href="https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20">Sea-lion and fur-seal colony</a></b> · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-34.4008775,-53.7830908&destination=-34.4061805,-53.7776997&travelmode=walking">🚶 12 min</a><br>On the rocks below the <a href="https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7">lighthouse</a>. A common sight in the Pacific Northwest, so not a reason to come.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QwpqkooxZfkVO0r__qmUnFWE2G8BiNmRKkshIghZXPb0Vljmeq9tnV_Dv8ALUyDsgTIudFGxTvsgDe3SoUkTGnUwmyEYwMPbj0DGLqHkhjo-6sQlWrEbNzsuV3ehUe238772ZG2A=w640-h400-p-k-no" width="100%" alt="La Calavera beach backed by low dunes"><br><b><a href="https://www.google.com/maps?ftid=0x95736a62637eb3b9:0x367a7dd2c3642a0e">Playa La Calavera</a></b> / <a href="https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10">Playa Sur</a> · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-34.4008775,-53.7830908&destination=-34.4001505,-53.7811449&travelmode=walking">🚶 3 min</a><br>Sunset, then stargazing: the village is off-grid (solar power only).</td>
@@ -139,7 +141,6 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 </tr>
 </table>
 
-- **[Sea-lion and fur-seal colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20)** on the rocks below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). Free and always there.
 - **Dune walk to [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97):** 8.2 km over the big moving dunes ([AllTrails](https://www.alltrails.com/trail/uruguay/rocha/barra-de-valizas-cabo-polonio): one way, +65 m), or 12 km along the beach, ≈ 2–3 h each way. Free.
   - Go early, and take water, sun protection and a windproof layer.
   - It is the area's best outdoor half-day.
@@ -147,6 +148,7 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 - **[Lighthouse climb](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7)** for the view over the village and colony: small fee (U$25 in 2018 per Wikivoyage; ≈ UYU 50–100 now, unverified). LP gives the hours as ≈ 10:00–13:00 and 15:00–sunset, so not at midday (LP).
 - **Swim** at the sheltered **[Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10)**; Playa Norte is wilder.
 - The cape has been a **national park** (SNAP) since 2009 (LP).
+- [Sea-lion and fur-seal colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20) on the rocks below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). Free, but a common sight in the Pacific Northwest, so only in passing.
 
 **Paid extras, from Lonely Planet (not live-checked):**
 - 🐎 **Horse rides** through the park's dunes and along the beaches north of the cape with **[Cabalgatas Valiceras](https://www.google.com/maps?ftid=0x95734105371780fd:0x1e249fc565489f8c)**, based in [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97): full-day rides (US$80–95 in LP) and monthly full-moon rides (LP).

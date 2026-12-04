@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Boquete](boquete.md) · [Uvita](uvita.md) →
 
-> **Stop 28 · Day 67 → 71 · 4 nights (+1 on 27 Nov), one of them at Base Crestones** · ⚠️ SINAC showed no Chirripó permits on sale for February (27 Nov)<br>
+> **Stop 25 · Day 67 → 71 · 4 nights (+1 on 27 Nov), one of them at Base Crestones** · ⚠️ SINAC showed no Chirripó permits on sale for February (27 Nov)<br>
 > 🏞️ Mountain village at the [Chirripó trailhead](https://www.google.com/maps?ftid=0x8fa6b5492bab739b:0xb82f4ed102b48b3c): 14.5 km and ~2,100 m up to the [Crestones hut](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237), then the 3,820 m [summit](https://www.google.com/maps?ftid=0x8fa6c9e1e637d8a1:0x37a9ca71a5b33772)<br>
 > 🛏️ **[Casa Colibri Chirripó](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f)**, a bunk in a mixed dorm, $127 for 3 nights (Day 67 → 69 and Day 70 → 71; ✅ 2 Dec, location 9.8; ⚠️ bed curtains not verifiable), around a bunk at **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** on Day 69 → 70 ($46.68)<br>
 > 🚌 **In:** Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Paso Canoas border](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403) → Tracopa → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) → San Gerardo, Day 67 (10–11 h) · **Out:** 06:30 bus to [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then on to Uvita, Day 71

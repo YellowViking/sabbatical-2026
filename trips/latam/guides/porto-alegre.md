@@ -2,7 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.md) · ← [Florianópolis](florianopolis.md) · [Punta del Diablo](punta-del-diablo.md) →
 
-> **Stop 8 · Day 17 → 19 · 2 nights · 🎄 Christmas**<br>
+> ⏸️ **Dropped 4 Dec.** The route now flies São Paulo → [Foz do Iguaçu](foz-do-iguacu.md) and goes on through [Asunción](asuncion.md) to [Montevideo](montevideo.md) for Christmas; Christmas is no longer spent here. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
+
+
+> **Dropped 4 Dec (was Stop 8) · Day 17 → 19 · 2 nights · 🎄 Christmas**<br>
 > 🏞️ Gaúcho capital on the Guaíba: a riverside promenade with big sunsets, leafy parks, a bohemian bar district and a craft-beer scene<br>
 > 🛏️ **[Espaço Semente Poa Lírio](https://www.google.com/maps?ftid=0x9519784c974b1555:0x4860c6de4de8fbb7)**, a private single room with a balcony in a homestay by [Redenção park](https://www.google.com/maps?ftid=0x951978534879152d:0xa9522f5e1a9af85b), $30 for 2 nights (location 10)<br>
 > 🚌 **In:** Nordeste from Florianópolis, Day 17 08:00 → 14:25 · **Out:** Planalto night bus to Chuí, Day 19 23:30 → Day 20 09:00

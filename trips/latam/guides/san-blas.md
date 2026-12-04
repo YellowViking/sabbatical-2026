@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](peru-panama.md) · ← [Panama City](panama-city.md) · [Boquete](boquete.md) →
 
-> **Stop 26 · Day 62 → 63 · 1 night · 🎭 Carnaval weekend**<br>
+> **Stop 23 · Day 62 → 63 · 1 night · 🎭 Carnaval weekend**<br>
 > 🏞️ Palm-topped coral islets in the self-governing Guna Yala comarca: a shipwreck to snorkel off the beach, a starfish sandbar and a night with no city light<br>
 > 🛏️ **[Isla Perro Chico](https://www.google.com/maps?ftid=0x8e54e50035ae4db9:0x7989d3b8594bce30), private room** (shared bathroom) with **Panama San Blas Tours**: **$192.85** for 1 adult with all meals, the 4×4, the boat and an island hop, + **$25 cash** in fees<br>
 > 🚙 **In:** 4×4 pickup at the Panama City hostel **05:20 on Day 62** · **Out:** back at the hostel **≈ 12:00 on Day 63** (≈ 19:00 with the late check-out)

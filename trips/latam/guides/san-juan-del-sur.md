@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) · [Ometepe](ometepe.md) →
 
-> **Stop 33 · Day 80 → 82 · 2 nights · border crossing**<br>
+> **Stop 30 · Day 80 → 82 · 2 nights · border crossing**<br>
 > 🏞️ Surf town on a horseshoe Pacific bay, with Playa Maderas 20 min north<br>
 > 🛏️ **[Lobolira](https://www.google.com/maps/search/?api=1&query=11.24832,-85.87341)**, a whole 1-bedroom cabin 3 blocks from the beach, $44 for 2 nights (location 9.6; no in-town dorm passes location ≥ 9.0 with good reviews)<br>
 > 🚌 **In:** buses from Liberia via the [Peñas Blancas border](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f), Day 80 (leave by ~08:00) · **Out:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the ferry to Ometepe, Day 82

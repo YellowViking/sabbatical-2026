@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Potosí](potosi.md) · [La Paz](la-paz.md) →
 
-> **Stop 19 · Day 49 → 52 · 3 nights**<br>
+> **Stop 16 · Day 49 → 52 · 3 nights**<br>
 > 🏞️ The white colonial city, the warmest stop of the section, and the base for a 2-day Inca-trail hike into the Maragua crater<br>
 > 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a 6-bed mixed dorm with privacy curtains, US$17 for 3 nights (location 9.8, ✅ 2 Dec)<br>
 > 🚌 **In:** bus from Potosí, Day 49 13:00 or 14:00 · **Out:** ✈ BoA to La Paz, Day 52 09:05 (see the [La Paz guide](la-paz.md))

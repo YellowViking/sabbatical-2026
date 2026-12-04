@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · [San Blas](san-blas.md) →
 
-> **Stop 25 · Day 61 → 64 · 2 nights (Day 61 → 62 and Day 63 → 64), with San Blas in between · 🎭 Carnaval weekend**<br>
+> **Stop 22 · Day 61 → 64 · 2 nights (Day 61 → 62 and Day 63 → 64), with San Blas in between · 🎭 Carnaval weekend**<br>
 > 🏞️ The canal, Casco Viejo and a bayside skyline, with rainforest a short ride out<br>
 > 🛏️ **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)**, a bed in a mixed dorm with privacy curtains, $19 a night × 2 (✅ 2 Dec, location 9.2); it keeps your big pack during San Blas<br>
 > ✈️ **In:** Sky + Copa from Arequipa via Lima, Day 61 (lands 17:08) · **Out:** Air Panama [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), Day 64 07:15

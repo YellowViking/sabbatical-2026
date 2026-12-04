@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Sucre](sucre.md) · [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) →
 
-> **Stop 20 · Day 52 → 55 · 3 nights · Alasitas fair (from the 24th) is on**<br>
+> **Stop 17 · Day 52 → 55 · 3 nights · Alasitas fair (from the 24th) is on**<br>
 > 🏞️ A canyon city at 3,640 m under Illimani: cable cars, markets, and big days out to Tiwanaku, Pico Austria or the Death Road<br>
 > 🛏️ **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)** ([Sopocachi](https://www.google.com/maps?ftid=0x915f2062f0e41dbf:0x73ae886bde581ec9)), a bed in an 8-bed mixed dorm with privacy curtains, $35 for 3 nights on Booking (location 9.4, ✅ 2 Dec)<br>
 > ✈ **In:** BoA Sucre → La Paz via Cochabamba, Day 52 09:05 → 11:25 · 🚌 **Out:** bus to Copacabana, Day 55 07:30

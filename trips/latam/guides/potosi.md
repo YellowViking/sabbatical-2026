@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) · [Sucre](sucre.md) →
 
-> **Stop 18 · Day 47 → 49 · 2 nights (2nd night added 26 Nov, LP pick)**<br>
+> **Stop 15 · Day 47 → 49 · 2 nights (2nd night added 26 Nov, LP pick)**<br>
 > 🏞️ Colonial mining city at 4,070 m under the Cerro Rico: a UNESCO centre and a live mine<br>
 > 🛏️ **[Los Faroles Hostal](https://www.google.com/maps?ftid=0x93f94f251bd89b39:0xf0959b0a4d0ce012)**, a private family room with shared bathroom, US$57 for 2 nights with breakfast (no well-rated dorm in town)<br>
 > 🚌 **In:** bus from Uyuni after the tour, Day 47 15:00–19:00 · **Out:** bus to Sucre after lunch, Day 49

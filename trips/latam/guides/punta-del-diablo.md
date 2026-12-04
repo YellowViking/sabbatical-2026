@@ -2,7 +2,9 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Porto Alegre](porto-alegre.md) · [Cabo Polonio](cabo-polonio.md) →
 
-> **Stop 9 · Day 20 → 21 · 1 night · New Year week (peak)**<br>
+> ⏸️ **Dropped 4 Dec.** Christmas is now in [Montevideo](montevideo.md) (a big city with plenty of beds), and Uruguay's east coast is out of the plan. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
+
+> **Dropped 4 Dec (was Stop 9) · Day 20 → 21 · 1 night · New Year week (peak)**<br>
 > 🏞️ A fishing village turned surf town on the Atlantic, next to Santa Teresa National Park; first night in Uruguay<br>
 > 🛏️ **[Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49)**, a bed in an 8-bed mixed dorm, $30 (location 9.1; 🚕 5 min or a summer shuttle van from the bus terminal)<br>
 > 🚌 **In:** Planalto night bus to Chuí (09:00), border on foot, COT 11:30 Chuy → Punta del Diablo 12:15 · **Out:** Rutas del Sol 09:20 → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee), then 13:30 → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30

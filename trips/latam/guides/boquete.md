@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [San Blas](san-blas.md) · [San Gerardo de Rivas (Chirripó)](san-gerardo-de-rivas.md) →
 
-> **Stop 27 · Day 64 → 67 · 3 nights · 🎭 Carnaval**<br>
+> **Stop 24 · Day 64 → 67 · 3 nights · 🎭 Carnaval**<br>
 > 🏞️ Cool coffee-country town in the highlands, below Volcán Barú (3,474 m)<br>
 > 🛏️ **[ONDA Boquete](https://www.google.com/maps?ftid=0x8fa5edeb0f96a23f:0xae690fb789f58a8)** ("Socialtel Boquete" on Booking), a bunk in a mixed dorm with a privacy curtain, $99.76 for 3 nights on Agoda (27 Nov) or $112 on Booking (✅ 2 Dec), location 9.7<br>
 > ✈️ **In:** Air Panama [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), Day 64 07:15, then the bus up · **Out:** 🚌 05:30 bus to David and the Costa Rican border, Day 67 (Plan B, no Chirripó permit: 🚐 08:00 Hello Travel shuttle to [Bocas del Toro](bocas-del-toro.md), $30)

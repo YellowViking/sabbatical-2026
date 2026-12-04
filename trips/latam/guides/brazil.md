@@ -1,42 +1,44 @@
 # Brazil: region notes
 
-Part of the [LatAm itinerary](../itinerary.md). Stops: [Teresópolis / Serra dos Órgãos (optional)](teresopolis.md) · [Rio de Janeiro](rio-de-janeiro.md) · [Ilha Grande](ilha-grande.md) · [Paraty](paraty.md) · [São Paulo](sao-paulo.md) · [Curitiba + Serra Verde](curitiba.md) · [Foz do Iguaçu](foz-do-iguacu.md) · [Florianópolis](florianopolis.md) · [Porto Alegre](porto-alegre.md) (since 27 Nov)
+Part of the [LatAm itinerary](../itinerary.md). Stops: [Teresópolis / Serra dos Órgãos](teresopolis.md) · [Rio de Janeiro](rio-de-janeiro.md) · [Ilha Grande](ilha-grande.md) · [Paraty](paraty.md) · [São Paulo](sao-paulo.md) · [Foz do Iguaçu](foz-do-iguacu.md) (since 4 Dec)
 
-**1. Brazil: Rio → Ilha Grande → Paraty → São Paulo → Curitiba → Foz do Iguaçu (Days 1–14)**
+**1. Brazil: Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈️ Foz do Iguaçu → 🚌 to Asunción (Days 1–14)**
 
-Prices are in USD at R$ 5.958 = $1 (open.er-api.com, 24 Nov 2026). Beds were live-checked on 24 Nov 2026 for 1 adult on:
+**Dropped 4 Dec, kept as alternatives:** [Curitiba + Serra Verde](curitiba.md), [Florianópolis](florianopolis.md) and [Porto Alegre](porto-alegre.md); the route now flies São Paulo → Foz and goes on by bus to [Asunción](asuncion.md).
+
+Prices are in USD at R$ 5.958 = $1 (open.er-api.com, 24 Nov 2026). Beds were live-checked on 24 Nov 2026, and again for the new dates on 4 Dec 2026, for 1 adult on:
 - **Hostelworld (HW):** listings API and review download.
 - **Booking.com:** room table in USD, signed in with Genius, plus the full review-score spread from Booking's ReviewList API.
-- **Agoda:** signed-in city search.
+- **Agoda:** signed-in city search (24 Nov only; not re-checked on 4 Dec).
 
 "% below 7" means the share of Booking reviews scored under 7 (Decent + Poor + Very poor). Hostelworld adds its own booking fee at checkout; its API doesn't show it. Booking's room tables showed no separate tax line for these Brazilian properties, but check the last checkout screen.
 
-✅ = checked on the operator's or official site on 24 Nov 2026. ≈ = estimate, reseller or secondary source.
+✅ = checked on the operator's or official site on 24 Nov 2026, or on the date shown (e.g. ✅ 4 Dec). ≈ = estimate, reseller or secondary source.
 
 ---
 
 ## Open issues: Brazil
 
-1. **Book soon (sell-out risk):**
-   - Serra Verde **Econômico (67 seats left)**.
-   - The **16:10 Graciosa-road bus** (10 seats listed).
-   - The **Catarinense cama** (2 left; the convencional is fine).
+1. **Book soon (sell-out risk, 4 Dec):**
+   - The **LATAM São Paulo → Foz flight** on Day 12: 3 seats left at the current fares ($158 via LATAM Brazil, $173.10 on its US site).
+   - The **08:00 Nordeste Foz → Asunción** on Day 14: only 2 seats left at R$ 127.99.
 2. **Unverified prices and times:**
    - The exact Brazilian-side park price for Day 12 ("from R$ 131").
+   - Bus 120 from Foz airport to the park (≈ 15 min); Google Maps has no Foz bus data.
    - Foz ↔ Puerto Iguazú and Puerto Iguazú → falls bus fares (≈ AR$ 10–12k each).
    - The Bondinho hiker tickets (R$ 140 / R$ 65), the Paineiras van, and the Iguazú boat ride.
-   - Costa Verde's Saturday times and fare to Conceição de Jacareí.
-   - The Mangaratiba and Angra fares (ClickBus reseller; ClickBus's API returned 403 after one call, so I stopped).
-   - Jaraguá trail hours; whether Pedra do Sal has a Friday roda.
-3. **Buying without a CPF:** whether ClickBus and Mobifácil (Reunidas) accept a passport, and their checkout fees, are unknown. The fallback is the rodoviária counter with your passport the day before. The Penha, Catarinense and Cometa own sites didn't load.
-4. **PARNASO (Teresópolis option):** whether a passport alone is enough to enter (the form asks for a CPF), and the 100-a-day cap on Pedra do Sino. Fill in the TCRN risk form before going.
-5. **Bed checks:**
-   - Foz's pick is now The Lodge Iguassu (Booking location 9.7, enclosed pods; 2 Dec). Bambu, the backup, is Hostelworld-only, so there is no second channel to compare.
+   - Costa Verde's Monday times and fare to Conceição de Jacareí (its site has no weekday breakdown).
+   - The Mangaratiba and Angra fares (ClickBus reseller).
+   - Rio's Sunday hours (Sugarloaf, Companhia do Garfo, Hocus Pocus); whether Pedra do Sal has a Friday roda; Jaraguá trail hours.
+3. **Buying without a CPF:** whether ClickBus, Mobifácil (Reunidas) and LATAM's Brazil site (R$ 898, against $173.10 on its US-dollar site) accept a foreign passport and card, and their checkout fees, are unknown. For buses, the fallback is the rodoviária counter with your passport the day before.
+4. **PARNASO (Teresópolis, Days 1–3):** whether a passport alone is enough to enter (the form asks for a CPF), and the 100-a-day cap on Pedra do Sino. Fill in the TCRN risk form before going.
+5. **Bed checks (4 Dec):**
+   - Foz's pick, El Shaddai, is Hostelworld-only, so its location score is Hostelworld's (which runs high). Village Iguassu, the old private alt, is sold out.
+   - Rio: Discovery ($77) stays the pick over Copacabana Central ($53); São Paulo: Lamparina ($35) over Hostel Pinheiros SP ($23). Both gaps grew since 2 Dec.
    - Hostelworld adds a booking fee at checkout that its API doesn't show.
-   - Booking totals6. **Curtains (re-checked 2 Dec under the user's rule: location ≥ 9.0, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Morada do Sol (Paraty), Lamparina (São Paulo), Bela Curitiba, The Lodge (Foz), Pequi (Florianópolis). ⚠️ Porto Alegre has no dorm with curtains, so the pick is a private single (Espaço Semente).Curitiba picks have none or don't mention them.
-7. **Teresópolis option:** if chosen, every stop after Rio moves +2 days. Only Rio's bed was re-checked for the shifted dates; Ilha Grande, Paraty, São Paulo, Curitiba and Foz would need re-checking, along with the Serra Verde date (it would become Day 13).
-8. **Stamps:** whether the direct Foz → Asunción buses stop for both border stamps is unverified. Ask the driver, or take the do-it-yourself route over the bridge.
-9. **Iguaçu high water (found 26 Nov):** recheck both before Day 12.
+6. **Curtains (re-checked 2 Dec under the user's rule: location ≥ 9.0, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Lamparina (São Paulo). Paraty's pick (Girassol) and Foz's (El Shaddai) have none; Morada do Sol and The Lodge's pods are their curtain options. Teresópolis is a private room.
+7. **Stamps:** whether the direct Foz → Asunción buses stop for both border stamps is unverified. Ask the driver, or take the do-it-yourself route over the bridge (see [Asunción](asuncion.md)).
+8. **Iguaçu high water (found 26 Nov):** recheck both before Day 12.
    - The **Argentine Garganta del Diablo circuit has been closed since 3 Aug 2026**, with no reopening news by 25 Nov ✅ iguazuargentina.com.
    - The **Brazilian Garganta do Diabo walkway closed again on 26 Nov** ≈ (local news).
    - The other trails on both sides are open. Details are in the [Foz guide](foz-do-iguacu.md).

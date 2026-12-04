@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Ometepe](ometepe.md) · [León](leon.md) →
 
-> **Stop 35 · Day 85 → 87 · 2 nights: 1 in Granada, 1 at Laguna de Apoyo**<br>
+> **Stop 32 · Day 85 → 87 · 2 nights: 1 in Granada, 1 at Laguna de Apoyo**<br>
 > 🏞️ Colonial lake town, Masaya's crater at night, then a night on a warm crater lake<br>
 > 🛏️ **[De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)** (Granada), a dorm bed with a privacy curtain, $14 + **[Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)** ([Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4), on the shore), a bed in a 10-bed mixed dorm with breakfast, $14 (location 9.6; its daily shuttle runs from Granada)<br>
 > 🚌 **In:** morning ferry from Ometepe + bus via [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), Day 85 · **Out:** microbus via Managua to León, Day 87

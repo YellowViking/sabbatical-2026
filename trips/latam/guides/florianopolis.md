@@ -2,7 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.md) · ← [Foz do Iguaçu](foz-do-iguacu.md) · [Porto Alegre](porto-alegre.md) →
 
-> **Stop 7 · Day 15 → 17 · 2 nights · on the main route since 27 Nov (was Plan B)**<br>
+> ⏸️ **Dropped 4 Dec.** The route now flies São Paulo → [Foz do Iguaçu](foz-do-iguacu.md) and goes on through [Asunción](asuncion.md) to [Montevideo](montevideo.md) for Christmas, so the Brazilian coast south of São Paulo is skipped. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
+
+
+> **Dropped 4 Dec (was Stop 7) · Day 15 → 17 · 2 nights · on the main route since 27 Nov (was Plan B)**<br>
 > 🏞️ Island of 42 beaches, dunes and forest trails, on the classic Brazil → Uruguay backpacker route<br>
 > 🛏️ **[Mama Africa Hostel](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3)**, [Lagoa da Conceição](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1), a dorm bed with breakfast (curtains on the lower bunks), $27 for 2 nights (location 9.5)<br>
 > 🚌 **In:** night bus from Foz, Day 14 16:30 · **Out:** Nordeste 08:00 to Porto Alegre, Day 17 (Christmas Eve)

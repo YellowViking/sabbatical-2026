@@ -2,7 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.md) · ← [São Paulo](sao-paulo.md) · [Foz do Iguaçu](foz-do-iguacu.md) →
 
-> **Stop 5 · Day 10 → 11 · 1 night · then the Serra Verde train and a night bus**<br>
+> ⏸️ **Dropped 4 Dec.** The route now flies São Paulo → [Foz do Iguaçu](foz-do-iguacu.md) and goes on through [Asunción](asuncion.md) to [Montevideo](montevideo.md) for Christmas. The [Serra Verde Express](https://www.google.com/maps?ftid=0x94dce45addce8813:0x4dbd62c7e5c46e97) train down the Serra do Mar is the only piece here that no later stop repeats. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
+
+
+> **Dropped 4 Dec (was Stop 5) · Day 10 → 11 · 1 night · then the Serra Verde train and a night bus**<br>
 > 🏞️ Brazil's craft-beer capital, then the train down the Serra do Mar's Atlantic forest to colonial Morretes<br>
 > 🛏️ **[Hostel Matilda](https://www.google.com/maps?ftid=0x94dce412337cc993:0x863e5e89897e6bdd)**, a bed in a 4-bed mixed dorm by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72), $11 for 1 night (location 9.5)<br>
 > 🚌 **In:** Penha 07:30 [Tietê](https://www.google.com/maps?ftid=0x94ce588f87a60cc9:0x8a26cc25feaa6909) → Curitiba 14:00, Day 10 · 🚆 **Day 11:** [Serra Verde Express](https://www.google.com/maps?ftid=0x94dce45addce8813:0x4dbd62c7e5c46e97) 08:30 to [Morretes](https://www.google.com/maps?ftid=0x94dc87458ddd8685:0x97a6520ce50c3909), Graciosa bus back 16:10 · 🌙 **Out:** Catarinense night bus 21:00 to Foz, Day 11

@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Quebrada de Humahuaca (Tilcara + Iruya + Purmamarca)](quebrada-de-humahuaca.md) · [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) →
 
-> **Stop 16 · Day 41 → 45 · 4 nights** (+1 on 27 Nov: a buffer day before Cerro Toco)<br>
+> **Stop 13 · Day 41 → 45 · 4 nights** (+1 on 27 Nov: a buffer day before Cerro Toco)<br>
 > 🏞️ Adobe oasis town in the Atacama desert: moon-like valleys by bike, salt lagoons, a 5,604 m volcano and dark skies<br>
 > 🛏️ Two picks, book whichever is cheaper nearer the date: **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (quiet), a bed in a 4-bed mixed dorm, US$73 for 4 nights (location 9.4) · or **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** (the social one, Hostelworld atmosphere 97), ≈ US$84 (✅ 2 Dec)<br>
 > 🚌 **In:** Andesmar from Purmamarca over [Paso de Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5), Day 41 03:40 → ≈ 11:30 · **Out:** the 3-day jeep tour to Uyuni, Day 45 morning

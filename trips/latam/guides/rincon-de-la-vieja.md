@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna / Arenal](la-fortuna.md) · [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) →
 
-> **Stop 32 · Day 78 → 80 · 2 nights**<br>
+> **Stop 29 · Day 78 → 80 · 2 nights**<br>
 > 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)<br>
 > 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
 > 🚌 **In:** La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80

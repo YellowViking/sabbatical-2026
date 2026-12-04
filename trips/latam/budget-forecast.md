@@ -1,4 +1,4 @@
-# Latin America (route v5): budget forecast, Day 0 → 88
+# Latin America (route v5): budget forecast, Day 0 → 94
 
 Built 24 Nov 2026 for the [v5 itinerary](itinerary.md) (86 days, 10 countries), in the same format as the [Europe forecast](../europe-2026/budget-forecast.md) and following its lessons:
 - Beds are budgeted at the **dorm picks actually checked** for the exact dates, with private rooms as a separate buffer.
@@ -9,19 +9,19 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 
 ## (a) Bottom line
 
-**Plan on about $7.1–7.7k for the trip, and carry about $8.7k.** That's the expected spend plus a ~$1k private-room buffer. It works out at **≈ $76–82 a day all-in**, inside the $80–120/day target. *(Updated 27 Nov: 6 more nights at the adventure hubs, the San Blas island tour, home Day 94, beds re-priced for the new dates. 2 Dec: beds re-ranked with curtains as a tie-breaker only, −$166.)*
+**Plan on about $7.25–7.85k for the trip, and carry about $8.85k.** That's the expected spend plus a ~$1k private-room buffer. It works out at **≈ $78–84 a day all-in**, inside the $80–120/day target. *(4 Dec: the Asunción route with two flights, São Paulo → Foz and Asunción → Montevideo, ≈ +$160 in transport; beds for Day 1 → 41 re-priced, ≈ +$15. Updated 27 Nov: 6 more nights at the adventure hubs, the San Blas island tour, home Day 94, beds re-priced for the new dates. 2 Dec: beds re-ranked with curtains as a tie-breaker only, −$166.)*
 
 | Item | Amount | Notes |
 |---|---:|---|
-| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $4.00k** (≈ $43/day) | table (b); beds re-ranked 2 Dec (user rule): location ≥ 9.0, reachable by public transport with the bag, good reviews, then the cheapest bed; curtains only break ties (−$166 against the earlier curtains-first picks) |
+| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.97k** (≈ $43/day) | table (b); beds re-ranked 2 Dec (user rule): location ≥ 9.0, reachable by public transport with the bag, good reviews, then the cheapest bed; curtains only break ties (−$166 against the earlier curtains-first picks) |
 | 10% cushion on living | ≈ $0.40k | |
-| **Intercity transport** (buses, ferries, the Sucre → La Paz, Arequipa → Lima → Panama and Panama City → David flights, border fees; + ≈ $80 for the Champaquí buses and remís; the coast route through Brazil into Uruguay is ≈ $40 cheaper than Paraguay's) | ≈ $1.29–1.64k | [route-v5-brainstorm §12/§15](route-v5-brainstorm.md) + the guides |
+| **Intercity transport** (buses, ferries, the São Paulo → Foz, Asunción → Montevideo, Sucre → La Paz, Arequipa → Lima → Panama and Panama City → David flights, border fees; + ≈ $80 for the Champaquí buses and remís) | ≈ $1.45–1.80k | [route-v5-brainstorm §12/§15](route-v5-brainstorm.md) + the guides |
 | **Uyuni jeep tour** (3 days, 2 nights, meals, park and border fees) | ≈ $0.28–0.30k | [guide](guides/uyuni-jeep-tour.md) |
 | **San Blas island tour** (2 days, 1 night on Perro Chico, meals, 4×4 and boat: $192.85; + ≈ $25 Guna Yala and island fees in cash) | ≈ $0.22k | [guide](guides/san-blas.md); the Cayos Holandeses 3D/2N upgrade is $319.93 (+ ≈ $127 and +1 day) |
 | Sights and park fees (core) | ≈ $0.43k | list (c), plus Cerro Toco ($83) and the Somoto tour ($30), now in the plan |
 | Admin: Brazil e-visa ($80.90), travel insurance, eSIMs | ≈ $0.29–0.43k | |
 | Route-change reserve | ≈ $0.15–0.25k | |
-| **Expected spend** | **≈ $7.1–7.7k** | |
+| **Expected spend** | **≈ $7.25–7.85k** | |
 | Optional adventure extras | + $0.22–0.33k | Death Road $85 or Pico Austria ≈ $100, El Hoyo ≈ $70, Concepción guide $25–40, Cerro Negro ≈ $35 |
 | **Private-room buffer** | + ≈ $1.0k | Every guide names a location-first private room. Privates cost 2–4× a dorm in Rio, Uruguay, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. $1k covers privates on roughly 40% of nights |
 | Using the 4 spare days left before 15 Mar | + ≈ $0.17k | at ≈ $43/day living |
@@ -35,10 +35,9 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 
 | Region | Dates | Days | Beds (actual picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Brazil (Rio → Foz) | Day 1 → 14 | 13 | $190 | $17 | $6.0 | $5.5 | **$561** | 12 bed nights + 1 night bus; 2 Dec picks: Discovery $64 (3 Dec), Balaio $41, Girassol $12, Lamparina $29, Matilda $11, El Shaddai ≈ $33 (Hostelworld, incl. fee) |
-| Brazil's south coast | Day 14 → 19 | 5 | $57 | $17 | $6.0 | $5.5 | **$200** | Night bus from Foz; Florianópolis (Mama Africa $27) and Porto Alegre over Christmas (private single at Espaço Semente $30: the cheaper dorm is out by the airport road) |
-| Uruguay | Day 19 → 25 | 6 | $150 | $22 | $9.0 | $6.5 | **$375** | Day 19 on the night bus to Chuí; Punta del Diablo Pueblo Arriba dorm $30, Cabo Polonio Albatros $70, New Year at MedioMundo $50 (no surcharge); + a taxi to Tres Cruces on 1 Jan |
-| Argentina | Day 25 → 41 | 16 | $264 | $17 | $6.6 | $4 | **$706** | 2 night buses; refuges ≈ $15 + ≈ $30 a night assumed + La Resolana $22; 3 Dec: Salta Casa Puka $22.88 + Hostelworld fee (atmosphere 100); privates in Cafayate $29 (same as a dorm bed), Tilcara flat $23, Purmamarca $31 and Iruya $37 (no dorm passes on reviews) |
+| Brazil (Teresópolis → Foz) | Day 1 → 14 | 13 | $256 | $17 | $6.0 | $5.5 | **$627** | 13 bed nights, 4 Dec picks: Pousada do Gil $57 (private; no dorm in Teresópolis), Discovery $77, Balaio $42, Girassol $12, Lamparina $35, El Shaddai ≈ $33 (Hostelworld, incl. fee) |
+| Paraguay + Uruguay | Day 14 → 20 | 6 | $81 | $18.5 | $7.3 | $5.7 | **$270** | Asunción Hostel Chaton $18 (2 nights, cheaper food); 🎄 Christmas in Montevideo at MedioMundo $63 (3 nights); Day 19 on the night bus from Buenos Aires |
+| Argentina | Day 20 → 41 | 21 | $339 | $17 | $6.6 | $4 | **$919** | 2 night buses; refuges ≈ $15 + ≈ $30 a night assumed + La Resolana $22; 4 Dec: Aldea $68 for 5 Córdoba nights incl. New Year, Cafayate Alelí private $43 (3 nights), Salta Casa Puka $22.88 + fee, Tilcara Posada Suyay $78 (3 nights), Iruya $74 (2), Purmamarca $31 |
 | Chile (San Pedro) | Day 41 → 45 | 4 | $73 | $24 | $9.5 | $7.5 | **$237** | desert-town markup; buy staples in Salta |
 | Uyuni jeep tour | Day 45 → 47 | 2 | — | — | $3.7 | $1 | **$9** | beds and meals are in the tour price |
 | Bolivia | Day 47 → 56 | 9 | $127 | $9 | $3.7 | $3 | **$268** | Potosí 2 nights ($57), Isla del Sol 1 night; La Paz pick now Raven $35 (2 Dec) |
@@ -46,7 +45,7 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 | Panama | Day 61 → 67 | 6 | $138 | $17 | $5.0 | $5.5 | **$286** | Carnaval in all three stops; El Machico $19 × 2, ONDA Boquete $99.76 on Agoda; the San Blas night and its meals are in the tour (above), so food counts 5 days |
 | Costa Rica | Day 67 → 80 | 13 | $294 | $22 | $7.5 | $7 | **$769** | San Gerardo $127 + ≈ $45 Base Crestones bunk (if a permit appears); 2 Dec picks: Uvita Karandi dorm $24, OutBox Inn $43, Alpha Arenal $27 |
 | Nicaragua | Day 80 → 94 | 14 | $190 | $10 | $3.1 | $3 | **$415** | 2 Dec: San Juan del Sur cabin $44 (no dorm passes), Ometepe double $26 (cheaper than any passing dorm); dorms at Apoyo (Coco Bay $14), Estelí (Melody 78 $42) and León (Casa Lula $33); Granada $14, airport $17 |
-| **Total** | | **93** | **$1,558** (≈ $17/night) | **$1,451** | **$543** | **$447** | **≈ $3,999** (≈ $43/day) | |
+| **Total** | | **93** | **$1,573** (≈ $17/night) | **$1,430** | **$536** | **$435** | **≈ $3,973** (≈ $43/day) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md), checked live on 24–25 Nov for the exact dates and 1 adult. Seven picks were swapped on 25 Nov for a location score ≥ 9.0, and Uvita is now booked via Booking (net +$25). Hostelworld adds a small booking fee, and Costa Rican and Nicaraguan prices on Booking may exclude 13% / 15% tax.
 - **26 Nov changes (net +$8 in beds, +1 day):** Iruya added (+$37), San Pedro down to 3 nights (−$19), Granada split with a Laguna de Apoyo night (+$4), Estelí added (+$14), and the Managua airport night is a $17 homestay instead of ≈ $45 (−$28).
@@ -58,20 +57,20 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 **Transport, ≈ $1.25–1.60k:**
 - The biggest items:
   - Arequipa → Lima → Panama City, $326.
-  - EGA Encarnación → Montevideo, $124.
-  - Purmamarca → San Pedro, $73–88.
+  - Asunción → Montevideo, LATAM Light fare with the cabin bag, $210.80.
+  - São Paulo → Foz, LATAM, $158.
+  - Purmamarca → San Pedro, $73.
   - Air Panama to David, $67.
-  - Curitiba → Foz, $49.
-  - Colonia → Buenos Aires ferry, $48.
-  - Buenos Aires → Córdoba, $44–48.
-  - Sucre → La Paz, $56.
+  - Colonia → Buenos Aires ferry, UYU 2,143 ≈ $53.
+  - Buenos Aires → Córdoba, Balut cama ≈ $38.
+  - Sucre → La Paz, $49.
 - Chirripó descent day (Day 67): no San Gerardo bus fits, so a taxi to San Isidro ≈ $34–45 (added 26 Nov).
-- **Plan B** (Florianópolis instead of Paraguay, Days 14–20): ≈ $255 in beds and buses against ≈ $256 for Plan A, so the totals don't change ([guide](guides/florianopolis.md)).
+- **The dropped coast route** (Curitiba → Florianópolis → Porto Alegre → Punta del Diablo → Cabo Polonio, 27 Nov plan) cost ≈ $160 less in transport than the Asunción route with its two flights; [alternatives.md](alternatives.md#1-christmas-week-decided-4-dec-paraguay-then-montevideo) has why it was dropped.
 - Border fees: Costa Rica exit $8, Nicaragua entry ≈ $12–14 (the $10 tourist stamp plus ≈ $1–4 border charges, cash).
 - Leg by leg: [route-v5-brainstorm §12 and §15](route-v5-brainstorm.md); each guide's "Getting here".
 
 **Core sights and park fees, ≈ $0.32k:**
-- Brazil and Paraguay: Iguaçu, Brazil side ≈ $22 and Argentine side ≈ $38; Jesuit ruins ≈ $6.
+- Brazil: Iguaçu, Brazil side ≈ $22 and Argentine side ≈ $38; Serra dos Órgãos park (Teresópolis) entry.
 - Chile, Bolivia and Peru: Valle de la Luna and San Pedro entries ≈ $15–25; Isla del Sol fees ≈ $5; Colca boleto S/70 ≈ $19.
 - Panama: Volcán Barú park $5–7.
 - Costa Rica:
@@ -93,7 +92,7 @@ All prices are in **USD**. The v4 Brazil-only forecast is in git history.
 - **Down:**
   - A third drink a day costs +$0.25k; a dry week saves about $0.05k.
   - Self-cater more in Uruguay, Chile and Costa Rica, where hostel kitchens are confirmed at the picks. That's worth about $5–8/day there.
-  - Encarnación: if a hostel bed frees up, it saves about $40 on the flat.
+  - Rio: Copacabana Central instead of Discovery saves $24 (no curtains, no breakfast); São Paulo: Hostel Pinheiros instead of Lamparina saves $12.
   - Take the Boquete bus instead of the Air Panama flight: about −$45, but Carnaval Friday buses are packed.
   - **Chirripó fallback, [Bocas del Toro](guides/bocas-del-toro.md)** (if no permit by Day 54): ≈ $250 for beds, the shuttle, Filthy Friday, the Zapatilla tour, boats, the long day to Uvita and Uvita's extra night, against ≈ $310 for San Gerardo + Chirripó, so about −$60.
   - **Arequipa → Panama, three open options** ([Panama City guide](guides/panama-city.md#getting-here-three-options-arequipa--panama-city)):

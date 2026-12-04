@@ -4,9 +4,9 @@
 
 **Route v5 (24 Nov 2026), now the working plan:** [skeleton with dates, legs and costs](route-v5-brainstorm.md#15-route-v5-locked-skeleton-user-24-nov-santiago-dropped-panama-kept) · [route map](latam-route-draft.svg) · [how it was chosen](route-v5-brainstorm.md).
 - ✈ Seattle → Rio on Day 0 (Alaska business award); **Day 1 = Tue 8 Dec 2026**. The plan counts trip days from there (see the [itinerary](itinerary.md)).
-- Rio → Ilha Grande → Paraty → São Paulo → Curitiba → Iguaçu → Florianópolis → Porto Alegre.
-- Punta del Diablo → Cabo Polonio → Montevideo (New Year) → Colonia → Buenos Aires. (Paraguay was dropped on 27 Nov.)
-- Córdoba (+ Los Gigantes, Champaquí) → Cafayate → Salta → Quebrada de Humahuaca → San Pedro de Atacama → jeep tour to Uyuni.
+- Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈ Iguaçu → Asunción (Paraguay).
+- ✈ Montevideo (Christmas) → Colonia → Buenos Aires. (Redrawn on 4 Dec: holidays in big cities; the Brazil–Uruguay coast route was dropped.)
+- Córdoba (+ Los Gigantes, Champaquí; New Year) → Cafayate → Salta → Quebrada de Humahuaca → San Pedro de Atacama → jeep tour to Uyuni.
 - Potosí → Sucre → ✈ La Paz → Titicaca → Colca → Arequipa.
 - ✈ Panama City → Boquete → Chirripó → Uvita → Monteverde → Arenal → Rincón → San Juan del Sur → Ometepe → Granada → León → Estelí (+ Somoto).
 - ✈ home from Managua on Day 94, with 4 spare days before mid-March.

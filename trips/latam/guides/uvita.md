@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Gerardo de Rivas (Chirripó)](san-gerardo-de-rivas.md) · [Monteverde](monteverde.md) →
 
-> **Stop 29 · Day 71 → 73 · 2 nights**<br>
+> **Stop 26 · Day 71 → 73 · 2 nights**<br>
 > 🏞️ Pacific beach town by the ["whale's tail" sandbar](https://www.google.com/maps?ftid=0x8fa15802839d8413:0x554a95f2982d2a91) of [Marino Ballena](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9), with jungle waterfalls in the hills behind<br>
 > 🛏️ **[Karandi Hostel](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce)**, a bed in a 4-bed mixed dorm, $24 for 2 nights (✅ 2 Dec, location 9.0), 17 min on foot from the [national park entrance](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9); no bed curtains (the [Ballena Oasis studio](https://www.google.com/maps?ftid=0x8fa15794d8b97ff7:0xda988c41c3c44d1c) is the private option, +$31)<br>
 > 🚌 **In:** from San Gerardo via [San Isidro](https://www.google.com/maps?ftid=0x8fa14eec8040602f:0x9a957f4d51c197ca) (Grupo Blanco), Day 71 · **Out:** 05:15 Grupo Blanco to [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), on to Monteverde, Day 73<br>

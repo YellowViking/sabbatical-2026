@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) · [Granada + Laguna de Apoyo](granada.md) →
 
-> **Stop 34 · Day 82 → 85 · 3 nights**<br>
+> **Stop 31 · Day 82 → 85 · 3 nights**<br>
 > 🏞️ Twin-volcano island in Lake Nicaragua; climb Volcán Concepción from Moyogalpa<br>
 > 🛏️ **[Casa Caimana](https://www.google.com/maps?ftid=0x8f745b4ce9054d81:0x6e1b38f1437d5b)**, a private double with its own bathroom in a family guesthouse with a garden, 14 min on foot from the port, $26 for 3 nights (location 9.0, ✅ 2 Dec)<br>
 > 🚌 **In:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) + ferry [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a), Day 82 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 85

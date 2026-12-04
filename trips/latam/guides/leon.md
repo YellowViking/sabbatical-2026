@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Granada + Laguna de Apoyo](granada.md) · [Estelí](esteli.md) →
 
-> **Stop 36 · Day 87 → 90 · 3 nights**<br>
+> **Stop 33 · Day 87 → 90 · 3 nights**<br>
 > 🏞️ Hot colonial city below the Maribios volcano chain: board down Cerro Negro, camp on El Hoyo<br>
 > 🛏️ **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)**, a bed in a mixed dorm, $33 for 3 nights (location 9.7; the cathedral is 4 min on foot)<br>
 > 🚌 **In:** microbuses from Granada via Managua, Day 87 · **Out:** 05:20 bus to Estelí, Day 90

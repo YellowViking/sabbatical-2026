@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [San Pedro de Atacama](san-pedro-de-atacama.md) · [Potosí](potosi.md) →
 
-> **Stop 17 · Day 45 → 47 · 2 nights in refugios**<br>
+> **Stop 14 · Day 45 → 47 · 2 nights in refugios**<br>
 > 🏞️ Three days by Land Cruiser across the Bolivian altiplano: coloured lagoons, geysers, flamingos and the Uyuni salt flat at sunrise<br>
 > 🛏️ **[Expediciones Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)**, US$280 with private bathrooms (US$260 shared); meals and lodging included, park fees extra<br>
 > 🚙 **In:** pickup at the San Pedro hostel ≈ 06:00–06:30, Thu · **Out:** the tour ends in [Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town ≈ 13:00–15:00, Sat; then the bus to Potosí
@@ -36,7 +36,7 @@ Prices are from each operator's own page, 24 Nov. ⚠️ = time-sensitive.
 | | Operator | Total | Nights 1 / 2 | Ends in Uyuni | Book |
 |---|---|---:|---|---|---|
 | ⭐ **Pick** | **[Expediciones Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)** | **US$280** private bathroom (US$260 shared; US$300 single) | [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) (3,990 m) / [Hotel de Sal Cruz Andina](https://www.google.com/maps?ftid=0x915543a9f605877b:0x47d97b1d07d6cae9), private bath both nights | ≈ 14:00 | [estrelladelsuruyuni.com](https://estrelladelsuruyuni.com/) (online, or the San Pedro office) |
-| Backup | **[World White Travel](https://www.google.com/maps?ftid=0x96a97457cbeaf51d:0x81751e4c00ef3429)** (Caracoles 362-C) | US$275 (listed to Day 24) | [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8), private bath on night 2 | ≈ 13:00, with lunch | the San Pedro office |
+| Backup | **[World White Travel](https://www.google.com/maps?ftid=0x96a97457cbeaf51d:0x81751e4c00ef3429)** (Caracoles 362-C) | US$275 (listed to 31 Dec 2026) | [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8), private bath on night 2 | ≈ 13:00, with lunch | the San Pedro office |
 | Cheapest | **[Cordillera Traveller](https://www.google.com/maps?ftid=0x96a97457bf8bfde7:0x461b55eeb832665d)** (Caracoles 362-G) | CLP 245,000 ≈ US$239 (or US$260) | [Huaylla Jara](https://www.google.com/maps?ftid=0x96aa414a83b5c775:0x96cd288b42feff62) (≈ 4,300 m) *or* [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8), private bath both nights | ≈ 15:00 | the San Pedro office |
 | Cash | Park fees and border tax (not included) | ≈ Bs 210–250 ≈ US$18–21 | | | carry in small notes |
 
@@ -72,7 +72,7 @@ The tour *is* the bed for 21 and Day 46. Nothing else to book.
 | Operator (office) | Price p.p. | Rooms | Night 1 / Night 2 | Ends in Uyuni | Reviews |
 |---|---|---|---|---|---|
 | **[Expediciones Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)** | ✅ **US$280** private bathroom (US$260 shared bathroom; US$300 single room) | doubles/twins, private bath both nights | Hostal Amanecer, **[Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) (3,990 m)** / [Hotel de Sal Cruz Andina](https://www.google.com/maps?ftid=0x915543a9f605877b:0x47d97b1d07d6cae9) | ≈ 14:00 | Tripadvisor 4.9 (224, Chile office) and 4.6 (596); Google 4.5 (81) |
-| **[World White Travel](https://www.google.com/maps?ftid=0x96a97457cbeaf51d:0x81751e4c00ef3429)** (Caracoles 362-C) | ✅ **US$275** (page says valid to Day 24) | doubles/triples; private bath on night 2 | [Hostal Tierra Oculta](https://www.google.com/maps?ftid=0x96aa87f1d333a489:0xce0a6d80352a6ebf), [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8), private bath | ≈ 13:00, with a farewell lunch | Tripadvisor 4.6 (822) |
+| **[World White Travel](https://www.google.com/maps?ftid=0x96a97457cbeaf51d:0x81751e4c00ef3429)** (Caracoles 362-C) | ✅ **US$275** (page says valid to 31 Dec 2026) | doubles/triples; private bath on night 2 | [Hostal Tierra Oculta](https://www.google.com/maps?ftid=0x96aa87f1d333a489:0xce0a6d80352a6ebf), [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8), private bath | ≈ 13:00, with a farewell lunch | Tripadvisor 4.6 (822) |
 | **[Cordillera Traveller](https://www.google.com/maps?ftid=0x96a97457bf8bfde7:0x461b55eeb832665d)** (Caracoles 362-G) | ✅ **CLP 245,000 ≈ US$239** (or US$260) | twin/double/triple, private bath both nights | [Huaylla Jara](https://www.google.com/maps?ftid=0x96aa414a83b5c775:0x96cd288b42feff62) (≈ 4,300 m, by [Laguna Colorada](https://www.google.com/maps?ftid=0x96aa3fc6825f40a1:0xddd3172cd23ada87)) *or* [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) / Hotel de Sal Andina Maypo, [Colcha K](https://www.google.com/maps?ftid=0x915542218202cdab:0x72c94897efce2dd8) | ≈ 15:00 | Tripadvisor 4.3 (753, Uyuni) and 4.6 (69, Chile); Google 4.2 (111) / 4.4 (343) |
 
 ### ⭐ Pick: Estrella del Sur, US$260–280
@@ -84,7 +84,7 @@ The tour *is* the bed for 21 and Day 46. Nothing else to book.
 
 ### Backup: World White Travel, US$275
 - Strong reviews, and it **finishes earliest** (13:00 with lunch), which suits the afternoon bus to Potosí.
-- Its prices are listed only until Day 24.
+- Its prices are listed only until 31 Dec 2026.
 
 ### Cheapest: Cordillera Traveller, CLP 245,000 (≈ US$239)
 - If you pay in pesos. It has the weakest reviews, and night 1 may be at 4,300 m.

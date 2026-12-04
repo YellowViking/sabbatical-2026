@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Colca Canyon](colca-canyon.md) · [Panama City](panama-city.md) →
 
-> **Stop 24 · Day 59 → 61 · 2 nights (1 under options B and C)**<br>
+> **Stop 21 · Day 59 → 61 · 2 nights (1 under options B and C)**<br>
 > 🏞️ The white-stone city under [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), [Chachani](https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4) and [Pichu Pichu](https://www.google.com/maps?ftid=0x9143ab1520b12dc3:0x11ff7fc944a1ae7c), and the driest stop of the week<br>
 > 🛏️ **[Lonko Hostel](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf)**, a bed in a 6-bed mixed dorm, $21 for 2 nights on Booking (location 9.5; rooftop terrace and bar with volcano views; ✅ 3 Dec)<br>
 > 🚌 **In:** bus from Cabanaconde, Day 59 09:30 · **Out:** three open options (A: fly Day 61 06:50 · B: fly to Lima on the Day 60 afternoon · C: night bus on Day 60 to Huacachina + Paracas)

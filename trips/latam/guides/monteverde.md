@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Uvita](uvita.md) · [La Fortuna / Arenal](la-fortuna.md) →
 
-> **Stop 30 · Day 73 → 75 · 2 nights**<br>
+> **Stop 27 · Day 73 → 75 · 2 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal<br>
 > 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in an 8-bed mixed dorm with privacy curtains, $43 for 2 nights (location 9.7, ✅ 2 Dec)<br>
 > 🚌 **In:** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → Puntarenas → Santa Elena, Day 73 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 75 08:00

@@ -3,6 +3,11 @@
  "trip_day_1": "2026-12-08",
  "stays": [
   {
+   "id": "teresopolis",
+   "guide": "teresopolis",
+   "nights": 2
+  },
+  {
    "id": "rio",
    "guide": "rio-de-janeiro",
    "nights": 4
@@ -23,58 +28,20 @@
    "nights": 2
   },
   {
-   "id": "curitiba",
-   "guide": "curitiba",
-   "nights": 1
-  },
-  {
-   "id": "bus-curitiba-foz",
-   "guide": "curitiba",
-   "nights": 1,
-   "kind": "night bus"
-  },
-  {
    "id": "foz",
    "guide": "foz-do-iguacu",
    "nights": 2
   },
   {
-   "id": "bus-foz-floripa",
-   "guide": "florianopolis",
-   "nights": 1,
-   "kind": "night bus"
-  },
-  {
-   "id": "florianopolis",
-   "guide": "florianopolis",
+   "id": "asuncion",
+   "guide": "asuncion",
    "nights": 2
   },
   {
-   "id": "porto-alegre",
-   "guide": "porto-alegre",
-   "nights": 2
-  },
-  {
-   "id": "bus-poa-chui",
-   "guide": "porto-alegre",
-   "nights": 1,
-   "kind": "night bus"
-  },
-  {
-   "id": "punta-del-diablo",
-   "guide": "punta-del-diablo",
-   "nights": 1
-  },
-  {
-   "id": "cabo-polonio",
-   "guide": "cabo-polonio",
-   "nights": 2
-  },
-  {
-   "id": "montevideo-2",
+   "id": "montevideo",
    "guide": "montevideo",
-   "nights": 2,
-   "label": "New Year"
+   "nights": 3,
+   "label": "Christmas"
   },
   {
    "id": "colonia-bus",
@@ -85,7 +52,7 @@
   {
    "id": "cordoba-1",
    "guide": "cordoba",
-   "nights": 2
+   "nights": 1
   },
   {
    "id": "los-gigantes",
@@ -95,7 +62,8 @@
   {
    "id": "cordoba-2",
    "guide": "cordoba",
-   "nights": 1
+   "nights": 4,
+   "label": "New Year"
   },
   {
    "id": "champaqui",
@@ -111,7 +79,7 @@
   {
    "id": "cafayate",
    "guide": "cafayate",
-   "nights": 2
+   "nights": 3
   },
   {
    "id": "salta",
@@ -121,12 +89,12 @@
   {
    "id": "tilcara",
    "guide": "quebrada-de-humahuaca",
-   "nights": 1
+   "nights": 3
   },
   {
    "id": "iruya",
    "guide": "quebrada-de-humahuaca",
-   "nights": 1
+   "nights": 2
   },
   {
    "id": "purmamarca",

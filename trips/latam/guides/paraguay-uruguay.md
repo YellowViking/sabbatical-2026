@@ -1,52 +1,42 @@
 # Paraguay + Uruguay: region notes
 
-Part of the [LatAm itinerary](../itinerary.md). Uruguay stops: [Punta del Diablo](punta-del-diablo.md) · [Cabo Polonio](cabo-polonio.md) · [Montevideo](montevideo.md) · [Colonia stopover → Buenos Aires → Córdoba](colonia.md). Paraguay (dropped Plan A): [Asunción](asuncion.md) · [Encarnación](encarnacion.md)
+Part of the [LatAm itinerary](../itinerary.md). Stops: [Asunción](asuncion.md) · [Montevideo](montevideo.md) · [Colonia stopover → Buenos Aires → Córdoba](colonia.md). Dropped, kept as alternatives: [Encarnación](encarnacion.md) · [Punta del Diablo](punta-del-diablo.md) · [Cabo Polonio](cabo-polonio.md)
 
-> ⏸️ **27 Nov: Paraguay dropped.** Christmas week now goes down Brazil's coast ([Florianópolis](florianopolis.md) → [Porto Alegre](porto-alegre.md)) and into Uruguay at Chuí → [Punta del Diablo](punta-del-diablo.md). The Paraguay notes below are kept as Plan A; Montevideo is now only the New Year stop. Nothing from 28 Dec on changed.
+> 🔁 **4 Dec: route redrawn.** Foz do Iguaçu → Asunción by bus → ✈️ Montevideo for Christmas → Colonia → ferry to Buenos Aires → night bus to Córdoba. Christmas Eve and Christmas Day are now in a big city with plenty of beds. Encarnación, Punta del Diablo and Cabo Polonio are out (see the end).
 
+**2. Paraguay + Uruguay (stops 7–8 and the Colonia day): Day 14 → 20**
 
-**2. Paraguay + Uruguay (stops 7–11): Day 14 → 26**
-
-USD at the 24 Nov 2026 rates (open.er-api): UYU 40.6, PYG 6,350, ARS 1,576 per USD. Everything was live-checked on 24 Nov 2026 unless marked ≈.
+USD at the 24 Nov 2026 rates (open.er-api): UYU 40.6, PYG 6,350, ARS 1,576 per USD. Live checks are from 4 Dec 2026 unless marked otherwise; ≈ means not verified.
 
 **Day by day:**
-- Mon 21: arrive Asunción, Costanera at sunset.
-- Tue 22: Asunción old town, Loma San Jerónimo, Museo del Barro.
-- Wed 23: 08:30 bus to Encarnación, Costanera.
-- Thu 24: Trinidad + Jesús ruins; Nochebuena.
-- Fri 25: beach and Costanera.
-- Sat 26: EGA 13:30 overnight.
-- Sun 27: Montevideo, Tristán Narvaja market, Rambla, candombe.
-- Mon 28: 10:10 bus to Cabo Polonio.
-- Tue 29: dunes to Valizas, sea lions.
-- Wed 30: back to Montevideo.
-- Thu 31: paper wars, Rambla fireworks.
-- Day 25: Colonia → ferry → night bus.
-- Day 26: Córdoba 06:00–07:10.
+- Day 14: bus from Foz do Iguaçu, arrive Asunción ≈ 15:00, Costanera at sunset.
+- Day 15: Asunción old town, Loma San Jerónimo, Museo del Barro (open Tuesdays from 14:00), Cerro Lambaré.
+- Day 16: ✈️ 11:50 flight to Montevideo (13:30); Parque Rodó museum or the free Wednesday tour of the Teatro Solís; Rambla at sunset.
+- Day 17 (🎄 Christmas Eve): Ciudad Vieja, the street party at the Mercado del Puerto from noon, fireworks along the Rambla at midnight.
+- Day 18 (🎄 Christmas Day): Rambla walk, beaches, candombe drums in Barrio Sur.
+- Day 19: COT to Colonia, old-town stopover, ferry to Buenos Aires, night bus to Córdoba.
+- Day 20: Córdoba ≈ 05:30–07:30.
 
-**Region cost (1 person):** beds ≈ $22 + $76 + $25 + $50 + $50 = **$223** for 10 nights (12 with the 2 bus nights). Transport ≈ $19 + $124 + $25 + $12 + $25 + $14 + $48 + $7 + $44–48 = **≈ $320**.
+**Region cost (1 person):** beds ≈ $18 (Asunción, 2 nights) + $63 (Montevideo, 3 nights) = **$81** for 5 nights (6 with the bus night). Transport ≈ $21 (bus to Asunción) + $211 (flight, Light fare with the cabin bag) + $15 (COT) + $53 (ferry) + $38–48 (night bus) + city buses = **≈ $340–350**.
 
 ## Transport spine (verified)
 
 | Leg | Operator | Dep → arr | Price | Buy | Source |
 |---|---|---|---|---|---|
-| Asunción → Encarnación, Day 16 | La Encarnacena, direct, daily | 08:30 or 12:00 (also 00:30, 17:00) → ≈ 5–6 h later | PYG 120,000 ≈ **$19** | Asunción terminal windows 95–100, or online `compraonline.sittnet.net/py/5596/` | ✅ operator site timetable; seats not checked |
-| ″ (alternative) | NSA Ejecutivo Black | 00:00 → 05:00 (the only NSA service sold online) | PYG 165,000 ≈ $26 | nsa.com.py | ✅ NSA booking API, 33 seats free. NSA also runs daytime buses (≈ PYG 150k), but they are sold only at the terminal |
-| **Encarnación → Montevideo, Day 19** | **EGA** (Asunción 08:00 → Encarnación 13:30 → Salto 00:45 → Paysandú 02:15 → Montevideo) | **13:30 → Day 20 07:15 Tres Cruces** (17 h 45) | Semi-cama (semileito) PYG 790,000 ≈ **$124** on EGA Paraguay's shop (UYU 6,165 ≈ $152 on the Uruguay shop). Cama (leito) **sold out** on Day 19 (PYG 1,080,000 ≈ $170) | `reservadirecta.sittnet.net/Commerce/egapy` (PYG, cheapest) | ✅ EGA's own shop: 17 semi-cama seats free on Day 19 |
-| ″ fallback if EGA fails | Posadas → Concordia (Crucero del Norte) → Salto → Montevideo | 17:00 → Concordia 01:30, then the morning bus over the Salto Grande dam and Salto → Montevideo (~6 h) | ≈ $53 + $7 + $40 | Plataforma10 / terminals | ✅ only the Posadas → Concordia leg (Plataforma10, Day 19, 34 seats). Arrives Sunday evening, 12 h later than EGA |
-| Montevideo → Cabo Polonio, Day 21 | Rutas del Sol (via La Paloma) | **10:10 → 14:30** Cabo Polonio gate, daily | UYU 1,003 ≈ **$25** | Tres Cruces or rutasdelsol.com.uy | ✅ operator timetable + fare table. It is the **winter 2026** timetable; the summer one (more buses) isn't published yet |
-| Gate → village | 4x4 trucks, Puerta del Polonio | ~20 min. Low-season trucks in at 05:30, 07:30, 10:30, 13:30, 15:30, 17:30, 20:00 (the last waits for the bus until 20:30); out at 06:00, 08:00, 11:00, 14:00, 16:00, 18:00. In summer they run every 20–60 min | UYU 470 return ≈ **$12** (park entry is free) | at the gate: cash (UYU, BRL, EUR, USD), debit card or transfer | ✅ Portal del Cabo truck page (updated 7 Apr 2026) |
-| Cabo Polonio → Montevideo, Day 23 | Rutas del Sol | 15:10 → 20:10 daily (Sun also 17:40 → 22:35); take the 14:00 truck | UYU 1,003 ≈ $25 | ″ | ✅ winter timetable |
-| Montevideo → Colonia, Fri 1 Jan | COT | 09:30 → 12:20 (or 07:45 → 10:35, 11:30 → 14:20). The 05:00 bus doesn't run on holidays | UYU 579 ≈ **$14** | cot.com.uy (online sales were down on 24 Nov) or Tres Cruces | ✅ regular COT timetable. ⚠ **1 Jan is Día del Transportista**: no city or suburban buses (Subrayado, 1 Jan 2025), and inter-city services are reduced. Confirm COT's 1 Jan departures at Tres Cruces on 30 Dec |
-| ″ guaranteed alternative | **Colonia Express bus + ferry through-ticket** (`MONBUE`) | Montevideo **05:00, 06:30, 12:45, 14:30, 16:45** → Buenos Aires 4 h 45 later (e.g. 12:45 → 17:30) | UYU **2,143 ≈ $53** including the bus (16:45: UYU 2,475) | book.coloniaexpress.com | ✅ on sale for Day 25, so their connecting bus runs. ⚠ Only a ≈ 45-min change in Colonia, so no old-town stopover |
-| **Colonia → Buenos Aires, Day 25** | **Colonia Express** | 08:30, 10:00, 16:15, **18:00 → 19:15**, 20:15 → 21:30 (1 h 15) | "Super Económica" UYU **1,943 ≈ $48** (20:15: UYU 2,275 ≈ $56); Express UYU 2,143; Super Flex UYU 2,362 | book.coloniaexpress.com (UY or AR site, same price) | ✅ Colonia Express booking API, 24 Nov |
-| ″ | Buquebus (to Dársena Norte, a 15-min walk from Retiro) | 11:20 → 12:50, **17:01 → 18:16**, 22:40 → 00:00 | "Programada" UYU 2,100 / 2,198 / 2,198 ≈ **$52–54**; the cheapest "Económica" is sold out | buquebus.com/uy | ✅ Buquebus priceAvailability, 24 Nov |
-| ″ Day 26 fallback | Colonia Express | 10:00, 12:55, 15:30, 18:00, 19:30, 22:00, 23:30 | UYU 1,943–2,508 (23:30: UYU 3,602; 18:00 Super Económica "few left") | ″ | ✅ |
-| ″ Day 26 fallback | Buquebus | 11:20, 13:30, 17:01, 22:40 | UYU 2,100–2,412 | ″ | ✅ |
-| **Buenos Aires (Retiro) → Córdoba, night of Day 25** | **Betel Ejecutivo** | **21:00 → 06:00** (9 h) | Cama Ejecutivo ARS 75,000 ≈ **$48** | Plataforma10 | ✅ Plataforma10, 43 seats |
-| ″ | El Práctico | 22:20 → 07:10 / 22:30 → 06:45 | Cama Low Cost ARS 70,000 ≈ **$44** (cheapest cama) | Plataforma10 | ✅ 24 and 16 seats |
-| ″ | General Urquiza | 21:31 → 06:30 / 22:30 → 07:30 | Cama ARS 116,400 ≈ $74 (the classic full cama) | Plataforma10 / Urquiza | ✅ 20 and 19 seats |
-| ″ | TAP / Platabus | 19:00 → 03:30 | Cama Individual Superior ARS 75,000 ≈ $48 (arrives 03:30, so skip) | Plataforma10 | ✅ |
+| Foz → Asunción, Day 14 | Expresso Nordeste, semi-leito, direct via Ciudad del Este | 08:00 → ≈ 15:00 | R$ 127.99 ≈ **$21.48** (2 seats left at this fare) | ClickBus | ✅ ClickBus on 4 Dec; see the [Foz](foz-do-iguacu.md) and [Asunción](asuncion.md) guides |
+| **Asunción → Montevideo, Day 16** | **LATAM**, nonstop (operated by LATAM Airlines Paraguay) | **11:50 → 13:30** (1 h 40 min) from [Silvio Pettirossi airport](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) to [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) | **$210.80** in LATAM's **Light** fare, which includes the 12 kg cabin bag (Basic $185.80 has only an under-seat bag) | [LATAM](https://www.latamairlines.com/py/es/ofertas-vuelos?origin=ASU&inbound=null&outbound=2026-12-23T12%3A00%3A00.000Z&destination=MVD&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDQVNVcgUSA01WREABSAGYAQI&curr=USD&hl=en) | ✅ Google Flights, 4 Dec (it was $164 earlier that day) |
+| Hostel → Asunción airport | City bus 30-2 (Lambaré – Aeropuerto – Luque) | ≈ 1 h 15 min | Más or Jaha card only, no cash ≈ | card at supermarkets / Aquí Pago | ✅ Google Maps route, 4 Dec |
+| Carrasco airport → hostel | Bus 701 (COPSA), then bus 199 | ≈ 1 h 3 min | 701 fare not checked; Cutcsa's DM1 airport bus is UYU 110 | on board | ✅ Google Maps route; DM1 fare from Cutcsa's table (1 Dec 2026) |
+| **Montevideo → Colonia, Day 19 (Saturday)** | COT | **09:30 → 12:20** (a second 09:30 bus arrives 11:50); a Saturday also has 05:00, 06:00, 07:45, 11:30, 13:30, then every ≈ 2 h to 22:00 | UYU 609 ≈ **$15** | cot.com.uy or [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) | ✅ COT's API for a Saturday in mid-December. ⚠ Web sales open only ≈ 2 weeks ahead, so the Day 19 timetable isn't online yet |
+| ″ fallback | **Colonia Express bus + ferry through-ticket** (`MONBUE`) | Montevideo 06:00, 12:30, 14:30, 16:45 → Buenos Aires 4 h 45 later (e.g. 14:30 → 19:15) | UYU 2,343–2,475 ≈ $58–61, bus included | book.coloniaexpress.com | ✅ on sale for Day 19. ⚠ Only a short change in Colonia, so no old-town stopover |
+| **Colonia → Buenos Aires, Day 19** | **Colonia Express** to [Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36) | 09:30, 16:00, **18:00 → 19:15**, 20:15 → 21:30 (1 h 15) | 18:00: "Express" UYU **2,143 ≈ $53** (the cheaper "Super Económica" is sold out); 16:00 and 20:15: "Super Económica" UYU 2,275 ≈ $56 | book.coloniaexpress.com | ✅ Colonia Express booking API, 4 Dec |
+| ″ | Buquebus (to Dársena Norte) | not rechecked for Day 19 | – | buquebus.com/uy | – |
+| [Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36) → [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) | City bus 20 | ≈ 18 min | small fare (not checked) | on board (SUBE card) ≈ | ✅ Google Maps route, 4 Dec |
+| **Buenos Aires (Retiro) → Córdoba, night of Day 19** | **Balut** | **21:30 → 07:00** | Cama Ejecutivo ARS 60,000 ≈ **$38** (7 seats left); semicama ARS 50,000 ≈ $32 | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0) | ✅ Plataforma10, 4 Dec (42 services that day) |
+| ″ | Betel Ejecutivo | 21:00 → 06:00 | Cama Ejecutivo ARS 75,000 ≈ $48 (35 seats) | ″ | ✅ |
+| ″ | Buses Lep | 22:10 → 06:55 | Cama Ejecutivo ARS 67,000 ≈ $43 (5 seats) | ″ | ✅ |
+| ″ | El Práctico | 22:30 → 06:45 (the 22:15 and 22:20 camas are sold out) | Cama Ejecutivo ARS 75,000 ≈ $48 | ″ | ✅ |
+| ″ | General Urquiza | 21:31 → 05:40 / 22:30 → 07:00 | Cama Ejecutivo ARS 88,000 ≈ $56 | ″ | ✅ |
 
 Plataforma10's prices are the search-page fares; its checkout may add a service fee. Ferry checkout may add port fees. Both are unverified at checkout, because nothing was booked.
 
@@ -60,32 +50,39 @@ LP is older than the live checks above; where they differ, the ✅ checks win. E
 - **Safety:** one of the continent's safest countries; cities are fine at night except Ciudad del Este and Asunción's riverside Costanera. Expect the odd police bribe attempt or "gringo price" (LP).
 - **Buses:** quality ranges from luxury to packed and stuffy; the better companies cost only a little more, so pay it. Drivers run the air-con cold (LP).
 - **Daily life:** long siestas; many restaurants close on Mondays; banks open ≈ 08:00–13:00 Mon–Sat (LP). Tap water is fine in cities; dengue appears occasionally, malaria doesn't (LP).
-- **Public holidays on our dates:** 25 Dec and 1 Jan (LP).
+- **Public holidays:** 25 Dec and 1 Jan (LP); neither falls on Days 14–16.
 
 **Uruguay:**
 - **Money:** ATMs with the Banred or Redbrou logo take foreign cards; US dollars come only in $100 multiples. Where hostels quote in dollars, paying in pesos often works out cheaper. No parallel exchange rate (LP).
 - **Eating out:** most restaurants add a *cubierto* (bread cover charge); tip 10%. The cheap way to eat out is the weekday *menú ejecutivo*, US$10–15 in LP (LP).
 - **Buses:** booking ahead is only needed around holidays, which is exactly these dates. On peak days a company may run several buses at the same hour and print a bus number on the ticket, so check it before boarding. Most terminals have left luggage (LP).
 - **Taxis:** metered, +20% 22:00–06:00 and on Sundays and holidays (LP).
-- **Coast prices:** the high season runs from Christmas to Carnaval/Easter, when beach-town prices jump and towns fill up (LP).
-- **Public holidays on our dates:** 25 Dec, 1 Jan and 6 Jan (LP).
+- **Coast prices:** the high season runs from Christmas to Carnaval/Easter, when beach-town prices jump and towns fill up (LP). One reason the east coast was dropped.
+- **Public holidays on our dates:** 25 Dec (Day 18; officially "Día de la Familia") (LP).
 
-**Getting from Paraguay to Uruguay overland (LP):** the two countries share no border.
-- **Direct:** EGA's Asunción–Montevideo bus (via Encarnación), ≈ 20 h, twice a week, Wed and Sat (LP), as booked here.
+**Why fly from Paraguay to Uruguay:** the two countries share no border, and every overland way takes ≈ 20 h or more (LP):
+- **Direct:** EGA's Asunción–Montevideo bus (via Encarnación), ≈ 20 h, twice a week, Wed and Sat (LP). The old plan used it from Encarnación.
 - **Via Argentina, river crossings:** Encarnación → Posadas (bus, train or ferry), then south through Argentina to one of three Río Uruguay bridges into Uruguay: Concordia → Salto (bus ≈ 1 h, or the Mon–Sat launch, 15 min), Colón → Paysandú, or Gualeguaychú → Fray Bentos (LP).
 - **Via Asunción → Clorinda (Argentina):** the San Ignacio de Ayolas bridge at Puerto Falcón, with a local "Falcón" bus from Mercado Cuatro; LP advises against the Clorinda ferry (LP).
 - **Via Buenos Aires:** Asunción → Buenos Aires by bus (18–21 h in LP), then the ferry to Colonia or Montevideo (LP).
 
 ## Open issues: Paraguay + Uruguay
 
-- **Book the EGA bus now.** Cama is sold out for Day 19, and 17 semi-cama seats were left on 24 Nov. EGA runs only on Wed and Sat, so if this bus sells out the fallback is Posadas → Concordia → Salto → Montevideo, which arrives Sunday night and loses the Montevideo day. Buy in PYG on `reservadirecta.sittnet.net/Commerce/egapy` ($124, against $152 on the Uruguay shop). A foreign card should work there, but this is unverified.
-- **1 Jan is the weak point.** There are no city or suburban buses (Día del Transportista), and COT's holiday timetable is unpublished. Ferries are confirmed on sale (Colonia Express at 08:30–20:15; Buquebus at 11:20, 17:01 and 22:40), and so is the Colonia Express bus + ferry through-ticket from Montevideo (12:45 → 17:30). Ask at Tres Cruces on 30 Dec. If there is no morning COT bus, take the through-ticket and drop the Colonia stopover, or move the whole day to Sat 2 Jan.
+- **Book the LATAM flight (Day 16) soon, in the Light fare.** Google Flights showed $164 early on 4 Dec; a few hours later LATAM's own Basic fare was $185.80. It's the only nonstop that day; the alternatives connect via Buenos Aires or São Paulo. Basic includes only an under-seat bag (45 × 35 × 20 cm), and the main pack needs the 12 kg cabin bag, so buy **Light at $210.80** (LATAM's site, ✅ 4 Dec).
+- **Christmas buses in Montevideo.** On Christmas Eve the last city buses leave the terminals at ≈ 19:30, and Christmas Day has a reduced service (El Observador, Dec 2025). The city publishes the 2026 timetable in mid-December; check it then. The pick, MedioMundo, has a stove kitchen and is a short walk from the Rambla, so Christmas Day works on foot.
+- **COT's Day 19 timetable** appears on cot.com.uy ≈ 2 weeks ahead. A normal Saturday has a 09:30 bus; if it's missing, take an earlier one or the Colonia Express through-ticket.
+- **Book the Day 19 ferry early.** The cheapest "Super Económica" fare on the 18:00 Colonia Express was already sold out on 4 Dec.
+- **Night bus Buenos Aires → Córdoba (Day 19):** several cama services were already sold out on 4 Dec (see the [Colonia guide](colonia.md)); book once the ferry is booked.
 - **Colonia luggage storage is unconfirmed** (the terminal storage is reportedly closed). Pre-book a Radical Storage / Qeepl spot or travel light.
-- **Rutas del Sol summer timetable:** only the winter 2026 one is online (10:10 → 14:30; return 15:10 → 20:10). Recheck mid-December, because summer adds buses.
-- **Museo del Barro (Asunción):** ✅ museodelbarro.org opens only Tue–Sat 14:00–20:00 (PYG 50,000 Tue–Thu, free Fri–Sat), so the Day 15 visit moved from midday to after 14:00. LP's older listing (free, Wed–Sat) is out of date.
-- **Jesuit ruins on Day 18:** the hours are unconfirmed (special hours in past years), so plan them for Day 17. The PYG 40,000 foreigner fee comes from 2026 guides; SENATUR's page timed out.
-- **Encarnación has no available hostel** (Frida and La Casa de Pedro are sold out on Agoda; there's nothing on HW). The pick, Departamentos De La Costa, has only 29 reviews. Terwindt (472 reviews) is the safer backup at +$51.
-- **Cabo Polonio:** book early, because it's peak week (Viejo Lobo is already full on the 29th). Bring cash and groceries from Montevideo. The pick is Hostel Albatros (location 9.4; shared kitchen); the backup Green House's kitchen/stove comes from Booking's facility list and review text, not photos.
-- **Sierra de las Ánimas** doesn't fit with luggage, and is closed Mon–Fri. The only option is a Day 20 day trip, which needs a WhatsApp booking and a Spanish speaker. Recommended: skip.
+- **Museo del Barro (Asunción):** ✅ museodelbarro.org opens only Tue–Sat 14:00–20:00 (PYG 50,000 Tue–Thu, free Fri–Sat), so Day 15 (a Tuesday) from 14:00. LP's older listing (free, Wed–Sat) is out of date.
+- **Foz → Asunción bus:** the Expresso Nordeste 08:00 is checked in the [Foz do Iguaçu guide](foz-do-iguacu.md); the price here is from 24 Nov.
 - Prices at checkout: Plataforma10 and the ferry sites may add service or port fees, and Uruguay's VAT exemption for foreign cards may lower the hostel totals. Nothing was booked.
-- Leads only (not verified): the eat/drink prices and names, the candombe start time (✅ the city confirms street candombe is mainly at weekends and on holidays), and the Cabo Polonio lighthouse fee (LP gives UYU 25 and 10:00–13:00, 15:00–sunset, both dated).
+- Leads only (not verified): the eat/drink prices and names, and the Christmas Day candombe (the city confirms street candombe mainly at weekends and on holidays; comparsas went out on 25 Dec 2025).
+
+## Dropped 4 Dec, kept as alternatives
+
+Their guides keep the old plan's days and prices, which haven't been rechecked.
+- **[Encarnación](encarnacion.md)** (dropped 27 Nov, still out): a river beach on the Paraná and the Trinidad and Jesús Jesuit ruins. Reached from Asunción by La Encarnacena (≈ 5–6 h, ≈ $19); the onward EGA bus to Montevideo runs only on Wed and Sat (17 h 45). Its hostels were sold out for Christmas.
+- **[Punta del Diablo](punta-del-diablo.md)** and **[Cabo Polonio](cabo-polonio.md)**: Uruguay's east coast, entered overland from Brazil at Chuí. Peak-season prices and thin bed supply around New Year, and Cabo Polonio's draw is its dunes (its sea-lion colony is a common sight in the Pacific Northwest).
+  - Montevideo → Cabo Polonio gate: Rutas del Sol, 10:10 → 14:30 (winter 2026 timetable; summer adds buses), UYU 1,003 ≈ $25, then the 4x4 truck (UYU 470 return).
+- **[Sierra de las Ánimas](https://www.google.com/maps?ftid=0x95755b1524daa3f3:0xee316afe76769469)** (weekends only, WhatsApp booking, Spanish speaker required) doesn't fit the Montevideo stay either.

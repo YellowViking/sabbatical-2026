@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Puno](puno.md) · [Arequipa](arequipa.md) →
 
-> **Stop 23 · Day 57 → 59 · 2 nights (Chivay, then the Sangalle oasis) · canyon trek**<br>
+> **Stop 20 · Day 57 → 59 · 2 nights (Chivay, then the Sangalle oasis) · canyon trek**<br>
 > 🏞️ Chivay → [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) → Cabanaconde → [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222): condors at dawn, the bus on to Cabanaconde, ≈ 1,100 m down to an oasis with a daypack (the big bag waits in Cabanaconde) and a 05:00 climb out<br>
 > 🛏️ **[Samay Lodge](https://www.google.com/maps?ftid=0x9169e7de2e97968f:0x1eadf4920eec25e8)**, Chivay, $12 · then **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)**, Sangalle oasis, $32<br>
 > 🚌 **In:** 4M Express from Puno, Day 57 06:15 · **Out:** bus Cabanaconde → Arequipa, Day 59 09:30

@@ -1,14 +1,11 @@
-# 🇵🇾 Asunción (Plan A, dropped)
+# 🇵🇾 Asunción
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Foz do Iguaçu](foz-do-iguacu.md) · [Encarnación](encarnacion.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Foz do Iguaçu](foz-do-iguacu.md) · [Montevideo](montevideo.md) →
 
-> ⏸️ **Plan A, dropped 27 Nov.** Christmas week now goes down Brazil's coast instead: [Florianópolis](florianopolis.md) → [Porto Alegre](porto-alegre.md) → [Punta del Diablo](punta-del-diablo.md). This guide is kept in case Paraguay comes back; its dates, prices and bookings were checked 24–26 Nov and haven't been rechecked.
-
-
-> **Plan A (dropped) · Day 14 → 16 · 2 nights**<br>
+> **Stop 7 · Day 14 → 16 · 2 nights**<br>
 > 🏞️ Paraguay's capital on its river bay: a waterfront promenade, a compact old centre and a mural-covered hillside barrio<br>
-> 🛏️ **[Hostel Chaton](https://www.google.com/maps?ftid=0x945da9f57f875d0f:0x4ebd73cb4218c9a)**, a bunk in a mixed dorm, $18 for 2 nights<br>
-> 🚌 **In:** Expresso Nordeste from Foz do Iguaçu, Day 14 08:00 · **Out:** La Encarnacena to Encarnación, Day 16 08:30
+> 🛏️ **[Hostel Chaton](https://www.google.com/maps?ftid=0x945da9f57f875d0f:0x4ebd73cb4218c9a)**, a bunk in a mixed dorm, $18 for 2 nights (location 9.5; ✅ 4 Dec)<br>
+> 🚌 **In:** Expresso Nordeste from Foz do Iguaçu, Day 14 08:00 · ✈️ **Out:** LATAM nonstop [Silvio Pettirossi airport (ASU)](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) → Montevideo, Day 16 11:50 → 13:30
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9STCKPzMgqZAkkQwzczhQHvyLm_rvIB4IKVHsvHZH80sgShTeP2S4ABZ_SAqXpnOIHzGgXpHYIosNQkKT9TLO_q43H3JVM8FmOuhdut4oMY0o9LqrzeYMplm2CfogFQOrFesYcV2g=w1200-h360-p-k-no" alt="Palacio de López, the presidential palace in Asunción's historic centre" width="100%">
 
@@ -22,7 +19,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 ![Map of greater Asunción: the hostel, the bus terminal, Cerro Lambaré to the south and the Museo del Barro to the east](img/asuncion-area-map-67434dcb.jpg)
 
-**Around:** ★ Hostel Chaton · **B** [bus terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3) · **4** [Costanera](https://www.google.com/maps?ftid=0x0:0xfacc5b63f6036cdd) [🚌 29 min (bus 38)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2768257,-57.6300848&travelmode=transit) · **10** [Cerro Lambaré](https://www.google.com/maps?ftid=0x945da82afa638381:0x58a16906ab135ac1) [🚌 45 min (bus 23)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.3411203,-57.6417798&travelmode=transit) (≈ 7 km south) · **11** [Museo del Barro](https://www.google.com/maps?ftid=0x945da8076e69de45:0x92fed8adc6649d6f) [🚌 36 min (bus 101 + bus 30-4)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.281595,-57.559273&travelmode=transit) (≈ 7 km east)
+**Around:** ★ Hostel Chaton · **B** [bus terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3) · **A** [Silvio Pettirossi airport](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) [🚌 1 h 15 min (bus 30-2)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=transit) (≈ 15 km north-east; not drawn on the map) · **4** [Costanera](https://www.google.com/maps?ftid=0x0:0xfacc5b63f6036cdd) [🚌 29 min (bus 38)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2768257,-57.6300848&travelmode=transit) · **10** [Cerro Lambaré](https://www.google.com/maps?ftid=0x945da82afa638381:0x58a16906ab135ac1) [🚌 45 min (bus 23)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.3411203,-57.6417798&travelmode=transit) (≈ 7 km south) · **11** [Museo del Barro](https://www.google.com/maps?ftid=0x945da8076e69de45:0x92fed8adc6649d6f) [🚌 36 min (bus 101 + bus 30-4)](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.281595,-57.559273&travelmode=transit) (≈ 7 km east)
 
 🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
@@ -34,28 +31,29 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 |---|---|
 | **Day 14** | 🚌 08:00 Expresso Nordeste from Foz, arriving ≈ 15:00. Bus 88 to the hostel (18 min). Sunset on the **[Costanera](https://www.google.com/maps?ftid=0x945da79488bc57e9:0xb222df479a892db)**. |
 | **Day 15** | A normal working day, ≈ 34 °C, so walk early and late. 🏛️ **Historic-centre walk** and **[Loma San Jerónimo](https://www.google.com/maps?ftid=0x945d0820de3262b7:0xc8655038de2d5277)** in the morning. Midday: lunch at **[Lido Bar](https://www.google.com/maps?ftid=0x945da7f24904311d:0xc2a897ad5f9fec16)**. From 14:00: the **[Museo del Barro](https://www.google.com/maps?ftid=0x945da8076e69de45:0x92fed8adc6649d6f)** (✅ opens Tue 14:00–20:00, PYG 50,000). Late afternoon: **[Cerro Lambaré](https://www.google.com/maps?ftid=0x945da82afa638381:0x58a16906ab135ac1)** ([AllTrails](https://www.alltrails.com/trail/paraguay/asuncion/cerro-lambare): 2.6 km return, +77 m) viewpoint, back before dark. |
-| **Day 16** | 🚌 **08:30 La Encarnacena** to Encarnación (see the [Encarnación guide](encarnacion.md)). |
+| **Day 16** | 🚌 ≈ 08:30 bus 30-2 from near the hostel to [Silvio Pettirossi airport](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) ([1 h 15 min](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=transit); Bolt ≈ 33 min). ✈️ **11:50 LATAM nonstop** → [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0), Montevideo, 13:30 (see the [Montevideo guide](montevideo.md)). |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 4 Dec. ⚠️ = time-sensitive.
 
 **Beds** (Day 14 → 16, 2 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[Hostel Chaton](https://www.google.com/maps?ftid=0x945da9f57f875d0f:0x4ebd73cb4218c9a)** · bunk in a mixed dorm | **$18** | 9.5 | 🚌 25 min: walk 6 min → bus 15-4 → walk 3 min (taxi ≈ 18 min; walk 1 h 9 min); centre (Plaza Uruguaya) 28 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.298998,-57.62781&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/hostel-chaton-asuncion.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[El Nómada Hostel](https://www.google.com/maps?ftid=0x945da7fa3281a929:0x4909c50327b99f9)** · bed in a 9-bed mixed dorm | $22 | ⚠️ 8.9 | 🚌 30 min: walk 6 min → bus 38 → walk 3 min (taxi ≈ 21 min; walk 1 h 26 min); centre (Plaza Uruguaya) 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.2911507,-57.637488299999994&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/el-na3mada-hostel.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=557010&checkin=2026-12-21&checkout=2026-12-23&NumberofAdults=1&Rooms=1) |
-| Backup 2 | **[Mediterraneo Hostal](https://www.google.com/maps?ftid=0x945da7c9c3df0df1:0xa4a1dee4eace026f)** · bed in the male dorm | $18 | 9.0 | 🚌 31 min: walk 6 min → bus 38 (taxi ≈ 23 min; walk 1 h 35 min); centre (Plaza Uruguaya) 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.2867708,-57.6373404&travelmode=transit) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Mediterraneo+Hostal+&checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/326334/mediterraneo-hostal/?from=2026-12-21&to=2026-12-23&guests=1) |
-| Private alt | **[Casa Fulgencio](https://www.google.com/maps?ftid=0x945da7001f5317b5:0x1bc7b208e5a76b8c)** · studio with its own kitchen | $61 | 9.2 | 🚌 29 min: walk 6 min → bus 38 → walk 3 min (taxi ≈ 22 min; walk 1 h 28 min); centre (Plaza Uruguaya) 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.288899299999997,-57.633950999999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/casa-fulgencio.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Hostel Chaton](https://www.google.com/maps?ftid=0x945da9f57f875d0f:0x4ebd73cb4218c9a)** · bunk in a mixed dorm | **$18** ✅ 4 Dec | 9.5 | 🚌 25 min: walk 6 min → bus 15-4 → walk 3 min (taxi ≈ 18 min; walk 1 h 9 min); centre (Plaza Uruguaya) 28 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.298998,-57.62781&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/hostel-chaton-asuncion.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[El Nómada Hostel](https://www.google.com/maps?ftid=0x945da7fa3281a929:0x4909c50327b99f9)** · bed in a 9-bed mixed dorm | $22 ✅ 4 Dec | ⚠️ 8.8 | 🚌 30 min: walk 6 min → bus 38 → walk 3 min (taxi ≈ 21 min; walk 1 h 26 min); centre (Plaza Uruguaya) 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.2911507,-57.637488299999994&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/el-na3mada-hostel.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=557010&checkin=2026-12-21&checkout=2026-12-23&NumberofAdults=1&Rooms=1) |
+| Backup 2 | **[Mediterraneo Hostal](https://www.google.com/maps?ftid=0x945da7c9c3df0df1:0xa4a1dee4eace026f)** · bed in the male dorm | $19 ✅ 4 Dec | 9.0 | 🚌 31 min: walk 6 min → bus 38 (taxi ≈ 23 min; walk 1 h 35 min); centre (Plaza Uruguaya) 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.2867708,-57.6373404&travelmode=transit) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Mediterraneo+Hostal+&checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/326334/mediterraneo-hostal/?from=2026-12-21&to=2026-12-23&guests=1) |
+| Private alt | **[Casa Fulgencio](https://www.google.com/maps?ftid=0x945da7001f5317b5:0x1bc7b208e5a76b8c)** · studio with its own kitchen | $61 ✅ 4 Dec | 9.2 | 🚌 29 min: walk 6 min → bus 38 → walk 3 min (taxi ≈ 22 min; walk 1 h 28 min); centre (Plaza Uruguaya) 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-25.3259752,-57.5959871&destination=-25.288899299999997,-57.633950999999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/py/casa-fulgencio.html?checkin=2026-12-21&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Expresso Nordeste** · [Foz Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) → [Asunción terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3), semi-leito | **Day 14 08:00 → 15:00** (28 seats left) | **R$ 114.99 ($19.30)** | [ClickBus](https://www.clickbus.com.br/onibus/foz-do-iguacu-pr/assuncao-py?departureDate=2026-12-21) |
+| In | **Expresso Nordeste** · [Foz Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) → [Asunción terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3), semi-leito | **Day 14 08:00 → 15:00** (⚠️ 2 seats left at this fare) | **R$ 127.99 (≈ $21.48)** ✅ 4 Dec | [ClickBus](https://www.clickbus.com.br/onibus/foz-do-iguacu-pr/assuncao-py?departureDate=2026-12-21) |
 | In, alt | **NSA** · Foz → Asunción | Day 14 10:00 → 17:00 | Gs 200,000 ($31.50) | nsa.com.py |
-| Out | **La Encarnacena** · Asunción → Encarnación | **Day 16 08:30** (or 12:00) → ≈ 14:00 | ≈ $19 | [La Encarnacena](https://compraonline.sittnet.net/py/5596/) |
+| To the airport | **Bus 30-2** (Lambaré – Aeropuerto – Luque) · hostel → [Silvio Pettirossi airport](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) | Day 16 ≈ 08:30 → 09:45 (1 h 15 min: walk 2 min, ride 1 h 8 min, walk 5 min) | Más or Jaha card only, no cash ≈ | [route](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=transit) · Bolt ≈ 33 min ([route](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=driving)) |
+| ✈️ Out | **LATAM** nonstop (operated by LATAM Airlines Paraguay) · ASU → [Carrasco (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0), Montevideo · LA1322 · buy the **Light** fare (it includes the 12 kg cabin bag) | **Day 16 11:50 → 13:30** (1 h 40 min) | **$210.80** Light (Basic $185.80, under-seat bag only) ✅ 4 Dec | [LATAM](https://www.latamairlines.com/py/es/ofertas-vuelos?origin=ASU&inbound=null&outbound=2026-12-23T12%3A00%3A00.000Z&destination=MVD&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDQVNVcgUSA01WREABSAGYAQI&curr=USD&hl=en) |
 
 <details><summary>How to read these tables</summary>
 
@@ -68,7 +66,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ## 🚌 Getting here: Foz do Iguaçu → (Ciudad del Este) → Asunción, Day 14
 
 **(a) Direct bus, the simplest:**
-- **Pick: Expresso Nordeste 08:00 [Foz Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) → [Asunción terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3) 15:00**, semi-leito, **R$ 114.99 ($19.30)**, 28 seats left. ✅ ClickBus (Nordeste's own web shop runs on ClickBus).
+- **Pick: Expresso Nordeste 08:00 [Foz Rodoviária Internacional](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0) → [Asunción terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3) 15:00**, semi-leito, **R$ 127.99 (≈ $21.48)**, only 2 seats left at this fare (✅ ClickBus, 4 Dec; R$ 114.99 on 24 Nov). The 01:35 night bus is R$ 114.99. ✅ ClickBus (Nordeste's own web shop runs on ClickBus).
 - Take an Uber to the rodoviária at ≈ 07:15 (≈ 6 km).
 - **Alternative: NSA 10:00 → 17:00**, **Gs 200,000 ($31.50)**. ✅ nsa.com.py's own booking API.
 
@@ -80,21 +78,22 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 **Stamps and entry:**
 - Get **both** stamps whichever way you go. Direct buses normally stop for them, but tell the driver you need them ≈. LP agrees: locals don't need to stop, so buses may roll through, and with no entry stamp you can be fined when you leave (LP). Paraguay charges nothing at its land borders (LP).
 - **On a US passport, no visa is needed for up to 90 days** (Ley 7314/2024, valid to 13 Aug 2027). ✅ migraciones.gov.py. (LP still says Americans need a visa; that's out of date.)
-- Monday 21 Dec is the last shopping Monday before Christmas, so expect heavy traffic on the bridge; walking across is faster ≈.
+- Day 14 is the last Monday before Christmas, so expect heavy shopping traffic on the bridge; walking across is faster ≈.
 
 **Arriving:**
 - You arrive at the **[Terminal de Ómnibus de Asunción](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3)** (Av. Fernando de la Mora × Av. República Argentina), about 5 km south-east of the centre.
 - **Bolt or Uber** to the centre ≈ PYG 35–50k ($6–8). The terminal taxis charge a flat ≈ PYG 100k ($16, Wikivoyage 2023).
 - City buses 8 and 36 also go there; bus 88 runs to the pick (see the table).
+- **Card only:** Asunción's city buses take no cash, only the rechargeable **Más** or **Jaha** card (≈ PYG 25,000; sold at Aquí Pago / Pago Express points, supermarkets and pharmacies) (metroasuncion.com, Nov 2026; Viaja con Gus) ≈. Buy one on Day 14, or use Bolt.
 
 ## 🛏️ Where to sleep
 
-**Live-checked 25 Nov, chosen for location.**
+**Live-checked 4 Dec (Booking and Hostelworld, 1 adult), chosen for location.**
 
 ### ⭐ Pick: Hostel Chaton
 - **Unit:** a bunk in a mixed dorm.
-- **Price:** **$18 for 2 nights on Booking** (free cancellation to Day 14, pay at the property). Not on Hostelworld.
-- **Reviews:** Booking **9.2 (53 reviews; 2% below 7)**, **location 9.5**.
+- **Price:** **$18 for 2 nights on Booking** (✅ 4 Dec; free cancellation to Day 14, pay at the property). Not on Hostelworld.
+- **Reviews:** Booking **9.2 (54 reviews; 2% below 7)**, **location 9.5**.
 - **Where:** ≈ 2 km south-east of [Plaza Uruguaya](https://www.google.com/maps?ftid=0x945da7ee54c08cb9:0xee3c7e7e71f61988) (28 min on foot, or a short bus or ride).
 - ✅ "Great kitchen", big dorm, garden and terrace, AC.
 - Small and calm, with long-stay guests; no party mentions.
@@ -102,9 +101,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - Guests rate its location higher than [El Nómada](https://www.google.com/maps?ftid=0x945da7fa3281a929:0x4909c50327b99f9)'s, even though El Nómada is nearer the old town.
 
 ### Backup: El Nómada Hostel
-- ⚠️ **Location 8.9.** It was the pick until 25 Nov.
-- Bed in a 9-bed mixed dorm. **$22 for 2 nights on Booking** (HW $23.10, Agoda $24.20; the 4-bed dorm is $28 on Booking).
-- Booking 9.0 (740; 1% below 7), HW 87 (863).
+- ⚠️ **Location 8.8** (8.9 on 25 Nov). It was the pick until 25 Nov.
+- Bed in a 9-bed mixed dorm. **$22 for 2 nights on Booking** (✅ 4 Dec; HW $23.10 ✅ 4 Dec; Agoda $24.20 on 25 Nov).
+- Booking 9.0 (741; 1% below 7), HW 89 (866).
 - Iturbe 1156, 1.0 km from [Plaza de los Héroes](https://www.google.com/maps?ftid=0x945da7f236ab19a9:0x8fe4792a6ff9f0c0), 5 km from the bus terminal.
 - Dorm beds have curtains (property text). Stove kitchen.
 - A review calls it "very chilled, lots of long-termers, don't expect a party".
@@ -112,15 +111,15 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ### Backup 2: Mediterraneo Hostal
 - **Location 9.0.** Bed in the **male** dorm (double-width beds with wooden partitions and curtains).
-- **$18 for 2 nights on Booking** (Agoda $23.10, HW $32).
-- Booking 8.3 (534; 4% below 7), HW 88 (73).
+- **$19 for 2 nights on Booking** (✅ 4 Dec; HW $32.12 ✅ 4 Dec; Agoda $23.10 on 25 Nov).
+- Booking 8.3 (538; 4% below 7), HW 88 (73).
 - 0.6 km from [Plaza de los Héroes](https://www.google.com/maps?ftid=0x945da7f236ab19a9:0x8fe4792a6ff9f0c0), in the historic centre.
 - Stove kitchen, rooftop terrace; reviews say "quiet, no party hostel".
 - ⚠ One 2026 review reports bed bugs in the male dorm, so read the newest reviews before booking.
 
 ### Private alt (location first): Casa Fulgencio
-- Studio with its own kitchen. **$61 for 2 nights** on Booking (room table).
-- Booking **location 9.2** (9.3; 32 reviews; 3% below 7).
+- Studio with its own kitchen. **$61 for 2 nights** on Booking (room table, ✅ 4 Dec).
+- Booking **location 9.2** (9.3; 35 reviews; 3% below 7).
 - 0.75 km from the plaza.
 - **Cheaper:** [Panambi](https://www.google.com/maps?ftid=0x945da7e55ed71473:0x57786bec83e69ed1), a triple room for 1, location 9.2 (8.7 from 131 reviews), **$40** on Booking ($48.40 on Agoda).
 
@@ -186,7 +185,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - **Safety:** the centre empties after dark, and the riverside **[Chacarita](https://www.google.com/maps?ftid=0x945da7c1f5a730cd:0xc6043ddb153197f4)** slum is off limits.
   - LP rates Paraguay among the continent's safest countries, but names the **[Costanera](https://www.google.com/maps?ftid=0x945da79488bc57e9:0xb222df479a892db)** as the exception in Asunción (occasional robberies): enjoy the sunset, then leave as it gets dark (LP).
   - [Plaza Uruguaya](https://www.google.com/maps?ftid=0x945da7ee54c08cb9:0xee3c7e7e71f61988) and the streets around Palma have sex workers after dark, and the bus terminal is the place to watch your bag (LP).
-- **Getting around:** Bolt and Uber work.
+- **Getting around:** Bolt and Uber work. City buses take only the Más or Jaha card, not cash ≈ (see Arriving).
   - Taxis are metered, with a 30% surcharge 22:00–05:00 and on Sundays and holidays; few city buses run after 22:00 (LP).
 - **Money:** ATMs are everywhere (≈ $4–5 fee per withdrawal); cards are widely taken.
   - LP puts the ATM fee at ≈ PYG 25,000 and the usual daily limit at ≈ PYG 1.5 million. The casas de cambio on Palma pay better than the street changers shouting "cambio"; the terminal also has ATMs and changers (LP).
@@ -195,10 +194,18 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - **Health:** tap water is fine in the cities; dengue has occasional outbreaks, but there's no malaria (LP).
 - No parkrun in Paraguay or Uruguay.
 
-## 🚌 Leaving: Asunción → Encarnación, Day 16
+## ✈️ Leaving: Asunción → Montevideo, Day 16
 
-- **La Encarnacena direct bus at 08:30** (or 12:00) from the [Asunción terminal](https://www.google.com/maps?ftid=0x945da8f8d75485bb:0xefde8270335f73f3), arriving ≈ 14:00, ≈ $19.
-- Full details (windows, online shop, NSA's night bus) are in the [Encarnación guide](encarnacion.md).
+- **The flight:** **LATAM nonstop, 11:50 → 13:30** (1 h 40 min), [Silvio Pettirossi airport (ASU)](https://www.google.com/maps?ftid=0x945da5003a49b39b:0x68d22e5cc9ef811e) → [Carrasco airport (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0), Montevideo. It is operated by LATAM Airlines Paraguay.
+  - **$210.80 in the Light fare**, which includes the cabin bag; Basic is $185.80 and Full $245.80 (LATAM's own site, flight LA1322, ✅ 4 Dec, 9 seats at each fare; [LATAM, one click](https://www.latamairlines.com/py/es/ofertas-vuelos?origin=ASU&inbound=null&outbound=2026-12-23T12%3A00%3A00.000Z&destination=MVD&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDQVNVcgUSA01WREABSAGYAQI&curr=USD&hl=en); the $164 seen earlier on 4 Dec had gone). Agencies on Google Flights start at $162 (BudgetAir, Trip.com $169); LATAM's Paraguay site asks $190.
+  - **Bags:** Google Flights shows **1 free carry-on**, but LATAM's cheapest **Basic** fare within South America includes only an under-seat bag (45 × 35 × 20 cm, 10 kg). The 12 kg cabin bag (55 × 35 × 25 cm) comes with **Light**, $25 more. The main pack needs the cabin bag, so buy Light.
+  - A checked bag costs extra on every fare.
+  - The other options that day are worse: Aerolíneas via Buenos Aires overnight ($181, 11 h 45) or LATAM via São Paulo in the evening ($183).
+- **To the airport by bus:** leave the hostel at ≈ 08:30. Walk 2 min to the stop and take **bus 30-2** (Lambaré – Aeropuerto – Luque), 1 h 8 min, then walk 5 min to the terminal ([route](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=transit); 1 h 15 min in all). Line 30 (Vanguardia) is the airport's city-bus line; ask the driver "¿al aeropuerto?" because some 30 branches go only to Luque ≈.
+  - **Bolt or Uber:** ≈ 33 min ([route](https://www.google.com/maps/dir/?api=1&origin=-25.298965,-57.62778&destination=-25.2414838,-57.5143702&travelmode=driving)), the easy choice if the bus is late.
+  - Aim to be at the airport ≈ 2 h before an international flight.
+- **Before you go:** spend or change your guaraníes; they are hard to sell in Uruguay (LP).
+- Arriving in Montevideo (airport → bed by bus) is in the [Montevideo guide](montevideo.md).
 
 ---
 <sub>Photos: Google Maps contributors (Palacio de López, Costanera, Loma San Jerónimo, Manzana de la Rivera, La Recova, Cerro Lambaré, Museo del Barro, Lido Bar, Bar San Roque). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Paraguayan_chipa_guaz%C3%BA.jpg">Chipa guasu</a> (Amambay T, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Chipa_Paraguay.jpg">Chipa</a> (Ekem, CC BY-SA 3.0).</sub>

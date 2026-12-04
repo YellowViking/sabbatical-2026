@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [La Paz](la-paz.md) · [Puno](puno.md) →
 
-> **Stop 21 · Day 55 → 56 · 1 night on Isla del Sol** (the Copacabana night went to Potosí on 26 Nov)<br>
+> **Stop 18 · Day 55 → 56 · 1 night on Isla del Sol** (the Copacabana night went to Potosí on 26 Nov)<br>
 > 🏞️ Lake Titicaca: a night on Isla del Sol and the Inca ridge walk across it, up to 4,050 m<br>
 > 🛏️ **[Inti Wasi Lodge](https://www.google.com/maps?ftid=0x915dc50031d3b2c3:0x29c6ca2a91a4a2a2)** on the island, $18 ([Mia Posada](https://www.google.com/maps?ftid=0x915dd3a1110f320f:0x2c69ab6db25be2d7) in Copacabana only if you split the night differently)<br>
 > 🚌 **In:** Vicuña Travel from La Paz, Day 55 07:30 · **Out:** bus to Puno, Day 56 18:00 (or 13:30 if you skip the ridge walk)

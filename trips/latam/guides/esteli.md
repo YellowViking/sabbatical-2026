@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [León](leon.md) · [Flight home (Managua → Seattle)](flight-home.md) →
 
-> **Stop 37 · Day 90 → 93 · 3 nights · new 26 Nov; Somoto Canyon day added 27 Nov**<br>
+> **Stop 34 · Day 90 → 93 · 3 nights · new 26 Nov; Somoto Canyon day added 27 Nov**<br>
 > 🏞️ Nicaragua's only cool highland stop (≈ 850 m), with two cloud-forest and waterfall reserves on its doorstep, and Somoto Canyon a bus ride north<br>
 > 🛏️ **[Melody 78 Hostel & Suites](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)**, a bed in a 6-bed mixed dorm with its own bathroom, in the centre, $42 for 3 nights on Hostelworld (location 9.5)<br>
 > 🚌 **In:** 05:20 bus from León, Day 90 · **Out:** express bus to Managua ≈ 12:00–13:15, Day 93

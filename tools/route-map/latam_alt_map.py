@@ -7,30 +7,31 @@ exec(SRC[:SRC.index("o=[f'<svg")])          # defines W, H, P, S, L, CAL, MODES,
 
 FLN, PDD, NAZ_, HUA, PAR = (-27.6,-48.5), (-34.04,-53.54), (-14.83,-74.94), (-14.09,-75.76), (-13.83,-76.25)
 ALT = {  # key: (colour, dash, width, legend label)
- 'A':  ('#c2185b', '9 5', 3.4, 'Plan A, dropped 27 Nov: Foz → Asunción → Encarnación (Christmas) → EGA bus to Montevideo'),
+ 'A':  ('#c2185b', '9 5', 3.4, 'Coast route, dropped 4 Dec: São Paulo → Curitiba (Serra Verde train) → Foz → Florianópolis → Porto Alegre → Punta del Diablo → Cabo Polonio'),
  'C':  ('#2e7d32', '9 5', 3.4, 'Option C: Arequipa → Nazca → Huacachina → Paracas → Lima, award flight from Lima (Day 64)'),
 }
 ASU, ENC = (-25.28,-57.63), (-27.33,-55.87)
-ALT_LEGS = [('A',['Foz do Iguaçu',CDE,ASU,ENC,POS,CONC,'Montevideo']), ('C',['Arequipa',NAZ_,HUA,PAR,LIMA])]
+CUR, CABO = (-25.43,-49.27), (-34.4,-53.78)
+ALT_LEGS = [('A',['São Paulo',CUR,'Foz do Iguaçu',FLN,POA,CHUY,PDD,CABO,'Montevideo']), ('C',['Arequipa',NAZ_,HUA,PAR,LIMA])]
 # add-ons: (n, short label, legend text, lat, lon, dx, dy, anchor, inset)
 ADD = [
  (1,'Nazca','⭐ Nazca Lines (with option C), +0–1 day',-14.83,-74.94,12,12,'start',False),
- (2,'Teresópolis','Teresópolis / Serra dos Órgãos, +2 before Rio',-22.41,-42.97,12,-8,'start',False),
+ (2,'Encarnación','Encarnación + the Jesuit ruins, +2–3 after Asunción (dropped 27 Nov)',-27.33,-55.87,12,-8,'start',False),
  (3,'Cachi','Cachi + Calchaquí valleys, +2 (January storms)',-25.12,-66.16,-12,4,'end',False),
  (4,'Coroico','Coroico / Yungas after the Death Road, +1',-16.19,-67.72,12,-4,'start',False),
- (5,'Lunarejo','Valle del Lunarejo (Uruguay), +2 after New Year',-31.15,-55.95,12,4,'start',False),
- (6,'Ilha do Mel','Ilha do Mel after Curitiba, +1–2',-25.55,-48.31,12,6,'start',False),
- (7,'Santa Teresa','Santa Teresa park: in the plan since 27 Nov (Punta del Diablo)',-33.97,-53.55,12,-6,'start',False),
- (8,'Iberá','Esteros del Iberá (only with the dropped Plan A), +2–3',-28.53,-57.17,-12,4,'end',False),
- (9,'Salto del Monday','Salto del Monday + Itaipú (only with the dropped Plan A), +1',-25.57,-54.66,-12,-12,'end',False),
- (10,'Aparados','Aparados da Serra canyons, from Porto Alegre, +2',-29.17,-50.08,12,6,'start',False),
+ (5,'Lunarejo','Valle del Lunarejo (north Uruguay), +2, off the route',-31.15,-55.95,12,4,'start',False),
+ (6,'Ilha do Mel','Ilha do Mel (with the dropped coast route), +1–2',-25.55,-48.31,12,6,'start',False),
+ (7,'Santa Teresa','Santa Teresa park (with the dropped coast route)',-33.97,-53.55,12,-6,'start',False),
+ (8,'Iberá','Esteros del Iberá (overland from Encarnación), +2–3',-28.53,-57.17,-12,4,'end',False),
+ (9,'Salto del Monday','Salto del Monday + Itaipú, on the Foz → Asunción road, +1',-25.57,-54.66,-12,-12,'end',False),
+ (10,'Aparados','Aparados da Serra canyons (with the dropped coast route), +2',-29.17,-50.08,12,6,'start',False),
  (11,'San Blas','San Blas islands: in the plan since 27 Nov (Panama City tour)',9.55,-78.95,0,16,'middle',True),
  (12,'Somoto','Somoto Canyon: in the plan since 27 Nov (Estelí day trip)',13.48,-86.58,12,4,'start',True),
  (13,'trek','Monteverde → La Fortuna on foot: ✗ nothing bookable (27 Nov)',10.4,-84.73,12,10,'start',True),
 ]
-ALT_LINK = {'A':'asuncion','C':'huacachina-paracas'}
+ALT_LINK = {'A':'alternatives.md#1-christmas-week-decided-4-dec-paraguay-then-montevideo','C':'huacachina-paracas'}
 ADDONS = 'alternatives.md#3-optional-add-ons-4-spare-days-before-15-mar'
-ADD_LINK = {1:'huacachina-paracas', 2:'teresopolis', 12:'somoto'}
+ADD_LINK = {1:'huacachina-paracas', 2:'encarnacion', 12:'somoto'}
 def addlink(n): return ADD_LINK.get(n, ADDONS)
 def alt_path(o, proj, key, items):
     c,dash,w,_ = ALT[key]; d = path('bus', items, proj)
@@ -70,9 +71,9 @@ for s_ in S:
     if s_[1] in CA: continue
     x,y=P(*s_[3:5]); OBST.append((x, y, 6)); o.append(alink(GUIDES[s_[0]], f'<g opacity="0.55"><title>{s_[0]}. {s_[1]}: {s_[2]} (click for the guide)</title><circle cx="{x:.1f}" cy="{y:.1f}" r="6" class="dot ring" stroke-width="1.5"/>'
                               f'<text x="{x:.1f}" y="{y+3:.1f}" class="num" font-size="7.5" font-weight="700" text-anchor="middle">{s_[0]}</text></g>'))
-SLON0, SLON1, SLAT0, SLAT1 = -59.6, -47.6, -35.2, -24.9          # the south-east corner, zoomed in an inset
+SLON0, SLON1, SLAT0, SLAT1 = -59.6, -46.2, -35.2, -23.2          # the south-east corner, zoomed in an inset
 inSE = lambda la,lo: SLAT0 <= la <= SLAT1 and SLON0 <= lo <= SLON1
-PTS = [('Asunción',ASU,6,14,'start'),('Encarnación',ENC,12,10,'start'),('Chuí',CHUY,-10,-4,'end'),('Huacachina',HUA,-10,10,'end'),('Paracas',PAR,-10,-2,'end'),('Lima',LIMA,-10,4,'end')]
+PTS = [('Curitiba',CUR,-8,-7,'end'),('Florianópolis',FLN,-10,4,'end'),('Porto Alegre',POA,-10,4,'end'),('Punta del Diablo',PDD,-10,8,'end'),('Cabo Polonio',CABO,10,8,'start'),('Chuí',CHUY,-10,-6,'end'),('Huacachina',HUA,-10,10,'end'),('Paracas',PAR,-10,-2,'end'),('Lima',LIMA,-10,4,'end')]
 for nm,(la,lo),dx,dy,anc in PTS:
     x,y=P(la,lo); OBST.append((x, y, 3.5)); lab='' if inSE(la,lo) else f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" class="ink t-date halo" text-anchor="{anc}">{nm}</text>'
     o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" class="dot ring" stroke-width="1.2"/>{lab}')
@@ -89,7 +90,7 @@ def PSE(lat, lon): return (SX0 + (lon-SLON0)*SK*SSX, SY0 + (SLAT1-lat)*SSX)
 o.append(f'<line x1="{zx0:.0f}" y1="{(zy0+zy1)/2:.0f}" x2="{SX0+SW_+1:.0f}" y2="{SY0+SH_/2:.0f}" class="frame" stroke-width="1" stroke-dasharray="4 3"/>')
 o.append(f'<rect x="{SX0-1}" y="{SY0-30:.0f}" width="{SW_+2}" height="{SH_+31:.0f}" rx="6" class="box" stroke-width="1.2"/>')
 o.append(f'<rect x="{SX0}" y="{SY0:.0f}" width="{SW_}" height="{SH_:.0f}" class="surface"/>')
-o.append(alink('alternatives.md#1-christmas-week-decided-27-nov-brazils-coast-into-uruguay', f'<text x="{SX0+10}" y="{SY0-10:.0f}" class="ink t-stop">Christmas week: the coast (Paraguay dropped)</text>'))
+o.append(alink('alternatives.md#1-christmas-week-decided-4-dec-paraguay-then-montevideo', f'<text x="{SX0+10}" y="{SY0-10:.0f}" class="ink t-stop">Christmas week: via Asunción (coast dropped)</text>'))
 o.append(f'<clipPath id="se"><rect x="{SX0}" y="{SY0:.0f}" width="{SW_}" height="{SH_:.0f}"/></clipPath><g clip-path="url(#se)">')
 for name,d in land_paths(PSE,(SLON0,SLON1,SLAT0,SLAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
 draw_legs(o, PSE, L, op=0.3); OBST.clear(); PANEL[:] = [SX0, SY0, SX0+SW_, SY0+SH_]
@@ -101,7 +102,7 @@ for s_ in S:
 for nm,(la,lo),dx,dy,anc in PTS:
     if inSE(la,lo):
         x,y=PSE(la,lo); OBST.append((x, y, 3.5)); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" class="dot ring" stroke-width="1.2"/><text x="{x+dx:.0f}" y="{y+dy:.0f}" class="ink t-date halo" text-anchor="{anc}">{nm}</text>')
-SE_LAB = {5:(12,4,'start'),6:(-12,-6,'end'),7:(12,-6,'start'),8:(12,4,'start'),9:(-12,4,'end'),10:(-12,-8,'end')}
+SE_LAB = {5:(12,4,'start'),6:(-10,17,'end'),7:(12,-6,'start'),8:(12,4,'start'),9:(-12,4,'end'),10:(-12,-8,'end')}
 for a in ADD:
     if not a[8] and inSE(a[3],a[4]):
         dx,dy,anc=SE_LAB.get(a[0],(12,4,'start')); add_pin(o, PSE, a[:5]+(dx,dy,anc)+a[8:], r=7.5)
@@ -144,6 +145,6 @@ o.append(f'<text x="{lx}" y="{ty}" class="ink t-stop">Add-ons (yellow pins; ⭐ 
 for i,a in enumerate(ADD):
     col,row=divmod(i,7); x0=lx+col*480; y0=ty+20+row*17
     o.append(alink(addlink(a[0]), f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{a[0]}.</tspan> {a[2]}</text>'))
-o.append(f'<text x="{lx}" y="{ty+20+7*17+12}" class="ink2 t-note">Decided 27 Nov: Christmas week down Brazil’s coast into Uruguay (Paraguay dropped); +6 days at the adventure hubs (Champaquí, Cerro Toco, Chirripó, Somoto); home on Day 94.</text>')
+o.append(f'<text x="{lx}" y="{ty+20+7*17+12}" class="ink2 t-note">Decided 4 Dec: Teresópolis first, ✈ São Paulo → Foz, Asunción, ✈ to Montevideo for Christmas, New Year in Córdoba; the coast route dropped. Home on Day 94.</text>')
 o.append('</svg>')
 OUT=sys.argv[2]; open(OUT,'w').write('\n'.join(o)); print(OUT, W, HH)
