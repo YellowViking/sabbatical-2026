@@ -49,6 +49,7 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 | 🚌 Night bus | **Betel** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Ejecutivo | 21:00 → 06:00 | ARS 75,000 ≈ **$48** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
 | 🚌 Night bus | **El Práctico** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Low Cost (the cheapest cama) | 22:20 → 07:10 | ARS 70,000 ≈ **$44** ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
 | 🚌 Night bus | **General Urquiza** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, full Cama | 21:31 → 06:30 | ARS 116,400 ≈ $74 ✅ | [Plataforma10](https://www.plataforma10.com.ar/) |
+| ✈️ Backup | **Aerolíneas Argentinas** nonstop · [Aeroparque (AEP)](https://www.google.com/maps?ftid=0x95bcb5a7f531c7b5:0xfdd992892f9ccadb) → [Córdoba (COR)](https://www.google.com/maps?ftid=0x94329bc44e912975:0xb5bf3b2c8e7c30f), after the 17:01 Buquebus; then a night in Córdoba | **Day 25 20:30 → 22:00** | **$39** ✅ 4 Dec + ≈ $27 for a carry-on | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDFqBRIDQUVQcgUSA0NPUkABSAGYAQI&curr=USD&hl=en) · bed: [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2027-01-01&to=2027-01-02&guests=1) |
 | 🎆 Shift | Night bus Buenos Aires → Córdoba **Day 26** (38 departures on Plataforma10 on 25 Nov; 30 on Day 25) | 21:00–23:05 | same fares | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/02-01-2027/_/1/0/0) |
 
 **Beds** (only if the day slips)
@@ -144,6 +145,11 @@ Prices move, so compare the channels shown (first = cheapest when checked on 24 
 - Or **El Práctico 22:20 → 07:10**, Cama Low Cost ARS 70,000 ≈ **$44** (the cheapest cama).
 - Or General Urquiza 21:31 → 06:30, full Cama ARS 116,400 ≈ $74.
 - All ✅ on Plataforma10 for Day 25, with seats free. Buy on Plataforma10 or the operator's site.
+- ✈️ **Backup if the night buses are full: fly.** Aerolíneas Argentinas nonstop [Aeroparque (AEP)](https://www.google.com/maps?ftid=0x95bcb5a7f531c7b5:0xfdd992892f9ccadb) → [Córdoba (COR)](https://www.google.com/maps?ftid=0x94329bc44e912975:0xb5bf3b2c8e7c30f), **20:30 → 22:00**, **$39** ✅ 4 Dec on [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMDFqBRIDQUVQcgUSA0NPUkABSAGYAQI&curr=USD&hl=en). Its other flights that day (05:15–10:50) leave before the ferry.
+  - Take the **17:01 Buquebus** to [Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa) (18:16). Aeroparque is [🚕 ≈ 22 min](https://www.google.com/maps/dir/?api=1&origin=-34.597081,-58.3683369&destination=-34.5590184,-58.4156511&travelmode=driving) away, or [🚌 35 min on bus 130](https://www.google.com/maps/dir/?api=1&origin=-34.597081,-58.3683369&destination=-34.5590184,-58.4156511&travelmode=transit). Colonia Express' 19:15 arrival at Dársena Sur is too tight.
+  - Aerolíneas' Base fare covers only a 3 kg personal item; an 8 kg carry-on is ≈ ARS 42,350 (≈ $27) more per flight (Infobae, May 2026).
+  - Then a night in Córdoba: [Aldea](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c) has a bed on Day 25 for $17 on [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2027-01-01&to=2027-01-02&guests=1) ✅ 4 Dec, [🚕 ≈ 23 min](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) from the airport.
+  - ≈ $39 + $27 + $17 + taxis ≈ $95, against $44–48 for the bus, but you sleep in a bed.
 
 **Day total ≈ $14 + $48 + $7 + $44–48 ≈ $115.** That compares with Buquebus' direct Montevideo → Buenos Aires ferry ("Francisco", 11:00 → 13:45, UYU 3,371 ≈ $83) plus the same night bus, which skips Colonia.
 
