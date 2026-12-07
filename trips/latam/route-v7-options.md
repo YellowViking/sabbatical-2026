@@ -4,6 +4,55 @@ Part of the [LatAm itinerary](itinerary.md). **Not decided yet.** Day 1 = Thu 10
 
 ![Map of the three route options: shared legs in grey, option 1 in blue, option 2 in orange, option 3 in green, Honduras dotted](latam-options-map.svg)
 
+## Working draft (7 Dec): the mountain route
+
+You chose to focus on the mountains and keep out of the hot lowlands. This draft is option 2's route over the Andes, with Christmas in the hills instead of Mendoza city. In Central America it keeps to the highlands and ends in Guatemala. The comparison of options 1–3 further down still stands, for reference.
+
+| Days | Stop | Nights | Avg high | Guide | Checked |
+|---|---|---:|---:|---|---|
+| 1 → 4 | Santiago | 3 | 29 °C | [santiago](guides/santiago.md) | beds to re-price |
+| 4 → 7 | Valparaíso | 3 | 20 °C | [valparaiso](guides/valparaiso.md) | ✅ 6 Dec |
+| 7 → 10 | Cajón del Maipo (Baños Morales) | 3 | 18 °C | [cajon-del-maipo](guides/cajon-del-maipo.md) | ✅ 6 Dec |
+| 10 → 13 | Uspallata, Aconcagua trek | 3 | 27 °C | [uspallata-aconcagua](guides/uspallata-aconcagua.md) | ✅ 6 Dec |
+| 13 → 17 | 🎄 **Las Vegas, above Potrerillos** (1,860 m) | 4 | 21 °C | [potrerillos](guides/potrerillos.md) | ✅ 7 Dec |
+| 17 → 18 | Night bus Mendoza 16:00 → Tucumán → Cafayate | | | [potrerillos](guides/potrerillos.md) | ✅ 7 Dec |
+| 18 → 21 | Cafayate | 3 | 27 °C | [cafayate](guides/cafayate.md) | 🟡 v5 dates |
+| 21 → 24 | 🎆 Salta | 3 | 27.5 °C | [salta](guides/salta.md) | ✅ 7 Dec: Casa Puka ≈ $33, 9 hostels free |
+| 24 → 30 | Quebrada de Humahuaca (Tilcara, Iruya, Purmamarca) | 6 | 23 °C | [quebrada](guides/quebrada-de-humahuaca.md) | 🟡 v5 dates; Jama bus ✅ |
+| 30 → 53 | San Pedro, Uyuni, Potosí, Sucre, La Paz, Titicaca, Puno, Colca, Arequipa | 23 | cool | shared guides | 🟡 v5 dates |
+| 53 | ✈ Arequipa → Lima → Panama City | | | [panama-city](guides/panama-city.md) | ✅ $62 + $254 |
+| 53 → 56 | Panama City + 1 night on San Blas | 3 | 31.5 °C | [panama-city](guides/panama-city.md) · [san-blas](guides/san-blas.md) | ✅ 7 Dec (city bed) |
+| 56 → 60 | Boquete (Carnival weekend) | 4 | 24.5 °C | [boquete](guides/boquete.md) | ✅ $155 |
+| 60 → 64 | San Gerardo de Rivas, **Chirripó climb Day 62 → 63** | 4 | 21.6 °C | [san-gerardo-de-rivas](guides/san-gerardo-de-rivas.md) | ✅ permits: Day 62 only |
+| 64 → 66 | **San Gerardo de Dota** (quetzals) | 2 | 18 °C | [san-gerardo-de-dota](guides/san-gerardo-de-dota.md) | ✅ 7 Dec |
+| 66 → 69 | Monteverde | 3 | 22 °C | [monteverde](guides/monteverde.md) | ✅ $65 |
+| 69 → 72 | Ometepe | 3 | 29 °C | [ometepe](guides/ometepe.md) | ✅ $26 |
+| 72 → 73 | Granada | 1 | 31 °C | [granada](guides/granada.md) | ✅ $14 |
+| 73 → 75 | **Miraflor** cloud forest | 2 | 23.5 °C | [miraflor](guides/miraflor.md) | ✅ 7 Dec |
+| 75 → 77 | Estelí, Somoto Canyon day | 2 | 29 °C | [esteli](guides/esteli.md) · [somoto](guides/somoto.md) | ✅ Estelí bed |
+| 77 → 78 | León, one night for the 03:30 shuttle | 1 | 35.5 °C | [leon](guides/leon.md) | ✅ backup bed |
+| 78 → 80 | Shuttle to Antigua (≈ 18 h), then Antigua | 2 | 26 °C | [acatenango](guides/acatenango.md) | ✅ 7 Dec |
+| 80 → 81 | **Acatenango** overnight | 1 | cold | [acatenango](guides/acatenango.md) | ✅ $119 + Q100 |
+| 81 → 83 | **Xela** | 2 | 18.5 °C | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ 7 Dec |
+| 83 → 85 | **Trek from Xela to Lake Atitlán** (homestays) | 2 | | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ 17 seats |
+| 85 → 87 | **Lake Atitlán**, San Pedro La Laguna | 2 | 24 °C | [lake-atitlan](guides/lake-atitlan.md) | ✅ 7 Dec |
+| 88 | ✈ Guatemala City → Seattle (02:26 red-eye) | | | [lake-atitlan](guides/lake-atitlan.md) | ✅ 22.5k + $57 |
+
+**Home Day 88.** 74 of the 87 nights average under 28 °C. The 13 warmer ones are 3 in Santiago, 3 in Panama, 3 on Ometepe, 1 in Granada, 2 in Estelí and 1 in León; only León is really hot. Cut from v5: Uvita, La Fortuna, Rincón de la Vieja, San Juan del Sur and a León stay.
+
+**Book first:**
+1. **Chirripó.** SINAC shows 20 places for the Day 62 entry and 0 on every other date from 25 Jan to 28 Feb. Buying needs your SICORE account and payment, then the Crestones bed from CRC Chirripó.
+2. **The award home.** Guatemala City → Seattle on Day 88 is 22.5k + $57, with 2 seats left at that price on one of its two connections.
+3. **The Christmas cabin.** La Normita, $160, shows "1 left".
+
+**Decisions for you:**
+- **Christmas.** The Las Vegas cabin ($160, ≈ 21 °C, 2 buses on Christmas Day) breaks the "holidays in a big city" rule. Its live-checked fallback is Manso in Mendoza ($40, 31 °C).
+- **Guatemala.**
+  - It's at US Level 3, so every hike is guided and all transport is tourist shuttles. San Marcos and Huehuetenango, at Level 4, are avoided.
+  - The trek's first homestay night is in Santa Catarina Ixtahuacán, where a land dispute with Nahualá turned deadly in December 2025. The guide says to ask Quetzaltrekkers before paying.
+  - Getting there takes one long 18-hour shuttle day from León.
+- **San Gerardo de Dota.** The lodging is a $80 cabin with mouse complaints (latest March 2026), or Miriam's lodge at $190.
+
 ## The decision in one line
 
 With Honduras out (strictly optional), the core route needs only about 77 days: central Chile → Atacama → Uyuni → Bolivia → Titicaca → Arequipa → ✈ Panama → Costa Rica → Nicaragua → ✈ home from Managua. That leaves **one to two spare weeks** before mid-March. The options differ in how they use them.
@@ -19,11 +68,11 @@ With Honduras out (strictly optional), the core route needs only about 77 days: 
 | **Bus hours, Santiago → San Pedro** | ≈ 50 h; 2,280 km of straight-line legs, including a 490 km out-and-back to Lircay | ≈ 70 h for twice as many stops; 2,200 km, with almost no doubling back | As option 1 |
 | **New regions crossed off** | Central and northern Chile, Bolivia, southern Peru, Panama, Costa Rica, Nicaragua | The same minus La Serena and Lircay, **plus** Mendoza's mountains and Argentina's north-west (Salta, Jujuy, Cafayate) | Option 1 **plus** Guatemala's highlands (Antigua and Tikal were done; Acatenango, Atitlán and the Xela trek are new) |
 | **Main risks** | Central Chile has ≈ 4 slack nights before Christmas (back in Santiago, or the weaker candidates below); Bolivian blockades | NW Argentina is in its summer rains: Salta has rain on 64–67 % of December–January days in normal years, which is why the README says "better in another season"; Mendoza is a repeat and shuts on 24–25 Dec; snow can close the pass for a day or two (snow on 5 of 110 mid-December days, 2016–25); Argentine holiday crowds in the north-west | Not researched yet: the Guatemala travel advisory (reported raised to Level 3), the GUA → Seattle award, beds |
-| **Guides ready** | All | All (the NW Argentina guides are from v5; beds need new dates) | Guatemala guides not written |
+| **Guides ready** | All | All (the NW Argentina guides are from v5; beds need new dates) | All since 7 Dec: [Acatenango](guides/acatenango.md), [Xela trek](guides/xela-atitlan-trek.md), [Lake Atitlán](guides/lake-atitlan.md) |
 
 Options combine: 2 + the Guatemala ending gets home ≈ Day 92.
 
-### My lean: option 2, with option 1 as its fallback
+### My lean before the mountain draft: option 2, with option 1 as its fallback
 
 - **It fills the spare weeks with new places**, where option 1 spends about 4 nights back in Santiago. Your January 2026 lesson was "Mendoza deserved more time, for the mountains to the north": Uspallata and Aconcagua are those mountains. The city itself is a repeat (you said on 24 Nov it needs no more days), so option 2 uses it only as the Christmas base. Argentina's north-west is all new.
 - **It's overland** from Santiago to Arequipa, and both holidays land in big cities with easy beds (Mendoza, Salta).
