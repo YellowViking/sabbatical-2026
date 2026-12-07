@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Boquete](boquete.md) · [Uvita](uvita.md) →
 
-> **Stop 25 · Day 67 → 71 · 4 nights (+1 on 27 Nov), one of them at Base Crestones** · ⚠️ SINAC showed no Chirripó permits on sale for February (27 Nov)<br>
+> **Stop 25 · Day 66 → 70 · 4 nights (+1 on 27 Nov), one of them at Base Crestones** · ⚠️ SINAC showed no Chirripó permits on sale for February (27 Nov)<br>
 > 🏞️ Mountain village at the [Chirripó trailhead](https://www.google.com/maps?ftid=0x8fa6b5492bab739b:0xb82f4ed102b48b3c): 14.5 km and ~2,100 m up to the [Crestones hut](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237), then the 3,820 m [summit](https://www.google.com/maps?ftid=0x8fa6c9e1e637d8a1:0x37a9ca71a5b33772)<br>
-> 🛏️ **[Casa Colibri Chirripó](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f)**, a bunk in a mixed dorm, $127 for 3 nights (Day 67 → 69 and Day 70 → 71; ✅ 2 Dec, location 9.8; ⚠️ bed curtains not verifiable), around a bunk at **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** on Day 69 → 70 ($46.68)<br>
-> 🚌 **In:** Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Paso Canoas border](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403) → Tracopa → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) → San Gerardo, Day 67 (10–11 h) · **Out:** 06:30 bus to [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then on to Uvita, Day 71
+> 🛏️ **[Casa Colibri Chirripó](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f)**, a bunk in a mixed dorm, $127 for 3 nights (Day 66 → 68 and Day 69 → 70; ✅ 2 Dec, location 9.8; ⚠️ bed curtains not verifiable), around a bunk at **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** on Day 68 → 69 ($46.68)<br>
+> 🚌 **In:** Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Paso Canoas border](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403) → Tracopa → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) → San Gerardo, Day 66 (10–11 h) · **Out:** 06:30 bus to [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then on to Uvita, Day 70
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QGbCSTApH7O4R1Wrtg90J7pi_oP0qRq7t7BxGpfw8dhZ0TlTohaLpzvFzByOhiYcrKEMnpehuPw9DbYkd66uFx-nVISgMZWHuTqvJUuWpI9cTJ705RVeyWK2dkS73uWwt1lwq7=w1200-h360-p-k-no" alt="A lake in the páramo below the summit of Cerro Chirripó" width="100%">
 
@@ -27,39 +27,39 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 📅 Day by day
 
-The plan: climb **Day 69 → 70** if a permit turns up (see the permit note under Getting here).
+The plan: climb **Day 68 → 69** if a permit turns up (see the permit note under Getting here).
 
 | Day | Plan |
 |---|---|
-| **Day 67** | 🚌 **05:30** Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403), border on foot, **08:00 Tracopa** → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5), Hernández Solís bus → San Gerardo. Costa Rica is 1 h behind Panama. |
-| **Day 68** | 📝 Register at the **[SINAC office](https://www.google.com/maps?ftid=0x8fa14ac83b7ec6bb:0xbec2e5b86499be7a), then the [Consorcio office](https://www.google.com/maps?ftid=0x8fa14b300c130383:0xaf407385b3c27847), by 16:00** (passport; bag drop for portage). 🥾 Warm-up hike: **[Cloudbridge Nature Reserve](https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/sendero-cloudbridge-norte-sendero-sentinel): 6.4 km loop, +389 m). |
-| **Day 69** | 🥾 Start walking **~04:00**: 14.5 km and ~2,100 m up to **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** (3,400 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/limon/san-gerardo-base-crestones): 15.1 km one way, +1,924 m), café at km 7 ([Llano Bonito](https://www.google.com/maps?ftid=0x8fa6b5006ff7c561:0xbc7f2e890f7c1723)). Night at Crestones; power off at 20:00. |
-| **Day 70** | ⛰️ **[Summit](https://www.google.com/maps?ftid=0x8fa6c9e1e637d8a1:0x37a9ca71a5b33772) (3,820 m)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/limon/base-crestones-cerro-chirripo): 10.5 km return, +482 m) at dawn, 5.5 km beyond Crestones, then down to San Gerardo by **~12:00**. ♨️ Afternoon at the **[Gevi hot springs](https://www.google.com/maps?ftid=0x8fa14aba172ed569:0xbba33ed673c85af)** (≈ $7) for the legs; night in the village. |
-| **Day 71** | 🚌 **06:30 Hernández Solís** → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then **Grupo Blanco 09:00** → Uvita ≈ 11:00 (no taxi needed now). |
+| **Day 66** | 🚌 **05:30** Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403), border on foot, **08:00 Tracopa** → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5), Hernández Solís bus → San Gerardo. Costa Rica is 1 h behind Panama. |
+| **Day 67** | 📝 Register at the **[SINAC office](https://www.google.com/maps?ftid=0x8fa14ac83b7ec6bb:0xbec2e5b86499be7a), then the [Consorcio office](https://www.google.com/maps?ftid=0x8fa14b300c130383:0xaf407385b3c27847), by 16:00** (passport; bag drop for portage). 🥾 Warm-up hike: **[Cloudbridge Nature Reserve](https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/sendero-cloudbridge-norte-sendero-sentinel): 6.4 km loop, +389 m). |
+| **Day 68** | 🥾 Start walking **~04:00**: 14.5 km and ~2,100 m up to **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** (3,400 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/limon/san-gerardo-base-crestones): 15.1 km one way, +1,924 m), café at km 7 ([Llano Bonito](https://www.google.com/maps?ftid=0x8fa6b5006ff7c561:0xbc7f2e890f7c1723)). Night at Crestones; power off at 20:00. |
+| **Day 69** | ⛰️ **[Summit](https://www.google.com/maps?ftid=0x8fa6c9e1e637d8a1:0x37a9ca71a5b33772) (3,820 m)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/limon/base-crestones-cerro-chirripo): 10.5 km return, +482 m) at dawn, 5.5 km beyond Crestones, then down to San Gerardo by **~12:00**. ♨️ Afternoon at the **[Gevi hot springs](https://www.google.com/maps?ftid=0x8fa14aba172ed569:0xbba33ed673c85af)** (≈ $7) for the legs; night in the village. |
+| **Day 70** | 🚌 **06:30 Hernández Solís** → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then **Grupo Blanco 09:00** → Uvita ≈ 11:00 (no taxi needed now). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (village Day 67 → 69 and Day 70 → 71, 3 nights; Crestones Day 69 → 70)
+**Beds** (village Day 66 → 68 and Day 69 → 70, 3 nights; Crestones Day 68 → 69)
 
 | | Where | Total | Location | From the village bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[Casa Colibri Chirripó](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f)** · bunk in a mixed dorm · ⚠️ curtains not verifiable | **$127** (Day 67 → 69 $87 + Day 70 → 71 $40; ✅ 2 Dec; all 4 nights $163 on 27 Nov if there is no permit) | 9.8 | 🚶 21 min (1.2 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.464616,-83.60187499999999&destination=9.467468,-83.5923371&travelmode=walking) | [Booking Day 67 → 69](https://www.booking.com/hotel/cr/casa-colibri-chirripo-san-gerardo.html?checkin=2027-02-12&checkout=2027-02-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 70 → 71](https://www.booking.com/hotel/cr/casa-colibri-chirripo-san-gerardo.html?checkin=2027-02-15&checkout=2027-02-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⛰️ Mountain night | **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** · 4-bed bunk room, Day 69 → 70 | **$46.68** bed + $49.63 meals | — | 🥾 14.5 km and ~2,100 m up from the trailhead | [Consorcio info](https://chirripo.org/info-util/), after the SINAC permit below |
+| ⭐ **Pick** | **[Casa Colibri Chirripó](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f)** · bunk in a mixed dorm · ⚠️ curtains not verifiable | **$127** (Day 66 → 68 $87 + Day 69 → 70 $40; ✅ 2 Dec; all 4 nights $163 on 27 Nov if there is no permit) | 9.8 | 🚶 21 min (1.2 km) · [route](https://www.google.com/maps/dir/?api=1&origin=9.464616,-83.60187499999999&destination=9.467468,-83.5923371&travelmode=walking) | [Booking Day 66 → 68](https://www.booking.com/hotel/cr/casa-colibri-chirripo-san-gerardo.html?checkin=2027-02-12&checkout=2027-02-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 69 → 70](https://www.booking.com/hotel/cr/casa-colibri-chirripo-san-gerardo.html?checkin=2027-02-15&checkout=2027-02-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⛰️ Mountain night | **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** · 4-bed bunk room, Day 68 → 69 | **$46.68** bed + $49.63 meals | — | 🥾 14.5 km and ~2,100 m up from the trailhead | [Consorcio info](https://chirripo.org/info-util/), after the SINAC permit below |
 | Backup | **[Casa Mariposa Nature Lodge](https://www.google.com/maps?ftid=0x8fa6b5494f7752a9:0x45c337b98b79f68a)** · ask for a bed in a shared room | no online price | — | 50 m from the [Chirripó trailhead](https://www.google.com/maps?ftid=0x8fa6b5492bab739b:0xb82f4ed102b48b3c) (not routed) | [casamariposachirripo.net](https://casamariposachirripo.net/) (email booking) |
-| Private alt | **[Hotel de Montaña El Pelícano](https://www.google.com/maps?ftid=0x8fa14ac6278fd73f:0xb11898c12cdbaa6e)** · double room | ❌ sold out for 3–4 nights (27 Nov); Day 67 → 69 only a $264 suite | not returned | 🚶 9 min (500 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.464616,-83.60187499999999&destination=9.460934,-83.604143&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hotel+de+Monta%C3%B1a+El+Pel%C3%ADcano+San+Gerardo+de+Rivas&checkin=2027-02-12&checkout=2027-02-14&group_adults=1&no_rooms=1&selected_currency=USD) |
+| Private alt | **[Hotel de Montaña El Pelícano](https://www.google.com/maps?ftid=0x8fa14ac6278fd73f:0xb11898c12cdbaa6e)** · double room | ❌ sold out for 3–4 nights (27 Nov); Day 66 → 68 only a $264 suite | not returned | 🚶 9 min (500 m) · [route](https://www.google.com/maps/dir/?api=1&origin=9.464616,-83.60187499999999&destination=9.460934,-83.604143&travelmode=walking) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hotel+de+Monta%C3%B1a+El+Pel%C3%ADcano+San+Gerardo+de+Rivas&checkin=2027-02-12&checkout=2027-02-14&group_adults=1&no_rooms=1&selected_currency=USD) |
 
 **Transport and permits**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| ⚠️ Permit | **Chirripó admission, SINAC** (reCAPTCHA + SICORE account) | buy before; for Day 69 → 70. ⚠️ **0 places** on every February night (SINAC calendar, 27 Nov): watch for cancellations | $21/day, ≈ **$42** | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
+| ⚠️ Permit | **Chirripó admission, SINAC** (reCAPTCHA + SICORE account) | buy before; for Day 68 → 69. ⚠️ **0 places** on every February night (SINAC calendar, 27 Nov): watch for cancellations | $21/day, ≈ **$42** | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
 | ⚠️ Permit | **[Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237)** lodging and meals (Consorcio) | emailed after the SINAC admission | $46.68 + $49.63 | [chirripo.org](https://chirripo.org/info-util/) |
-| ⚠️ Entry | Bus ticket out of Costa Rica (proof of onward travel), e.g. **Tica Bus San José → Managua** | buy before Day 67 | $33 online | Tica Bus |
-| In | **Tracopa** · [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) | **Day 67 08:00** (also 04:20, 11:00, 16:30) | ≈ ₡6,000–6,500 | [Tracopa](https://www.tracopacr.com/) |
+| ⚠️ Entry | Bus ticket out of Costa Rica (proof of onward travel), e.g. **Tica Bus San José → Managua** | buy before Day 66 | $33 online | Tica Bus |
+| In | **Tracopa** · [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) | **Day 66 08:00** (also 04:20, 11:00, 16:30) | ≈ ₡6,000–6,500 | [Tracopa](https://www.tracopacr.com/) |
 | In | **Hernández Solís** · [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) → San Gerardo | **14:30** (also 09:30, 18:15) | ≈ ₡1,000–1,500 | [timetable](https://perezzeledon.com/bus-routes-schedules-perez-zeledon) |
-| Out | **Hernández Solís** San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then **Grupo Blanco** → Uvita | **Day 71 06:30** → San Isidro ≈ 07:20; **09:00** → Uvita ≈ 11:00 | ≈ ₡1,000 + ₡2,500 | details in the [Uvita guide](uvita.md) |
+| Out | **Hernández Solís** San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41), then **Grupo Blanco** → Uvita | **Day 70 06:30** → San Isidro ≈ 07:20; **09:00** → Uvita ≈ 11:00 | ≈ ₡1,000 + ₡2,500 | details in the [Uvita guide](uvita.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -69,37 +69,37 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Boquete → David → Paso Canoas → San Isidro → San Gerardo de Rivas, Day 67
+## 🚌 Getting here: Boquete → David → Paso Canoas → San Isidro → San Gerardo de Rivas, Day 66
 
 | Step | How | Time (local) | Cost | Source |
 |---|---|---|---|---|
 | Boquete → [David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) | Coopsemautranchiri bus from the [park](https://www.google.com/maps?ftid=0x8fa5ecd812543627:0xe9e200e51907d4e7), every 20–30 min from ≈ 05:00 | **05:30 → 06:20** (PA) | $1.75–2.00 | ≈ |
 | [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → Paso Canoas | "Frontera" buses from the David terminal, every ≈ 10–20 min | 06:30 → ≈ 07:45 (PA) = **06:45 CR** | ≈ $2–3 | ≈ |
 | Panama exit stamp → walk across → **Costa Rica entry** | [DGME Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403), open 06:00–22:00 on normal days (≈, DGME Facebook) | ≈ 45–60 min | Panama exit ≈ free (≈ unverified); CR entry free | |
-| **[Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro de El General](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** | **Tracopa**, "Cerro de la Muerte" route (the Paso Canoas → San José run via San Isidro) | **08:00** (also 04:20, 11:00, 16:30) → **≈ 13:00** (Tracopa's estimated stop time) | ≈ ₡6,000–6,500 (≈ $13–15) | ✅ times: tracopacr.com timetable for **Day 64** (rechecked 26 Nov); fare ≈ (the site lists San Isidro → Río Claro ₡5,540, one stop short) |
+| **[Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro de El General](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** | **Tracopa**, "Cerro de la Muerte" route (the Paso Canoas → San José run via San Isidro) | **08:00** (also 04:20, 11:00, 16:30) → **≈ 13:00** (Tracopa's estimated stop time) | ≈ ₡6,000–6,500 (≈ $13–15) | ✅ times: tracopacr.com timetable for **Day 63** (rechecked 26 Nov); fare ≈ (the site lists San Isidro → Río Claro ₡5,540, one stop short) |
 | **[San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) → San Gerardo de Rivas** | **Hernández Solís** bus | **14:30** (Mon–Sat; also 09:30, 18:15) → ≈ 15:15–15:30 (40–50 min) | ≈ ₡1,000–1,500 (≈ $2–3) | ✅ hernandezsolis.com (read 26 Nov) (Sun/holidays only 07:30 and 13:30) |
 
 - **Fallback:** if you miss the 08:00 Tracopa, take the **11:00 → San Isidro ≈ 16:00, then the 18:15 Hernández Solís** (San Gerardo ≈ 19:00). Or a taxi from San Isidro, ≈ ₡15,000–20,000 ($34–45; perezzeledon.com).
 - **Total ≈ $20–25**, 10–11 h door to door. Costa Rica is **1 h behind** Panama.
 - **Panama exit:** stamp at Migración in Paso Canoas. No exit tax found. Costa Rica's $8 land **exit** tax applies later, when you leave for Nicaragua.
-- The crossing (Day 67) is 3 days after Panama's Carnaval ends, so the border should be back to normal. Costa Rica has no holiday that day.
+- The crossing (Day 66) is 3 days after Panama's Carnaval ends, so the border should be back to normal. Costa Rica has no holiday that day.
 
 **Costa Rica entry requirements** (✅ visitcostarica.com "Entry requirements"; Tica Bus migration page):
-- **Return or onward ticket out of Costa Rica.** By law it must be a pre-purchased bus ticket out of the country, a flight out, or cruise passage. Your MGA → SEA flight leaves from Nicaragua, so it doesn't prove you'll leave Costa Rica. Buy a **Tica Bus San José → Managua ticket ($33 online, daily 06:00 / 07:30)**, or another cheap bus ticket out of CR, before Day 64.
+- **Return or onward ticket out of Costa Rica.** By law it must be a pre-purchased bus ticket out of the country, a flight out, or cruise passage. Your MGA → SEA flight leaves from Nicaragua, so it doesn't prove you'll leave Costa Rica. Buy a **Tica Bus San José → Managua ticket ($33 online, daily 06:00 / 07:30)**, or another cheap bus ticket out of CR, before Day 63.
 - **Proof of funds:** US$100 per month of stay (a card is fine).
-- **Yellow-fever certificate:** required from people arriving from Peru, Bolivia, Brazil, etc. (CDC; Tica Bus). You left Peru on Day 58, so carry the card.
+- **Yellow-fever certificate:** required from people arriving from Peru, Bolivia, Brazil, etc. (CDC; Tica Bus). You left Peru on Day 57, so carry the card.
 - **Stay:** up to 180 days for US passports (CR "first group").
 
 ### ⚠️ Timing vs the 16:00 check-in
-- To climb on Day 68 you must register in San Gerardo **before 16:00 on Day 67**. That only works with the **08:00 Tracopa from Paso Canoas** (San Isidro ≈ 13:00 by Tracopa's estimate, then the 14:30 Hernández Solís, San Gerardo ≈ 15:15), i.e. leaving Boquete ~05:00 and clearing both borders by ~07:45. The 11:00 bus arrives too late.
-- **The plan since 27 Nov: climb Day 69 → 70.** Arrive Day 67, register on Day 68 with Cloudbridge as the warm-up, descend by noon on Day 70, and take the 06:30 bus to Uvita on Day 71 (a Tuesday).
-- ⚠️ **Permits:** SINAC's availability calendar showed **0 overnight places** for every night from 28 Nov to mid-May (1 Jun and 1 Jul showed 20), so the dry season looks sold out. Places return when someone cancels ≥ 15 days ahead (permits can't be moved, only cancelled). Check the calendar often; a permit for Day 68 → 69 also works if you register on arrival day.
+- To climb on Day 67 you must register in San Gerardo **before 16:00 on Day 66**. That only works with the **08:00 Tracopa from Paso Canoas** (San Isidro ≈ 13:00 by Tracopa's estimate, then the 14:30 Hernández Solís, San Gerardo ≈ 15:15), i.e. leaving Boquete ~05:00 and clearing both borders by ~07:45. The 11:00 bus arrives too late.
+- **The plan since 27 Nov: climb Day 68 → 69.** Arrive Day 66, register on Day 67 with Cloudbridge as the warm-up, descend by noon on Day 69, and take the 06:30 bus to Uvita on Day 70 (a Tuesday).
+- ⚠️ **Permits:** SINAC's availability calendar showed **0 overnight places** for every night from 28 Nov to mid-May (1 Jun and 1 Jul showed 20), so the dry season looks sold out. Places return when someone cancels ≥ 15 days ahead (permits can't be moved, only cancelled). Check the calendar often; a permit for Day 67 → 68 also works if you register on arrival day.
 - **No permit:** the days become [Cloudbridge](https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90) ($12), [Sendero Los Gigantes](https://www.google.com/maps?ftid=0x8fa14bdeab9250f5:0xd49b929146c0331a) (₡2,000) and the [hot springs](https://www.google.com/maps?ftid=0x8fa14aba172ed569:0xbba33ed673c85af), or the one-day **"Diario"** summit permit (40.7 km return, +2,504 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/limon/uran-cerro-chirripo-paso-de-los-indios)) if SINAC sells one. Then 2 nights here are enough, and the spare days can move north.
 
 <details><summary>The same leg in the stop notes (other timetable sources)</summary>
 
 - Boquete → [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) local bus (~1 h, ≈ $2) → David → Paso Canoas bus (~1¼ h, ≈ $3) → walk the border (Panama exit, Costa Rica entry; CR asks for proof of onward travel).
-- **Tracopa [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro de El General](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** (Cerro de la Muerte line, continues to San José): dep **04:20 / 08:00 / 11:00 / 16:30** → San Isidro **~09:00 / ~13:00 / ~16:00 / ~20:30** (≈ 4½–5 h). Fare ≈ ₡6,500 (≈ $15; Tracopa lists San Isidro → Río Claro at ₡5,540, Paso Canoas is one stop further). ✅ Times on tracopacr.com (the Day 64 timetable is loaded; stop times are Tracopa's estimates). Buy at the window or on tracopacr.com.
+- **Tracopa [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) → [San Isidro de El General](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** (Cerro de la Muerte line, continues to San José): dep **04:20 / 08:00 / 11:00 / 16:30** → San Isidro **~09:00 / ~13:00 / ~16:00 / ~20:30** (≈ 4½–5 h). Fare ≈ ₡6,500 (≈ $15; Tracopa lists San Isidro → Río Claro at ₡5,540, Paso Canoas is one stop further). ✅ Times on tracopacr.com (the Day 63 timetable is loaded; stop times are Tracopa's estimates). Buy at the window or on tracopacr.com.
 - **San Isidro → San Gerardo:** Hernández Solís local bus from the [Terminal Municipal](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) (40–50 min, ≈ ₡1,000 / $2.25). Operator timetable ✅ hernandezsolis.com (read 26 Nov): **Mon–Sat** San Isidro → San Gerardo **09:30, 14:30, 18:15**; San Gerardo → San Isidro **06:30, 11:00, 16:00**. **Sundays and holidays:** up 07:30, 13:30; down 09:00, 15:00. (perezzeledon.com lists six different runs from San Gerardo, 05:15–18:45; the operator's own page wins.)
 - Taxi San Isidro → San Gerardo ≈ ₡15,000–20,000 ($34–45).
 
@@ -107,13 +107,13 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 67 → 71 (all 4 nights $163), and again on 2 Dec (Day 67 → 69 $87, Day 70 → 71 $40). Hostelworld lists nothing here, and Booking files the village under "Herradura" (a search for that name lands on Playa Herradura near Jacó instead).
+Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 66 → 70 (all 4 nights $163), and again on 2 Dec (Day 66 → 68 $87, Day 69 → 70 $40). Hostelworld lists nothing here, and Booking files the village under "Herradura" (a search for that name lands on Playa Herradura near Jacó instead).
 
 **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** ⚠️ **Nothing here is ≥ 9.0 with curtains verified on these dates:** [Casa Colibri](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f) is the village's only bookable dorm, its location is 9.8, but none of its 64 reviews mentions curtains (or their absence) and none of its photos on Booking or Google Maps shows the dorm. Ask them when booking; bring an eye mask.
 
 ### ⭐ Pick: Casa Colibri Chirripó
-- **Room:** bunk in a mixed dorm ("Bunk Bed in Mixed Dormitory Room"; the 4-bed dorm is $133 for Day 67 → 69).
-- **Price:** **$127 for the 3 nights** (Day 67 → 69 $87 + Day 70 → 71 $40, ✅ 2 Dec). Pricey for a dorm.
+- **Room:** bunk in a mixed dorm ("Bunk Bed in Mixed Dormitory Room"; the 4-bed dorm is $133 for Day 66 → 68).
+- **Price:** **$127 for the 3 nights** (Day 66 → 68 $87 + Day 69 → 70 $40, ✅ 2 Dec). Pricey for a dorm.
 - **Reviews:** Booking **9.8 (64; none below 7)**, location **9.8** ("a peaceful mountain valley with direct river access and nearby restaurants", 23 mentions).
 - **Channel:** Booking.com only (not on Hostelworld; Agoda's "San Gerardo" is a different town).
 - **Where:** in San Gerardo, ~0.6 km from the village centre and ~1 km from the trailhead.
@@ -144,7 +144,7 @@ Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 67 → 71 (all 4 n
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBO-Xa6Ym6u4d8FvTWSLsPWlcYMueA4_jCSzIRJH21_evSACwNkwBcSVScmkS8C3jg0RRyxENAY6TYkTsScYUnyri3gqToZashIBxG2NAKoW77jNw5HwXqJHlWfhYXMUFZ8tAiX3inxZk=w640-h400-p-k-no" width="100%" alt="The Base Crestones hut in the páramo"><br><b><a href="https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237">Base Crestones</a></b> (3,400 m) · $46.68 a night<br>The hut at km 14.5: 4-bed bunk rooms, cold showers, lights out at 20:00.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVMVAsuPcQmNQnQTB2ZvsKRTia3myvtGMj0ivt0UtRohwUsByontR80m8KcJUJ4UxgIklOozYVNpp0czfh0qfB4mE9n_AXdJ1Z4uVPHIs4Se3AT2mjYtZar6g-H2O556SUfDw1=w640-h400-p-k-no" width="100%" alt="A waterfall in Cloudbridge Nature Reserve"><br><b><a href="https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90">Cloudbridge Nature Reserve</a></b> · $12 · a morning · <a href="https://www.google.com/maps/dir/?api=1&origin=9.467468,-83.5923371&destination=9.4721509,-83.5776278&travelmode=driving">🚕 ≈ 8 min</a><br>Self-guided cloud-forest trails to waterfalls, next to the Chirripó trailhead. The warm-up on Day 68. <a href="https://www.alltrails.com/trail/costa-rica/san-jose/sendero-cloudbridge-norte-sendero-sentinel">AllTrails</a> ★ 4.8: 6.4 km loop, +389 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RVMVAsuPcQmNQnQTB2ZvsKRTia3myvtGMj0ivt0UtRohwUsByontR80m8KcJUJ4UxgIklOozYVNpp0czfh0qfB4mE9n_AXdJ1Z4uVPHIs4Se3AT2mjYtZar6g-H2O556SUfDw1=w640-h400-p-k-no" width="100%" alt="A waterfall in Cloudbridge Nature Reserve"><br><b><a href="https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90">Cloudbridge Nature Reserve</a></b> · $12 · a morning · <a href="https://www.google.com/maps/dir/?api=1&origin=9.467468,-83.5923371&destination=9.4721509,-83.5776278&travelmode=driving">🚕 ≈ 8 min</a><br>Self-guided cloud-forest trails to waterfalls, next to the Chirripó trailhead. The warm-up on Day 67. <a href="https://www.alltrails.com/trail/costa-rica/san-jose/sendero-cloudbridge-norte-sendero-sentinel">AllTrails</a> ★ 4.8: 6.4 km loop, +389 m.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q2v-IvE47jIr6jlaPdmYdP2uTkS5pzh8_pTcMViLDn-czfiKUG10cwXFOLw-COV55GuADpvx8t_9d4L6_kxgaAPinJM0tyq8v0K07vp5NtP2MHivfoorFtIQay3tb5BTQ62cMXio61_R6w=w640-h400-p-k-no" width="100%" alt="A river through moss forest on Sendero Los Gigantes"><br><b><a href="https://www.google.com/maps?ftid=0x8fa14bdeab9250f5:0xd49b929146c0331a">Sendero Los Gigantes</a></b> · ₡2,000 ($4.50) · 6 km loop<br>Up a river through moss forest to a lookout over the Valle de El General. <a href="https://www.alltrails.com/trail/costa-rica/san-jose/sendero-los-gigantes-2">AllTrails</a> ★ 4.5: 4.3 km loop, +252 m.</td>
 </tr>
 <tr>
@@ -156,7 +156,7 @@ Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 67 → 71 (all 4 n
 ### ⛰️ Chirripó: availability and rules
 - **Availability (SINAC portal):** on 27 Nov the calendar showed **0 overnight places** through mid-May (see Timing above). Earlier note: SINAC's public calendar (serviciosenlinea.sinac.go.cr → "Disponibilidad de Parques Nacionales" → Parque Nacional Chirripó) sits behind a Google reCAPTCHA tick, and buying needs a SICORE account. I didn't tick the captcha or create an account (see Open issues).
 - [Base Crestones](https://www.google.com/maps?ftid=0x8fa6b70072b7c863:0x411f793d5bee2237) (Consorcio CRC Chirripó, chirripo.org) publishes no calendar: you buy the SINAC admission first, then the Consorcio emails lodging/meal payment instructions ✅ chirripo.org "Info útil" + casamariposachirripo.net "How to get tickets".
-- **How tight it is:** 52 overnight permits a day (Lonely Planet); weekends Jan–Apr sell out months ahead; weekdays are easier (LP; AI lead says Feb weekday beds go "moderately" fast). ⚠️ The planned climb, **Day 69 → 70, starts on a Sunday** (Valentine's Day at the current anchor), the hardest kind of date. The Day 68 → 69 fallback (Sat → Sun) is no easier. Tickets are released on a rolling basis up to ~6 months ahead, so Feb 2027 dates should already be on sale.
+- **How tight it is:** 52 overnight permits a day (Lonely Planet); weekends Jan–Apr sell out months ahead; weekdays are easier (LP; AI lead says Feb weekday beds go "moderately" fast). ⚠️ The planned climb, **Day 68 → 69, starts on a Sunday** (Valentine's Day at the current anchor), the hardest kind of date. The Day 67 → 68 fallback (Sat → Sun) is no easier. Tickets are released on a rolling basis up to ~6 months ahead, so Feb 2027 dates should already be on sale.
 - **Two permit types** ✅ casamariposachirripo.net:
   - an **overnight** permit (entry and exit dates differ, tied to a Crestones bed);
   - a **"Diario" day permit** (same entry/exit date, no bed): the ultra-fit option of summit-and-back in one day (40.7 km return, +2,504 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/limon/uran-cerro-chirripo-paso-de-los-indios)). It is the fallback if Crestones is full.
@@ -172,7 +172,7 @@ Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 67 → 71 (all 4 n
 - The Herradura–Urán (Tue/Thu/Sun) and San Jerónimo (Mon/Wed/Fri) routes need a mandatory guide ✅ chirripo.org.
 
 ### If Crestones is full (day hikes)
-- **Or skip San Gerardo: [Bocas del Toro](bocas-del-toro.md)** is the user's fallback (27 Nov) if no overnight permit appears: Boquete → Bocas on Day 67 (Filthy Friday), then on to Uvita without moving the later dates. The day hikes below are the fallback for a short stay here instead.
+- **Or skip San Gerardo: [Bocas del Toro](bocas-del-toro.md)** is the user's fallback (27 Nov) if no overnight permit appears: Boquete → Bocas on Day 66 (Filthy Friday), then on to Uvita without moving the later dates. The day hikes below are the fallback for a short stay here instead.
 - **[Cloudbridge Nature Reserve](https://www.google.com/maps?ftid=0x8fa6b545dd89b5cf:0x304767c03c3cdf90)** (next to the [Chirripó trailhead](https://www.google.com/maps?ftid=0x8fa6b5492bab739b:0xb82f4ed102b48b3c); [AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/sendero-cloudbridge-norte-sendero-sentinel)): **$12 foreigners** (2026 tariff ✅ cloudbridge.org/prices), self-guided marked trails in 444 acres of cloud forest, waterfalls (Catarata Pacífica, Las Gemelas) and the Río Chirripó. A full morning.
 - **[Sendero Los Gigantes](https://www.google.com/maps?ftid=0x8fa14bdeab9250f5:0xd49b929146c0331a)** (San José de Rivas, 15 min down the valley; [AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/sendero-los-gigantes-2): 4.3 km loop, +252 m): a **6 km loop** (3 km up a river through moss forest to the La Piedra de Lucas lookout over the Valle de El General, 3 km back by road), "beginner" grade, **₡2,000 ($4.50)**, open daily 06:00–17:00 ✅ perezzeledon.com (updated 13 Oct 2026) / chirripocostarica.com. Note: it's a river-and-forest circuit to a lookout, not a high ridge.
 - The **Chirripó "Diario" permit** (summit in a day; [AllTrails](https://www.alltrails.com/trail/costa-rica/limon/uran-cerro-chirripo-paso-de-los-indios)), if SINAC sells one for your date.
@@ -202,7 +202,7 @@ Live-checked on 24 Nov for an earlier plan, on 27 Nov for Day 67 → 71 (all 4 n
 - **Night temperatures at Crestones go near 0 °C** in the dry season; bring a warm layer, gloves, hat and headlamp.
 - **Leave your big bag** at the lodge while you sleep at Crestones (ask when booking).
 
-## 🚌 Leaving: San Gerardo → San Isidro → Uvita, Day 71
+## 🚌 Leaving: San Gerardo → San Isidro → Uvita, Day 70
 
 - With the extra night (27 Nov) you leave the morning after the descent, so no taxi is needed. **Hernández Solís 06:30** (also 11:00 and 16:00; Mon–Sat, ✅ hernandezsolis.com, read 26 Nov) → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) ≈ 07:20.
 - Then **Grupo Blanco 09:00** direct → Uvita ≈ 11:00 (≈ ₡2,500), or the 13:30 Dominical bus + the local bus to Uvita (20 min). Details in the [Uvita guide](uvita.md).

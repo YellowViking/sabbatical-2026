@@ -5,10 +5,10 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 > ⏸️ **Dropped 4 Dec.** The route now flies São Paulo → [Foz do Iguaçu](foz-do-iguacu.md) and goes on through [Asunción](asuncion.md) to [Montevideo](montevideo.md) for Christmas, so the Brazilian coast south of São Paulo is skipped. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
 
 
-> **Dropped 4 Dec (was Stop 7) · Day 15 → 17 · 2 nights · on the main route since 27 Nov (was Plan B)**<br>
+> **Dropped 4 Dec (was Stop 7) · Day 14 → 16 · 2 nights · on the main route since 27 Nov (was Plan B)**<br>
 > 🏞️ Island of 42 beaches, dunes and forest trails, on the classic Brazil → Uruguay backpacker route<br>
 > 🛏️ **[Mama Africa Hostel](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3)**, [Lagoa da Conceição](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1), a dorm bed with breakfast (curtains on the lower bunks), $27 for 2 nights (location 9.5)<br>
-> 🚌 **In:** night bus from Foz, Day 14 16:30 · **Out:** Nordeste 08:00 to Porto Alegre, Day 17 (Christmas Eve)
+> 🚌 **In:** night bus from Foz, Day 13 16:30 · **Out:** Nordeste 08:00 to Porto Alegre, Day 16 (Christmas Eve)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RCb6URQ-0Mqq0cJDMy3kWtmhGYlyjA-dDRb8UgR_y1qDI9O-khUtxcw-mumVI-ndpN2v0ayo0sXZ2B9Y94VZHFQGEmwpxbIHADu57e0DvPBYYpAJPcf5v7zA55zX3RAJB-o-Y=w1200-h360-p-k-no" alt="Lagoa da Conceição and the dunes from the Morro da Lagoa viewpoint" width="100%">
 
@@ -20,13 +20,13 @@ Christmas week now runs down Brazil's south coast and into Uruguay by land, the 
 
 | | Night |
 |---|---|
-| Day 14 | 🚌 Foz → Florianópolis night bus |
-| Day 15 → 17 | **Florianópolis**, 2 nights (this guide) |
+| Day 13 | 🚌 Foz → Florianópolis night bus |
+| Day 14 → 16 | **Florianópolis**, 2 nights (this guide) |
 | Thu 24 → Sat 26 Dec | 🎄 **[Porto Alegre](porto-alegre.md)**, 2 nights (Christmas) |
-| Day 19 | 🚌 Planalto night bus Porto Alegre 23:30 → Chuí 09:00 |
-| Day 20 → 21 | **[Punta del Diablo](punta-del-diablo.md)**, Uruguay, then on to Cabo Polonio |
+| Day 18 | 🚌 Planalto night bus Porto Alegre 23:30 → Chuí 09:00 |
+| Day 19 → 20 | **[Punta del Diablo](punta-del-diablo.md)**, Uruguay, then on to Cabo Polonio |
 
-Nothing from Day 21 on changed. The Paraguay guides stay as [Plan A (dropped)](asuncion.md).
+Nothing from Day 20 on changed. The Paraguay guides stay as [Plan A (dropped)](asuncion.md).
 
 ## 🗺️ Map
 
@@ -46,16 +46,16 @@ Nothing from Day 21 on changed. The Paraguay guides stay as [Plan A (dropped)](a
 
 | Day | Plan |
 |---|---|
-| **Day 14** | Last morning in Foz (check out, leave the bag at the hostel). 🚌 **16:30 Nordeste** from [Foz's bus station](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0), overnight. |
-| **Day 15** | Arrive ≈ 08:10 at [Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348). 🚌 Bus 320 or 330 to [Lagoa](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1) (≈ 1 h). 🌅 **[Morro da Lagoa viewpoint](https://www.google.com/maps?ftid=0x952739345fb5a2c9:0x31c25b312b37d38c)** walk (45 min), then the **[Joaquina dunes](https://www.google.com/maps?ftid=0x95273c3abbc1d301:0x82ac6764819ffa48)** and **[Praia Mole](https://www.google.com/maps?ftid=0x95273e7c21378ba7:0xa317ef29d5487b28)** on foot in the afternoon. |
-| **Day 16** | 🥾 **[Lagoinha do Leste](https://www.google.com/maps?ftid=0x95272404e8c3831d:0xae98a7e840abda50)** ([AllTrails](https://www.alltrails.com/trail/brazil/santa-catarina--2/praia-lagoinha-do-leste-via-trilha-da-lagoinha): 4.5 km return, +380 m): bus to [Pântano do Sul](https://www.google.com/maps?ftid=0x9527242f7337134b:0x17543c3c2d3c7cba) (1 h 20), then the forest trail over the headland (≈ 1 h each way) to a wild beach. Evening: the **[Costa da Lagoa](https://www.google.com/maps?ftid=0x95273f0022df9c4b:0xd41c49e20debb2c3)** shore ([AllTrails](https://www.alltrails.com/trail/brazil/santa-catarina--2/trilha-costa-da-lagoa): 6.6 km one way, +187 m) or [Barra da Lagoa](https://www.google.com/maps?ftid=0x95273f97d95a7995:0xa2ad4910c9545a11) if you have the legs. |
-| **Day 17** · 🎄 Christmas Eve | 🚌 **Nordeste 08:00 → Porto Alegre 14:25** (R$178.99; [Porto Alegre guide](porto-alegre.md)). Shops there close in the afternoon of Christmas Eve. |
+| **Day 13** | Last morning in Foz (check out, leave the bag at the hostel). 🚌 **16:30 Nordeste** from [Foz's bus station](https://www.google.com/maps?ftid=0x94f690f61d49ae65:0xa3c92911de5d27b0), overnight. |
+| **Day 14** | Arrive ≈ 08:10 at [Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348). 🚌 Bus 320 or 330 to [Lagoa](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1) (≈ 1 h). 🌅 **[Morro da Lagoa viewpoint](https://www.google.com/maps?ftid=0x952739345fb5a2c9:0x31c25b312b37d38c)** walk (45 min), then the **[Joaquina dunes](https://www.google.com/maps?ftid=0x95273c3abbc1d301:0x82ac6764819ffa48)** and **[Praia Mole](https://www.google.com/maps?ftid=0x95273e7c21378ba7:0xa317ef29d5487b28)** on foot in the afternoon. |
+| **Day 15** | 🥾 **[Lagoinha do Leste](https://www.google.com/maps?ftid=0x95272404e8c3831d:0xae98a7e840abda50)** ([AllTrails](https://www.alltrails.com/trail/brazil/santa-catarina--2/praia-lagoinha-do-leste-via-trilha-da-lagoinha): 4.5 km return, +380 m): bus to [Pântano do Sul](https://www.google.com/maps?ftid=0x9527242f7337134b:0x17543c3c2d3c7cba) (1 h 20), then the forest trail over the headland (≈ 1 h each way) to a wild beach. Evening: the **[Costa da Lagoa](https://www.google.com/maps?ftid=0x95273f0022df9c4b:0xd41c49e20debb2c3)** shore ([AllTrails](https://www.alltrails.com/trail/brazil/santa-catarina--2/trilha-costa-da-lagoa): 6.6 km one way, +187 m) or [Barra da Lagoa](https://www.google.com/maps?ftid=0x95273f97d95a7995:0xa2ad4910c9545a11) if you have the legs. |
+| **Day 16** · 🎄 Christmas Eve | 🚌 **Nordeste 08:00 → Porto Alegre 14:25** (R$178.99; [Porto Alegre guide](porto-alegre.md)). Shops there close in the afternoon of Christmas Eve. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 15 → 17, 2 nights)
+**Beds** (Day 14 → 16, 2 nights)
 
 | | Where | Total | Location | From the bus station | Book |
 |---|---|---:|:---:|---|---|
@@ -68,25 +68,25 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov. ⚠️ = time-s
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | 🚌 **Nordeste** · Foz do Iguaçu → Florianópolis, semi-leito | **Day 14 16:30 → Day 15 08:10** (15 h 40; also 17:30, 18:40) | **R$276.99** (≈ $46.50) | [ClickBus](https://www.clickbus.com.br/onibus/foz-do-iguacu-pr/florianopolis-sc?departureDate=2026-12-21) |
-| ✈️ In, backup | **LATAM** via São Paulo-Guarulhos · [Foz do Iguaçu (IGU)](https://www.google.com/maps?ftid=0x94f690f505555555:0xcf87e0b9bf1a020f) → [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5); then one more night here | **Day 14 10:40 → 14:55** (or 19:05 after a long Guarulhos wait, $215) | **$282** ✅ 4 Dec | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSUdVcgUSA0ZMTkABSAGYAQI&curr=USD&hl=en) · bed: [Booking, 3 nights $40](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-21&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Out | 🚌 **Nordeste** · Florianópolis ([Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348)) → Porto Alegre | **Day 17 08:00 → 14:25** (also Solimões 08:30, BrasilSul 08:45) | **R$178.99** (≈ $30) ✅ ClickBus, 27 Nov | see the [Porto Alegre guide](porto-alegre.md) |
-| ✈️ Out, backup (Christmas Eve) | **LATAM** nonstop · [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5) → [Porto Alegre (POA)](https://www.google.com/maps?ftid=0x9519775afc8a359f:0xc999a14760dd538f) | **Day 17 13:15 → 14:15** | **$101** ✅ 4 Dec | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjRqBRIDRkxOcgUSA1BPQUABSAGYAQI&curr=USD&hl=en) |
+| In | 🚌 **Nordeste** · Foz do Iguaçu → Florianópolis, semi-leito | **Day 13 16:30 → Day 14 08:10** (15 h 40; also 17:30, 18:40) | **R$276.99** (≈ $46.50) | [ClickBus](https://www.clickbus.com.br/onibus/foz-do-iguacu-pr/florianopolis-sc?departureDate=2026-12-21) |
+| ✈️ In, backup | **LATAM** via São Paulo-Guarulhos · [Foz do Iguaçu (IGU)](https://www.google.com/maps?ftid=0x94f690f505555555:0xcf87e0b9bf1a020f) → [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5); then one more night here | **Day 13 10:40 → 14:55** (or 19:05 after a long Guarulhos wait, $215) | **$282** ✅ 4 Dec | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSUdVcgUSA0ZMTkABSAGYAQI&curr=USD&hl=en) · bed: [Booking, 3 nights $40](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-21&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Out | 🚌 **Nordeste** · Florianópolis ([Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348)) → Porto Alegre | **Day 16 08:00 → 14:25** (also Solimões 08:30, BrasilSul 08:45) | **R$178.99** (≈ $30) ✅ ClickBus, 27 Nov | see the [Porto Alegre guide](porto-alegre.md) |
+| ✈️ Out, backup (Christmas Eve) | **LATAM** nonstop · [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5) → [Porto Alegre (POA)](https://www.google.com/maps?ftid=0x9519775afc8a359f:0xc999a14760dd538f) | **Day 16 13:15 → 14:15** | **$101** ✅ 4 Dec | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjRqBRIDRkxOcgUSA1BPQUABSAGYAQI&curr=USD&hl=en) |
 
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com (aim ≥ 9.0).
-- **From the bus station** comes from Google Maps (2 Dec), routed from [Rita Maria bus station](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348) at 09:00 on Day 15. The ★ → sight times on the map are from 2 Dec (from [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3)).
+- **From the bus station** comes from Google Maps (2 Dec), routed from [Rita Maria bus station](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348) at 09:00 on Day 14. The ★ → sight times on the map are from 2 Dec (from [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3)).
 
 </details>
 
-## 🚌 Getting here: Foz do Iguaçu → Florianópolis, Day 14
+## 🚌 Getting here: Foz do Iguaçu → Florianópolis, Day 13
 
 - **Bus (recommended):** Nordeste semi-leito **16:30 → 08:10, R$276.99** (≈ $46.50); 16:00 → 07:05 is R$294.99; cama from R$431.99. Catarinense and Expresso São José run the same night. ✅ ClickBus (26 Nov, 39 seats left at 16:30).
-- ✈️ **Flight (backup):** LATAM [Foz do Iguaçu (IGU)](https://www.google.com/maps?ftid=0x94f690f505555555:0xcf87e0b9bf1a020f) → [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5) via São Paulo-Guarulhos, **Day 14 10:40 → 14:55, $282** ✅ [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSUdVcgUSA0ZMTkABSAGYAQI&curr=USD&hl=en) (4 Dec; Azul's $183 from 26 Nov is gone). The same 10:40 with a long Guarulhos wait lands 19:05 for $215. The bus is a sixth of the price and saves a night's bed.
-  - Flying means a bed here from Day 14: [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3) is $40 for 3 nights on [Booking](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-21&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) instead of $27 for 2 (✅ 4 Dec).
+- ✈️ **Flight (backup):** LATAM [Foz do Iguaçu (IGU)](https://www.google.com/maps?ftid=0x94f690f505555555:0xcf87e0b9bf1a020f) → [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5) via São Paulo-Guarulhos, **Day 13 10:40 → 14:55, $282** ✅ [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjFqBRIDSUdVcgUSA0ZMTkABSAGYAQI&curr=USD&hl=en) (4 Dec; Azul's $183 from 26 Nov is gone). The same 10:40 with a long Guarulhos wait lands 19:05 for $215. The bus is a sixth of the price and saves a night's bed.
+  - Flying means a bed here from Day 13: [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3) is $40 for 3 nights on [Booking](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-21&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) instead of $27 for 2 (✅ 4 Dec).
   - From the airport to Mama Africa: [🚌 1 h 9 min](https://www.google.com/maps/dir/?api=1&origin=-27.6745466,-48.5461562&destination=-27.6025276,-48.4640426&travelmode=transit) or [🚕 ≈ 28 min](https://www.google.com/maps/dir/?api=1&origin=-27.6745466,-48.5461562&destination=-27.6025276,-48.4640426&travelmode=driving). Brazilian domestic fares include a 10 kg carry-on (55 × 35 × 25 cm), so the backpack flies in the cabin at no extra cost.
-- **This keeps both Foz nights (Day 12 → 14)** and frees Day 14 until 16:00 ([Parque das Aves](https://www.google.com/maps?ftid=0x94f693e51e892acd:0x92bb7f12527d3f37) or the [Marco das Três Fronteiras](https://www.google.com/maps?ftid=0x94f6921efdd4c5c1:0x61e8b87b0d0a13d1)).
+- **This keeps both Foz nights (Day 11 → 13)** and frees Day 13 until 16:00 ([Parque das Aves](https://www.google.com/maps?ftid=0x94f693e51e892acd:0x92bb7f12527d3f37) or the [Marco das Três Fronteiras](https://www.google.com/maps?ftid=0x94f6921efdd4c5c1:0x61e8b87b0d0a13d1)).
 - **From [Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348) to [Lagoa](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1):** walk 12 min to [TICEN](https://www.google.com/maps?ftid=0x952738269ec9445b:0x37f01343fa54d00a), bus **320** (or **330**) to Lagoa, then 14 min (≈ 1 km) on foot to [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3) ([🚌 1 h 4 min door to door](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.6025276,-48.4640426&travelmode=transit) ✅ Google Maps, 2 Dec). With the pack, a taxi from the Lagoa stop is ≈ 3 min; a taxi all the way is [≈ 27 min](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.6025276,-48.4640426&travelmode=driving). LP: the island buses run from TICEN with one free transfer at the district terminals ([TILAG](https://www.google.com/maps?ftid=0x95273eb7a8271a4f:0xed4435c081bb5f01) for Lagoa, [TIRIO](https://www.google.com/maps?ftid=0x95273bf412083a53:0x965f7a3814562cc0) for the south).
 
 ## 🛏️ Where to sleep
@@ -151,11 +151,11 @@ Live-checked on 26–27 Nov; again on 2 Dec. **Rule (user, 2 Dec, ranking v3): l
 - **Island buses:** one fare covers a ride plus one transfer at the district terminals (LP; the fare was R$4.20 in LP and is higher now). Uber is cheap: LP quotes ≈ R$26 from the airport to [Lagoa](https://www.google.com/maps?ftid=0x95273ea6e1d63307:0x5362138683c8d2b1).
 - **Sea:** east-coast beaches ([Mole](https://www.google.com/maps?ftid=0x95273e7c21378ba7:0xa317ef29d5487b28), [Joaquina](https://www.google.com/maps?ftid=0x95273c38419b2c05:0x48dfaa94905c943f), [Galheta](https://www.google.com/maps?ftid=0x95273e6fdbb3674f:0x8ae4ca56eddfe639)) have strong surf; swim where there are lifeguards.
 
-## 🚌 Leaving: Florianópolis → Porto Alegre, Day 17
+## 🚌 Leaving: Florianópolis → Porto Alegre, Day 16
 
-- **Nordeste 08:00 → 14:25** from [Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348), **R$178.99** (≈ $30; 40 seats on 27 Nov). Also Solimões 08:30 (R$170.99, few seats) and BrasilSul 08:45 (R$185.99); NS da Penha's 14:00 doesn't run that day. Details in the [Porto Alegre guide](porto-alegre.md). For reference, on Day 19 Expresso NS da Penha's semi-leito 14:00 → 21:00 cost **R$164.59** (≈ $27.65 ✅ ClickBus, 26 Nov).
+- **Nordeste 08:00 → 14:25** from [Rita Maria](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348), **R$178.99** (≈ $30; 40 seats on 27 Nov). Also Solimões 08:30 (R$170.99, few seats) and BrasilSul 08:45 (R$185.99); NS da Penha's 14:00 doesn't run that day. Details in the [Porto Alegre guide](porto-alegre.md). For reference, on Day 18 Expresso NS da Penha's semi-leito 14:00 → 21:00 cost **R$164.59** (≈ $27.65 ✅ ClickBus, 26 Nov).
 - ✈️ **Backup if the Christmas Eve buses sell out:** LATAM nonstop [Florianópolis (FLN)](https://www.google.com/maps?ftid=0x95273a0c515d75f7:0xa78ef5ed13a752e5) → [Porto Alegre (POA)](https://www.google.com/maps?ftid=0x9519775afc8a359f:0xc999a14760dd538f), **13:15 → 14:15, $101** ✅ 4 Dec ([Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjRqBRIDRkxOcgUSA1BPQUABSAGYAQI&curr=USD&hl=en)). From [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3) to the airport: [🚕 ≈ 27 min](https://www.google.com/maps/dir/?api=1&origin=-27.6025276,-48.4640426&destination=-27.6745466,-48.5461562&travelmode=driving) (leave ≈ 11:45) or [🚌 1 h 28 min](https://www.google.com/maps/dir/?api=1&origin=-27.6025276,-48.4640426&destination=-27.6745466,-48.5461562&travelmode=transit) (leave by ≈ 10:45). Brazilian domestic fares include a 10 kg carry-on (55 × 35 × 25 cm), so the backpack flies in the cabin at no extra cost.
-- Then the route continues: [Porto Alegre](porto-alegre.md) Day 17 → 19, the Planalto night bus to Chuí, and [Punta del Diablo](punta-del-diablo.md) Day 20 → 21.
+- Then the route continues: [Porto Alegre](porto-alegre.md) Day 16 → 18, the Planalto night bus to Chuí, and [Punta del Diablo](punta-del-diablo.md) Day 19 → 20.
 
 <details><summary>Before 27 Nov: Plan B (4 nights here, then the EGA bus straight to Montevideo)</summary>
 

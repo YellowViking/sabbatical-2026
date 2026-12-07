@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](argentina.md) · ← [Cafayate](cafayate.md) · [Quebrada de Humahuaca (Tilcara + Iruya + Purmamarca)](quebrada-de-humahuaca.md) →
 
-> **Stop 11 · Day 33 → 35 · 2 nights**<br>
+> **Stop 11 · Day 32 → 34 · 2 nights**<br>
 > 🏞️ Colonial city in a green valley, with a hill to climb and peñas at night; the last big ATM town before Chile<br>
 > 🛏️ **[Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f)**, a bed in an 8-bed mixed dorm with bed curtains, $22.88 for 2 nights + Hostelworld's fee (Hostelworld location 99, atmosphere 100: asados, family breakfasts)<br>
-> 🚌 **In:** Flecha Bus from Cafayate, Day 33 11:30 · **Out:** 20 de Junio to Jujuy, Day 35 08:05, then on to Tilcara
+> 🚌 **In:** Flecha Bus from Cafayate, Day 32 11:30 · **Out:** 20 de Junio to Jujuy, Day 34 08:05, then on to Tilcara
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QaDPraVLYEU1Yb2IsTxWtmLvg_gIjQvB6b8oqzq7omrlj-VeCcPm_swdB8Kuq3bsU5XFNqs4jBAD3UKri0qsNceAKXKxP8jbfUnhgtD9n89GD6bDmbLOpTmCzjqrcKfigc61s_sTuC3ZjL=w1200-h360-p-k-no" alt="Salta spread across the Lerma valley, seen from Cerro San Bernardo" width="100%">
 
@@ -29,9 +29,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 | Day | Plan |
 |---|---|
-| **Day 33** (Sat) | 🚌 **11:30 Flecha Bus** from Cafayate through the [Quebrada de las Conchas](https://www.google.com/maps?ftid=0x9418d11b21e0da1d:0xf159228846e0dcac) (sit on the left), arriving 15:20. 🚕 Taxi ≈ 8 min (2.1 km) to [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) ([route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.398216&destination=-24.7907492,-65.4157321&travelmode=driving)), or 🚌 bus 2E, 17 min including a 5-min walk ([route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.398216&destination=-24.7907492,-65.4157321&travelmode=transit)); on foot it's 28 min (2.0 km), too far with the pack. 🏛️ **[MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08)** this afternoon (last entry 18:30; ✅ open Tue–Sun, **closed on Mondays**). 🎶 Peñas on **Calle Balcarce** at night: Saturday is their busiest night. |
-| **Day 34** (Sun) | 🌳 **[Quebrada de San Lorenzo](https://www.google.com/maps?ftid=0x941beaf40f353b95:0x325a328cb0242805)** in the morning (best then; city buses run a Sunday timetable, so allow extra time, *lead*). 🥾 **[Cerro San Bernardo](https://www.google.com/maps?ftid=0x941bc3872150d647:0x20527e4797f2b19d)** on foot ([AllTrails](https://www.alltrails.com/trail/argentina/salta/cerro-san-bernardo): 3.1 km return, +240 m) in the late afternoon, for the view at sunset. 🏧 Draw the pesos you need for the Quebrada. 🌧️ If it rains, the [MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08) is open on Sunday too. |
-| **Day 35** (Mon) | 🚕 Taxi to the terminal (≈ 8 min), then 🚌 **08:05 20 de Junio** to Jujuy (or Balut 09:30), then Evelia or Balut to Tilcara. (The MAAM is closed on Mondays, so see it on Day 33 or Day 34.) |
+| **Day 32** (Sat) | 🚌 **11:30 Flecha Bus** from Cafayate through the [Quebrada de las Conchas](https://www.google.com/maps?ftid=0x9418d11b21e0da1d:0xf159228846e0dcac) (sit on the left), arriving 15:20. 🚕 Taxi ≈ 8 min (2.1 km) to [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) ([route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.398216&destination=-24.7907492,-65.4157321&travelmode=driving)), or 🚌 bus 2E, 17 min including a 5-min walk ([route](https://www.google.com/maps/dir/?api=1&origin=-24.7957444,-65.398216&destination=-24.7907492,-65.4157321&travelmode=transit)); on foot it's 28 min (2.0 km), too far with the pack. 🏛️ **[MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08)** this afternoon (last entry 18:30; ✅ open Tue–Sun, **closed on Mondays**). 🎶 Peñas on **Calle Balcarce** at night: Saturday is their busiest night. |
+| **Day 33** (Sun) | 🌳 **[Quebrada de San Lorenzo](https://www.google.com/maps?ftid=0x941beaf40f353b95:0x325a328cb0242805)** in the morning (best then; city buses run a Sunday timetable, so allow extra time, *lead*). 🥾 **[Cerro San Bernardo](https://www.google.com/maps?ftid=0x941bc3872150d647:0x20527e4797f2b19d)** on foot ([AllTrails](https://www.alltrails.com/trail/argentina/salta/cerro-san-bernardo): 3.1 km return, +240 m) in the late afternoon, for the view at sunset. 🏧 Draw the pesos you need for the Quebrada. 🌧️ If it rains, the [MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08) is open on Sunday too. |
+| **Day 34** (Mon) | 🚕 Taxi to the terminal (≈ 8 min), then 🚌 **08:05 20 de Junio** to Jujuy (or Balut 09:30), then Evelia or Balut to Tilcara. (The MAAM is closed on Mondays, so see it on Day 32 or Day 33.) |
 
 ## 🔖 Book (one click)
 
@@ -39,7 +39,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 **Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** **[Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f)** is the pick since 3 Dec: it passes the must-haves (Hostelworld 99 from 60 reviews, none of the newest 24 below 70; location 99 *(HW)*, 10 min on foot from [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139); bus 2E or an 8-min taxi from the terminal), it's the cheapest bed ($22.88 + Hostelworld's fee against Marilian's $24), and it's the most social (Hostelworld atmosphere 100). [Hostel Marilian](https://www.google.com/maps?ftid=0x941bc3b326452a85:0xc5a91add7f50a8fb) stays as the Booking option for $1 more (location 9.4, curtained bunks, but quiet, with no social reviews). [Clivias](https://www.google.com/maps?ftid=0x941bc3e06129a1ad:0x66d2460e9631db06) is the better-rated upgrade (+$7).
 
-**Beds** (Day 33 → 35, 2 nights)
+**Beds** (Day 32 → 34, 2 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -52,8 +52,8 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Flecha Bus** · Cafayate → Salta | **Day 33 11:30 → 15:20** (also 04:10, 08:30, 16:00, 19:45) | ARS 29,000 ≈ $18 ✅ 4 Dec | [Flecha Bus](https://www.flechabus.com.ar/on/demandware.store/Sites-FlechaBus-Site/es_AR/Servicio-Search?origin=11437&destination=1342&firstDate=2027-01-09&date=2027-01-09&returnDate=&type=1&direction=0&adults=1&children=0&babies=0&seguroMenor=0) (not on Plataforma10) |
-| Out | **20 de Junio** · Salta → Jujuy | **Day 35 08:05 → 10:00** (or 06:10 → 08:00; Balut 09:30 → 11:45) | ARS 20,000 ≈ $12 (Balut ARS 18,000 ≈ $11) ✅ 4 Dec | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Salta/San-Salvador-de-Jujuy/321/323/11-01-2027/_/1/0/0) |
+| In | **Flecha Bus** · Cafayate → Salta | **Day 32 11:30 → 15:20** (also 04:10, 08:30, 16:00, 19:45) | ARS 29,000 ≈ $18 ✅ 4 Dec | [Flecha Bus](https://www.flechabus.com.ar/on/demandware.store/Sites-FlechaBus-Site/es_AR/Servicio-Search?origin=11437&destination=1342&firstDate=2027-01-09&date=2027-01-09&returnDate=&type=1&direction=0&adults=1&children=0&babies=0&seguroMenor=0) (not on Plataforma10) |
+| Out | **20 de Junio** · Salta → Jujuy | **Day 34 08:05 → 10:00** (or 06:10 → 08:00; Balut 09:30 → 11:45) | ARS 20,000 ≈ $12 (Balut ARS 18,000 ≈ $11) ✅ 4 Dec | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Salta/San-Salvador-de-Jujuy/321/323/11-01-2027/_/1/0/0) |
 | Out | **Evelia / Balut** · Jujuy → Tilcara | every 30–60 min, 1 h 15–1 h 45; e.g. 10:30 → 12:10, 11:30 → 13:15 *(December timetable; January not on sale yet, 4 Dec)* | ARS 9,000–9,500 ≈ $6 | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/San-Salvador-de-Jujuy/Tilcara/323/669/11-01-2027/_/1/0/0) · [Evelia](https://eveliatransporte.com.ar/) |
 
 <details><summary>How to read these tables</summary>
@@ -64,11 +64,11 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 </details>
 
-## 🚌 Getting here: Cafayate → Salta, Day 33
+## 🚌 Getting here: Cafayate → Salta, Day 32
 
 - **Flecha Bus Cafayate → Salta**, 3 h 45–3 h 50, through the [Quebrada de las Conchas](https://www.google.com/maps?ftid=0x9418d11b21e0da1d:0xf159228846e0dcac).
 - **Sit on the left** (the cliffs, [Los Castillos](https://www.google.com/maps?ftid=0x9418cd755e28f4ef:0xa7823aab4016a08a) and the widest views).
-- ✅ **Flecha Bus's own site, rechecked 4 Dec for Day 33, from the "[(CFY) Cafayate](https://www.google.com/maps?ftid=0x941f316d7bd05c81:0x5092ed44a722fd56)" terminal:** 04:10 → 07:55, 08:30 → 12:20, **11:30 → 15:20**, 16:00 → 19:50, 19:45 → 23:30.
+- ✅ **Flecha Bus's own site, rechecked 4 Dec for Day 32, from the "[(CFY) Cafayate](https://www.google.com/maps?ftid=0x941f316d7bd05c81:0x5092ed44a722fd56)" terminal:** 04:10 → 07:55, 08:30 → 12:20, **11:30 → 15:20**, 16:00 → 19:50, 19:45 → 23:30.
 - **Común seat, ARS 29,000 ≈ $18** on 4 Dec (it was ARS 33,500 on 27 Nov), 10–15 seats left.
 - On 24 Nov the same buses from the "(CFYP) Pueblo Nuevo Cafayate" stop (5 min later) cost more than from the main terminal, so board at the main terminal.
 - **Take the 11:30** for midday light in the canyon (or the 08:30). The 19:45 crosses it in the dark.
@@ -76,7 +76,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-Live-checked 24 Nov, 2 Dec and 3 Dec; re-priced 4 Dec for Day 33 → 35. **Rule v3 (user, 2 Dec): location ≥ 9.0 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains and atmosphere are only tie-breakers.** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) is the cheapest passing dorm and the most social one.
+Live-checked 24 Nov, 2 Dec and 3 Dec; re-priced 4 Dec for Day 32 → 34. **Rule v3 (user, 2 Dec): location ≥ 9.0 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains and atmosphere are only tie-breakers.** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) is the cheapest passing dorm and the most social one.
 
 ### ⭐ Pick (since 3 Dec): Casa Puka
 - **Where:** Alvarado 1029, 10 min on foot (700 m) west of [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139). From the [bus terminal](https://www.google.com/maps?ftid=0x941bc39c2d17a0ff:0x29485b2452663942): 🚕 ≈ 8 min (2.1 km), or 🚌 bus 2E, 17 min including a 5-min walk (SAETA card); on foot 28 min (2.0 km), too far with the pack.
@@ -118,7 +118,7 @@ The pick until 3 Dec.
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RfUi5mu1Hx8cQdDeZ7A6Ea4a8hQcj25NEAC3NPy78oV62wCm9WVGslqWpKPWZsS3vxXWFNrDZ1TEwbIeDEPg82BvUTxCxoUJ85uFpoW3h1ksIa_1HGUsBSFnRR2LuOnASiaki4Yn8RygYt=w640-h400-p-k-no" width="100%" alt="Stream through the cloud forest in the Quebrada de San Lorenzo"><br><b><a href="https://www.google.com/maps?ftid=0x941beaf40f353b95:0x325a328cb0242805">Quebrada de San Lorenzo</a></b> · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-24.7907492,-65.4157321&destination=-24.7234416,-65.5037872&travelmode=transit">🚌 57 min (bus 1ASC → 7SL)</a><br>Riverside paths through the yungas cloud forest just outside the city. Morning is best.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXLx3DaDJ-qtWBppgcrFtIR-D_BwVg28BoCaeMoDvHJminFSzGZszq_2SOoe91b8DTu0hj_1fODpIaEfrQpqPyaS2vqf5szK9nzrV7I0yiiWBfPOvgaW4wWzxAh12eCMU2aowgSA=w640-h400-p-k-no" width="100%" alt="The MAAM building on Plaza 9 de Julio"><br><b><a href="https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08">MAAM</a></b>, Museo de Arqueología de Alta Montaña · paid, unique · Day 33 or 34 · <a href="https://www.google.com/maps/dir/?api=1&origin=-24.7907492,-65.4157321&destination=-24.789012,-65.411038&travelmode=walking">🚶 9 min</a><br>The Inca children of Llullaillaco, the best-preserved high-altitude mummies anywhere; one is on show at a time. Closed Mondays.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXLx3DaDJ-qtWBppgcrFtIR-D_BwVg28BoCaeMoDvHJminFSzGZszq_2SOoe91b8DTu0hj_1fODpIaEfrQpqPyaS2vqf5szK9nzrV7I0yiiWBfPOvgaW4wWzxAh12eCMU2aowgSA=w640-h400-p-k-no" width="100%" alt="The MAAM building on Plaza 9 de Julio"><br><b><a href="https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08">MAAM</a></b>, Museo de Arqueología de Alta Montaña · paid, unique · Day 32 or 34 · <a href="https://www.google.com/maps/dir/?api=1&origin=-24.7907492,-65.4157321&destination=-24.789012,-65.411038&travelmode=walking">🚶 9 min</a><br>The Inca children of Llullaillaco, the best-preserved high-altitude mummies anywhere; one is on show at a time. Closed Mondays.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S0PHlu8lq29xNA6k4P9ykgsLxhq7kcbtqvexmVpbZxgVrgJLYy9wZyTbTWHJRKLAIJgrq0wqlT6Qnzj2TupIVPM8nRFSaA_o7Ohj-lJQ6xQjPhg_7U5Y1U-yk-UrvkbgWlhJBXNDfulvk=w640-h400-p-k-no" width="100%" alt="Folk musicians on stage at a peña in Salta"><br><b>Peñas on Calle Balcarce</b> · free entry or a cover<br>Live folk music at night; you pay for food and drinks. Photo from <a href="https://www.google.com/maps?ftid=0x941bc3b8a77392bf:0xf55bf9340c98a2c4">Peña La Vieja Estación</a>.</td>
 </tr>
 </table>
@@ -126,7 +126,7 @@ The pick until 3 Dec.
 - **[Cerro San Bernardo](https://www.google.com/maps?ftid=0x941bc3872150d647:0x20527e4797f2b19d) on foot (free).** About 1,000 stone steps from behind the [Güemes monument](https://www.google.com/maps?ftid=0x941bc397467ff147:0x8dd2694439d6f7ed), 15 min east of the plaza; ≈ 45 min up for the view over the valley ([AllTrails](https://www.alltrails.com/trail/argentina/salta/cerro-san-bernardo): 3.1 km return, +240 m). The [cable car](https://www.google.com/maps?ftid=0x941bc3a20a83f125:0x8fbadaef9a0696a1) (from [Parque San Martín](https://www.google.com/maps?ftid=0x941bc39f2a59e0cd:0xe0b7ce507ec63a17)) is paid; ride it down only if your knees want to. At the top there's a cascade garden and craft stalls (LP).
 - **[Quebrada de San Lorenzo](https://www.google.com/maps?ftid=0x941beaf40f353b95:0x325a328cb0242805) (free).** Riverside paths through the yungas cloud forest just outside the city. It's 30–40 min by SAETA city bus, which needs a SAETA card from kiosks by the plaza *(≈ lead)*. Morning is best.
 - **[MAAM](https://www.google.com/maps?ftid=0x941bc3bb5a8a42eb:0xfb17e28e96770f08), Museo de Arqueología de Alta Montaña (paid, unique).** It holds the Inca children of [Llullaillaco](https://www.google.com/maps?ftid=0x96a66737c0b1b739:0xba1de7fae1dd81d3) (a 6,739 m volcano), the best-preserved high-altitude mummies anywhere. No later stop does this.
-  - ✅ **Hours** (maam.gob.ar, 26 Nov): Tue–Sun 11:00–19:00, last entry 18:30; **closed Mondays**. So go on **Day 33** (Saturday) after the bus, or on **Day 34** (Sunday) if it rains; not on Day 35.
+  - ✅ **Hours** (maam.gob.ar, 26 Nov): Tue–Sun 11:00–19:00, last entry 18:30; **closed Mondays**. So go on **Day 32** (Saturday) after the bus, or on **Day 33** (Sunday) if it rains; not on Day 34.
   - ✅ **One child at a time:** for conservation, only one of the three is on show, in rotation ("La niña del rayo" in Nov 2026).
   - Fee: some museums charge foreigners more than Argentines (LP); check at the door.
 - **Peñas on Calle Balcarce at night.** Live folk music; you pay for food and drinks. The peña zone is the two blocks of Balcarce north of Alsina (LP). Some are free to enter; others add a cover charge, e.g. **Nora Julia** (Balcarce 887), with costumed singers and dancers (LP).
@@ -149,16 +149,16 @@ These are AI Mode leads; prices are ≈.
 
 **Lonely Planet picks (LP):**
 - **La Tacita** (Caseros 396): baked empanadas, among the city's best, in a no-frills room; open daily.
-- **Chirimoya** (España 211): a vegan kitchen LP rates the most inventive in the region; Mon–Sat, lunch and dinner, so Day 33 (Saturday) dinner only. Pricier ($$).
+- **Chirimoya** (España 211): a vegan kitchen LP rates the most inventive in the region; Mon–Sat, lunch and dinner, so Day 32 (Saturday) dinner only. Pricier ($$).
 - The cafés on the west side of [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139) have tables on the square for a coffee or a beer.
 
 ## ℹ️ Good to know
 - **Cash:** Salta is the last big ATM town before Chile, so draw the pesos you need for the Quebrada (Hornocal 4x4, fees, food) here.
 - **[Bus terminal](https://www.google.com/maps?ftid=0x941bc39c2d17a0ff:0x29485b2452663942):** it has ATMs, left luggage and a tourist desk (LP).
 
-## 🚌 Leaving: Salta → Jujuy → Tilcara, Day 35
+## 🚌 Leaving: Salta → Jujuy → Tilcara, Day 34
 
-- ✅ **20 de Junio 08:05 → Jujuy 10:00** (ARS 20,000 ≈ $12), or **Balut 09:30 → 11:45** (ARS 18,000 ≈ $11), on [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Salta/San-Salvador-de-Jujuy/321/323/11-01-2027/_/1/0/0) (✅ 4 Dec for Day 35, a Monday). An earlier 20 de Junio leaves at 06:10 → 08:00.
+- ✅ **20 de Junio 08:05 → Jujuy 10:00** (ARS 20,000 ≈ $12), or **Balut 09:30 → 11:45** (ARS 18,000 ≈ $11), on [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Salta/San-Salvador-de-Jujuy/321/323/11-01-2027/_/1/0/0) (✅ 4 Dec for Day 34, a Monday). An earlier 20 de Junio leaves at 06:10 → 08:00.
 - Then **Evelia/Balut Jujuy → Tilcara**, every 30–60 min, 1 h 15–1 h 45, ARS 9,000–9,500 (a December Monday had 10:30 → 12:10, 11:30 → 13:15 and 12:50 → 14:15; January isn't on sale yet).
 - Details are in the [Quebrada de Humahuaca guide](quebrada-de-humahuaca.md).
 

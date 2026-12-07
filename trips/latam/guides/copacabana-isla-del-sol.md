@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [La Paz](la-paz.md) · [Puno](puno.md) →
 
-> **Stop 18 · Day 55 → 56 · 1 night on Isla del Sol** (the Copacabana night went to Potosí on 26 Nov)<br>
+> **Stop 18 · Day 54 → 55 · 1 night on Isla del Sol** (the Copacabana night went to Potosí on 26 Nov)<br>
 > 🏞️ Lake Titicaca: a night on Isla del Sol and the Inca ridge walk across it, up to 4,050 m<br>
 > 🛏️ **[Inti Wasi Lodge](https://www.google.com/maps?ftid=0x915dc50031d3b2c3:0x29c6ca2a91a4a2a2)** on the island, $18 ([Mia Posada](https://www.google.com/maps?ftid=0x915dd3a1110f320f:0x2c69ab6db25be2d7) in Copacabana only if you split the night differently)<br>
-> 🚌 **In:** Vicuña Travel from La Paz, Day 55 07:30 · **Out:** bus to Puno, Day 56 18:00 (or 13:30 if you skip the ridge walk)
+> 🚌 **In:** Vicuña Travel from La Paz, Day 54 07:30 · **Out:** bus to Puno, Day 55 18:00 (or 13:30 if you skip the ridge walk)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RKAn4qUedMZTF2eZoGWbTKmJlj-yPLoVLSjlqWxTrSIkquQ6aXWuIpDxlJkkgG66EAlBvw_MvMd2RF2w6lrrh7VD8g-Ka0Lz82unDgXH3eMsHH69q0pyb20RvhrFeknkUcjiOjCe9l5noQ=w1200-h360-p-k-no" alt="Copacabana's bay on Lake Titicaca, full of moored boats, from the hill above" width="100%">
 
@@ -29,14 +29,14 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Day | Plan |
 |---|---|
-| **Day 55** | 🚌 **07:30 Vicuña Travel** from La Paz, arriving ≈ 11:30 (launch across the [Tiquina strait](https://www.google.com/maps?ftid=0x915e81d103237d29:0xf3d16e5755f08d9) on the way). Leave the big bag at a Copacabana hostel or agency for the night. ⛴️ **13:30 boat to [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f)** (≈ 1.5 h). Climb the [Inca stairway](https://www.google.com/maps?ftid=0x915dc50b4fa32d59:0x8afcbfd9994982d0) ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/puerto-yumani): 1 km one way) with a daypack only, sunset from the ridge. Night at [Inti Wasi](https://www.google.com/maps?ftid=0x915dc50031d3b2c3:0x29c6ca2a91a4a2a2). |
-| **Day 56** | 🥾 **07:00 ridge walk [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) → [Challa](https://www.google.com/maps?ftid=0x915dc5997250f315:0x8c227e8596da142a) → [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522)** (≈ 8–12 km, 3–4 h, up to 4,050 m; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/isla-del-sol): the full island loop is 19.5 km, +528 m). ⛴️ Boat back from Challapampa ≈ 13:00–13:30 (Copacabana ≈ 15:00). 🎒 Collect the big bag. 🐟 Trout on the [waterfront](https://www.google.com/maps?ftid=0x915dd2809384392d:0x5fcaae1cbab8692e). 🚌 **18:00 Titicaca Bolivia Bus** to Puno (≈ 21:00). **Shorter option:** skip the ridge, take the **10:30 boat from Yumani** and the **13:30 bus**. |
+| **Day 54** | 🚌 **07:30 Vicuña Travel** from La Paz, arriving ≈ 11:30 (launch across the [Tiquina strait](https://www.google.com/maps?ftid=0x915e81d103237d29:0xf3d16e5755f08d9) on the way). Leave the big bag at a Copacabana hostel or agency for the night. ⛴️ **13:30 boat to [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f)** (≈ 1.5 h). Climb the [Inca stairway](https://www.google.com/maps?ftid=0x915dc50b4fa32d59:0x8afcbfd9994982d0) ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/puerto-yumani): 1 km one way) with a daypack only, sunset from the ridge. Night at [Inti Wasi](https://www.google.com/maps?ftid=0x915dc50031d3b2c3:0x29c6ca2a91a4a2a2). |
+| **Day 55** | 🥾 **07:00 ridge walk [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) → [Challa](https://www.google.com/maps?ftid=0x915dc5997250f315:0x8c227e8596da142a) → [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522)** (≈ 8–12 km, 3–4 h, up to 4,050 m; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/isla-del-sol): the full island loop is 19.5 km, +528 m). ⛴️ Boat back from Challapampa ≈ 13:00–13:30 (Copacabana ≈ 15:00). 🎒 Collect the big bag. 🐟 Trout on the [waterfront](https://www.google.com/maps?ftid=0x915dd2809384392d:0x5fcaae1cbab8692e). 🚌 **18:00 Titicaca Bolivia Bus** to Puno (≈ 21:00). **Shorter option:** skip the ridge, take the **10:30 boat from Yumani** and the **13:30 bus**. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 55 → 56 on the island; the Copacabana rows are only for a Copacabana night instead)
+**Beds** (Day 54 → 55 on the island; the Copacabana rows are only for a Copacabana night instead)
 
 | | Where | Total | Location | From the pier / bus stop | Book |
 |---|---|---:|:---:|---|---|
@@ -52,10 +52,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | 🚌 **Vicuña Travel** · La Paz → Copacabana (semi-cama) | **Day 55 07:30 → ≈ 11:30** | ≈ $7 (Tickets Bolivia; the counter is cheaper) | La Paz [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) |
-| Boat | ⛴️ Copacabana → **[Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f)** (south of the island) | **Day 55 13:30**, ≈ 1.5 h | ≈ Bs 30–40 one way | pier office; insist on a ticket |
-| Boat | ⛴️ **[Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522)** → Copacabana | Day 56 ≈ 13:00–13:30 (or Yumani 10:30 to catch the 13:30 bus) | — | at the pier |
-| Out | 🚌 **Titicaca Bolivia Bus** · Copacabana → Puno | **Day 56 18:00 → ≈ 21:00** ($9; or 13:30 → 16:30, $10, if you skip the ridge walk) | $9–10 | [Titicaca Bolivia Bus](https://titicacaboliviabus.com/trip/copacabana-puno/) (see the [Puno guide](puno.md)) |
+| In | 🚌 **Vicuña Travel** · La Paz → Copacabana (semi-cama) | **Day 54 07:30 → ≈ 11:30** | ≈ $7 (Tickets Bolivia; the counter is cheaper) | La Paz [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) |
+| Boat | ⛴️ Copacabana → **[Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f)** (south of the island) | **Day 54 13:30**, ≈ 1.5 h | ≈ Bs 30–40 one way | pier office; insist on a ticket |
+| Boat | ⛴️ **[Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522)** → Copacabana | Day 55 ≈ 13:00–13:30 (or Yumani 10:30 to catch the 13:30 bus) | — | at the pier |
+| Out | 🚌 **Titicaca Bolivia Bus** · Copacabana → Puno | **Day 55 18:00 → ≈ 21:00** ($9; or 13:30 → 16:30, $10, if you skip the ridge walk) | $9–10 | [Titicaca Bolivia Bus](https://titicacaboliviabus.com/trip/copacabana-puno/) (see the [Puno guide](puno.md)) |
 
 <details><summary>How to read these tables</summary>
 
@@ -66,10 +66,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: La Paz → Copacabana, Day 55
+## 🚌 Getting here: La Paz → Copacabana, Day 54
 
 - **Bus, ≈ 4 h**, from La Paz's [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) (90 m from [Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)).
-- **Schedule** from Tickets Bolivia (24 Nov; their price US$7, the counter is cheaper). ✅ 27 Nov: its route page says these buses leave "in the mornings every day", so the Sunday Day 55 run is normal; buy at the terminal on Sat 30:
+- **Schedule** from Tickets Bolivia (24 Nov; their price US$7, the counter is cheaper). ✅ 27 Nov: its route page says these buses leave "in the mornings every day", so the Sunday Day 54 run is normal; buy at the terminal on Sat 30:
   - 07:00 Manco Kapac;
   - **07:30 Vicuña Travel** (semi-cama, arr ≈ 11:30), the pick;
   - 08:00 Trans Titicaca;
@@ -82,7 +82,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 
-### ⭐ Pick (Day 55, on the island): Inti Wasi Lodge, Yumani
+### ⭐ Pick (Day 54, on the island): Inti Wasi Lodge, Yumani
 - **Unit:** double room with private bathroom, breakfast.
 - **Price:** **US$18** (non-refundable) or US$20 (free cancellation), Booking.
 - **Reviews:** Booking 8.8, 230 reviews, **3.0% below 7**, location 9.6.
@@ -91,7 +91,7 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 - Isla del Sol has 0 Hostelworld listings.
 
 ### Optional Copacabana night: Mia Posada Hostel & Coworking
-- **Unit:** double private room with bathroom (the single room has gone for Day 55).
+- **Unit:** double private room with bathroom (the single room has gone for Day 54).
 - **Price:** **US$22** ✅ 27 Nov on Hostelworld (was US$17 for the single; not on Booking; listed on Agoda with no price on 24 Nov).
 - **Reviews:** Hostelworld 9.7 (157; 1 of 10 reviews in the last 12 months below 70).
 - **Where:** 0.2 km from the plaza, 0.6 km from the pier.
@@ -117,7 +117,7 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RBqofnOkiAYLspDbRn4eWkOV5EkAv16i3Nkij0W5V43RktuB5cE8Z6B8YEYqhCkZ1qo2jdTthBDH_OXsiyafXy0_o5bVBbp-wIg618Nl6MZLun85jl_UecRv3hgv-Z4Zket82e=w640-h400-p-k-no" width="100%" alt="Stone walls of the Chincana ruins above a bay at the north end of Isla del Sol"><br><b><a href="https://www.google.com/maps?ftid=0x915dc69ab5a64f05:0xb3d4057308574337">Chincana ruins</a></b> and the <a href="https://www.google.com/maps?ftid=0x915dc68529975141:0xc5a7fe1796ae3933">Sacred Rock</a> · Challapampa fee ≈ Bs 10–15 · <a href="https://www.google.com/maps/dir/?api=1&origin=-16.036048,-69.1472613&destination=-15.9901216,-69.2029539&travelmode=walking">🚶 2 h 8 min</a><br>The north end of the walk, if the north is open.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1ubxanDMYK9eAt1kR3o7Mk3bB_CQlfzRgVIn1yCeyoa6Gg2jV19-EkTKxPmLOukI_4jhhqGFb3z0DV0ZojvVH-UEo3bGr10zqeLKOiLocfc7OFXEAQqrR8TYot8x5l4gqFabR7YLqi5oi=w640-h400-p-k-no" width="100%" alt="Copacabana town and the lake from the Horca del Inca hill"><br><b><a href="https://www.google.com/maps?ftid=0x915dd287d8e2a74d:0x6c966ab422da27e">Horca del Inca</a></b> (Kesanani) · Day 56, before the bus · <a href="https://www.google.com/maps/dir/?api=1&origin=-16.1662126,-69.085061&destination=-16.170008,-69.0852995&travelmode=walking">🚶 8 min</a><br>An Inca astronomical stone on the hill above town. <a href="https://www.alltrails.com/trail/bolivia/la-paz/sendero-la-horca-del-inca">AllTrails</a> ★ 4.4: 1.3 km return, +137 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q1ubxanDMYK9eAt1kR3o7Mk3bB_CQlfzRgVIn1yCeyoa6Gg2jV19-EkTKxPmLOukI_4jhhqGFb3z0DV0ZojvVH-UEo3bGr10zqeLKOiLocfc7OFXEAQqrR8TYot8x5l4gqFabR7YLqi5oi=w640-h400-p-k-no" width="100%" alt="Copacabana town and the lake from the Horca del Inca hill"><br><b><a href="https://www.google.com/maps?ftid=0x915dd287d8e2a74d:0x6c966ab422da27e">Horca del Inca</a></b> (Kesanani) · Day 55, before the bus · <a href="https://www.google.com/maps/dir/?api=1&origin=-16.1662126,-69.085061&destination=-16.170008,-69.0852995&travelmode=walking">🚶 8 min</a><br>An Inca astronomical stone on the hill above town. <a href="https://www.alltrails.com/trail/bolivia/la-paz/sendero-la-horca-del-inca">AllTrails</a> ★ 4.4: 1.3 km return, +137 m.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SaJRrpZz8S8fBZmKPN3MblWfPMotkiaTiSGMBHSSDF_wy0xhWLp_qHryswaMoUktflSpU8B1ceKRvf21_bPYHvkvRbY6DZ2P57QMTRR204GOzPXWvXHcH_cyDfp76WNK_Gu_SeOQ=w640-h400-p-k-no" width="100%" alt="The curve of Copacabana's bay and town seen from Cerro Calvario"><br><b>Waterfront + <a href="https://www.google.com/maps?ftid=0x915dd279618bde5f:0x254f01f54680b526">Calvario hill</a></b> · free<br>The Copacabana <a href="https://www.google.com/maps?ftid=0x915dd2809384392d:0x5fcaae1cbab8692e">waterfront</a>, and sunset or sunrise from the hill above the bay. <a href="https://www.alltrails.com/trail/bolivia/la-paz/cerro-calvario">AllTrails</a> ★ 4.5 (Calvario): 1.3 km return, +141 m.</td>
@@ -127,7 +127,7 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
 
 **Paid tours aren't needed:** the public boats do it all.
 
-**Day 55, to the island:**
+**Day 54, to the island:**
 - Arrive ≈ 11:30. Leave the big bag at a Copacabana hostel or agency (ask [Mia Posada](https://www.google.com/maps?ftid=0x915dd3a1110f320f:0x2c69ab6db25be2d7)).
 - Take the **13:30 boat to [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f)** (south, ≈ 1.5 h, ≈ **Bs 30–40** one way at the pier). Buy at the pier office and insist on a ticket.
   - ✅ Sunday is fine: the boats run **daily at 08:30 and 13:30** (Bus Hop, Jun 2026; copacabanaisladelsoltour.com, Nov 2026).
@@ -136,14 +136,14 @@ All live-checked on 24 Nov. Section total **≈ US$35–37** for both nights.
   - LP: the **[Escalera del Inca](https://www.google.com/maps?ftid=0x915dc50b4fa32d59:0x8afcbfd9994982d0)** ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/puerto-yumani): 1 km one way) gains almost 200 m in under 1 km, past terraced gardens (fee B$10). Donkeys carry a pack up for ≈ B$30 (LP).
   - **[Pilko Kaina](https://www.google.com/maps?ftid=0x915dcf828740689d:0x9e27c6ae514a91f9)** ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/circuito-embarcadero-de-pilcu): 4.2 km loop from Yumani, +177 m) ruins: a two-storey Inca palace on a terraced slope, ≈ 2 km (30 min) south of [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f), B$10 (LP). Good for the late afternoon, and the obvious extra if the north is closed. [Mirador Palla Khasa](https://www.google.com/maps?ftid=0x915dc50041eafb77:0x6d85cb5eb44a7e9d) is a viewpoint just north of Yumani (LP).
 
-**Day 56, the ridge walk:**
+**Day 55, the ridge walk:**
 - Start at 07:00 and walk the ridge **[Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) → [Challa](https://www.google.com/maps?ftid=0x915dc5997250f315:0x8c227e8596da142a) → [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522)**, ≈ 8–12 km, 3–4 h, up to 4,050 m ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/isla-del-sol): the full island loop is 19.5 km, +528 m).
 - **Community fees** in cash, small notes; keep every stub: [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) ≈ Bs 10–20, [Challa](https://www.google.com/maps?ftid=0x915dc5997250f315:0x8c227e8596da142a) ≈ Bs 5–20, [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522) ([Chincana ruins](https://www.google.com/maps?ftid=0x915dc69ab5a64f05:0xb3d4057308574337) and the [Sacred Rock](https://www.google.com/maps?ftid=0x915dc68529975141:0xc5a7fe1796ae3933)) ≈ Bs 10–15.
 - **Boat back** from [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522) ≈ 13:00–13:30.
 - **If the north is closed:** walk to the [Challa](https://www.google.com/maps?ftid=0x915dc5997250f315:0x8c227e8596da142a) boundary and back, add the **[Pilko Kaina](https://www.google.com/maps?ftid=0x915dcf828740689d:0x9e27c6ae514a91f9)** ruins south of [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) (LP), then take the 15:00–16:00 boat from Yumani (or LP's 10:30).
 - Then the 18:00 bus to Puno (13:30 if you skip the ridge walk).
 
-**Back in Copacabana (Day 56, before the 18:00 bus):** collect the big bag first. Then the **[Horca del Inca](https://www.google.com/maps?ftid=0x915dd287d8e2a74d:0x6c966ab422da27e)** (Kesanani; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/sendero-la-horca-del-inca): 1.3 km return, +137 m) hill, an Inca astronomical stone, or the [Calvario hill](https://www.google.com/maps?ftid=0x915dd279618bde5f:0x254f01f54680b526) viewpoint ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/cerro-calvario): 1.3 km return, +141 m) above the bay (sunrise there needs a Copacabana night).
+**Back in Copacabana (Day 55, before the 18:00 bus):** collect the big bag first. Then the **[Horca del Inca](https://www.google.com/maps?ftid=0x915dd287d8e2a74d:0x6c966ab422da27e)** (Kesanani; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/sendero-la-horca-del-inca): 1.3 km return, +137 m) hill, an Inca astronomical stone, or the [Calvario hill](https://www.google.com/maps?ftid=0x915dd279618bde5f:0x254f01f54680b526) viewpoint ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/cerro-calvario): 1.3 km return, +141 m) above the bay (sunrise there needs a Copacabana night).
 
 **North–south walk status for 2026–27:**
 - [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/isla-del-sol) hikers logged the full [Challapampa](https://www.google.com/maps?ftid=0x915dc42b8e26143f:0x6ba7b57cc3898522) ↔ [Yumani](https://www.google.com/maps?ftid=0x915dc5817c0d2a77:0x2555dafa4dc5480f) walk in **Aug, Sep and Oct 2026**.
@@ -170,14 +170,14 @@ Prices are ≈ AI-summary leads, Nov 2026.
 
 ## ℹ️ Good to know
 - **The wettest stop of the trip:** 185 mm, rain on 19 January days; mornings are usually dry.
-- **Boats can be cancelled in storms**, so keep Day 56's bus to Puno for after midday.
+- **Boats can be cancelled in storms**, so keep Day 55's bus to Puno for after midday.
 - **Cash only on the island:** no ATMs there, and Copacabana's run dry at weekends. You arrive on a **Sunday**, so bring all the bolivianos from La Paz.
 - **Altitude:** 3,810–4,050 m.
 - **Sun:** LP warns of fierce UV off the lake at this altitude: hat, sun cream and plenty of water on the ridge walk (LP).
 - **Money before Peru:** ATMs on [Plaza Sucre](https://www.google.com/maps?ftid=0x915dd27cfbeaaaab:0xc7ca57037391ea70); shops on Av. 6 de Agosto change clean US dollars and most craft shops sell Peruvian soles. Bolivianos are hard to change outside Bolivia, so spend or swap them here (LP).
 - **Candelaria:** Copacabana's big festival peaks on Tue 2 Feb (≈ 2–5 Feb), the day after you leave; pilgrims start arriving on Mon 1 Feb, so buy the Puno bus ticket on Sunday.
 
-## 🚌 Leaving: bus to Puno, Day 56
+## 🚌 Leaving: bus to Puno, Day 55
 
 - **Titicaca Bolivia Bus 13:30 → 16:30, US$10** (or 18:00 → 21:00, US$9), via the [Kasani](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e) / [Yunguyo](https://www.google.com/maps?ftid=0x915c2d634d2ef175:0x712dc997df97e829) border. ✅ Two departures daily, Monday included (titicacaboliviabus.com, 27 Nov).
 - Keep it for after midday in case a boat is cancelled.

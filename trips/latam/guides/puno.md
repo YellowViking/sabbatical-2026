@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) · [Colca Canyon](colca-canyon.md) →
 
-> **Stop 19 · Day 56 → 57 · 1 night · transit · Candelaria festival weeks**<br>
+> **Stop 19 · Day 55 → 56 · 1 night · transit · Candelaria festival weeks**<br>
 > 🏞️ One evening on Lake Titicaca's Peruvian shore at 3,830 m, between the border and the Colca bus<br>
 > 🛏️ **[Kantaya Hostel](https://www.google.com/maps?ftid=0x915d69ea8a067b63:0x9f5f42eee31642e6)**, a bed in a 10-bed mixed ensuite dorm, $10.50 (✅ 2 Dec; ⚠️ book now: Candelaria is selling Puno out)<br>
-> 🚌 **In:** Titicaca Bolivia Bus from Copacabana, Day 56 13:30 · **Out:** 4M Express to Chivay, Day 57 pickup 05:50–06:10
+> 🚌 **In:** Titicaca Bolivia Bus from Copacabana, Day 55 13:30 · **Out:** 4M Express to Chivay, Day 56 pickup 05:50–06:10
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tw8MPIKRoB42wPDFklfHkSJZpvl0af4XAIeME-DEL7N3zN57BzZsaqrBL0xiLNqbULgJ_OXYzcOyySgWmGUV7gqMKYAIs4LtgmCOslhuDk9m4JSHwrVxGwrvM-1uwsFxTSRW79=w1200-h360-p-k-no" alt="Puno's rooftops and the bay of Lake Titicaca from the Kuntur Wasi viewpoint" width="100%">
 
@@ -25,14 +25,14 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 | Day | Plan |
 |---|---|
-| **Day 56** | 🚌 **18:00 Titicaca Bolivia Bus** from Copacabana via the [Kasani / Yunguyo border](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e), arriving ≈ 21:00 (Peru is 1 h behind Bolivia). 🚕 Taxi ≈ 10 min to [Kantaya](https://www.google.com/maps?ftid=0x915d69ea8a067b63:0x9f5f42eee31642e6) (tell the hostel you arrive late). Dinner and bed: the 4M Express picks up at 05:50. 🎭 Tonight is the eve of Candelaria's central day, so expect bands and fireworks late (earplugs). If you took the 13:30 bus instead (no ridge walk), the daylight [Plaza de Armas](https://www.google.com/maps?ftid=0x915d69eb4013ddbd:0xde99b3eca4371e4b) → [Jr. Lima](https://www.google.com/maps?ftid=0x915d69eb5827e2c5:0x796ad8664da7a977) → [Mirador Kuntur Wasi](https://www.google.com/maps?ftid=0x915d69ed9ad4f677:0xc77330e7fa9a440b) ([AllTrails](https://www.alltrails.com/trail/peru/callao/mirador-kuntur-wasi): 1.9 km return, +142 m) walk below still fits. |
-| **Day 57** | 🚌 **4M Express pickup 05:50–06:10** at the hostel, on to Chivay ([Colca guide](colca-canyon.md)). |
+| **Day 55** | 🚌 **18:00 Titicaca Bolivia Bus** from Copacabana via the [Kasani / Yunguyo border](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e), arriving ≈ 21:00 (Peru is 1 h behind Bolivia). 🚕 Taxi ≈ 10 min to [Kantaya](https://www.google.com/maps?ftid=0x915d69ea8a067b63:0x9f5f42eee31642e6) (tell the hostel you arrive late). Dinner and bed: the 4M Express picks up at 05:50. 🎭 Tonight is the eve of Candelaria's central day, so expect bands and fireworks late (earplugs). If you took the 13:30 bus instead (no ridge walk), the daylight [Plaza de Armas](https://www.google.com/maps?ftid=0x915d69eb4013ddbd:0xde99b3eca4371e4b) → [Jr. Lima](https://www.google.com/maps?ftid=0x915d69eb5827e2c5:0x796ad8664da7a977) → [Mirador Kuntur Wasi](https://www.google.com/maps?ftid=0x915d69ed9ad4f677:0xc77330e7fa9a440b) ([AllTrails](https://www.alltrails.com/trail/peru/callao/mirador-kuntur-wasi): 1.9 km return, +142 m) walk below still fits. |
+| **Day 56** | 🚌 **4M Express pickup 05:50–06:10** at the hostel, on to Chivay ([Colca guide](colca-canyon.md)). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 56 → 57, 1 night)
+**Beds** (Day 55 → 56, 1 night)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -49,7 +49,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | 🚌 **Titicaca Bolivia Bus** (Marcopolo G7 double-decker) · Copacabana → Puno | **Day 56 18:00 → ≈ 21:00** (or 13:30 → 16:30 if you skip the Isla del Sol ridge walk) | **$9** (13:30: $10) | [Titicaca Bolivia Bus](https://titicacaboliviabus.com/trip/copacabana-puno/) (WhatsApp form) |
+| In | 🚌 **Titicaca Bolivia Bus** (Marcopolo G7 double-decker) · Copacabana → Puno | **Day 55 18:00 → ≈ 21:00** (or 13:30 → 16:30 if you skip the Isla del Sol ridge walk) | **$9** (13:30: $10) | [Titicaca Bolivia Bus](https://titicacaboliviabus.com/trip/copacabana-puno/) (WhatsApp form) |
 | ⚠️ Out | 🚌 **4M Express** · Puno → Chivay | **Tue 2 Feb** (Candelaria's central day), pickup 05:50–06:10, dep ≈ 06:15 → Chivay 12:15–12:45 | **$54** | [4M Express](https://www.4m-express.com/) (confirm by WhatsApp; closes 3 days before) |
 
 <details><summary>How to read these tables</summary>
@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Copacabana → Puno, Day 56
+## 🚌 Getting here: Copacabana → Puno, Day 55
 
 - **Bus via the [Kasani / Yunguyo border](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e).**
 - **Titicaca Bolivia Bus** (Marcopolo G7 double-decker): **13:30 → 16:30, US$10**, or 18:00 → ~21:00, US$9. Daily. Their page says about 3 h including the border.
@@ -95,12 +95,12 @@ Live-checked on 24 Nov (Hostelworld API).
 - **Rating:** Hostelworld 9.3 (971 reviews), location 10.0. It beats the other twin listing, [Koala Hostel Puno](https://www.google.com/maps?ftid=0x915d6960a33fd349:0x1f673900d0dcebfe) ($10.26; 9.1 from 411, location 9.7).
 - **Where:** Jr. Santiago Giraldo 222, the [Kantaya](https://www.google.com/maps?ftid=0x915d69ea8a067b63:0x9f5f42eee31642e6) building, 0.63 km from the Plaza on Hostelworld's map.
 - **Checks:** kitchen ✅; quiet ("not a super social hostel", Oct 2026; "don't expect … to party", 2025); pancake breakfast. Lockers are small, and some ground-floor dorms have no window (2024 complaints of a musty smell). Bunk curtains aren't mentioned.
-- **Old backup [Urpi Wasi Backpackers](https://www.google.com/maps?ftid=0x915d69007f9b8173:0x8887d42497a03b83):** **sold out** on Booking, Hostelworld and Agoda for Day 56 (✅ 27 Nov; still $9 on Booking on Day 49).
+- **Old backup [Urpi Wasi Backpackers](https://www.google.com/maps?ftid=0x915d69007f9b8173:0x8887d42497a03b83):** **sold out** on Booking, Hostelworld and Agoda for Day 55 (✅ 27 Nov; still $9 on Booking on Day 48).
 
 ### Private alt (location first, Booking room table)
 - **[Tierra Viva Puno Plaza](https://www.google.com/maps?ftid=0x915d69eb1bedc8e1:0xb60edbdb02af863)** · standard single · **US$61** ✅ 2 Dec incl. breakfast (was US$53) · Booking. Location 9.5, 855 reviews, **3% below 7**, 0.06 km from the Plaza.
 - **Value (2 Dec):** **[Hostal Milagros Inn](https://www.google.com/maps?ftid=0x915d69b64aceeddd:0x1931d8058b10a5)** · deluxe double · **US$20** ✅ 2 Dec · [Booking](https://www.booking.com/hotel/pe/samary-inn.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.6, 8.9 from 437 reviews, ≈ 0.2 km from the Plaza.
-- ~~Value~~: [Hotel T'ika](https://www.google.com/maps/search/?api=1&query=-15.8377633,-70.0305119) · twin with private bathroom · **sold out** for Day 56 (✅ 27 Nov; US$39 on Day 49) · [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.3, 237 reviews, 3% below 7, 0.38 km.
+- ~~Value~~: [Hotel T'ika](https://www.google.com/maps/search/?api=1&query=-15.8377633,-70.0305119) · twin with private bathroom · **sold out** for Day 55 (✅ 27 Nov; US$39 on Day 48) · [Booking](https://www.booking.com/hotel/pe/t-39-ika.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD). Location 9.3, 237 reviews, 3% below 7, 0.38 km.
 
 ## 🌳 Things to do (free first; you have one evening)
 
@@ -138,10 +138,10 @@ Live-checked on 24 Nov (Hostelworld API).
 ## ℹ️ Good to know
 - **Altitude:** 3,830 m (the same as Copacabana).
 - **Fiesta de la Candelaria 2027** (the Federación's calendar on vivecandelaria.com, ✅ 27 Nov): Sat 30 – Sun 31 Jan, the danzas originarias contest in the stadium; **the central day, Tue 2 Feb**, with Mass at the [Santuario](https://www.google.com/maps?ftid=0x915d69eaed4f48a7:0xebcd2898c1340d9d) and the procession through the flower-carpeted streets of the centre; Sun 7 Feb, the trajes de luces contest; Mon 8 – Tue 9 Feb, the parade. Puno is busy and short of beds (see Where to sleep).
-  - LP's rule: when Candlemas falls on a Sunday to Tuesday, the big celebrations start the Saturday before. Day 57 is a Tuesday, so they start Day 54, two days before you arrive, which matches the calendar. Your night is the eve of the central day: expect a loud, boozy Monday night (LP says the drinking is legendary).
+  - LP's rule: when Candlemas falls on a Sunday to Tuesday, the big celebrations start the Saturday before. Day 56 is a Tuesday, so they start Day 53, two days before you arrive, which matches the calendar. Your night is the eve of the central day: expect a loud, boozy Monday night (LP says the drinking is legendary).
 - **Cash:** soles from the ATMs on [Jr. Lima](https://www.google.com/maps?ftid=0x915d69eb5827e2c5:0x796ad8664da7a977) (BCP is there, LP) or at the bus terminal. Change leftover bolivianos at the border or in Copacabana.
 - **Tourist info:** [iPerú](https://www.google.com/maps?ftid=0x915d691fbe6c94f5:0x57c310097ff3ded) on the Plaza (corner of Jr. Lima and Deustua), Mon–Sat 09:00–18:00 (LP).
-## 🚌 Leaving: 4M Express to Chivay, Day 57
+## 🚌 Leaving: 4M Express to Chivay, Day 56
 
 - **Pickup from central Puno hotels 05:50–06:10**, departure about 06:15, [Plaza de Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) 12:15–12:45. **US$54**, with a guide, snacks and photo stops.
 - ⚠️ Book by WhatsApp first; online bookings are processed only ≥ 3 days before travel.

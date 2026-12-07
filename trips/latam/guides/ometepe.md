@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) · [Granada + Laguna de Apoyo](granada.md) →
 
-> **Stop 31 · Day 82 → 85 · 3 nights**<br>
+> **Stop 31 · Day 81 → 84 · 3 nights**<br>
 > 🏞️ Twin-volcano island in Lake Nicaragua; climb Volcán Concepción from Moyogalpa<br>
 > 🛏️ **[Casa Caimana](https://www.google.com/maps?ftid=0x8f745b4ce9054d81:0x6e1b38f1437d5b)**, a private double with its own bathroom in a family guesthouse with a garden, 14 min on foot from the port, $26 for 3 nights (location 9.0, ✅ 2 Dec)<br>
-> 🚌 **In:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) + ferry [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a), Day 82 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 85
+> 🚌 **In:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) + ferry [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a), Day 81 · **Out:** morning ferry to San Jorge, then the bus to Granada, Day 84
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RNqfuifD5gmjptUngsU_O0ULeSapCuKEa9JWQJFMe7HDfOXGj8PLM-EYeEqna80k5uetV3T8iBHGn98aYuDsTwjJGUIHyzUjOmXqbCKs8ygbT5OO3rGppz4BivqFArx8g02aPF=w1200-h360-p-k-no" alt="Volcán Concepción rising from Lake Nicaragua" width="100%">
 
@@ -29,16 +29,16 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 82** | 🚌 San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ⛴️ ferry to **[Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** (≈ 3 h). Walk 7 min to the guest house. **Book the Concepción guide today** for tomorrow (Day 83, a Sunday). 🌅 Sunset at **[Punta Jesús María](https://www.google.com/maps?ftid=0x8f745a63e35d0e15:0xbee2a3aa7c785c12)** (free). |
-| **Day 83** | 🌋 **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)** ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion): 13.5 km return, +1,475 m) with a guide: meet ~04:00–05:00, 8–10 h return. Take 3 L of water. |
-| **Day 84** | 🛵 Scooter day: **[Ojo de Agua](https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286)** spring pool (small fee) and **[Playa Santo Domingo](https://www.google.com/maps?ftid=0x8f74f7731750dd33:0x35d7eef1139f9226)** (free). |
-| **Day 85** | ⛴️ Morning ferry (≤ 09:00) to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → 🚌 [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → **Granada**. |
+| **Day 81** | 🚌 San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ⛴️ ferry to **[Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** (≈ 3 h). Walk 7 min to the guest house. **Book the Concepción guide today** for tomorrow (Day 82, a Sunday). 🌅 Sunset at **[Punta Jesús María](https://www.google.com/maps?ftid=0x8f745a63e35d0e15:0xbee2a3aa7c785c12)** (free). |
+| **Day 82** | 🌋 **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)** ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion): 13.5 km return, +1,475 m) with a guide: meet ~04:00–05:00, 8–10 h return. Take 3 L of water. |
+| **Day 83** | 🛵 Scooter day: **[Ojo de Agua](https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286)** spring pool (small fee) and **[Playa Santo Domingo](https://www.google.com/maps?ftid=0x8f74f7731750dd33:0x35d7eef1139f9226)** (free). |
+| **Day 84** | ⛴️ Morning ferry (≤ 09:00) to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → 🚌 [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → **Granada**. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (the beds were live-checked again on 25 Nov). ⚠️ = time-sensitive.
 
-**Beds** (Day 82 → 85, 3 nights)
+**Beds** (Day 81 → 84, 3 nights)
 
 | | Where | Total | Location | From the ferry port | Book |
 |---|---|---:|:---:|---|---|
@@ -53,9 +53,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Bus San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), **ferry San Jorge → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** | **Day 82**, ferries 07:00–17:45 (~70 min) | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
-| ⚠️ Tour | **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)**, guide mandatory | **Day 83**, meet ~04:00–05:00 | ≈ $25–35 + ≈ $3 | hostels / local guides in Moyogalpa (book on arrival) |
-| Out | **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)**, then [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → Granada | **Day 85**, a morning ferry (≤ 09:00) | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| In | Bus San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), **ferry San Jorge → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** | **Day 81**, ferries 07:00–17:45 (~70 min) | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| ⚠️ Tour | **[Volcán Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7)**, guide mandatory | **Day 82**, meet ~04:00–05:00 | ≈ $25–35 + ≈ $3 | hostels / local guides in Moyogalpa (book on arrival) |
+| Out | **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)**, then [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → Granada | **Day 84**, a morning ferry (≤ 09:00) | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
 
 <details><summary>How to read these tables</summary>
 
@@ -65,7 +65,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: San Juan del Sur → Rivas → San Jorge → Moyogalpa, Day 82
+## 🚌 Getting here: San Juan del Sur → Rivas → San Jorge → Moyogalpa, Day 81
 
 - **San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac)** bus: frequent, ~45 min, ≈ C$30–40.
 - **[Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge port](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b):** taxi or colectivo, 5 km (≈ C$20–30 shared).
@@ -128,7 +128,7 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QmXCuOIk846qQbef40YeTrVaRU3fKSWHNm9r2bnoErWH9eR8UcP-N-6QsaWpRRO1bRrv2aSEQxj5w0bf25-uEGJlgrkGP0j_6xK5mztoHWCzKAnhNDlEmzrKNCPudZYWNA5uNuIg=w640-h400-p-k-no" width="100%" alt="The Ojo de Agua spring pool in the forest"><br><b><a href="https://www.google.com/maps?ftid=0x8f74f7a3fa87ea09:0xdd8c18a1d8301286">Ojo de Agua</a></b> · small fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5190588,-85.5669624&travelmode=driving">🚕 ≈ 35 min</a><br>A spring pool, on a scooter day.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ts1iPPwdz8FBGMdimd97oqdh1t8IQcYl3shZ3l3bkPZVIzTj8pKOVnmlj4ThFEUjzlzH2Np_w_Tc1JcNgvI_URk857ghV7pUvGf8hnvXdhHgmunj0zi8PuIf5kWKv3_uzKYN70-sePSdd5=w640-h400-p-k-no" width="100%" alt="The upper cone of Volcán Concepción"><br><b><a href="https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7">Volcán Concepción</a></b> (1,610 m) · ≈ $25–35 + ≈ $3 fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5397222,-85.6213889&travelmode=driving">🚕 ≈ 40 min</a><br>Guide mandatory. 8–10 h return, steep loose scree at the top. <b>Day 83.</b> <a href="https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion">AllTrails</a> ★ 4.7: 13.5 km return, +1,475 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ts1iPPwdz8FBGMdimd97oqdh1t8IQcYl3shZ3l3bkPZVIzTj8pKOVnmlj4ThFEUjzlzH2Np_w_Tc1JcNgvI_URk857ghV7pUvGf8hnvXdhHgmunj0zi8PuIf5kWKv3_uzKYN70-sePSdd5=w640-h400-p-k-no" width="100%" alt="The upper cone of Volcán Concepción"><br><b><a href="https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7">Volcán Concepción</a></b> (1,610 m) · ≈ $25–35 + ≈ $3 fee · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.5397222,-85.6213889&travelmode=driving">🚕 ≈ 40 min</a><br>Guide mandatory. 8–10 h return, steep loose scree at the top. <b>Day 82.</b> <a href="https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion">AllTrails</a> ★ 4.7: 13.5 km return, +1,475 m.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Laguna_de_Maderas_by_ET.jpg/500px-Laguna_de_Maderas_by_ET.jpg" width="100%" alt="The crater lagoon of Volcán Maderas"><br><b><a href="https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae">Volcán Maderas</a></b> (1,394 m) · ≈ $20–30 + C$100 · <a href="https://www.google.com/maps/dir/?api=1&origin=11.5377779,-85.695512&destination=11.446,-85.515&travelmode=driving">🚕 ≈ 1 h 16 min</a><br>The alternative: cloud forest and a crater lagoon (in the photo), muddy. 6–8 h. <a href="https://www.alltrails.com/trail/nicaragua/rivas/volcan-maderas-ruta-alternativa">AllTrails</a> ★ 4.4: 10.6 km return, +1,140 m.</td>
@@ -140,7 +140,7 @@ Beds live-checked 25 Nov, and again on 2 Dec. **Rule (user, 2 Dec, v3): location
 - **Price:** ≈ **$25–35 per person** in a small group from Moyogalpa (hostels/local guides; AI lead) + a small reserve fee (≈ $3).
 - **Time:** **meet ~04:00–05:00**, 8–10 h return ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-concepcion-via-la-concepcion): 13.5 km return, +1,475 m). Steep loose scree at the top.
 - Guides check volcanic activity before leaving (Epic Hikes).
-- **Book the day you arrive** for Day 83. Take 3 L of water.
+- **Book the day you arrive** for Day 82. Take 3 L of water.
 
 **[Volcán Maderas](https://www.google.com/maps?ftid=0x8f74fa2b58570c7b:0x2781ee7b008cacae) (1,394 m), the alternative:**
 - Cloud forest and a crater lagoon, muddy. 6–8 h ([AllTrails](https://www.alltrails.com/trail/nicaragua/rivas/volcan-maderas-ruta-alternativa): 10.6 km return, +1,140 m).
@@ -168,7 +168,7 @@ Craft beer: none known.
 - **Take 3 L of water** up [Concepción](https://www.google.com/maps?ftid=0x8f74588ae68a7515:0xd80db4aa733c53e7).
 - **Windy lake:** prefer the big ferries to the lanchas on February afternoons.
 
-## 🚌 Leaving: Moyogalpa → San Jorge → Rivas → Granada, Day 85
+## 🚌 Leaving: Moyogalpa → San Jorge → Rivas → Granada, Day 84
 
 - **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b):** 05:30, 06:00, 06:30 (lancha), 06:45, 07:00 (lancha), 09:00, 10:00, 11:00, 11:30, 12:30, 13:00 (lancha), 14:00, 15:00 (lancha), 16:00, 17:30 (≈ ometepeislandinfo.com).
 - Take a **morning ferry (≤ 09:00)** for the better bus connections. Bus details are in the [Granada](granada.md) guide.

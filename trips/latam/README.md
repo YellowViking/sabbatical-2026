@@ -3,7 +3,7 @@
 **Status:** planning. Window: **December → mid-March**.
 
 **Route v5 (24 Nov 2026), now the working plan:** [skeleton with dates, legs and costs](route-v5-brainstorm.md#15-route-v5-locked-skeleton-user-24-nov-santiago-dropped-panama-kept) · [route map](latam-route-draft.svg) · [how it was chosen](route-v5-brainstorm.md).
-- ✈ Seattle → Rio on Day 0 (Alaska business award); **Day 1 = Tue 8 Dec 2026**. The plan counts trip days from there (see the [itinerary](itinerary.md)).
+- ✈ Seattle → Santiago on Day 0 (Alaska business award), then ✈ Santiago → Rio on Day 1; **Day 1 = Wed 9 Dec 2026** (start moved to Santiago on 6 Dec). The plan counts trip days from there (see the [itinerary](itinerary.md)).
 - Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈ Iguaçu → Asunción (Paraguay).
 - ✈ Montevideo (Christmas) → Colonia → Buenos Aires. (Redrawn on 4 Dec: holidays in big cities; the Brazil–Uruguay coast route was dropped.)
 - Córdoba (+ Los Gigantes, Champaquí; New Year) → Cafayate → Salta → Quebrada de Humahuaca → San Pedro de Atacama → jeep tour to Uyuni.

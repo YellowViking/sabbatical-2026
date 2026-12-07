@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Colca Canyon](colca-canyon.md) · [Panama City](panama-city.md) →
 
-> **Stop 21 · Day 59 → 61 · 2 nights (1 under options B and C)**<br>
+> **Stop 21 · Day 58 → 60 · 2 nights (1 under options B and C)**<br>
 > 🏞️ The white-stone city under [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), [Chachani](https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4) and [Pichu Pichu](https://www.google.com/maps?ftid=0x9143ab1520b12dc3:0x11ff7fc944a1ae7c), and the driest stop of the week<br>
 > 🛏️ **[Lonko Hostel](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf)**, a bed in a 6-bed mixed dorm, $21 for 2 nights on Booking (location 9.5; rooftop terrace and bar with volcano views; ✅ 3 Dec)<br>
-> 🚌 **In:** bus from Cabanaconde, Day 59 09:30 · **Out:** three open options (A: fly Day 61 06:50 · B: fly to Lima on the Day 60 afternoon · C: night bus on Day 60 to Huacachina + Paracas)
+> 🚌 **In:** bus from Cabanaconde, Day 58 09:30 · **Out:** three open options (A: fly Day 60 06:50 · B: fly to Lima on the Day 59 afternoon · C: night bus on Day 59 to Huacachina + Paracas)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SPTx4F42BX0lvY1Lmm26GsgtT8z0Y2nWCnvCEyQx_xSSUVKNPNQsDRvq4N3OslIabt2I1eCzJBrq9kDeY17GiCCZVgtg1zf-SBNfdYVTV0Mm1kn2GVGnLFTVJd_qRUs3qoGoW_=w1200-h360-p-k-no" alt="The cone of El Misti volcano above Arequipa's green river valley" width="100%">
 
@@ -29,15 +29,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 | Day | Plan |
 |---|---|
-| **Day 59** | 🚌 **09:30 Transandino** from Cabanaconde to the [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) (≈ 5.5–6 h), then a taxi to [Lonko](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf) (≈ 14 min, S/10–15). 🌅 Late afternoon: walk over [Puente Grau](https://www.google.com/maps?ftid=0x91424a4534523b1f:0x25dbcc5ab752753a) to the **[Mirador de Yanahuara](https://www.google.com/maps?ftid=0x91424a44bd6cfa61:0xd753b23611dea7e0)**. |
-| **Day 60** · 🎭 Carnaval exodus day (Panama) | 🚶 **[Río Chili and Chilina](https://www.google.com/maps?ftid=0x91424b0012d07a2b:0x81e70a720f6a70f6)** riverside walk, the [Plaza de Armas](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270) arcades, the [San Lázaro](https://www.google.com/maps?ftid=0x91424a502cc27acb:0xb98105c5ac052250) lanes and **[Mundo Alpaca](https://www.google.com/maps?ftid=0x91424a4fe1ae2d85:0x84aa1c7593f13cce)** (all free). 🍲 Picantería lunch (they close mid-afternoon). One paid sight: the **[Ruta del Sillar](https://www.google.com/maps?ftid=0x91423775db85c4d7:0x1c3b5509192fd864)**, or the [ice-mummy museum](https://www.google.com/maps?ftid=0x91424a59e57eb765:0x1727dfb603fb649f) (in February it shows Sarita, not Juanita). Options B and C leave Arequipa today. |
-| **Day 61** · 🎭 Carnaval | ✈ Option A: leave by 05:10 for the **06:50** flight. |
+| **Day 58** | 🚌 **09:30 Transandino** from Cabanaconde to the [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) (≈ 5.5–6 h), then a taxi to [Lonko](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf) (≈ 14 min, S/10–15). 🌅 Late afternoon: walk over [Puente Grau](https://www.google.com/maps?ftid=0x91424a4534523b1f:0x25dbcc5ab752753a) to the **[Mirador de Yanahuara](https://www.google.com/maps?ftid=0x91424a44bd6cfa61:0xd753b23611dea7e0)**. |
+| **Day 59** · 🎭 Carnaval exodus day (Panama) | 🚶 **[Río Chili and Chilina](https://www.google.com/maps?ftid=0x91424b0012d07a2b:0x81e70a720f6a70f6)** riverside walk, the [Plaza de Armas](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270) arcades, the [San Lázaro](https://www.google.com/maps?ftid=0x91424a502cc27acb:0xb98105c5ac052250) lanes and **[Mundo Alpaca](https://www.google.com/maps?ftid=0x91424a4fe1ae2d85:0x84aa1c7593f13cce)** (all free). 🍲 Picantería lunch (they close mid-afternoon). One paid sight: the **[Ruta del Sillar](https://www.google.com/maps?ftid=0x91423775db85c4d7:0x1c3b5509192fd864)**, or the [ice-mummy museum](https://www.google.com/maps?ftid=0x91424a59e57eb765:0x1727dfb603fb649f) (in February it shows Sarita, not Juanita). Options B and C leave Arequipa today. |
+| **Day 60** · 🎭 Carnaval | ✈ Option A: leave by 05:10 for the **06:50** flight. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 59 → 61, 2 nights)
+**Beds** (Day 58 → 60, 2 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -55,8 +55,8 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | 🚌 **Turismo Transandino** (or the next Andalucía) · Cabanaconde → Arequipa [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) | **Day 59 09:30**, ≈ 5.5–6 h | **S/35** (≈ $9.50) | counters on [Cabanaconde's plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) ([Colca guide](colca-canyon.md)) |
-| Out | Three open options: **A** fly Day 61 06:50 · **B** fly to Lima Day 60, then the Copa award · **C** night bus Day 60 to Ica | see Leaving, below | — | [Panama City guide](panama-city.md#getting-here-three-options-arequipa--panama-city) · [Huacachina + Paracas guide](huacachina-paracas.md) |
+| In | 🚌 **Turismo Transandino** (or the next Andalucía) · Cabanaconde → Arequipa [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) | **Day 58 09:30**, ≈ 5.5–6 h | **S/35** (≈ $9.50) | counters on [Cabanaconde's plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) ([Colca guide](colca-canyon.md)) |
+| Out | Three open options: **A** fly Day 60 06:50 · **B** fly to Lima Day 59, then the Copa award · **C** night bus Day 59 to Ica | see Leaving, below | — | [Panama City guide](panama-city.md#getting-here-three-options-arequipa--panama-city) · [Huacachina + Paracas guide](huacachina-paracas.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -67,7 +67,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Cabanaconde → Arequipa, Day 59
+## 🚌 Getting here: Cabanaconde → Arequipa, Day 58
 
 - **Bus Cabanaconde → Arequipa [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5):** 09:30 Transandino or the next Andalucía, ≈ 5.5–6 h, S/35 (≈ $9.50). ≈ redBus route data (see the [Colca guide](colca-canyon.md)).
 - **Taxi to the centre** ≈ S/10–15 (LP: ≈ S/7). Take one from inside the terminal.
@@ -140,7 +140,7 @@ You have Thu evening, all of Fri, and an early Sat exit.
 - **[Mundo Alpaca](https://www.google.com/maps?ftid=0x91424a4fe1ae2d85:0x84aa1c7593f13cce)** (free): alpacas and live weaving, Alameda San Lázaro.
 - **[Mirador de Carmen Alto](https://www.google.com/maps?ftid=0x91424a20bc1b67b5:0x14f6794741e938c6):** terraced fields under [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), ≈ S/5 plus a ≈ S/15 taxi (≈ unverified).
 - **One paid, unique:** either **[Museo Santuarios Andinos](https://www.google.com/maps?ftid=0x91424a59e57eb765:0x1727dfb603fb649f)** or the **[Ruta del Sillar](https://www.google.com/maps?ftid=0x91423775db85c4d7:0x1c3b5509192fd864)** (Añashuayco quarry canyon, where Arequipa's white stone is cut; ≈ S/40–60 by tour, or a taxi plus a small entry fee). Nothing later on the route covers either.
-  - ⚠️ **Juanita** (the Inca girl from [Ampato](https://www.google.com/maps?ftid=0x9142013fca14c3d7:0x608596d1020e9a42)) is **off display January–April** for conservation. **Sarita**, another Inca child offering from [Sara Sara](https://www.google.com/maps?ftid=0x916ad2a32727f485:0x5b3147aaa26b19ff) volcano, is shown instead (peru.travel and Peru's state news agency Andina; checked 26 Nov). On Day 60 you'd see Sarita, which tilts the choice towards the **Ruta del Sillar**.
+  - ⚠️ **Juanita** (the Inca girl from [Ampato](https://www.google.com/maps?ftid=0x9142013fca14c3d7:0x608596d1020e9a42)) is **off display January–April** for conservation. **Sarita**, another Inca child offering from [Sara Sara](https://www.google.com/maps?ftid=0x916ad2a32727f485:0x5b3147aaa26b19ff) volcano, is shown instead (peru.travel and Peru's state news agency Andina; checked 26 Nov). On Day 59 you'd see Sarita, which tilts the choice towards the **Ruta del Sillar**.
   - Museum (LP): adult **S/20** (also the foreign-adult rate on the museum's 2021 reopening notice). The guided tour is compulsory, takes ≈ 1 h, is free and expects a tip, and runs in Spanish, English or French. Mon–Sat 09:00–18:00, Sun to 15:00.
 - **Paid and outdoors, if the weather's good:** a half-day bike ride around [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), US$50 with [Peru Adventures Tours](https://www.google.com/maps?ftid=0x91424a50ef7c3d27:0x9b9f9bd0defd2c5f), transport and gear included (LP).
 - **Not in this season:** rafting on the Río Chili runs April–November only; LP says rivers are too high in Dec–Mar.
@@ -178,9 +178,9 @@ All ≈, not checked, except where LP is cited:
 ## 🚌 Leaving: three open options
 
 **Leaving Arequipa: three open options** (details in the [Panama City guide](panama-city.md#getting-here-three-options-arequipa--panama-city)):
-- **A:** fly Day 61 06:50 (2 nights here): Sky + Copa ≈ $312 (✅ Google Flights, 27 Nov).
-- **B:** fly to Lima on the Day 60 afternoon and use the Copa award on Day 61 (1 night here).
-- **C:** night bus on Day 60 to Huacachina + Paracas, then the award from Lima on Day 65 (1 night here; +3 days; [guide](huacachina-paracas.md)).
+- **A:** fly Day 60 06:50 (2 nights here): Sky + Copa ≈ $312 (✅ Google Flights, 27 Nov).
+- **B:** fly to Lima on the Day 59 afternoon and use the Copa award on Day 60 (1 night here).
+- **C:** night bus on Day 59 to Huacachina + Paracas, then the award from Lima on Day 64 (1 night here; +3 days; [guide](huacachina-paracas.md)).
 
 ---
 <sub>Photos: Google Maps contributors (Misti, Mirador de Yanahuara, Puente Grau, Carmen Alto, Museo Santuarios Andinos, Ruta del Sillar, Mercado San Camilo, Chelawasi). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Queso_helado.jpg">Queso helado</a> (TomasVial, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Rocoto_relleno._Sol_de_mayo,_Arequipa.jpg">Rocoto relleno, Sol de Mayo</a> (HugoMon, CC BY-SA 3.0).</sub>

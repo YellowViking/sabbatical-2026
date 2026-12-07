@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Montevideo](montevideo.md) · [Córdoba + Los Gigantes](cordoba.md) →
 
-> **Day 19 · no night in Colonia · the Saturday after Christmas**<br>
+> **Day 18 · no night in Colonia · the Saturday after Christmas**<br>
 > 🏞️ A 4½-hour stopover in Colonia's UNESCO old town, then the ferry across the Río de la Plata and a night bus to Córdoba<br>
 > 🛏️ No bed: you sleep on the night bus (cama, ≈ $38–48)<br>
 > 🚌 **In:** COT from Montevideo, 09:30 → 12:20 · **Out:** Colonia Express 18:00 → Buenos Aires ([Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)) 19:15, bus 20 to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321), then Balut 21:30 → Córdoba 07:00
@@ -38,11 +38,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 Prices move, so compare the channels shown (first = cheapest when checked on 4 Dec). ⚠️ = time-sensitive.
 
-**Transport** (✅ = seen on sale for Day 19 on 4 Dec)
+**Transport** (✅ = seen on sale for Day 18 on 4 Dec)
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| ⚠️ In | **COT** · [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia | **Day 19 09:30 → 12:20** (or 11:50 on the second 09:30 bus) | UYU 609 ≈ **$15** | [COT](https://www.cot.com.uy/) (Day 19 goes on sale ≈ 2 weeks ahead) |
+| ⚠️ In | **COT** · [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia | **Day 18 09:30 → 12:20** (or 11:50 on the second 09:30 bus) | UYU 609 ≈ **$15** | [COT](https://www.cot.com.uy/) (Day 18 goes on sale ≈ 2 weeks ahead) |
 | ⛴️ Ferry | **Colonia Express** · Colonia → Buenos Aires ([Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)), "Express" fare | **18:00 → 19:15** | UYU 2,143 ≈ **$53** ✅ (the cheaper "Super Económica" is sold out) | [Colonia Express](https://book.coloniaexpress.com/) |
 | ⛴️ Ferry, alt | **Colonia Express**, "Super Económica" | 16:00 → 17:15 or 20:15 → 21:30 | UYU 2,275 ≈ $56 ✅ | [Colonia Express](https://book.coloniaexpress.com/) |
 | ⚠️ Fallback | **Colonia Express through-ticket** (bus + ferry) · Montevideo → Buenos Aires, no Colonia stopover | 12:30 → 17:15 or 14:30 → 19:15 | UYU 2,475 / 2,343 ≈ $61 / $58 ✅ | [Colonia Express](https://book.coloniaexpress.com/) |
@@ -51,13 +51,13 @@ Prices move, so compare the channels shown (first = cheapest when checked on 4 D
 | 🚌 Night bus | **Betel Ejecutivo** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Ejecutivo | 21:00 → 06:00 | ARS 75,000 ≈ $48 ✅ (35 seats) | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0) |
 | 🚌 Night bus | **Buses Lep** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Ejecutivo | 22:10 → 06:55 | ARS 67,000 ≈ $43 ✅ (5 seats) | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0) |
 | 🚌 Night bus | **El Práctico** · [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) → Córdoba, Cama Ejecutivo | 22:30 → 06:45 (its 22:15 and 22:20 camas are sold out) | ARS 75,000 ≈ $48 ✅ | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0) |
-| ✈️ Backup | **Aerolíneas Argentinas** nonstop · [Aeroparque (AEP)](https://www.google.com/maps?ftid=0x95bcb5a7f531c7b5:0xfdd992892f9ccadb) → [Córdoba (COR)](https://www.google.com/maps?ftid=0x94329bc44e912975:0xb5bf3b2c8e7c30f), after the 16:00 Colonia Express; then a night in Córdoba | **Day 19 20:30 → 22:00** | **$78** ✅ 4 Dec + ≈ $27 for a carry-on | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDQUVQcgUSA0NPUkABSAGYAQI&curr=USD&hl=en) |
+| ✈️ Backup | **Aerolíneas Argentinas** nonstop · [Aeroparque (AEP)](https://www.google.com/maps?ftid=0x95bcb5a7f531c7b5:0xfdd992892f9ccadb) → [Córdoba (COR)](https://www.google.com/maps?ftid=0x94329bc44e912975:0xb5bf3b2c8e7c30f), after the 16:00 Colonia Express; then a night in Córdoba | **Day 18 20:30 → 22:00** | **$78** ✅ 4 Dec + ≈ $27 for a carry-on | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDQUVQcgUSA0NPUkABSAGYAQI&curr=USD&hl=en) |
 
 **Beds** (only with the flight backup)
 
 | | Where | Total | Location | From the airport | Book |
 |---|---|---:|:---:|---|---|
-| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 19 → 20 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ 4 Dec | 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2026-12-26&to=2026-12-27&guests=1) ($16.80) |
+| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 18 → 19 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ 4 Dec | 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2026-12-26&to=2026-12-27&guests=1) ($16.80) |
 
 <details><summary>How to read these tables</summary>
 
@@ -68,19 +68,19 @@ Prices move, so compare the channels shown (first = cheapest when checked on 4 D
 
 </details>
 
-## 🚌 Getting here: Montevideo → Colonia, Day 19
+## 🚌 Getting here: Montevideo → Colonia, Day 18
 
 - **COT 09:30 [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia 12:20** · UYU 609 ≈ **$15**. There are two 09:30 buses on a Saturday; one arrives at 11:50.
-- **To [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36):** bus 181 from [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b), ≈ 08:50 ([19 min](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=transit)). Day 19 is a normal Saturday, so city buses run.
-- **The Day 19 timetable isn't online yet:** COT sells on the web only ≈ 2 weeks ahead. A normal Saturday has buses at 05:00, 06:00, 07:45, 09:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:00 and 22:00 (✅ COT's own API for a Saturday in mid-December). Check again in mid-December.
-- **If COT fails,** use the **Colonia Express through-ticket** (Montevideo 14:30 → Buenos Aires 19:15, UYU 2,343 ≈ $58, ✅ on sale for Day 19). That loses the stopover but keeps the night bus.
+- **To [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36):** bus 181 from [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b), ≈ 08:50 ([19 min](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=transit)). Day 18 is a normal Saturday, so city buses run.
+- **The Day 18 timetable isn't online yet:** COT sells on the web only ≈ 2 weeks ahead. A normal Saturday has buses at 05:00, 06:00, 07:45, 09:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:00 and 22:00 (✅ COT's own API for a Saturday in mid-December). Check again in mid-December.
+- **If COT fails,** use the **Colonia Express through-ticket** (Montevideo 14:30 → Buenos Aires 19:15, UYU 2,343 ≈ $58, ✅ on sale for Day 18). That loses the stopover but keeps the night bus.
 
 ## 🛏️ Where to sleep
 
 **No night in Colonia:** the night bus to Córdoba is the bed (Cama Ejecutivo, see the table).
 
 ### If the day slips
-- Day 19 is not a holiday (the day after Christmas is a normal Saturday in Uruguay and Argentina), so no holiday backup is needed.
+- Day 18 is not a holiday (the day after Christmas is a normal Saturday in Uruguay and Argentina), so no holiday backup is needed.
 - **If the night buses sell out:** fly (see Leaving) and sleep at [Aldea](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c) in Córdoba ($15).
 - **If the ferry is missed:** the 20:15 Colonia Express (arrives 21:30) still reaches [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) for the 23:00–23:05 buses (Chevallier, 20 de Junio, Platabus; semicama from ARS 66,000 ≈ $42, cama from ARS 80,000 ≈ $51 ✅ 4 Dec).
 
@@ -113,7 +113,7 @@ Prices move, so compare the channels shown (first = cheapest when checked on 4 D
   - Faster: **rent a bike** (LP: Thrifty, Av General Flores 172, by the hour), or take a local **COTUC bus** from Av General Flores to [Real de San Carlos](https://www.google.com/maps?ftid=0x95a3129410490909:0x38730ffad244294)' beaches and bullring (LP).
 
 **From Lonely Planet (not live-checked):**
-- **Museums:** one cheap combined ticket, sold at the [Museo Municipal](https://www.google.com/maps?ftid=0x95a3125c95080c49:0x85d6146b77fea088), covers the town's eight small historical museums, ≈ 11:15–16:30. Each closes one weekday: the **[Museo Portugués](https://www.google.com/maps?ftid=0x95a3125cdac816d7:0xe63e0271ab7d6b4e) is shut on Fridays**, so all of them should be open on a Saturday, Day 19. The Museo Municipal has a whale skeleton and a 1762 scale model of the town (LP).
+- **Museums:** one cheap combined ticket, sold at the [Museo Municipal](https://www.google.com/maps?ftid=0x95a3125c95080c49:0x85d6146b77fea088), covers the town's eight small historical museums, ≈ 11:15–16:30. Each closes one weekday: the **[Museo Portugués](https://www.google.com/maps?ftid=0x95a3125cdac816d7:0xe63e0271ab7d6b4e) is shut on Fridays**, so all of them should be open on a Saturday, Day 18. The Museo Municipal has a whale skeleton and a 1762 scale model of the town (LP).
 - **Walking tours** leave from the [municipal tourist office](https://www.google.com/maps?ftid=0x95a3138538ac2f91:0xb229dc43eda6d273) (Manuel Lobo 224) with local guides; paid, cheaper in Spanish (LP).
 
 ## 🍽️ Eat and drink
@@ -136,11 +136,11 @@ Prices move, so compare the channels shown (first = cheapest when checked on 4 D
 - **Which ferry:**
   - Buquebus lands at **[Dársena Norte](https://www.google.com/maps?ftid=0x95a335345c78628d:0x8eaa9ddf5a38eaaa)**, a 15-min walk to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321).
   - Colonia Express lands at **[Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36)** (Av. Pedro de Mendoza, La Boca edge): [bus 20 to [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321), 18 min](https://www.google.com/maps/dir/?api=1&origin=-34.6247127,-58.3615231&destination=-34.5879512,-58.3720195&travelmode=transit) (Google Maps, 4 Dec); a taxi or Uber is ≈ 14 min (≈ ARS 9–12k, $6–8 ≈).
-  - Buquebus wasn't rechecked for Day 19, so this guide uses Colonia Express (✅ 4 Dec).
+  - Buquebus wasn't rechecked for Day 18, so this guide uses Colonia Express (✅ 4 Dec).
 
-## 🚌 Leaving: Buenos Aires → Córdoba, Day 19 → 20
+## 🚌 Leaving: Buenos Aires → Córdoba, Day 18 → 19
 
-Plataforma10 listed **42 departures** from [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) to Córdoba on Day 19 (✅ 4 Dec; [results](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0)). The ones that fit after the 18:00 ferry (in [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) by ≈ 19:50):
+Plataforma10 listed **42 departures** from [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) to Córdoba on Day 18 (✅ 4 Dec; [results](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Retiro/Cordoba/10/19/26-12-2026/_/1/0/0)). The ones that fit after the 18:00 ferry (in [Retiro](https://www.google.com/maps?ftid=0x95bccab3c1ba6d5b:0x7d3428efec4f1321) by ≈ 19:50):
 - **Pick: Balut 21:30 → 07:00**, Cama Ejecutivo ARS 60,000 ≈ **$38**, the cheapest cama (7 seats left; semicama ARS 50,000 ≈ $32).
 - **Betel Ejecutivo 21:00 → 06:00**, Cama Ejecutivo ARS 75,000 ≈ $48, 35 seats left: the safe choice if Balut sells out.
 - **Buses Lep 22:10 → 06:55**, Cama Ejecutivo ARS 67,000 ≈ $43 (5 seats).
@@ -151,7 +151,7 @@ Plataforma10 listed **42 departures** from [Retiro](https://www.google.com/maps?
 ✈️ **Backup if the night buses are full: fly.** Aerolíneas Argentinas nonstop [Aeroparque (AEP)](https://www.google.com/maps?ftid=0x95bcb5a7f531c7b5:0xfdd992892f9ccadb) → [Córdoba (COR)](https://www.google.com/maps?ftid=0x94329bc44e912975:0xb5bf3b2c8e7c30f), **20:30 → 22:00**, **$78** ✅ 4 Dec on [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDQUVQcgUSA0NPUkABSAGYAQI&curr=USD&hl=en). JetSMART's cheaper flights that day ($53–58) leave at 06:00–13:00, before the ferry.
   - Take the **16:00 Colonia Express** instead (17:15 at [Dársena Sur](https://www.google.com/maps?ftid=0x95a334c66b1be7f7:0x6f45f4958d663e36), UYU 2,275 ≈ $56). Aeroparque is [🚌 43 min on bus 130](https://www.google.com/maps/dir/?api=1&origin=-34.6247127,-58.3615231&destination=-34.5590184,-58.4156511&travelmode=transit) or [🚕 ≈ 30 min](https://www.google.com/maps/dir/?api=1&origin=-34.6247127,-58.3615231&destination=-34.5590184,-58.4156511&travelmode=driving) away. The 18:00 ferry is too tight for this flight.
   - Aerolíneas' Base fare covers only a 3 kg personal item; an 8 kg carry-on is ≈ ARS 42,350 (≈ $27) more per flight (Infobae, May 2026).
-  - Then a night in Córdoba: [Aldea](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c) has a dorm bed on Day 19 for **$15 on Booking** (✅ 4 Dec; HW $16.80), [🚕 ≈ 23 min](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) from the airport.
+  - Then a night in Córdoba: [Aldea](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c) has a dorm bed on Day 18 for **$15 on Booking** (✅ 4 Dec; HW $16.80), [🚕 ≈ 23 min](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) from the airport.
   - ≈ $78 + $27 + $15 + fares ≈ $125, against $38–48 for the bus, but you sleep in a bed.
 
 **Day total ≈ $15 (COT) + $53 (ferry) + city buses + $38 (night bus) ≈ $110.**

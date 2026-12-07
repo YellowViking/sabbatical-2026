@@ -1,6 +1,6 @@
 {
- "start": "2026-12-08",
- "trip_day_1": "2026-12-08",
+ "start": "2026-12-09",
+ "trip_day_1": "2026-12-09",
  "stays": [
   {
    "id": "teresopolis",
@@ -10,7 +10,7 @@
   {
    "id": "rio",
    "guide": "rio-de-janeiro",
-   "nights": 4
+   "nights": 3
   },
   {
    "id": "ilha-grande",

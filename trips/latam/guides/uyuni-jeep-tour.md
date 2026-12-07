@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [San Pedro de Atacama](san-pedro-de-atacama.md) · [Potosí](potosi.md) →
 
-> **Stop 14 · Day 45 → 47 · 2 nights in refugios**<br>
+> **Stop 14 · Day 44 → 46 · 2 nights in refugios**<br>
 > 🏞️ Three days by Land Cruiser across the Bolivian altiplano: coloured lagoons, geysers, flamingos and the Uyuni salt flat at sunrise<br>
 > 🛏️ **[Expediciones Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)**, US$280 with private bathrooms (US$260 shared); meals and lodging included, park fees extra<br>
 > 🚙 **In:** pickup at the San Pedro hostel ≈ 06:00–06:30, Thu · **Out:** the tour ends in [Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town ≈ 13:00–15:00, Sat; then the bus to Potosí
@@ -23,15 +23,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Day | Plan |
 |---|---|
-| **Day 45** | 🚐 Pickup at the hostel ≈ 06:00–06:30 → Chilean exit stamp → **[Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f)** (Bolivian migración, 4,400 m; Bs 15) → change into a 6-seat Land Cruiser. Days 1–2 cover **Lagunas [Blanca](https://www.google.com/maps?ftid=0x96a99363c22b3a2f:0xa5809636233ac3b4) and [Verde](https://www.google.com/maps?ftid=0x96a993ea5661f3cf:0x5fc118136c386a24)**, the **[Dalí desert](https://www.google.com/maps?ftid=0x96a9f3e2cb13949d:0x1ad4ac00c6136fe2)**, the **[Polques](https://www.google.com/maps?ftid=0x96a9f6138d7c7eb5:0xd6789a2483091e12)** hot pool, **[Sol de Mañana](https://www.google.com/maps?ftid=0x96aa18a8d7c636ef:0xc9faf37134e28531)** (≈ 4,900 m), **[Laguna Colorada](https://www.google.com/maps?ftid=0x96aa3fc6825f40a1:0xddd3172cd23ada87)** and the **[Árbol de Piedra](https://www.google.com/maps?ftid=0x96aa44f50286cab7:0x45dd26d6202ffa9e)**. 🛏️ Night 1 at [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) (3,990 m) with [Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178). Below freezing, no heating. |
-| **Day 46** · 🇧🇴 Día del Estado Plurinacional (holiday) | 🏞️ The rest of the lagoons and the [Árbol de Piedra](https://www.google.com/maps?ftid=0x96aa44f50286cab7:0x45dd26d6202ffa9e) (order depends on the operator). 🛏️ Night 2 at a salt hotel ([Hotel de Sal Cruz Andina](https://www.google.com/maps?ftid=0x915543a9f605877b:0x47d97b1d07d6cae9) with [Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)). |
-| **Day 47** | 🌅 **[Salar de Uyuni](https://www.google.com/maps?ftid=0x915584b325e18bd7:0xce4183a158278b6) at sunrise**; the mirror effect is likely in January. [Isla Incahuasi](https://www.google.com/maps?ftid=0x91559b99379fc3fd:0x1cc3d5a7edac2430) is usually skipped. The tour ends in [Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town ≈ 13:00–15:00, then the 🚌 bus to Potosí. |
+| **Day 44** | 🚐 Pickup at the hostel ≈ 06:00–06:30 → Chilean exit stamp → **[Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f)** (Bolivian migración, 4,400 m; Bs 15) → change into a 6-seat Land Cruiser. Days 1–2 cover **Lagunas [Blanca](https://www.google.com/maps?ftid=0x96a99363c22b3a2f:0xa5809636233ac3b4) and [Verde](https://www.google.com/maps?ftid=0x96a993ea5661f3cf:0x5fc118136c386a24)**, the **[Dalí desert](https://www.google.com/maps?ftid=0x96a9f3e2cb13949d:0x1ad4ac00c6136fe2)**, the **[Polques](https://www.google.com/maps?ftid=0x96a9f6138d7c7eb5:0xd6789a2483091e12)** hot pool, **[Sol de Mañana](https://www.google.com/maps?ftid=0x96aa18a8d7c636ef:0xc9faf37134e28531)** (≈ 4,900 m), **[Laguna Colorada](https://www.google.com/maps?ftid=0x96aa3fc6825f40a1:0xddd3172cd23ada87)** and the **[Árbol de Piedra](https://www.google.com/maps?ftid=0x96aa44f50286cab7:0x45dd26d6202ffa9e)**. 🛏️ Night 1 at [Villa Mar](https://www.google.com/maps?ftid=0x96aa8752c8044eb3:0x3c2bc8ca61428f92) (3,990 m) with [Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178). Below freezing, no heating. |
+| **Day 45** · 🇧🇴 Día del Estado Plurinacional (holiday) | 🏞️ The rest of the lagoons and the [Árbol de Piedra](https://www.google.com/maps?ftid=0x96aa44f50286cab7:0x45dd26d6202ffa9e) (order depends on the operator). 🛏️ Night 2 at a salt hotel ([Hotel de Sal Cruz Andina](https://www.google.com/maps?ftid=0x915543a9f605877b:0x47d97b1d07d6cae9) with [Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)). |
+| **Day 46** | 🌅 **[Salar de Uyuni](https://www.google.com/maps?ftid=0x915584b325e18bd7:0xce4183a158278b6) at sunrise**; the mirror effect is likely in January. [Isla Incahuasi](https://www.google.com/maps?ftid=0x91559b99379fc3fd:0x1cc3d5a7edac2430) is usually skipped. The tour ends in [Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town ≈ 13:00–15:00, then the 🚌 bus to Potosí. |
 
 ## 🔖 Book (one click)
 
 Prices are from each operator's own page, 24 Nov. ⚠️ = time-sensitive.
 
-**The tour** (Day 45 → 47, 2 nights; shared tour, one way to Uyuni; meals and lodging included, park fees extra)
+**The tour** (Day 44 → 46, 2 nights; shared tour, one way to Uyuni; meals and lodging included, park fees extra)
 
 | | Operator | Total | Nights 1 / 2 | Ends in Uyuni | Book |
 |---|---|---:|---|---|---|
@@ -44,8 +44,8 @@ Prices are from each operator's own page, 24 Nov. ⚠️ = time-sensitive.
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Agency minibus, San Pedro hostel → [Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f) | **Day 45 ≈ 06:00–06:30** | in the tour | — |
-| Out | Bus Uyuni → Potosí (≈ 4 h) | Day 47, after the tour (15:00–19:00 departures) | US$11–15 on Tickets Bolivia | at the [Uyuni terminal](https://www.google.com/maps?ftid=0x93ffbadead44c40d:0x6e03db65f83afff9); see the [Potosí guide](potosi.md) |
+| In | Agency minibus, San Pedro hostel → [Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f) | **Day 44 ≈ 06:00–06:30** | in the tour | — |
+| Out | Bus Uyuni → Potosí (≈ 4 h) | Day 46, after the tour (15:00–19:00 departures) | US$11–15 on Tickets Bolivia | at the [Uyuni terminal](https://www.google.com/maps?ftid=0x93ffbadead44c40d:0x6e03db65f83afff9); see the [Potosí guide](potosi.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -55,17 +55,17 @@ Prices are from each operator's own page, 24 Nov. ⚠️ = time-sensitive.
 
 </details>
 
-## 🚙 Getting here: San Pedro → Hito Cajón, Day 45
+## 🚙 Getting here: San Pedro → Hito Cajón, Day 44
 
 - The agency's minibus collects you from the hostel at **≈ 06:00–06:30**.
 - **Chilean exit stamp** at the [San Pedro post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42).
 - **[Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f):** Bolivian migración, 4,400 m. ✅ **Bs 15** border tax per WWT's page.
 - Then you change into a **6-seat Land Cruiser**.
-- The tour ends in **[Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town at ≈ 13:00–15:00 on Day 47**.
+- The tour ends in **[Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town at ≈ 13:00–15:00 on Day 46**.
 
 ## 🛏️ Where to sleep: the tour is the bed
 
-The tour *is* the bed for 21 and Day 46. Nothing else to book.
+The tour *is* the bed for 21 and Day 45. Nothing else to book.
 
 **Operators compared** (all shared tours, 3 days / 2 nights, one way to Uyuni, meals and lodging included, park fees extra; prices from each operator's own page, 24 Nov):
 
@@ -156,7 +156,7 @@ Everything here is on the tour route; the [Reserva Eduardo Avaroa](https://www.g
 - Night 1 drops below freezing, with no heating, and hot showers aren't guaranteed.
 - **Bring:** the warmest layer, a buff, sun cream, 2 L water, snacks, toilet paper, swimwear for Polques and a headlamp.
 
-## 🚌 Leaving: Uyuni → Potosí, Day 47
+## 🚌 Leaving: Uyuni → Potosí, Day 46
 
 - The tour ends in [Uyuni](https://www.google.com/maps?ftid=0x93ffbad958d3f2bd:0x1455841e2c4e6653) town ≈ 13:00–15:00 (WWT ≈ 13:00 with lunch; Estrella del Sur ≈ 14:00; Cordillera ≈ 15:00).
 - Buses to Potosí (≈ 4 h) leave the [Uyuni terminal](https://www.google.com/maps?ftid=0x93ffbadead44c40d:0x6e03db65f83afff9) through the afternoon; times, fares and the soft-day plan are in the [Potosí guide](potosi.md). LP: hourly, ≈ B$30 at the counter (LP).

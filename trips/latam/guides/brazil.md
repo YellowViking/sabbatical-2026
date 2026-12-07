@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md). Stops: [Teresópolis / Serra dos Órgãos](teresopolis.md) · [Rio de Janeiro](rio-de-janeiro.md) · [Ilha Grande](ilha-grande.md) · [Paraty](paraty.md) · [São Paulo](sao-paulo.md) · [Foz do Iguaçu](foz-do-iguacu.md) (since 4 Dec)
 
-**1. Brazil: Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈️ Foz do Iguaçu → 🚌 to Asunción (Days 1–14)**
+**1. Brazil: Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈️ Foz do Iguaçu → 🚌 to Asunción (Days 1–13)**
 
 **Dropped 4 Dec, kept as alternatives:** [Curitiba + Serra Verde](curitiba.md), [Florianópolis](florianopolis.md) and [Porto Alegre](porto-alegre.md); the route now flies São Paulo → Foz and goes on by bus to [Asunción](asuncion.md).
 
@@ -20,10 +20,10 @@ Prices are in USD at R$ 5.958 = $1 (open.er-api.com, 24 Nov 2026). Beds were liv
 ## Open issues: Brazil
 
 1. **Book soon (sell-out risk, 4 Dec):**
-   - The **LATAM São Paulo → Foz flight** on Day 12: 3 seats left at the current fares ($158 via LATAM Brazil, $173.10 on its US site).
-   - The **08:00 Nordeste Foz → Asunción** on Day 14: only 2 seats left at R$ 127.99.
+   - The **LATAM São Paulo → Foz flight** on Day 11: 3 seats left at the current fares ($158 via LATAM Brazil, $173.10 on its US site).
+   - The **08:00 Nordeste Foz → Asunción** on Day 13: only 2 seats left at R$ 127.99.
 2. **Unverified prices and times:**
-   - The exact Brazilian-side park price for Day 12 ("from R$ 131").
+   - The exact Brazilian-side park price for Day 11 ("from R$ 131").
    - Bus 120 from Foz airport to the park (≈ 15 min); Google Maps has no Foz bus data.
    - Foz ↔ Puerto Iguazú and Puerto Iguazú → falls bus fares (≈ AR$ 10–12k each).
    - The Bondinho hiker tickets (R$ 140 / R$ 65), the Paineiras van, and the Iguazú boat ride.
@@ -38,7 +38,7 @@ Prices are in USD at R$ 5.958 = $1 (open.er-api.com, 24 Nov 2026). Beds were liv
    - Hostelworld adds a booking fee at checkout that its API doesn't show.
 6. **Curtains (re-checked 2 Dec under the user's rule: location ≥ 9.0, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Lamparina (São Paulo). Paraty's pick (Girassol) and Foz's (El Shaddai) have none; Morada do Sol and The Lodge's pods are their curtain options. Teresópolis is a private room.
 7. **Stamps:** whether the direct Foz → Asunción buses stop for both border stamps is unverified. Ask the driver, or take the do-it-yourself route over the bridge (see [Asunción](asuncion.md)).
-8. **Iguaçu high water (found 26 Nov):** recheck both before Day 12.
+8. **Iguaçu high water (found 26 Nov):** recheck both before Day 11.
    - The **Argentine Garganta del Diablo circuit has been closed since 3 Aug 2026**, with no reopening news by 25 Nov ✅ iguazuargentina.com.
    - The **Brazilian Garganta do Diabo walkway closed again on 26 Nov** ≈ (local news).
    - The other trails on both sides are open. Details are in the [Foz guide](foz-do-iguacu.md).
