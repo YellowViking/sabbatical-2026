@@ -7,9 +7,9 @@
 - ✅ = read on the operator's or property's own site. ≈ = estimate or an aggregator/AI summary.
 - **Route v7 (6 Dec):** the trip now flies into **Santiago** (Alaska award SEA → SCL on Wednesday, Day 0; lands Day 1 09:15) and spends Day 1 → 10 in Chile, with the Torres del Paine W trek. From Iguaçu on it is v5 with the same calendar dates (day numbers 2 lower). The Rio–São Paulo corridor became an alternative. Why: [route-v7.md](route-v7.md).
 
-Route and reasoning: [route-v7.md](route-v7.md) (v7 changes) and [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7/trips/latam/latam-route-draft.svg) (click a stop for its guide) · [alternatives map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7/trips/latam/latam-alternatives-map.svg).
+Route and reasoning: [route-v7.md](route-v7.md) (v7 changes) and [route-v5-brainstorm.md](route-v5-brainstorm.md). Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-tdp/trips/latam/latam-route-draft.svg) (click a stop for its guide) · [alternatives map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-tdp/trips/latam/latam-alternatives-map.svg).
 
-[![Route map: Santiago → Torres del Paine → Iguaçu → Paraguay → Uruguay → the Andes → Central America, 32 numbered stops](latam-route-draft.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7/trips/latam/latam-route-draft.svg)
+[![Route map: Santiago → Torres del Paine → Iguaçu → Paraguay → Uruguay → the Andes → Central America, 32 numbered stops](latam-route-draft.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-tdp/trips/latam/latam-route-draft.svg)
 
 <sub>🖱️ Click the map to open the interactive version, where each stop opens its guide.</sub>
 

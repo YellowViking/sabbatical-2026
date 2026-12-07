@@ -2,7 +2,7 @@
 #   curl -sLo /tmp/countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
 # Edit S (stops), L (legs by mode) and the Central America inset to redraw the plan.
-# Each stop links to its guide on the latam-route-v7 branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
+# Each stop links to its guide on the latam-route-v7-tdp branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
 import json, math, sys, os
 GEO = sys.argv[1]; OUT = sys.argv[2]
 LON0, LON1, LAT0, LAT1 = -95.0, -24.0, -53.0, 19.5
@@ -78,7 +78,7 @@ def from_schedule(S_):
     return out
 
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
-GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7/trips/latam/')
+GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7-tdp/trips/latam/')
 GUIDES = dict(enumerate(['santiago','torres-del-paine','foz-do-iguacu','asuncion','montevideo',
   'cordoba','cafayate','salta','quebrada-de-humahuaca','san-pedro-de-atacama','uyuni-jeep-tour','potosi','sucre','la-paz','copacabana-isla-del-sol','puno','colca-canyon',
   'arequipa','panama-city','san-blas','boquete','san-gerardo-de-rivas','uvita','monteverde','la-fortuna','rincon-de-la-vieja','san-juan-del-sur','ometepe','granada','leon','esteli','somoto'], 1))
