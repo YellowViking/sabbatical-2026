@@ -10,12 +10,13 @@ With Honduras out (strictly optional), the core route needs only about 77 days: 
 
 | | **1 · Chile by the coast** | **2 · Over the Andes** | **3 · Coast, then Guatemala** |
 |---|---|---|---|
-| **Route** | Santiago → Valparaíso → Cajón del Maipo → Altos de Lircay → Santiago → La Serena + Elqui → San Pedro → the shared Andes and Central America | Santiago → Valparaíso → Cajón del Maipo → 🚌 over Paso Cristo Redentor → Uspallata (Aconcagua) → Mendoza → night bus → Cafayate → Salta → Quebrada de Humahuaca → Paso de Jama → San Pedro → the shared rest | Option 1, with Costa Rica cut from 13 to 9 nights, then Nicaragua → Copán → Antigua / Acatenango → Lake Atitlán → ✈ home from Guatemala City |
+| **Route** | Santiago → Valparaíso → Cajón del Maipo → Altos de Lircay → Santiago → La Serena + Elqui → San Pedro → the shared Andes and Central America | Santiago → Valparaíso → Cajón del Maipo → 🚌 over Paso Cristo Redentor → Uspallata (Aconcagua) → Mendoza → night bus via Tucumán → Cafayate → Salta → Quebrada de Humahuaca → Paso de Jama → San Pedro → the shared rest | Option 1, with Costa Rica cut from 13 to 9 nights, then Nicaragua → Copán → Antigua / Acatenango → Lake Atitlán → ✈ home from Guatemala City |
 | **🎄 Christmas** | Santiago | Mendoza | Santiago |
 | **🎆 New Year** | San Pedro de Atacama | Salta | San Pedro de Atacama |
 | **Home** | ≈ Day 77 | ≈ Day 85 | ≈ Day 84 |
 | **Days with rain** (10-yr normals, model) | 25 % | 27 % | 23 % |
-| **Flights** (after landing) | 2: Arequipa → Panama, Managua → home | 2, the same; overland all the way from Santiago to Arequipa | 2: Arequipa → Panama, Guatemala City → home |
+| **Flights** (after landing) | The shared core has 4 short flights in every option: Sucre → La Paz, Arequipa → Lima → Panama (two tickets) and Panama City → David. Sucre → La Paz and Panama City → David have bus alternatives (≈ 12 h overnight; ≈ 7 h). Then ✈ home from Managua, 25k + $94 | The same | The same, but ✈ home from Guatemala City, 17k + $57 |
+| **Bus hours, Santiago → San Pedro** | ≈ 50 h; 2,280 km of straight-line legs, including a 490 km out-and-back to Lircay | ≈ 70 h for twice as many stops; 2,200 km, with almost no doubling back | As option 1 |
 | **New regions crossed off** | Central and northern Chile, Bolivia, southern Peru, Panama, Costa Rica, Nicaragua | The same minus La Serena and Lircay, **plus** Mendoza's mountains and Argentina's north-west (Salta, Jujuy, Cafayate) | Option 1 **plus** Guatemala's highlands (Antigua and Tikal were done; Acatenango, Atitlán and the Xela trek are new) |
 | **Main risks** | Central Chile has ≈ 4 slack nights before Christmas (back in Santiago, or the weaker candidates below); Bolivian blockades | NW Argentina is in its summer rains: Salta has rain on 64–67 % of December–January days in normal years, which is why the README says "better in another season"; Mendoza is a repeat and shuts on 24–25 Dec; snow can close the pass for a day or two (snow on 5 of 110 mid-December days, 2016–25); Argentine holiday crowds in the north-west | Not researched yet: the Guatemala travel advisory (reported raised to Level 3), the GUA → Seattle award, beds |
 | **Guides ready** | All | All (the NW Argentina guides are from v5; beds need new dates) | Guatemala guides not written |
@@ -56,6 +57,38 @@ Options combine: 2 + the Guatemala ending gets home ≈ Day 92.
 | Honduras: Copán, Lago de Yojoa, Utila | optional | 2 + 2 + 3 | Optional: Copán is unique, but 4 of the ≈ 8 days are long buses on Level 3 roads; Utila ends with a 25k-mile award home from Roatán | [copan-ruinas](guides/copan-ruinas.md) · [lago-de-yojoa](guides/lago-de-yojoa.md) · [utila](guides/utila.md) |
 
 The shared stops already have guides: [Santiago](guides/santiago.md), [San Pedro](guides/san-pedro-de-atacama.md), [Uyuni](guides/uyuni-jeep-tour.md), [Potosí](guides/potosi.md), [Sucre](guides/sucre.md), [La Paz](guides/la-paz.md), [Titicaca](guides/copacabana-isla-del-sol.md), [Puno](guides/puno.md), [Colca](guides/colca-canyon.md), [Arequipa](guides/arequipa.md), [Panama City](guides/panama-city.md), [San Blas](guides/san-blas.md), [Boquete](guides/boquete.md), the [Costa Rica](guides/costa-rica-nicaragua.md) and Nicaragua stops, and the [flight home from Managua](guides/flight-home.md).
+
+## Getting between stops: what's checked
+
+✅ checked live for these dates · 🟡 checked live in late November for v5's dates, 9–18 days later than now; daily services, recheck when booking · ❌ not checked
+
+| Leg | How | Status |
+|---|---|---|
+| **All options** | | |
+| SCL airport → Santiago | Centropuerto bus + Metro, ≈ 46 min | ✅ 6 Dec |
+| Santiago → Valparaíso → Cajón del Maipo | Bus every few minutes (1 h 40); back through Santiago, Metro to Las Mercedes, bus 72A up at 18:00 (once a day) | ✅ 5–6 Dec (72A time from Moovit; confirm with the driver) |
+| **Option 1** | | |
+| Cajón → Altos de Lircay | 72A down 06:00 → Metro → EFE train 09:40 → Talca → rural bus 13:55 → Vilches ≈ 15:55 | ✅ 6 Dec |
+| Lircay → Santiago | Rural bus 14:00 → Talca, EFE train 17:30 → Santiago 20:25 | ✅ 6 Dec |
+| Santiago → La Serena → Calama → San Pedro | Turbus 08:00 → 15:00 (CLP 12,900); Pullman salón cama 17:30 → 09:00 (CLP 37,600); local bus ≈ 1 h 30 | ✅ 6 Dec |
+| **Option 2** | | |
+| Cajón → Santiago → Uspallata, same day | 72A down 06:00 → Estación Central ≈ 08:45 → Andesmar 10:00 → Uspallata 16:30 (ARS 55,000) | ✅ 6 Dec; ≈ 1 h 15 of slack |
+| Uspallata → Mendoza | Andesmar, 2¼ h, 9 a day | ✅ 6 Dec |
+| Mendoza → Tucumán → Cafayate, Day 17 | No direct bus. Best: 16:00 → Tucumán 06:40, then Aconquija 10:00 → Cafayate 16:20 over Tafí del Valle (≈ 24 h, ARS ≈ 181,000 ≈ $110). Or Mendoza → Salta direct (18 h 25, $108) and Cafayate as a side trip from Salta (4 h each way) | ✅ 7 Dec |
+| Cafayate → Salta → Tilcara → Iruya → Purmamarca | Flecha Bus through the Quebrada de las Conchas; 20 de Junio + Evelia; local buses | 🟡 |
+| Purmamarca → San Pedro over Paso de Jama | Andesmar 03:40 → 11:30 (ARS 120,000 ≈ $73), every day but Saturday | ✅ 7 Dec, seats free on every option-2 date |
+| **Shared core** | | |
+| San Pedro → Uyuni | 3-day jeep tour (Estrella del Sur, $260–280); storms can shut Hito Cajón for 1–3 days | 🟡 |
+| Uyuni → Potosí → Sucre | Buses, several a day | 🟡 Blockade risk |
+| Sucre → La Paz | ✈ BoA | 🟡 |
+| La Paz → Copacabana → Puno → Colca → Arequipa | Vicuña Travel; Titicaca Bolivia; 4M Express; local bus | 🟡 |
+| Arequipa → Lima → Panama City | ✈ two tickets: $62–64 + $254, every day in late January (one ticket costs $1,815) | ✅ 7 Dec |
+| Panama City ↔ San Blas → David → Boquete → Costa Rica → Nicaragua | 4×4 + boat tour; ✈ Air Panama; buses | 🟡 v5's dates were about 2–4 weeks later |
+| Managua → Seattle | ✈ Alaska award, 25k + $94 on most days from late February to mid-March | ✅ 7 Dec (not booked) |
+| **Option 3** | | |
+| Nicaragua → Copán | 2 bus days via Tegucigalpa, a night in Comayagua | 🟡 from the Copán guide |
+| Copán → Antigua → Atitlán | Tourist shuttles | ❌ |
+| Guatemala City → Seattle | ✈ Alaska award, 17k + $57 on most days from late February to mid-March | ✅ 7 Dec |
 
 ## What's different this season
 
