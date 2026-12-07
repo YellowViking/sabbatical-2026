@@ -2,16 +2,17 @@
 
 **Status:** planning. Window: **December → mid-March**.
 
-**Route v5 (24 Nov 2026), now the working plan:** [skeleton with dates, legs and costs](route-v5-brainstorm.md#15-route-v5-locked-skeleton-user-24-nov-santiago-dropped-panama-kept) · [route map](latam-route-draft.svg) · [how it was chosen](route-v5-brainstorm.md).
-- ✈ Seattle → Rio on Day 0 (Alaska business award); **Day 1 = Tue 8 Dec 2026**. The plan counts trip days from there (see the [itinerary](itinerary.md)).
-- Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈ Iguaçu → Asunción (Paraguay).
-- ✈ Montevideo (Christmas) → Colonia → Buenos Aires. (Redrawn on 4 Dec: holidays in big cities; the Brazil–Uruguay coast route was dropped.)
+**Route v7 (6 Dec 2026), now the working plan:** [what changed and why](route-v7.md) · [route map](latam-route-draft.svg) · v5's reasoning: [route-v5-brainstorm.md](route-v5-brainstorm.md).
+- ✈ Seattle → Santiago on Day 0 (Wednesday, Alaska award); lands Thursday 09:15, so **Day 1 = Thu 10 Dec 2026**. The plan counts trip days from there (see the [itinerary](itinerary.md)).
+- Santiago → ✈ Puerto Natales → **Torres del Paine W trek** (own tent) → ✈ Santiago (Cajón del Maipo, Valparaíso) → ✈ Iguaçu → Asunción (Paraguay).
+- ✈ Montevideo (Christmas) → Colonia → Buenos Aires.
 - Córdoba (+ Los Gigantes, Champaquí; New Year) → Cafayate → Salta → Quebrada de Humahuaca → San Pedro de Atacama → jeep tour to Uyuni.
 - Potosí → Sucre → ✈ La Paz → Titicaca → Colca → Arequipa.
 - ✈ Panama City → Boquete → Chirripó → Uvita → Monteverde → Arenal → Rincón → San Juan del Sur → Ometepe → Granada → León → Estelí (+ Somoto).
-- ✈ home from Managua on Day 94, with 4 spare days before mid-March.
+- ✈ home from Managua on Day 92 (Thu 11 Mar), with 4 spare days before mid-March.
+- From Iguaçu on, v7 is v5 with the same calendar dates. The Rio–São Paulo corridor became an [alternative](alternatives.md).
 
-**[Day-by-day itinerary for v5](itinerary.md)** (the index) with one guide per stop in [`guides/`](guides/): beds, buses and flights checked live on 24 Nov 2026. Nothing is booked. [Budget forecast](budget-forecast.md): ≈ $6.8–7.4k expected, carry ≈ $8.2k.
+**[Day-by-day itinerary](itinerary.md)** (the index) with one guide per stop in [`guides/`](guides/): beds, buses and flights checked live 24 Nov – 6 Dec 2026. Nothing is booked. [Budget forecast](budget-forecast.md).
 
 This page will become the trip's single source of truth, like [Europe 2026](../europe-2026/README.md): a route table, links to one guide per place in `guides/`, how the trip was planned, and the lessons.
 
@@ -49,7 +50,7 @@ From [blog.buyuchen.org](https://blog.buyuchen.org) plus trips the blog doesn't 
 
 ## How the route was chosen
 
-[route-v5-brainstorm.md](route-v5-brainstorm.md) records how v4 (full Brazil incl. the north-east and Bahia) became v5, section by section:
+[route-v7.md](route-v7.md) records the switch to a Santiago entry on 6 Dec (award space, weather by region, the v7 route model). [route-v5-brainstorm.md](route-v5-brainstorm.md) records how v4 (full Brazil incl. the north-east and Bahia) became v5, section by section:
 - the route models and weather data;
 - South America first vs Central America first;
 - Rio vs Santiago entry;
@@ -60,7 +61,7 @@ From [blog.buyuchen.org](https://blog.buyuchen.org) plus trips the blog doesn't 
 - how other travellers route it;
 - the leg-by-leg transport table and the award flights.
 
-The v4 write-up is in git history. Models: [`tools/route-optimizer/`](../../tools/route-optimizer/) (`brainstorm_v5.py`).
+The v4 write-up is in git history. Models: [`tools/route-optimizer/`](../../tools/route-optimizer/) (`brainstorm_v5.py`, `brainstorm_v7.py`).
 
 ## What carries over from Europe 2026
 
@@ -76,7 +77,7 @@ The v4 write-up is in git history. Models: [`tools/route-optimizer/`](../../tool
 
 ## To research
 
-- [x] Countries and the overall direction of the route: v5, [brainstorm](route-v5-brainstorm.md)
+- [x] Countries and the overall direction of the route: v5, [brainstorm](route-v5-brainstorm.md); v7 entry via Santiago, [route-v7.md](route-v7.md)
 - [x] Seasons and weather by region and month (10-year normals, corrected with station data for the Andes)
 - [x] Entry rules: Brazil e-visa, yellow fever (Paraguay, Bolivia, Panama, Costa Rica), onward tickets (Panama, Costa Rica), Nicaragua pre-registration. See the [book-first list](itinerary.md#book-these-first-they-sell-out-or-need-you)
 - [x] Budget per day by country, and the cash/ATM/card situation: [budget-forecast.md](budget-forecast.md).

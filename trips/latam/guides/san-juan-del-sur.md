@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) · [Ometepe](ometepe.md) →
 
-> **Stop 30 · Day 80 → 82 · 2 nights · border crossing**<br>
+> **Stop 27 · Day 78 → 80 · 2 nights · border crossing**<br>
 > 🏞️ Surf town on a horseshoe Pacific bay, with Playa Maderas 20 min north<br>
 > 🛏️ **[Lobolira](https://www.google.com/maps/search/?api=1&query=11.24832,-85.87341)**, a whole 1-bedroom cabin 3 blocks from the beach, $44 for 2 nights (location 9.6; no in-town dorm passes location ≥ 9.0 with good reviews)<br>
-> 🚌 **In:** buses from Liberia via the [Peñas Blancas border](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f), Day 80 (leave by ~08:00) · **Out:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the ferry to Ometepe, Day 82
+> 🚌 **In:** buses from Liberia via the [Peñas Blancas border](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f), Day 78 (leave by ~08:00) · **Out:** bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the ferry to Ometepe, Day 80
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S59ePt0-NQslO000JBRfnXJTRHL5-f1HVoYbsxtN4nrVou3k0_FBJI7VUllNcydLTFBYWI8E5ZokPPByFf4kJg3g9Q1YlXjNVx-Mz3Btt19zmhcwhFrk840nIQuEzNing1QpRmXWyTTUyO=w1200-h360-p-k-no" alt="The bay of San Juan del Sur from the hill above town" width="100%">
 
@@ -29,22 +29,22 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 80** | 🚌 Leave Liberia by ~08:00 → **[Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f)** border (lines can take 1–2 h) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → San Juan del Sur, ≈ 3½–4½ h. Walk 12 min (850 m) from the [market bus stop](https://www.google.com/maps?ftid=0x8f75b4424012c647:0x87bd573724e67f42) to the cabin, or a taxi ≈ 4 min. 🌅 Sunset on the [main beach](https://www.google.com/maps?ftid=0x8f75b4451cc4d32d:0xfc2b50e17b970570) (free). |
-| **Day 81** | 🏄 Coastal walk or shuttle to **[Playa Maderas](https://www.google.com/maps?ftid=0x8f75b54038624191:0x92f74c2c6d670e3d)** (20 min north), on to [Playa Majagual](https://www.google.com/maps?ftid=0x8f75b500061722ab:0x1bafca1cb5815be7); [Playa Marsella](https://www.google.com/maps?ftid=0x8f75b5116913965d:0x2e7191453066fa63). |
-| **Day 82** | 🚌 Bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ⛴️ ferry to **Ometepe** (see Leaving). |
+| **Day 78** | 🚌 Leave Liberia by ~08:00 → **[Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f)** border (lines can take 1–2 h) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → San Juan del Sur, ≈ 3½–4½ h. Walk 12 min (850 m) from the [market bus stop](https://www.google.com/maps?ftid=0x8f75b4424012c647:0x87bd573724e67f42) to the cabin, or a taxi ≈ 4 min. 🌅 Sunset on the [main beach](https://www.google.com/maps?ftid=0x8f75b4451cc4d32d:0xfc2b50e17b970570) (free). |
+| **Day 79** | 🏄 Coastal walk or shuttle to **[Playa Maderas](https://www.google.com/maps?ftid=0x8f75b54038624191:0x92f74c2c6d670e3d)** (20 min north), on to [Playa Majagual](https://www.google.com/maps?ftid=0x8f75b500061722ab:0x1bafca1cb5815be7); [Playa Marsella](https://www.google.com/maps?ftid=0x8f75b5116913965d:0x2e7191453066fa63). |
+| **Day 80** | 🚌 Bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ⛴️ ferry to **Ometepe** (see Leaving). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (the beds were live-checked again on 2 Dec). ⚠️ = time-sensitive.
 
-**Beds** (Day 80 → 82, 2 nights)
+**Beds** (Day 78 → 80, 2 nights)
 
 | | Where | Total | Location | From the bus stop | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** (2 Dec) | **[Lobolira](https://www.google.com/maps/search/?api=1&query=11.24832,-85.87341)** · whole 1-bedroom cabin, 3 blocks from the beach | **$44** ✅ 2 Dec | 9.6 | 🚶 12 min (850 m) from the market bus stop (taxi ≈ 4 min); beach 4 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.24832,-85.87341&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/cabanas-lobolira-lobito.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Fallback (dorm) | **[Casa Oro Eco Hostel](https://www.google.com/maps?ftid=0x8f75b4422bc027f3:0x5c08e0fc22a149ff)** · bed in an 8-bed dorm with privacy curtains; ⚠️ reviews 7.1, 25 % below 7 | $23 ✅ 2 Dec | 9.0 | 🚶 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.25246,-85.871214&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-oro.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/281370/casa-oro/?from=2027-02-25&to=2027-02-27&guests=1) |
 | ~~Pick~~ | ~~**[Hostel SaltWater](https://www.google.com/maps?ftid=0x8f75b442fac2282d:0x424671b5cdf21e7a)**~~ · 6-bed dorm, location ⚠️ 8.7 and **no curtains on the top bunks** (dropped 2 Dec) | $25 | ⚠️ 8.7 | 🚶 7 min (500 m) from the market bus stop; centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2556725,-85.8711053&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/323210/hostel-saltwater/?from=2027-02-25&to=2027-02-27&guests=1) |
-| ~~Pick~~ | ~~**[Nalu Nalu Hostal](https://www.google.com/maps?ftid=0x8f75b5e1ef27a9c5:0x22b324eed8db03b3)**~~ · ❌ sold out Day 80 → 82 on Booking and Hostelworld (27 Nov, still on 2 Dec; on sale again from Day 87) | — | 9.6 | 🚶 2 min (130 m) from the market bus stop; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2530333,-85.8711678&travelmode=walking) | [Booking (watch for cancellations)](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332428/nalu-nalu-hostal/?from=2027-02-25&to=2027-02-27&guests=1) |
+| ~~Pick~~ | ~~**[Nalu Nalu Hostal](https://www.google.com/maps?ftid=0x8f75b5e1ef27a9c5:0x22b324eed8db03b3)**~~ · ❌ sold out Day 78 → 80 on Booking and Hostelworld (27 Nov, still on 2 Dec; on sale again from Day 85) | — | 9.6 | 🚶 2 min (130 m) from the market bus stop; centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.2530333,-85.8711678&travelmode=walking) | [Booking (watch for cancellations)](https://www.booking.com/hotel/ni/nalu-nalu-hostel.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/332428/nalu-nalu-hostal/?from=2027-02-25&to=2027-02-27&guests=1) |
 | Fallback (private) | **[Hostal Brisas y Olas](https://www.google.com/maps?ftid=0x8f75b5de7dc2a345:0x6262364bb8169ec8)** · private double; ⚠️ reviews 8.3, 27 % below 7 | $36 ✅ 2 Dec | 9.6 | 🚶 ≈ 3 min from the market bus stop · [route](https://www.google.com/maps/dir/?api=1&origin=11.2536479,-85.8704495&destination=11.252155,-85.871857&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/hostal-brisa-y-olas.html?checkin=2027-02-25&checkout=2027-02-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Rule (user, 2 Dec, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins (curtains are only a tie-breaker). ⚠️ Even without the curtain rule no dorm in town passes: SaltWater is location 8.7, Nalu Nalu is sold out, Casa Oro (7.1) and Brisas y Olas (8.3) have about a quarter of their reviews below 7, Surf Town (7.9) and Pachamama are party hostels, and Sohla had a bed-bug report (Nov 2025). So the pick stays the whole cabin ([Hostel Julieta](https://www.google.com/maps?ftid=0x8f744ec3ac46fe37:0xfe3076cbdf0761c8) $23 and [Murph's](https://www.google.com/maps?ftid=0x8f744ec3af45bcb3:0x2d80eaeef4d4dd9e) $27 are in Rivas, not here). Passing backup: **[ORÍGENES Guest House](https://www.google.com/maps?ftid=0x8f75b5b6dc377521:0x6fc43e59f23969fc)** double, $60 (location 9.4, 9.2/80).
@@ -54,9 +54,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
 | ⚠️ Before | **Costa Rica exit tax** (BCR, pay online) | any time before the border | **$8** | [bancobcr.com](https://www.bancobcr.com/) |
-| ⚠️ Before | **Nicaragua advance registration** (Migración) | **by Day 73** (≥ 7 days ahead) | free | [solicitudes.migob.gob.ni](https://solicitudes.migob.gob.ni/) |
-| In | Liberia → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → San Juan del Sur, local buses | **Day 80**, leave Liberia by ~08:00; ≈ 3½–4½ h | ≈ $8 + fees | — |
-| Out | San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) | Day 82 | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| ⚠️ Before | **Nicaragua advance registration** (Migración) | **by Day 71** (≥ 7 days ahead) | free | [solicitudes.migob.gob.ni](https://solicitudes.migob.gob.ni/) |
+| In | Liberia → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → San Juan del Sur, local buses | **Day 78**, leave Liberia by ~08:00; ≈ 3½–4½ h | ≈ $8 + fees | — |
+| Out | San Juan del Sur → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) → ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) | Day 80 | ≈ $4–5 | [ferry timetable](https://www.ometepeislandinfo.com/) |
 
 <details><summary>How to read these tables</summary>
 
@@ -66,7 +66,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Liberia → Peñas Blancas → San Juan del Sur, Day 80
+## 🚌 Getting here: Liberia → Peñas Blancas → San Juan del Sur, Day 78
 
 - **[Liberia terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f)** bus: frequent, ~1–1½ h, ≈ ₡2,000–2,500 / $5 (LP: "frequent public buses… 60–90 min").
 - **Border post open 06:00–24:00** (LP). Walk through both sides.
@@ -85,7 +85,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - **Nicaragua entry:** US citizens buy a **90-day tourist entry stamp for $10 cash** (exact change); passport valid 6+ months ✅ travel.state.gov Nicaragua page.
   - Land borders add small immigration and municipal ("alcaldía") charges, ≈ $1–4 (traveller reports, Oct–Nov 2026), so budget **≈ $12–14** in total. ✅ The $10 stamp is also on ni.usembassy.gov.
   - Bring small, clean US$ bills.
-- **Online pre-registration ("Solicitud de Ingreso y Egreso Ordenado, Ágil y Seguro"): submit it anyway, by Day 73 (≥ 7 days ahead).**
+- **Online pre-registration ("Solicitud de Ingreso y Egreso Ordenado, Ágil y Seguro"): submit it anyway, by Day 71 (≥ 7 days ahead).**
   - It's free, at solicitudes.migob.gob.ni or by email to solicitudes@mint.gob.ni, with the passport bio page. Keep the confirmation on your phone.
   - The evidence:
     - State Dept says only that "for **non-tourist** visitors the Government of Nicaragua **recommends** that you pre-register" ✅ travel.state.gov.
@@ -119,7 +119,7 @@ Live-checked 25 Nov and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9
 - Basic 6-bed mixed dorm, ensuite, $25 for 2 nights on Hostelworld (HW 8.9/151). Not on Booking; ⚠️ **location 8.7** is below the floor.
 - Calm ("they don't host any social events"), breakfast, kitchen. But **only the bottom bunks have curtains** ("the top bunks don't have curtains", Mar 2026).
 
-### ~~Pick~~: Nalu Nalu Hostal (❌ sold out Day 80 → 82, 27 Nov and still on 2 Dec)
+### ~~Pick~~: Nalu Nalu Hostal (❌ sold out Day 78 → 80, 27 Nov and still on 2 Dec)
 - Standard 6-bed mixed dorm, $18 for 2 nights on Booking when it was on sale. Booking 8.2 (234), location **9.6**, one street from the beach. Thin walls; no bed curtains mentioned.
 - Watch for cancellations with the Booking link in the table.
 
@@ -164,7 +164,7 @@ Live-checked 25 Nov and again on 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9
 - **Decline drug offers** (LP: up to 3 years' prison for 20 g of cannabis).
 - **Money:** ATMs in town take US cards; US$ are widely accepted.
 
-## 🚌 Leaving: San Juan del Sur → Ometepe, Day 82
+## 🚌 Leaving: San Juan del Sur → Ometepe, Day 80
 
 - **Bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac)** (frequent, ~45 min, ≈ C$30–40) → taxi or colectivo 5 km to the **[San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)** port → **ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** (~70 min). ≈ 3 h, ≈ $4–5 in all.
 - Ferry times, fares and the windy-lake advice are in the [Ometepe](ometepe.md) guide.

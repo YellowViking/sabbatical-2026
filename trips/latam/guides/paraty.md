@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.md) · ← [Ilha Grande](ilha-grande.md) · [São Paulo](sao-paulo.md) →
 
-> **Stop 4 · Day 9 → 10 · 1 night · Wed–Thu**<br>
+> **Dropped 6 Dec (was Stop 4; route v7 flies into Santiago, so these old days overlap Chile) · Day 7 → 8 · 1 night · Wed–Thu**<br>
 > 🏞️ A colonial port with cobbled streets, and [Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e)'s beaches and rock pools a local bus away<br>
 > 🛏️ **[Girassol Hostel by Katita](https://www.google.com/maps?ftid=0x9d6d72fe746f21:0x94bffe19faff2c27)**, a bunk in a mixed dorm, $12 for 1 night (location 9.7; one block from the bus station)<br>
-> 🚌 **In:** Barcas ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra 10:00 + Colitur 12:40, Day 9 · **Out:** Reunidas 09:00 to São Paulo [Tietê](https://www.google.com/maps?ftid=0x94ce588f87a60cc9:0x8a26cc25feaa6909), Day 10
+> 🚌 **In:** Barcas ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra 10:00 + Colitur 12:40, Day 7 · **Out:** Reunidas 09:00 to São Paulo [Tietê](https://www.google.com/maps?ftid=0x94ce588f87a60cc9:0x8a26cc25feaa6909), Day 8
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SwtHpJ8lzBhi6wqDH193aOqzLEHhqiSdfC5O9XAS42pNc6I56c3G4EUUfne_XLDcVrkakhqnbkINlAnFCKb8qs9sH4uwciqGU1BQB43f-F55Ilhfzc2vAfw5jBVsbUlm2KixAAfQ=w1200-h360-p-k-no" alt="Rua do Comércio in Paraty's historic centre at dusk: cobbles and whitewashed colonial houses" width="100%">
 
@@ -29,14 +29,14 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 | Day | Plan |
 |---|---|
-| **Day 9** (Wed) | ⛴️ **10:00** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra (~11:45), 🚌 **Colitur 12:40** → Paraty ~14:40. 🏖️ The **15:00** L25 bus to **[Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e)**: [Praia do Meio](https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb) → **[Cachadaço natural pool](https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4)** ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-do-meio-piscina-natural-do-cachadaco): 4 km return, +78 m) and **[Pedra que Engole](https://www.google.com/maps?ftid=0x9d4047f72fe4c9:0x5c61424997460084)** ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/pedra-que-engole): 2.1 km return, +66 m), back on the 18:00. Evening: the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) on foot. |
-| **Day 10** (Thu) | **(a) Recommended:** 🚌 the **09:00 Reunidas** to São Paulo (→ 15:40) for a first evening on [Avenida Paulista](sao-paulo.md). **(b)** 💦 **[Cachoeira do Tobogã](https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3)** (L14 out 06:30, back 10:45; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/cachoeira-do-toboga-da-penha-poco-do-tarzan): 0.5 km loop, +17 m), then the 13:40 bus. |
+| **Day 7** (Wed) | ⛴️ **10:00** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra (~11:45), 🚌 **Colitur 12:40** → Paraty ~14:40. 🏖️ The **15:00** L25 bus to **[Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e)**: [Praia do Meio](https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb) → **[Cachadaço natural pool](https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4)** ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-do-meio-piscina-natural-do-cachadaco): 4 km return, +78 m) and **[Pedra que Engole](https://www.google.com/maps?ftid=0x9d4047f72fe4c9:0x5c61424997460084)** ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/pedra-que-engole): 2.1 km return, +66 m), back on the 18:00. Evening: the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) on foot. |
+| **Day 8** (Thu) | **(a) Recommended:** 🚌 the **09:00 Reunidas** to São Paulo (→ 15:40) for a first evening on [Avenida Paulista](sao-paulo.md). **(b)** 💦 **[Cachoeira do Tobogã](https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3)** (L14 out 06:30, back 10:45; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/cachoeira-do-toboga-da-penha-poco-do-tarzan): 0.5 km loop, +17 m), then the 13:40 bus. |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov; beds and buses re-checked for Day 9 → 10 on 4 Dec. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov; beds and buses re-checked for Day 7 → 8 on 4 Dec. ⚠️ = time-sensitive.
 
-**Beds** (Day 9 → 10, 1 night)
+**Beds** (Day 7 → 8, 1 night)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -49,10 +49,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Barcas Rio** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra | **Day 9 10:00** → ~11:45 | R$ 20.50 | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
-| In | **Colitur L101** Angra → Paraty | **Day 9 12:40** → ~14:40 | R$ 27.50 | [Colitur timetable](https://site.colitur.com.br/) |
-| Day trip | **Colitur L25** Paraty → [Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e) | Day 9 (Wed, weekday times): out 15:00, back 18:00 | R$ 5.00 | [Colitur timetable](https://site.colitur.com.br/) |
-| Out | **Reunidas Paulista** Paraty → São Paulo [Tietê](https://www.google.com/maps?ftid=0x94ce588f87a60cc9:0x8a26cc25feaa6909) | **Day 10 09:00 → 15:40** | **R$ 123.76** (≈ $21) ✅ 4 Dec | [Mobifácil](https://www.mobifacil.com.br/passagem-de-onibus/terminal-rodoviario-de-paraty/sao-paulo-todos-sp?date=17-12-2026) |
+| In | **Barcas Rio** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra | **Day 7 10:00** → ~11:45 | R$ 20.50 | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
+| In | **Colitur L101** Angra → Paraty | **Day 7 12:40** → ~14:40 | R$ 27.50 | [Colitur timetable](https://site.colitur.com.br/) |
+| Day trip | **Colitur L25** Paraty → [Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e) | Day 7 (Wed, weekday times): out 15:00, back 18:00 | R$ 5.00 | [Colitur timetable](https://site.colitur.com.br/) |
+| Out | **Reunidas Paulista** Paraty → São Paulo [Tietê](https://www.google.com/maps?ftid=0x94ce588f87a60cc9:0x8a26cc25feaa6909) | **Day 8 09:00 → 15:40** | **R$ 123.76** (≈ $21) ✅ 4 Dec | [Mobifácil](https://www.mobifacil.com.br/passagem-de-onibus/terminal-rodoviario-de-paraty/sao-paulo-todos-sp?date=17-12-2026) |
 
 <details><summary>How to read these tables</summary>
 
@@ -62,7 +62,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Ilha Grande → Paraty, Day 9
+## 🚌 Getting here: Ilha Grande → Paraty, Day 7
 
 - **Barcas Rio ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra at 10:00** (daily), R$ 20.50 ✅ barcasrio. It arrives ~11:45; then walk or taxi 1.5 km to the [rodoviária](https://www.google.com/maps?ftid=0x9c4e67f8cce6b7:0x360e8c6ae2099e2b).
 - **Colitur L101 Angra → Paraty, R$ 27.50, ~2 h** ✅ site.colitur.com.br.
@@ -73,7 +73,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4 Dec. **Rule (user, 2 Dec, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** Girassol passes both and is $6 cheaper than the curtained Morada do Sol, so it is the pick again.
+Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 7 → 8, on 4 Dec. **Rule (user, 2 Dec, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** Girassol passes both and is $6 cheaper than the curtained Morada do Sol, so it is the pick again.
 
 ### ⭐ Pick (v3, 2 Dec): Girassol Hostel by Katita
 - **Unit:** a bunk in a mixed dorm.
@@ -96,7 +96,7 @@ Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4
 
 ### Backup 2: Hostel Oxê
 - **Unit:** a bed in a 7-bed mixed ensuite dorm. [R. Frei Henrique de Coimbra 40](https://www.google.com/maps?ftid=0x9d6d1932bbdb67:0x1c2d25ccbbed0f10), [Jabaquara](https://www.google.com/maps?ftid=0x9d6d3fb3c54709:0x4f60892e6f432288). The pick until 25 Nov; ⚠️ a 30-min walk from the centre with no bus.
-- **Price:** **Hostelworld $16.93** + fee for 1 night (4 Dec). Booking $19 (24 Nov) (free cancellation to Day 0, pay at the property); Agoda $19.93.
+- **Price:** **Hostelworld $16.93** + fee for 1 night (4 Dec). Booking $19 (24 Nov) (free cancellation to Day -2, pay at the property); Agoda $19.93.
 - **Reviews:** Booking 9.5 (105; **2% below 7**), location 9.0. Hostelworld 98% (29; all 11 written reviews are 80+).
 - **Where:** ~1.4 km from the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) and the [rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a), near [Jabaquara beach](https://www.google.com/maps?ftid=0x9d6d3fb3c54709:0x4f60892e6f432288).
 - **Checks:**
@@ -122,12 +122,12 @@ Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWdJK6KAj2j6QLW6aoqL0mctFMkfswLtwAFo7J52kr2sbBkpJS9nNcXzCdETqfD1l-c5gPIO2apw2aeJDZn2ZWTn81WOJUOG56qwn0RDrHdhuOIcjg3Eq0yIbbz1_rsfWI1FjOIbe3pXna=w640-h400-p-k-no" width="100%" alt="The clear green Cachadaço natural pool among boulders"><br><b><a href="https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4">Cachadaço natural pool</a></b>, Trindade · free · Day 9<br>20 min of forest trail from <a href="https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb">Praia do Meio</a>. <a href="https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-do-meio-piscina-natural-do-cachadaco">AllTrails</a> ★ 4.5: 4 km return, +78 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWdJK6KAj2j6QLW6aoqL0mctFMkfswLtwAFo7J52kr2sbBkpJS9nNcXzCdETqfD1l-c5gPIO2apw2aeJDZn2ZWTn81WOJUOG56qwn0RDrHdhuOIcjg3Eq0yIbbz1_rsfWI1FjOIbe3pXna=w640-h400-p-k-no" width="100%" alt="The clear green Cachadaço natural pool among boulders"><br><b><a href="https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4">Cachadaço natural pool</a></b>, Trindade · free · Day 7<br>20 min of forest trail from <a href="https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb">Praia do Meio</a>. <a href="https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-do-meio-piscina-natural-do-cachadaco">AllTrails</a> ★ 4.5: 4 km return, +78 m.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5HCBAGO_-79OpRqt-J8I1ZTy45VYsdw8t3j2YuRUFbdQf_Ho2FqNUt9Npbaq1qZecTWXckUhrBjb73DpELeO1JJEEAyGQFES0zJ8ygcYcXX4bpxybWv8Sl2tJg0QyBFXN5MkC-w=w640-h400-p-k-no" width="100%" alt="Praia do Meio in Trindade"><br><b><a href="https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb">Praia do Meio</a></b>, Trindade · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.3542,-44.724632&travelmode=driving">🚕 ≈ 38 min</a><br>Colitur L25 from the <a href="https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a">rodoviária</a>, R$ 5.00. The walk to <a href="https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4">Cachadaço</a> starts here.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TOo4fSIi3XkAn8jxX8OgxcXFKrDh9XXtO_SHeNs6L_gH6ZSH8A5nPGBmNQOGqqcqkqK9XBm9xsJ_MSgrojFThJspTygf9v5jvgBh3xpwpWjhaNltspFU3dFhtOsAh7L9_0a6wUjhyqu-ez=w640-h400-p-k-no" width="100%" alt="The stream and boulders at Pedra que Engole"><br><b><a href="https://www.google.com/maps?ftid=0x9d4047f72fe4c9:0x5c61424997460084">Pedra que Engole</a></b>, Trindade · free<br>A waterfall pool, on the same afternoon. <a href="https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/pedra-que-engole">AllTrails</a> ★ 4.6: 2.1 km return, +66 m.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3kwVcNaHAIo3qJO3yq7rOK33IRqttOQEI0QZdJSr_7eMyMgD5KqRg1X1B7js4SGske96CE2-Ud53OoRL0lGnsH-ESW27knu9ieKkjcMHtqNctgKGO80YwQAB98A4SlW_4NU3J=w640-h400-p-k-no" width="100%" alt="The smooth rock slab of the Tobogã waterslide"><br><b><a href="https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3">Cachoeira do Tobogã</a></b> · free · option (b), Day 10 · <a href="https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2134882,-44.7923124&travelmode=driving">🚕 ≈ 18 min</a><br>A natural rock waterslide. Colitur L14 "Penha", R$ 5.00. <a href="https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/cachoeira-do-toboga-da-penha-poco-do-tarzan">AllTrails</a> ★ 4.5: 0.5 km loop, +17 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3kwVcNaHAIo3qJO3yq7rOK33IRqttOQEI0QZdJSr_7eMyMgD5KqRg1X1B7js4SGske96CE2-Ud53OoRL0lGnsH-ESW27knu9ieKkjcMHtqNctgKGO80YwQAB98A4SlW_4NU3J=w640-h400-p-k-no" width="100%" alt="The smooth rock slab of the Tobogã waterslide"><br><b><a href="https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3">Cachoeira do Tobogã</a></b> · free · option (b), Day 8 · <a href="https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2134882,-44.7923124&travelmode=driving">🚕 ≈ 18 min</a><br>A natural rock waterslide. Colitur L14 "Penha", R$ 5.00. <a href="https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/cachoeira-do-toboga-da-penha-poco-do-tarzan">AllTrails</a> ★ 4.5: 0.5 km loop, +17 m.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Rua_alagada_Centro_Hist%C3%B3rico_de_Paraty_RJ.jpg/500px-Rua_alagada_Centro_Hist%C3%B3rico_de_Paraty_RJ.jpg" width="100%" alt="A flooded cobbled street in Paraty's historic centre at high tide"><br><b><a href="https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1">Historic centre</a></b> on foot · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-23.220219,-44.719199&destination=-23.2194982,-44.7129314&travelmode=walking">🚶 10 min</a><br>The cobbled streets flood at high tide.</td>
@@ -135,10 +135,10 @@ Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4
 </tr>
 </table>
 
-- **Day 9 afternoon: [Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e).** Colitur L25 from the [rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a), **R$ 5.00** ✅ colitur. Weekdays it leaves hourly 05:15–17:00, then 19:00 and 22:30. Returns run hourly to 18:00, then 22:00 and 23:15.
+- **Day 7 afternoon: [Trindade](https://www.google.com/maps?ftid=0x9d403f34e4eb93:0xdee9f117d1364b8e).** Colitur L25 from the [rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a), **R$ 5.00** ✅ colitur. Weekdays it leaves hourly 05:15–17:00, then 19:00 and 22:30. Returns run hourly to 18:00, then 22:00 and 23:15.
   - Take the 15:00 out and come back on the 18:00.
   - Walk [Praia do Meio](https://www.google.com/maps?ftid=0x9d404728724acd:0x6816453017a418cb) → **[Cachadaço natural pool](https://www.google.com/maps?ftid=0x9d4144a7594cab:0x7011f1002b891e4)** (20 min of forest trail; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-do-meio-piscina-natural-do-cachadaco)) and see the **[Pedra que Engole](https://www.google.com/maps?ftid=0x9d4047f72fe4c9:0x5c61424997460084)** waterfall pool ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/pedra-que-engole)). All free.
-- **Day 10, pick one:**
+- **Day 8, pick one:**
   - **(a) Recommended:** the 09:00 bus to São Paulo, for a first evening on Avenida Paulista (see [São Paulo](sao-paulo.md)).
   - **(b) [Cachoeira do Tobogã](https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3)** (a natural rock waterslide, free; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/cachoeira-do-toboga-da-penha-poco-do-tarzan)). Colitur L14 "Penha", R$ 5.00 ✅: out **06:30**, back **10:45** (the 08:00 runs only to Pantanal). Then take the 13:40 bus.
 - **[Historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1) on foot:** free. The cobbled streets flood at high tide; sunset at the [Pontal](https://www.google.com/maps?ftid=0x9d6d3afb60987b:0x7767723b1e5eea23).
@@ -172,19 +172,19 @@ Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4
 - Cachaça shops in the centre give tastings ≈.
 
 **Budget picks from LP** (both still on Google Maps, 26 Nov):
-- **[Maria Fulô Bistrô](https://www.google.com/maps?ftid=0x9d6d21c052f8a5:0x38b4dff45f39a7b2)**, R. Presidente Pedreira, just outside the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1). It serves a healthy **prato feito at lunch (≈ R$ 26, LP)** and filled tapiocas in the evening. LP gives its hours as Mon–Sat 12:00–23:00, so Wednesday evening (Day 9) works.
+- **[Maria Fulô Bistrô](https://www.google.com/maps?ftid=0x9d6d21c052f8a5:0x38b4dff45f39a7b2)**, R. Presidente Pedreira, just outside the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1). It serves a healthy **prato feito at lunch (≈ R$ 26, LP)** and filled tapiocas in the evening. LP gives its hours as Mon–Sat 12:00–23:00, so Wednesday evening (Day 7) works.
 - **[Quiosque Dito e Feito](https://www.google.com/maps?ftid=0x9d6d1f9f2c717d:0x924e63db16a92311)**, a beach kiosk on [Praia do Pontal](https://www.google.com/maps?ftid=0x9d6d3afb60987b:0x7767723b1e5eea23) (10:00–18:00, LP). It's where locals send you for cheap fresh fish or a moqueca. Portions are huge, but **half portions** are available on request (LP), which suits a solo traveller.
 
 ## ℹ️ Good to know
-- **Bus ticket:** Mobifácil's checkout fee and whether it needs a CPF are unknown. If it does, buy at the [Paraty rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) counter with your passport on Day 9 evening.
+- **Bus ticket:** Mobifácil's checkout fee and whether it needs a CPF are unknown. If it does, buy at the [Paraty rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) counter with your passport on Day 7 evening.
 - **Tides:** the [historic centre](https://www.google.com/maps?ftid=0x9d6d1f66cfa627:0x8599c16a8fd44eb1)'s cobbled streets flood at high tide.
 - **High season (LP):** from December to February rooms fill up and prices double. Your bed is already chosen, so book it.
 - **ATMs (LP):** [Bradesco](https://www.google.com/maps?ftid=0x9d6d1f7efaf313:0x3e49d5c655f97672) and [Banco do Brasil](https://www.google.com/maps?ftid=0x9d6d1c5a23bdb3:0xf35dbd1dfd50e152) are two blocks north of the [bus station](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) on Av. Roberto Silveira.
 - **Tourist office (LP):** the [CIT](https://www.google.com/maps?ftid=0x9d6d2144954b81:0xcaa8ba5efc636503) is at Av. Roberto Silveira 1, at the entrance to the historic centre (09:00–21:00).
 
-## 🚌 Leaving: Paraty → São Paulo Tietê, Day 10
+## 🚌 Leaving: Paraty → São Paulo Tietê, Day 8
 
-**Reunidas Paulista** ✅ mobifacil.com.br (Reunidas' own sales site), Day 10 fares checked 4 Dec ([one-click date link](https://www.mobifacil.com.br/passagem-de-onibus/terminal-rodoviario-de-paraty/sao-paulo-todos-sp?date=17-12-2026)):
+**Reunidas Paulista** ✅ mobifacil.com.br (Reunidas' own sales site), Day 8 fares checked 4 Dec ([one-click date link](https://www.mobifacil.com.br/passagem-de-onibus/terminal-rodoviario-de-paraty/sao-paulo-todos-sp?date=17-12-2026)):
 
 | Departure → arrival | Class | Fare |
 |---|---|---|
@@ -194,7 +194,7 @@ Live-checked on 24–25 Nov; the beds again on 2 Dec and, for Day 9 → 10, on 4
 | 22:40 → 05:20 | Convencional | R$ 130.13 |
 | 23:10 → 05:50 | Leito | R$ 189.28 (last 8 seats; then R$ 298.98) |
 
-- The checkout fee and whether Mobifácil needs a CPF are unknown. If it does, buy at the [Paraty rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) counter with your passport on Day 9 evening.
+- The checkout fee and whether Mobifácil needs a CPF are unknown. If it does, buy at the [Paraty rodoviária](https://www.google.com/maps?ftid=0x9d6d203cde7cb7:0x19804df98bf3ef8a) counter with your passport on Day 7 evening.
 - Take the 09:00 to have the evening in [São Paulo](sao-paulo.md); the 13:40 if you do the [Tobogã](https://www.google.com/maps?ftid=0x9d6f28c075ea7b:0x11757d57b7da86f3) in the morning.
 
 ---

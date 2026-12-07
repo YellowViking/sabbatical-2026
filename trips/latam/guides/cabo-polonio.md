@@ -4,10 +4,10 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 > ⏸️ **Dropped 4 Dec.** Christmas is now in [Montevideo](montevideo.md) (a big city with plenty of beds), and Uruguay's east coast is out of the plan. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
 
-> **Dropped 4 Dec (was Stop 10) · Day 21 → 23 · 2 nights · New Year week (peak)**<br>
+> **Dropped 4 Dec (was Stop 10) · Day 19 → 21 · 2 nights · New Year week (peak)**<br>
 > 🏞️ An off-grid village on a cape inside a national park: big moving dunes, a lighthouse and dark skies (it also has a sea-lion colony, a common sight in the Pacific Northwest)<br>
 > 🛏️ **[Hostel Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680)**, a bed in a 6-bed dorm, $70 for 2 nights (location 9.5; the cheapest dorm in the village that passes the location and review checks)<br>
-> 🚌 **In:** from Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → the [gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30), then the 4x4 truck (the only practical way in with luggage) · **Out:** truck 14:00 + Rutas del Sol 15:10, Day 23
+> 🚌 **In:** from Punta del Diablo via Rocha (Rutas del Sol 09:20, then 13:30 → the [gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30), then the 4x4 truck (the only practical way in with luggage) · **Out:** truck 14:00 + Rutas del Sol 15:10, Day 21
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxlS4fXkx-a3Th1xH2DxCVd_oJnOLqYRhHgXMN8-sh8cNxlcYQSL7tDbznqAN7M8sEVBqTjXPV_OUlpKyjsu5U_IWjw9M42izYEA6BbHKMyAhKRm4zoSqdOLUw76QpULOrVkZg=w1200-h360-p-k-no" alt="The Cabo Polonio lighthouse above the granite rocks of the cape" width="100%">
 
@@ -31,9 +31,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 | Day | Plan |
 |---|---|
-| **Day 21** | 🚌 Rutas del Sol 09:20 Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00, then 13:30 Rocha → the [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30 (the Montevideo bus), then the 4x4 truck (≈ 20 min). Walk 3 min to the hostel. Walk past the [sea-lion colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20) below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7) (nothing new after the Pacific Northwest). 🌅 Sunset at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10) / [La Calavera](https://www.google.com/maps?ftid=0x95736a62637eb3b9:0x367a7dd2c3642a0e), then ✨ stargazing. |
-| **Day 22** | 🥾 Early: **dune walk to [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97)** and back (≈ 2–3 h each way; [AllTrails](https://www.alltrails.com/trail/uruguay/rocha/barra-de-valizas-cabo-polonio): 8.2 km one way, +65 m). Afternoon: 🏖️ swim at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10); climb the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). |
-| **Day 23** | 🚚 Truck 14:00 → 🚌 **Rutas del Sol 15:10 → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) 20:10**, for New Year in [Montevideo](montevideo.md). |
+| **Day 19** | 🚌 Rutas del Sol 09:20 Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00, then 13:30 Rocha → the [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30 (the Montevideo bus), then the 4x4 truck (≈ 20 min). Walk 3 min to the hostel. Walk past the [sea-lion colony](https://www.google.com/maps?ftid=0x95736af52c9a310b:0xdff58b61c222f20) below the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7) (nothing new after the Pacific Northwest). 🌅 Sunset at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10) / [La Calavera](https://www.google.com/maps?ftid=0x95736a62637eb3b9:0x367a7dd2c3642a0e), then ✨ stargazing. |
+| **Day 20** | 🥾 Early: **dune walk to [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97)** and back (≈ 2–3 h each way; [AllTrails](https://www.alltrails.com/trail/uruguay/rocha/barra-de-valizas-cabo-polonio): 8.2 km one way, +65 m). Afternoon: 🏖️ swim at [Playa Sur](https://www.google.com/maps?ftid=0x95736a614ce9686d:0x4fc8fd14f9443f10); climb the [lighthouse](https://www.google.com/maps?ftid=0x95736a8ad9e7131d:0x617f48857b4acff7). |
+| **Day 21** | 🚚 Truck 14:00 → 🚌 **Rutas del Sol 15:10 → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) 20:10**, for New Year in [Montevideo](montevideo.md). |
 
 ## 🔖 Book (one click)
 
@@ -41,7 +41,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 **Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus, truck or a short walk from where you arrive, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints). Then the cheapest bed wins. Bed curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night), and a stop never moves to another village for them.** ✅ **Decided (user, 2 Dec): sleep in the village.** **[Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680)** is the cheapest dorm in the village that passes: [Lobo Hostel Bar](https://www.google.com/maps?ftid=0x95736a61f3e66a1d:0xc867747854cb187) ($61) is a party hostel, [Bunker](https://www.google.com/maps?ftid=0x95736a61f5ad0b2f:0xcb1f8ff321f5d18) ($63) has 14% of reviews below 7, and [Green House](https://www.google.com/maps?ftid=0x95736a7cca82105d:0x1c1327cc912ba3f0) ($50) has location 8.7. Its bunks are open, as in every dorm photographed here. [Lo de Milton](https://www.google.com/maps?ftid=0x9573413e2f884037:0xee114ff7794176e) in [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97) (location 9.4, curtains on the bunks, $66) stays as the holiday backup: it's a 2–3 h dune walk from the cape.
 
-**Beds** (Day 21 → 23, 2 nights)
+**Beds** (Day 19 → 21, 2 nights)
 
 | | Where | Total | Location | From the truck stop | Book |
 |---|---|---:|:---:|---|---|
@@ -57,9 +57,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Rutas del Sol** · Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee), then the Montevideo → Cabo Polonio bus from Rocha to the [gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) | **Day 21 09:20 → 11:00**, then **13:30 → 14:30** (winter timetable; recheck mid-December) | ≈ UYU 300–400 ≈ (not published) | [Rutas del Sol](https://www.rutasdelsol.com.uy/) · details in the [Punta del Diablo guide](punta-del-diablo.md) |
+| In | **Rutas del Sol** · Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee), then the Montevideo → Cabo Polonio bus from Rocha to the [gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) | **Day 19 09:20 → 11:00**, then **13:30 → 14:30** (winter timetable; recheck mid-December) | ≈ UYU 300–400 ≈ (not published) | [Rutas del Sol](https://www.rutasdelsol.com.uy/) · details in the [Punta del Diablo guide](punta-del-diablo.md) |
 | In | **4x4 truck** · [Puerta del Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) → village | ≈ 20 min | UYU 470 return ≈ **$12** | Pay at the gate (cash or debit) |
-| Out | Truck 14:00 → **Rutas del Sol** · Cabo Polonio → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) | **Day 23 15:10 → 20:10** | UYU 1,003 ≈ $25 | [Rutas del Sol](https://www.rutasdelsol.com.uy/) |
+| Out | Truck 14:00 → **Rutas del Sol** · Cabo Polonio → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) | **Day 21 15:10 → 20:10** | UYU 1,003 ≈ $25 | [Rutas del Sol](https://www.rutasdelsol.com.uy/) |
 
 <details><summary>How to read these tables</summary>
 
@@ -70,7 +70,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Punta del Diablo → Cabo Polonio, Day 21
+## 🚌 Getting here: Punta del Diablo → Cabo Polonio, Day 19
 
 There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee)** onto the Montevideo → Cabo Polonio line (the full leg, with sources, is in the [Punta del Diablo guide](punta-del-diablo.md#-leaving-punta-del-diablo--cabo-polonio-day-21)):
 1. 🚌 **Rutas del Sol 09:20** Punta del Diablo → **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00** (or Cynsa 11:30 → 13:00).
@@ -93,7 +93,7 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 - **Others looked at (2 Dec):**
   - [Hostal del Cabo](https://www.google.com/maps?ftid=0x95736b27322ceba9:0xb8324cb00bc2357b) (location 9.6, 10-bed dorm $86), [El Bonito](https://www.google.com/maps?ftid=0x95736b0cf739a517:0x5504e26d8e9b8ca3) (9.7, $130), [Salty House](https://www.google.com/maps?ftid=0x95736b5484a55aff:0x795929fd399ccbb) (9.5, $108), [Bunker](https://www.google.com/maps?ftid=0x95736a61f5ad0b2f:0xcb1f8ff321f5d18) (9.2, $63; ⚠️ 14% of reviews below 7): all dearer than [Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680) or failing on reviews; none has curtains.
   - [La Farola del Cabo](https://www.google.com/maps?ftid=0x95736a6214d5643b:0x11386f4cee0f9e4a) (9.6, $100): Booking's review summary says the bunks "lack… privacy curtains".
-  - [Viejo Lobo](https://www.google.com/maps?ftid=0x95736a6414be3731:0x2b0518a1a2fa394a) (HW 100 from 382 reviews, two kitchens) has beds on **Day 21 only**, $25–29, and is sold out on the 29th.
+  - [Viejo Lobo](https://www.google.com/maps?ftid=0x95736a6414be3731:0x2b0518a1a2fa394a) (HW 100 from 382 reviews, two kitchens) has beds on **Day 19 only**, $25–29, and is sold out on the 29th.
   - [Lobo Hostel Bar](https://www.google.com/maps?ftid=0x95736a61f3e66a1d:0xc867747854cb187) (location 9.7, $61) is skipped: 11 reviews mention the bar's music, and one calls it "un party hostel… de fiesta las 24 horas".
 
 ### Backup (since 2 Dec): La Cañada Cabo Polonio
@@ -174,7 +174,7 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 - **Electricity and Wi-Fi are limited.**
 - **It is very windy,** and the sun is strong.
 
-## 🚌 Leaving: Cabo Polonio → Montevideo, Day 23
+## 🚌 Leaving: Cabo Polonio → Montevideo, Day 21
 
 - **Truck 14:00 → Rutas del Sol 15:10 → [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) 20:10.**
 - **UYU 1,003 ≈ $25.** ✅ Winter timetable (summer adds services), so recheck in mid-December.

@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Ometepe](ometepe.md) · [León](leon.md) →
 
-> **Stop 32 · Day 85 → 87 · 2 nights: 1 in Granada, 1 at Laguna de Apoyo**<br>
+> **Stop 29 · Day 83 → 85 · 2 nights: 1 in Granada, 1 at Laguna de Apoyo**<br>
 > 🏞️ Colonial lake town, Masaya's crater at night, then a night on a warm crater lake<br>
 > 🛏️ **[De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)** (Granada), a dorm bed with a privacy curtain, $14 + **[Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)** ([Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4), on the shore), a bed in a 10-bed mixed dorm with breakfast, $14 (location 9.6; its daily shuttle runs from Granada)<br>
-> 🚌 **In:** morning ferry from Ometepe + bus via [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), Day 85 · **Out:** microbus via Managua to León, Day 87
+> 🚌 **In:** morning ferry from Ometepe + bus via [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), Day 83 · **Out:** microbus via Managua to León, Day 85
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDU7JG00K_QMAfW6cBaJUHGSXG1SDESL0CV3FNef88WDQphk18HAvqK1ugIdfIYA9jeH27PosJwqhhY838MqPyQRX8YuGQ74RBj4KoPqqG90MMukSgpZ3bXMmDY5oCpoTbONTsfw=w1200-h360-p-k-no" alt="Laguna de Apoyo from the crater rim" width="100%">
 
@@ -29,15 +29,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 85** | ⛴️ Morning ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) (≤ 09:00) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → 🚌 **Granada** (≈ 3½–4½ h). 🌋 Evening: **[Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) at night** (night entry ≈ 16:30–20:00); any Managua-bound bus to the *[Entrada Volcán Masaya](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3)*. |
-| **Day 86** | 🚶 Early walk: the colonial grid, **[La Pólvora](https://www.google.com/maps?ftid=0x8f740ced47f22a79:0x9e2c1f8a4cfb9736)** and the **[Lake Nicaragua malecón](https://www.google.com/maps?ftid=0x8f740cb812fb2207:0x572905761ac01e81)** (best at sunset, but Day 85's evening goes to Masaya). Then 🚐 Coco Bay's shuttle to **[Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8), [Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4)**: swim at sunset. |
-| **Day 87** | 🏊 Sunrise swim, then 🚌 via Managua to **León**. |
+| **Day 83** | ⛴️ Morning ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) (≤ 09:00) → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) → 🚌 **Granada** (≈ 3½–4½ h). 🌋 Evening: **[Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) at night** (night entry ≈ 16:30–20:00); any Managua-bound bus to the *[Entrada Volcán Masaya](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3)*. |
+| **Day 84** | 🚶 Early walk: the colonial grid, **[La Pólvora](https://www.google.com/maps?ftid=0x8f740ced47f22a79:0x9e2c1f8a4cfb9736)** and the **[Lake Nicaragua malecón](https://www.google.com/maps?ftid=0x8f740cb812fb2207:0x572905761ac01e81)** (best at sunset, but Day 83's evening goes to Masaya). Then 🚐 Coco Bay's shuttle to **[Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8), [Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4)**: swim at sunset. |
+| **Day 85** | 🏊 Sunrise swim, then 🚌 via Managua to **León**. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov (all beds rechecked on 2 Dec). ⚠️ = time-sensitive.
 
-**Beds** (Granada Day 85 → 86, 1 night; Laguna de Apoyo Day 86 → 87, 1 night)
+**Beds** (Granada Day 83 → 84, 1 night; Laguna de Apoyo Day 84 → 85, 1 night)
 
 | | Where | Total | Location | From Parque Central | Book |
 |---|---|---:|:---:|---|---|
@@ -56,10 +56,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), taxi to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), bus Rivas → Granada | **Day 85**, a morning ferry (≤ 09:00); ≈ 3½–4½ h | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
-| Evening | Managua-bound bus → *[Entrada Volcán Masaya](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3)*; park entry + compulsory ride up | **Day 85**, night entry ≈ 16:30–20:00 | ≈ C$30 bus + **$10** + ≈ $5 | at the gate |
-| Apoyo | [Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)'s daily shuttle Granada → Coco Bay (or a Masaya-bound bus + taxi) | Day 86 | shuttle + day pass ≈ $10–20 return (≈) | ask the hostel |
-| Out | Microbus Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)), then a León microbus or bus | **Day 87**, ≈ 3 h | ≈ $3–4 | see [León](leon.md) |
+| In | Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), taxi to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), bus Rivas → Granada | **Day 83**, a morning ferry (≤ 09:00); ≈ 3½–4½ h | ≈ $4–6 | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| Evening | Managua-bound bus → *[Entrada Volcán Masaya](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3)*; park entry + compulsory ride up | **Day 83**, night entry ≈ 16:30–20:00 | ≈ C$30 bus + **$10** + ≈ $5 | at the gate |
+| Apoyo | [Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)'s daily shuttle Granada → Coco Bay (or a Masaya-bound bus + taxi) | Day 84 | shuttle + day pass ≈ $10–20 return (≈) | ask the hostel |
+| Out | Microbus Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)), then a León microbus or bus | **Day 85**, ≈ 3 h | ≈ $3–4 | see [León](leon.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -69,7 +69,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Moyogalpa → San Jorge → Rivas → Granada, Day 85
+## 🚌 Getting here: Moyogalpa → San Jorge → Rivas → Granada, Day 83
 
 - **Ferry [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) → [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b):** 05:30, 06:00, 06:30 (lancha), 06:45, 07:00 (lancha), 09:00, 10:00, 11:00, 11:30, 12:30, 13:00 (lancha), 14:00, 15:00 (lancha), 16:00, 17:30 (≈ ometepeislandinfo.com).
 - **Taxi or colectivo** to the [Rivas terminal](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) (≈ C$20–40).
@@ -80,7 +80,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 All beds live-checked 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker (≈ $2–3 a night).**
 
-### ⭐ Pick (Granada, Day 85 → 86): De Boca en Boca
+### ⭐ Pick (Granada, Day 83 → 84): De Boca en Boca
 - **Unit:** a bed in the 4- or 10-bed mixed dorm (the 6-bed is $16).
 - **Price:** **$14 for 1 night on Booking** (✅ 2 Dec; breakfast included, free cancellation) vs $14 + 15 % tax on Hostelworld.
 - **Reviews:** Booking 9.2 (743; 1 % below 5), location **9.8**. HW **9.6 (2,094)**.
@@ -104,7 +104,7 @@ All beds live-checked 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally
 - **Same price, better spot:** [De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)'s private triple room, **$20** (location 9.8).
 - **Upgrade:** [Hotel Casa del Consulado](https://www.google.com/maps?ftid=0x8f740c94a1e31bf5:0x216ab03ccde5ff56), queen room with breakfast, location 9.7 (279 reviews), $49 for 1 night (2 Dec), on the square.
 
-### ⭐ Laguna de Apoyo, Day 86 → 87: Coco Bay - Laguna de Apoyo, dorm bed (v3 re-rank, 2 Dec)
+### ⭐ Laguna de Apoyo, Day 84 → 85: Coco Bay - Laguna de Apoyo, dorm bed (v3 re-rank, 2 Dec)
 - **Unit:** a bed in the 10-bed mixed dorm, breakfast included (pancakes and fruit). **$14 on Booking** (✅ 2 Dec; Hostelworld $14 a night + fees). The 8-bed dorm in a cabaña with its own bathroom is $17.
 - **Reviews:** Booking 8.9 (301 reviews; 8 % below 7, 4 of the newest 100), **location 9.6**. HW 9.6. No bed-bug, mould or party complaints in the newest 100 Booking or 21 Hostelworld reviews.
 - **Where:** right on the lake shore.
@@ -126,20 +126,20 @@ All beds live-checked 2 Dec. **Rule (user, 2 Dec, v3): location ≥ 9.0 (ideally
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFfZxuEptRGYTMPDzXaeYYYoFdo_Axl0J7MEdOx1AlA1DarOb7Ugs_fVVz3dGKBKUr5yGZH2dmF2mk2N_ZOIGVHhIQDEC14SiHYofjvWluZ4Y62nyI1gowxJpjKC8lVHQeJgA=w640-h400-p-k-no" width="100%" alt="Swimmers and kayaks on Laguna de Apoyo"><br><b><a href="https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4">Laguna de Apoyo</a></b> · overnight at Coco Bay · <a href="https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.918747,-86.036613&travelmode=driving">🚕 ≈ 9 min</a><br>A crater lake, thermally warm (~28 °C) and very clear (LP). Swim at sunset and sunrise.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-h34nRB4vMJEc7aoeAO4LdpC_Y85xQw4j9Mem-VYdg33RU0jf2-NK1vzbIRkda-ORw50s3cd6Eiv3WhCDjiMv3EB9_LuXw051uoD1xUFR1P176j8R0g35kD2k5XcU218yXXNc=w640-h400-p-k-no" width="100%" alt="Smoke and a red glow in Masaya's Santiago crater"><br><b><a href="https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08">Volcán Masaya at night</a></b> · <b>$10</b> + ≈ $5 ride up · <a href="https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9852778,-86.1608333&travelmode=driving">🚕 ≈ 44 min</a><br>A red glow deep in the Santiago crater. <b>Day 85</b> evening.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-h34nRB4vMJEc7aoeAO4LdpC_Y85xQw4j9Mem-VYdg33RU0jf2-NK1vzbIRkda-ORw50s3cd6Eiv3WhCDjiMv3EB9_LuXw051uoD1xUFR1P176j8R0g35kD2k5XcU218yXXNc=w640-h400-p-k-no" width="100%" alt="Smoke and a red glow in Masaya's Santiago crater"><br><b><a href="https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08">Volcán Masaya at night</a></b> · <b>$10</b> + ≈ $5 ride up · <a href="https://www.google.com/maps/dir/?api=1&origin=11.9314076,-86.0551712&destination=11.9852778,-86.1608333&travelmode=driving">🚕 ≈ 44 min</a><br>A red glow deep in the Santiago crater. <b>Day 83</b> evening.</td>
 <td width="50%" valign="top"></td>
 </tr>
 </table>
 
 **Free:** walk the colonial grid to the **[Lake Nicaragua malecón](https://www.google.com/maps?ftid=0x8f740cb812fb2207:0x572905761ac01e81)** at sunset; the [La Pólvora](https://www.google.com/maps?ftid=0x8f740ced47f22a79:0x9e2c1f8a4cfb9736) fortress area.
 
-**[Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4) (Day 86 → 87, an overnight):**
+**[Laguna de Apoyo](https://www.google.com/maps?ftid=0x8f740eedf46bb767:0x4bc7d2854d5b58f4) (Day 84 → 85, an overnight):**
 - A crater lake, thermally warm (~28 °C) and very clear (LP).
 - Hostel shuttles Granada ↔ Apoyo with a day pass at a lakeside hostel (e.g. [Paradiso](https://www.google.com/maps?ftid=0x8f740f205090fccd:0xe906e9b82248aafd), [Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)) ≈ $10–20 return (≈).
 - By bus: Granada → a Masaya-bound bus to the Apoyo turn-off + a taxi down.
 - **Free alternative:** the **[Catarina mirador](https://www.google.com/maps?ftid=0x8f740f0c08f5c523:0xe2f0ef8ea8751edb)** on the crater rim (LP).
 
-**[Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) at night (Day 85 evening, new 26 Nov):**
+**[Volcán Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) at night (Day 83 evening, new 26 Nov):**
 - Open daily, **night entry ≈ 16:30–20:00**.
 - **$10 for foreigners** plus ≈ $5 for the compulsory ride up from the gate (walking the road is banned).
 - **Getting there:** any Managua-bound bus from Granada to the *[Entrada Volcán Masaya](https://www.google.com/maps?ftid=0x8f7407201f44c605:0xd00b97c1d674be3)* (≈ C$30, 30–40 min).
@@ -165,7 +165,7 @@ Craft beer: check nearer the time.
 - **Very hot in the afternoon:** walk early and late.
 - **[Masaya](https://www.google.com/maps?ftid=0x8f7406c4641a9451:0xea7c8827d6d2c08) can close at short notice:** rangers close the road when gas levels rise.
 
-## 🚌 Leaving: Laguna de Apoyo / Granada → Managua → León, Day 87
+## 🚌 Leaving: Laguna de Apoyo / Granada → Managua → León, Day 85
 
 - **Microbus Granada → Managua ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e)),** ~1 h, ≈ C$40–60.
 - **León microbus or bus from Managua** ([UCA](https://www.google.com/maps?ftid=0x8f715566eab4a549:0x2ead63579f99144e) or [Mercado Israel Lewites](https://www.google.com/maps?ftid=0x8f715432770315cb:0xcc87bb4146b01261)), ~1½–2¼ h, ≈ C$55–80.

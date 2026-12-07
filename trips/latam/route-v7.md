@@ -1,0 +1,62 @@
+# Latin America route v7: fly into Santiago (6 Dec 2026)
+
+Part of the [LatAm itinerary](itinerary.md). v5's reasoning is in [route-v5-brainstorm.md](route-v5-brainstorm.md); this page records only what changed on 6 Dec and why.
+
+## What changed
+
+- **Entry:** Alaska award SEA → **Santiago (SCL)** on Wednesday, landing **Thursday 09:15** (the user's change, 6 Dec). **Day 1 = Thu 10 Dec 2026.** v5 flew into Rio on Day 0 (8 Dec).
+- **Day 1 → 10, new:**
+
+  | Days | Stop | How you get there |
+  |---|---|---|
+  | Day 1 → 2 | [Santiago](guides/santiago.md) (1 night) | lands SCL 09:15 |
+  | Day 2 → 3 | [Puerto Natales](guides/torres-del-paine.md) (1 night) | ✈ LATAM SCL 09:26 → PNT via Puerto Montt, $150 |
+  | Day 3 → 6 | **Torres del Paine W trek**, own tent (3 nights) | bus Natales → the park, 06:30–07:15 |
+  | Day 6 → 7 | Puerto Natales (1 night) | Grey boat + bus back |
+  | Day 7 → 10 | [Santiago](guides/santiago.md) (3 nights): Cajón del Maipo, Valparaíso | ✈ LATAM PNT 10:24 → SCL nonstop, $213 |
+  | Day 10 | ✈ to [Foz do Iguaçu](guides/foz-do-iguacu.md) | JetSMART SCL 05:49 → IGU nonstop, lands 08:50, $127 |
+
+- **From Foz on, nothing moves:** the same calendar dates as v5, so the live checks for Christmas in Montevideo, New Year in Córdoba and Carnaval in Panama still hold. Day numbers are 2 lower (Foz was Day 12, now Day 10; home is Day 92, Thu 11 Mar).
+- **Dropped:** the Rio–São Paulo corridor (Teresópolis, Rio, Ilha Grande, Paraty, São Paulo). Brazil stays on the route only at Iguaçu. The guides are kept as [alternatives](alternatives.md#decided-6-dec-2026-route-v7-fly-into-santiago).
+
+## Why Santiago, and why Patagonia first
+
+**Award space decided the date.** Alaska's 30k economy (or 60k business) seats to SCL existed only on Dec 6–9; nothing from Dec 10 to 20 (re-checked with the award calendar). Wednesday the 9th was the latest.
+
+**Weather by region** (share of days with ≥ 1 mm rain, Open-Meteo 2016–25; Titicaca and southern Peru use station normals):
+
+| Region | Dec | Jan | Feb | Mar |
+|---|---:|---:|---:|---:|
+| Central Chile (Santiago, Valparaíso) | 3 % | 2 % | 4 % | 3 % |
+| Atacama + Uyuni | 16 % | 33 % | 37 % | 18 % |
+| Chile's lakes (Pucón, Puerto Varas) | 35–39 % | 25–36 % | 25–32 % | 32–39 % |
+| Torres del Paine | ≈ 62 % | ≈ 62 % | ≈ 62 % | ≈ 62 % |
+| Uruguay | 28 % | 30 % | 35 % | 37 % |
+| Rio de Janeiro | 61 % | 67 % | 64 % | 57 % |
+
+- Santiago is dry all summer, so it can go anywhere. Torres del Paine is as wet in every month, so timing can't fix the weather there; what December does fix is **crowds and space**. Chile's holiday peak is January–February, and on 6 Dec the W still had pitches for the second week (Chileno was full 11–23 Dec).
+- The Andes (Atacama, Uyuni, Bolivia) stay where v5 had them, in January, ahead of the February rain peak; Central America stays in February, its driest month.
+
+**The route model** (`tools/route-optimizer/brainstorm_v7.py`, window 10 Dec → 12 Mar with a 12-day buffer; score = value of new places − expected wet days − peak-season days − distance):
+
+| Santiago-entry variant | Score | Notes |
+|---|---:|---|
+| Andes line (Santiago → Córdoba → NW Argentina → Atacama → Bolivia → Peru → Central America) | 7.3 | the model's best |
+| + Uruguay and Paraguay | 6.4 | |
+| Patagonia first (W trek, then the lakes) | 0.9 | penalised for the 62 % wet days and the 3,000 km detour |
+| + the Rio corridor | −3.6 | Rio's rain and the Christmas-holiday peak |
+
+- **v7 is not the model's top line**, on purpose. Rebuilding the route from scratch would have thrown away v5's live-checked holiday plan (Montevideo for Christmas, Córdoba for New Year: big cities with beds), every booked-out check and the Carnaval dates. Instead v7 keeps v5 from Iguaçu and uses the nine free days before Iguaçu for Chile.
+- **Those nine days:** the W trek is the one thing in them the model can't value, a bucket-list trek that will be fully booked in January. It costs ≈ $310 on the trek plus ≈ $363 in the two Natales flights. If the weather forecast or the pitches go wrong, the [fallbacks](alternatives.md#decided-6-dec-2026-route-v7-fly-into-santiago) are Chile's lakes or two more days in Santiago.
+- **JetSMART to Iguaçu** is the only nonstop (Day 10, $127, 3 h); LATAM via São Paulo is $240 and 8 h 50 or more. Flying to Argentina's side (IGR) via Buenos Aires starts at $233.
+
+## Book in this order (all prices checked 6 Dec)
+
+1. 🛂 **Brazil e-visa** (US$80.90, up to 10 business days; Iguaçu is Day 10). See the [book-first list](itinerary.md#book-these-first-they-sell-out-or-need-you).
+2. ⛺ **The W campsites**: Las Torres **Central, own-tent pitch** for the first trek night (**1 left** on 6 Dec), then Vertice **Paine Grande** own-tent pitches for the next two nights (30 and 12 left). Details and links in the [Torres del Paine guide](guides/torres-del-paine.md).
+3. ✈ **SCL → Puerto Natales** (Day 2) and **Puerto Natales → SCL** (Day 7), LATAM.
+4. ✈ **JetSMART SCL → Iguaçu** (Day 10), with the cabin bag added.
+5. 🎟️ **Torres del Paine park pass** (CLP 48,500), online at pasesparques.cl.
+6. The beds in [Santiago](guides/santiago.md) and [Puerto Natales](guides/torres-del-paine.md).
+
+Everything after Iguaçu is in the itinerary's [book-first list](itinerary.md#book-these-first-they-sell-out-or-need-you), unchanged from v5.

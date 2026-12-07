@@ -2,11 +2,11 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Gerardo de Rivas (Chirripó)](san-gerardo-de-rivas.md) · [Monteverde](monteverde.md) →
 
-> **Stop 26 · Day 71 → 73 · 2 nights**<br>
+> **Stop 23 · Day 69 → 71 · 2 nights**<br>
 > 🏞️ Pacific beach town by the ["whale's tail" sandbar](https://www.google.com/maps?ftid=0x8fa15802839d8413:0x554a95f2982d2a91) of [Marino Ballena](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9), with jungle waterfalls in the hills behind<br>
 > 🛏️ **[Karandi Hostel](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce)**, a bed in a 4-bed mixed dorm, $24 for 2 nights (✅ 2 Dec, location 9.0), 17 min on foot from the [national park entrance](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9); no bed curtains (the [Ballena Oasis studio](https://www.google.com/maps?ftid=0x8fa15794d8b97ff7:0xda988c41c3c44d1c) is the private option, +$31)<br>
-> 🚌 **In:** from San Gerardo via [San Isidro](https://www.google.com/maps?ftid=0x8fa14eec8040602f:0x9a957f4d51c197ca) (Grupo Blanco), Day 71 · **Out:** 05:15 Grupo Blanco to [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), on to Monteverde, Day 73<br>
-> ↳ **Plan B (no Chirripó permit):** in from [Bocas del Toro](bocas-del-toro.md) on Day 70 (✅ Tracopa [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) 13:20 → Uvita 16:30), with a 3rd night here, Day 70 → 71, at [Karandi](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce) ([$12](https://www.booking.com/hotel/cr/karandi-hostel.html?checkin=2027-02-15&checkout=2027-02-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), ✅ 2 Dec)
+> 🚌 **In:** from San Gerardo via [San Isidro](https://www.google.com/maps?ftid=0x8fa14eec8040602f:0x9a957f4d51c197ca) (Grupo Blanco), Day 69 · **Out:** 05:15 Grupo Blanco to [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), on to Monteverde, Day 71<br>
+> ↳ **Plan B (no Chirripó permit):** in from [Bocas del Toro](bocas-del-toro.md) on Day 68 (✅ Tracopa [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac3921f5aaab:0xa6e0a4011aaba0fa) 13:20 → Uvita 16:30), with a 3rd night here, Day 68 → 69, at [Karandi](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce) ([$12](https://www.booking.com/hotel/cr/karandi-hostel.html?checkin=2027-02-15&checkout=2027-02-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), ✅ 2 Dec)
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPhc6dPtbF1hQ-RhbFIUbjAOMmiai-gI2vAfLKuxJGJtKC0IpkDKuEFIZ_ph_qpf8k-iUnmtpTphOZ19KzvkTsIXD7N1e8dw_is7_1oAN-cVJjEtcoK615_uQNY5DUdzGobyfS_sgA1Cwz=w1200-h360-p-k-no" alt="Aerial view of the Punta Uvita sandbar, the whale's tail of Marino Ballena" width="100%">
 
@@ -30,15 +30,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 71** | 🚌 **06:30** Hernández Solís San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) (≈ 07:20) → **Grupo Blanco 09:00** → Uvita ≈ 11:00 (no taxi now). 🐋 Afternoon: **[Marino Ballena](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9)** and the [whale's tail](https://www.google.com/maps?ftid=0x8fa15802839d8413:0x554a95f2982d2a91) ([AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/punta-ballenas): 3.5 km return, +9 m) on the falling tide, ≈ 14:30–16:00 (low ≈ **16:25** on 16 Feb, ± 1 h; the park closes at 16:00, so you may not get the full sand bar). |
-| **Day 72** | 🥾 **[Nauyaca Waterfalls](https://www.google.com/maps?ftid=0x8fa15ba03ead8717:0xd5d6ac59d475f34f)** (half day; 06:00 bus, entry until 14:00; [AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/nauyaca-falls): 9.7 km return, +418 m). **[Catarata Uvita](https://www.google.com/maps?ftid=0x8fa157a63b503e57:0x9762e0d305b5270e)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/catarata-esmeralda-uvita): 0.8 km return, +32 m) is ≈ 8 min by taxi from the hostel (55 min on foot). Today's low tide (≈ 17:15 on 17 Feb) comes even later after the park closes, so the whale's tail is an arrival-day job. |
-| **Day 73** | 🚕 ≈ 3 min to the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921) (book the taxi the night before; 28 min on foot with the bag is too far), then 🚌 **05:15** Grupo Blanco to [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) and on to Monteverde (a long day). |
+| **Day 69** | 🚌 **06:30** Hernández Solís San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) (≈ 07:20) → **Grupo Blanco 09:00** → Uvita ≈ 11:00 (no taxi now). 🐋 Afternoon: **[Marino Ballena](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9)** and the [whale's tail](https://www.google.com/maps?ftid=0x8fa15802839d8413:0x554a95f2982d2a91) ([AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/punta-ballenas): 3.5 km return, +9 m) on the falling tide, ≈ 14:30–16:00 (low ≈ **16:25** on 16 Feb, ± 1 h; the park closes at 16:00, so you may not get the full sand bar). |
+| **Day 70** | 🥾 **[Nauyaca Waterfalls](https://www.google.com/maps?ftid=0x8fa15ba03ead8717:0xd5d6ac59d475f34f)** (half day; 06:00 bus, entry until 14:00; [AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/nauyaca-falls): 9.7 km return, +418 m). **[Catarata Uvita](https://www.google.com/maps?ftid=0x8fa157a63b503e57:0x9762e0d305b5270e)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/catarata-esmeralda-uvita): 0.8 km return, +32 m) is ≈ 8 min by taxi from the hostel (55 min on foot). Today's low tide (≈ 17:15 on 17 Feb) comes even later after the park closes, so the whale's tail is an arrival-day job. |
+| **Day 71** | 🚕 ≈ 3 min to the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921) (book the taxi the night before; 28 min on foot with the bag is too far), then 🚌 **05:15** Grupo Blanco to [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) and on to Monteverde (a long day). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 71 → 73, 2 nights)
+**Beds** (Day 69 → 71, 2 nights)
 
 | | Where | Total | Location | From the Costanera bus stop | Book |
 |---|---|---:|:---:|---|---|
@@ -53,9 +53,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Hernández Solís** · San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) | **Day 71 06:30** → ≈ 07:20 (Mon–Sat; also 11:00, 16:00) | ≈ ₡1,000 ($2.25) | cash on board |
+| In | **Hernández Solís** · San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) | **Day 69 06:30** → ≈ 07:20 (Mon–Sat; also 11:00, 16:00) | ≈ ₡1,000 ($2.25) | cash on board |
 | In | **Grupo Blanco** · [San Isidro](https://www.google.com/maps?ftid=0x8fa14eec8040602f:0x9a957f4d51c197ca) → Uvita, direct | **09:00** → ≈ 11:00 (or 16:00 → ~18:00) | ≈ ₡2,500 ($5.60) | cash on board |
-| Out | **Grupo Blanco** · Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) | **Day 73 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | the full leg is in the [Monteverde guide](monteverde.md) |
+| Out | **Grupo Blanco** · Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) | **Day 71 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | the full leg is in the [Monteverde guide](monteverde.md) |
 | Tides | Uvita tide table (the whale's tail needs low tide) | check a week before | free | [tablademareas.com](https://tablademareas.com/cr/costa-oceano-pacifico/uvita) |
 
 <details><summary>How to read these tables</summary>
@@ -66,13 +66,13 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: San Gerardo → San Isidro → Uvita, Day 71
+## 🚌 Getting here: San Gerardo → San Isidro → Uvita, Day 69
 
 - **San Gerardo → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41):** Hernández Solís **06:30** (also 11:00 and 16:00; Mon–Sat ✅ hernandezsolis.com, read 27 Nov) → San Isidro ≈ 07:20 (40–50 min, ≈ ₡1,000). San Gerardo got an extra night on 27 Nov, so you leave the morning after the descent and no taxi is needed.
 - **Grupo Blanco direct San Isidro → Uvita, 09:00** (or 16:00; ~2 h, ≈ ₡2,500 / $5.60) → Uvita ≈ 11:00. It leaves from the [Grupo Blanco terminal](https://www.google.com/maps?ftid=0x8fa14eec8040602f:0x9a957f4d51c197ca) on Calle 5, 2 min on foot from [Tracopa](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5).
 - **Or:** San Isidro → Dominical (05:00, 09:00, 13:30, 15:30) and the frequent Dominical → Uvita local bus (20 min).
 - **Sources:** ≈ perezzeledon.com bus page (updated 18 Nov 2026) + uvita.info. Pay cash on board.
-- **To the bed:** [Karandi](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce) is 🚶 28 min (2.1 km) from the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921), too far with the big bag, so take a taxi for that last stretch inside town (≈ 3 min, [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1562502,-83.7396656&travelmode=driving)). Same for the 05:15 bus on Day 73: book the taxi the night before.
+- **To the bed:** [Karandi](https://www.google.com/maps?ftid=0x8fa1579c57336ff5:0x14e4ab491401b5ce) is 🚶 28 min (2.1 km) from the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921), too far with the big bag, so take a taxi for that last stretch inside town (≈ 3 min, [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1562502,-83.7396656&travelmode=driving)). Same for the 05:15 bus on Day 71: book the taxi the night before.
 - **Total ≈ $8**, ≈ 4½ h (06:30 → 11:00).
 
 ## 🛏️ Where to sleep
@@ -83,7 +83,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. [Cascada Verde](https://www.goo
 
 ### ⭐ Pick (ranking v3, 2 Dec): Karandi Hostel
 - **Room:** bed in a 4-bed mixed dorm. The "16-bed" listing is really four 4-bed apartments, each with a small balcony (Hostelworld, Apr 2026).
-- **Price:** **$24 for 2 nights on Booking** ([book](https://www.booking.com/hotel/cr/karandi-hostel.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); ✅ 2 Dec; one rate, free cancellation, no prepayment). Plan B night (Day 70 → 71): **$12**. Hostelworld is dearer ($15.75 a night).
+- **Price:** **$24 for 2 nights on Booking** ([book](https://www.booking.com/hotel/cr/karandi-hostel.html?checkin=2027-02-16&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); ✅ 2 Dec; one rate, free cancellation, no prepayment). Plan B night (Day 68 → 69): **$12**. Hostelworld is dearer ($15.75 a night).
 - **Reviews:** Booking 8.7 (309; **3% below 7**; 7 of the newest 100), cleanliness 8.8, location **9.0**; bullets "spotless sleeping areas with daily housekeeping" (16) and "large, tidy, well-equipped outdoor cooking area" (14). Hostelworld 8.1 (661).
 - **Where:** Calle La Curinga in Bahía, 🚶 17 min (1.2 km) from the [park's Uvita entrance](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9) and 🚶 10 min from the studio, but 🚶 28 min (2.1 km) from the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921), so take a taxi for the last stretch with the bag (≈ 3 min, [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1562502,-83.7396656&travelmode=driving)).
 - **Atmosphere:** quiet garden hostel ("very calm and peaceful, not the best place to party", Hostelworld); wildlife in the garden; open-air kitchen and common area.
@@ -92,7 +92,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. [Cascada Verde](https://www.goo
 
 ### Backup (private, the v2 pick, +$31): Ballena Oasis Homes
 - **Unit:** a whole studio ("One-Bedroom Apartment"): bedroom, own bathroom, A/C, a kitchenette with a plug-in hob, rice cooker and fridge, and a balcony or terrace.
-- **Price:** **$55 for 2 nights on Booking** (✅ 2 Dec). Plan B night (Day 70 → 71): $27.
+- **Price:** **$55 for 2 nights on Booking** (✅ 2 Dec). Plan B night (Day 68 → 69): $27.
 - **Reviews:** Booking 9.1 (128; 2% below 7), location **9.5** ("central and quiet, within a 10-minute walk to the beach and national park").
 - **Where:** in Bahía, 🚶 11 min (800 m) from the [park's Uvita entrance](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9), but 🚶 28 min (2.1 km) from the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921), so take a taxi in (≈ 5 min, [route](https://www.google.com/maps/dir/?api=1&origin=9.1711447,-83.7387852&destination=9.1591101,-83.7438812&travelmode=driving)).
 - **Atmosphere:** no hostel common room: a garden with fruit trees, hammocks and birds ("perfect for chilling in the hammock", Jun 2026) and your own terrace. Worth the +$31 only if you want your own room and A/C.
@@ -101,7 +101,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. [Cascada Verde](https://www.goo
 
 ### Curtains option (+$66): Yuli Hotel
 - **Room:** bed in a 6-bed mixed dorm with its own bathroom and A/C.
-- **Price:** **$90 for 2 nights on Booking** (✅ 2 Dec; a second rate is $99). Plan B night (Day 70 → 71): $47. Hostelworld is dearer (≈ $60/night).
+- **Price:** **$90 for 2 nights on Booking** (✅ 2 Dec; a second rate is $99). Plan B night (Day 68 → 69): $47. Hostelworld is dearer (≈ $60/night).
 - **Reviews:** Booking 8.7 (1,354; 11.6% below 7), location **9.3** ("a short walk to the national park entrance, beaches and restaurants", 115 mentions); Hostelworld 100% (39).
 - **Where:** in Bahía, ≈ 450 m from the [park's Uvita entrance](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9) (the whale's tail walk), but 🚶 32 min (2.4 km) from the [Costanera bus stop](https://www.google.com/maps?ftid=0x8fa157a2fcb7238d:0xc22aabc298db8921), so take a taxi in (≈ 5 min).
 - **Checks:**
@@ -148,7 +148,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. [Cascada Verde](https://www.goo
 - **[Parque Nacional Marino Ballena](https://www.google.com/maps?ftid=0x8fa15775aed4ed85:0xf6425ef4076a9af9):** **$6 + 13 % IVA (≈ $6.78)**, daily 07:00–16:00 ✅ sinac.go.cr park page (entrances Uvita, Colonia, Ballena, Piñuela). Walk the **[Punta Uvita "whale's tail" tombolo](https://www.google.com/maps?ftid=0x8fa15802839d8413:0x554a95f2982d2a91) only at low tide** ([AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/punta-ballenas)): it is sand and rock exposed by the tide (tides below).
 - **Tides for the whale's tail (≈, not a published table):**
   - No free tide table for Feb 2027 loaded from here. Estimate from tablademareas.com's Uvita reading (full moon 24 Nov 2026: low tides 07:55 and 20:05) shifted by moon age.
-  - Low tide ≈ **15:35 on Mon 15 Feb 2027, 16:25 on Tue 16 Feb, 17:15 on Wed 17 Feb, ≈ 18:05 on Thu 18 Feb** (± 1 h; estimated 27 Nov). Tides follow the calendar, not the trip days: with the stay on **Day 71 → 73** (16–18 Feb at the current anchor) **no low tide falls inside park hours** (07:00–16:00). The best is the arrival afternoon: go out ≈ 14:30–16:00 on the falling tide, 30–110 min before low, and turn back if the sand bar is still under water. If the trip slips a day earlier, the 15:35 low lands on arrival day. The morning lows (≈ 03:10–04:55) are before the park opens.
+  - Low tide ≈ **15:35 on Mon 15 Feb 2027, 16:25 on Tue 16 Feb, 17:15 on Wed 17 Feb, ≈ 18:05 on Thu 18 Feb** (± 1 h; estimated 27 Nov). Tides follow the calendar, not the trip days: with the stay on **Day 69 → 71** (16–18 Feb at the current anchor) **no low tide falls inside park hours** (07:00–16:00). The best is the arrival afternoon: go out ≈ 14:30–16:00 on the falling tide, 30–110 min before low, and turn back if the sand bar is still under water. If the trip slips a day earlier, the 15:35 low lands on arrival day. The morning lows (≈ 03:10–04:55) are before the park opens.
   - These are **near neap tides** (first quarter is 14 Feb, full moon 20 Feb), so the lows are shallower and the tombolo is less exposed than at springs: walk out within an hour of low tide and turn back as it rises.
   - Check tablademareas.com/cr/costa-oceano-pacifico/uvita a week before.
 - **[Catarata Uvita](https://www.google.com/maps?ftid=0x8fa157a63b503e57:0x9762e0d305b5270e)** (Uvita waterfall, natural slide and pool, 15 min walk above town; small community fee ≈ ₡2,000–3,000; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/catarata-esmeralda-uvita)).
@@ -174,7 +174,7 @@ Live-checked on 24 Nov; the beds again on 2 Dec. [Cascada Verde](https://www.goo
 - **Uvita is spread out** (LP: "not a walkable town"): the beach is ~3 km from the highway.
 - **Buy colones in San Isidro.**
 
-## 🚌 Leaving: Uvita → Quepos → Puntarenas → Monteverde, Day 73
+## 🚌 Leaving: Uvita → Quepos → Puntarenas → Monteverde, Day 71
 
 - **Uvita 05:15 → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) ~07:15** (Grupo Blanco), then Quepos → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) and the Transmonteverde bus up to Santa Elena; ~11–12 h door to door, ≈ $15.
 - The full timetable and the shuttle alternative are in the [Monteverde guide](monteverde.md).

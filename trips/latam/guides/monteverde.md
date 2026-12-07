@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Uvita](uvita.md) · [La Fortuna / Arenal](la-fortuna.md) →
 
-> **Stop 27 · Day 73 → 75 · 2 nights**<br>
+> **Stop 24 · Day 71 → 73 · 2 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal<br>
 > 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in an 8-bed mixed dorm with privacy curtains, $43 for 2 nights (location 9.7, ✅ 2 Dec)<br>
-> 🚌 **In:** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → Puntarenas → Santa Elena, Day 73 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 75 08:00
+> 🚌 **In:** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → Puntarenas → Santa Elena, Day 71 (~11–12 h) · **Out:** jeep-boat-jeep to La Fortuna, Day 73 08:00
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGvQ0r7-N2u7WFd8k2tWQfCM52ZF02PP1qSYSdx31e1xj6Uk65Jaix1tOM5MCCVnIHnhY5X7d9NnqenS-IhRjbD2Ejm5Eiz5lJP33nQkpctiDvE8iYrICXWsO5R9qOh3oZOcZLhOModGsD=w1200-h360-p-k-no" alt="Mist in the canopy of the Santa Elena cloud forest" width="100%">
 
@@ -29,15 +29,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 73** | 🚌 **05:15** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), **07:30** → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), **13:20 Transmonteverde** → Santa Elena ~16:30. Book the jeep-boat-jeep the day you arrive. |
-| **Day 74** | 🥾 **07:00 [Reserva Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/sendero-del-bajo-sendero-encantado): 4.7 km loop, +186 m) for birds and fewer people. Then the free **Ficus tree** and **[Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66)** (a view toward Arenal on clear days; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/sendero-cerro-amigos): 5.3 km return, +417 m). |
-| **Day 75** | 🚐 **08:00 jeep-boat-jeep** to La Fortuna. |
+| **Day 71** | 🚌 **05:15** Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3), **07:30** → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), **13:20 Transmonteverde** → Santa Elena ~16:30. Book the jeep-boat-jeep the day you arrive. |
+| **Day 72** | 🥾 **07:00 [Reserva Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/sendero-del-bajo-sendero-encantado): 4.7 km loop, +186 m) for birds and fewer people. Then the free **Ficus tree** and **[Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66)** (a view toward Arenal on clear days; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/sendero-cerro-amigos): 5.3 km return, +417 m). |
+| **Day 73** | 🚐 **08:00 jeep-boat-jeep** to La Fortuna. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 73 → 75, 2 nights)
+**Beds** (Day 71 → 73, 2 nights)
 
 | | Where | Total | Location | From the Santa Elena bus stop | Book |
 |---|---|---:|:---:|---|---|
@@ -52,10 +52,10 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Grupo Blanco** · Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) | **Day 73 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | on the bus |
+| In | **Grupo Blanco** · Uvita → [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) | **Day 71 05:15** → ~07:15 | ≈ ₡1,745 ($3.90) | on the bus |
 | In | **Transportes Quepos–Puntarenas** · [Quepos](https://www.google.com/maps?ftid=0x8fa173bff3b8670b:0x91b4f7bc7b71bfb3) → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) | **07:30** → ~10:30 | ₡2,965 ($6.64) | tqpcr.com |
 | ⚠️ In | **Transmonteverde route 625** · Puntarenas → Santa Elena | **13:20** (via Guacimal) → ~16:30 | ≈ ₡2,700–3,900 ($6–9) | [Transmonteverde](https://transmonteverde.com/) (seats sold online) |
-| Out | **Green Road** jeep-boat-jeep · Santa Elena → La Fortuna | **Day 75 08:00** | $45 | greenroadcr.com, details in the [La Fortuna guide](la-fortuna.md) |
+| Out | **Green Road** jeep-boat-jeep · Santa Elena → La Fortuna | **Day 73 08:00** | $45 | greenroadcr.com, details in the [La Fortuna guide](la-fortuna.md) |
 | Sight | [Reserva Bosque Nuboso Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9) | no booking needed for self-guided walks | ₡10,000 ($22.40) | [reservasantaelena.org](https://reservasantaelena.org/) |
 
 <details><summary>How to read these tables</summary>
@@ -66,7 +66,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: Uvita → Quepos → Puntarenas → Santa Elena, Day 73
+## 🚌 Getting here: Uvita → Quepos → Puntarenas → Santa Elena, Day 71
 
 A long day: ~11–12 h door to door, ≈ $15.
 
@@ -110,7 +110,7 @@ Live-checked on 24 Nov; OutBox Inn again on 2 Dec. **Rule (user, 2 Dec): Booking
 
 ### Private alt (location first, since 27 Nov): Mi Casa Su Casa
 - Economy double in a guesthouse · Booking location **9.4** (score 9.4, 243 reviews, 3 % below 7) · **$135 for 2 nights** ✅ 2 Dec (room table) · [Booking.com](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-02-18&checkout=2027-02-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · 1.2 km north-east of the bus stop (🚶 21 min, taxi ≈ 4 min).
-- ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ (whole 1-bedroom apartment with kitchen, location 9.6, $125): **sold out for Day 73 → 75** ✅ 27 Nov (still $126 for Day 80 → 82).
+- ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ (whole 1-bedroom apartment with kitchen, location 9.6, $125): **sold out for Day 71 → 73** ✅ 27 Nov (still $126 for Day 78 → 80).
 - **Value private (2 Dec): [Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)**, a double with private bathroom, **$66 for 2 nights** on Booking. Location **9.1**, score 8.7 (450; 8% below 7), 3 min from the bus stop. "Large, clean, modern, well-equipped shared kitchen" (48 mentions); thin walls and wind noise (26).
 - **Cheaper on Hostelworld:** [Pension Santa Elena](https://www.google.com/maps?ftid=0x8fa01bd05adab8a9:0x3020601e166a1f07) double, shared bath, $60.90 (centre, but 14.8 % < 7).
 
@@ -150,7 +150,7 @@ Live-checked on 24 Nov; OutBox Inn again on 2 Dec. **Rule (user, 2 Dec): Booking
 - **Cold, windy nights** (~15 °C) in February; bring a fleece.
 - **Book the jeep-boat-jeep** (next leg) the day you arrive.
 
-## 🚐 Leaving: jeep-boat-jeep to La Fortuna, Day 75
+## 🚐 Leaving: jeep-boat-jeep to La Fortuna, Day 73
 
 - Hotel pickup in Santa Elena → jeep to [Lake Arenal](https://www.google.com/maps?ftid=0x8fa00445d4aa989b:0x8a2f8115437b0e4d) → boat across → jeep to La Fortuna, ~3½–4 h. **Green Road shared 08:00, $45.**
 - Prices, the 14:00 departure and the cheaper hostel deals are in the [La Fortuna guide](la-fortuna.md).

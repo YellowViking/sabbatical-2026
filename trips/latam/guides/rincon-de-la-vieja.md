@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna / Arenal](la-fortuna.md) · [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) →
 
-> **Stop 29 · Day 78 → 80 · 2 nights**<br>
+> **Stop 26 · Day 76 → 78 · 2 nights**<br>
 > 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)<br>
 > 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ 2 Dec, location 9.5)<br>
-> 🚌 **In:** La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, Day 78 · **Out:** bus to the Nicaraguan border, Day 80
+> 🚌 **In:** La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, Day 76 · **Out:** bus to the Nicaraguan border, Day 78
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqj1Pap7uwjknMvXUBRXk34BPZkW1XMxEac1YcjgBMmV1vViSKB54mdhoVu7rBq7DXNwdqEOTUVOplkRuvTCxVthcehrpIq8uQh7Kfo-CX-3QHnqKZkqgfqiOpKK2EebU2s0Gqtg=w1200-h360-p-k-no" alt="A mud pool and dry forest in Rincón de la Vieja National Park" width="100%">
 
@@ -29,15 +29,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 78** | 🚌 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
-| **Day 79** | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090).** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m), then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja): 10.1 km return, +339 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m). Carry 3 L of water. |
-| **Day 80** | 🚌 Bus to the Nicaraguan border; pay the **$8 exit tax online** first. |
+| **Day 76** | 🚌 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
+| **Day 77** | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090).** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m), then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja): 10.1 km return, +339 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m). Carry 3 L of water. |
+| **Day 78** | 🚌 Bus to the Nicaraguan border; pay the **$8 exit tax online** first. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 78 → 80, 2 nights)
+**Beds** (Day 76 → 78, 2 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -49,9 +49,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (no direct bus) | **Day 78**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
-| ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 79** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
-| Park | Round-trip shuttle Liberia → the park gate | Day 79, leave by 07:00 | ≈ $25–40 | Liberia hostels/agencies |
+| In | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (no direct bus) | **Day 76**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
+| ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 77** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
+| Park | Round-trip shuttle Liberia → the park gate | Day 77, leave by 07:00 | ≈ $25–40 | Liberia hostels/agencies |
 | ⚠️ Out | **Costa Rica land exit tax** | online, before leaving Liberia | $8 | see the [San Juan del Sur guide](san-juan-del-sur.md) |
 
 <details><summary>How to read these tables</summary>
@@ -62,7 +62,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: La Fortuna → Tilarán → Cañas → Liberia, Day 78
+## 🚌 Getting here: La Fortuna → Tilarán → Cañas → Liberia, Day 76
 
 No direct bus.
 - **La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) (Transpisa):** weekdays **08:00**, 12:15, 17:30; ≈ 2–2¾ h, ≈ ₡3,500 / $7.80 (times ≈ yoviajocr.com, read 27 Nov for a weekday).
@@ -75,7 +75,7 @@ No direct bus.
 
 ## 🛏️ Where to sleep
 
-**Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 80) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
+**Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 78) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
 
 All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does.
 
@@ -110,7 +110,7 @@ All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booki
 </tr>
 </table>
 
-- **[Parque Nacional Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (Day 79): **$15 + IVA ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's SICORE (no cash or card at the gate; LP).
+- **[Parque Nacional Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (Day 77): **$15 + IVA ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's SICORE (no cash or card at the gate; LP).
   - The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m): mud pots, fumaroles, the Volcancito.
   - Then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** trail (10.1 km return, +339 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja)) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m).
   - The crater trail is closed (active volcano; hike backlog + LP).
@@ -136,7 +136,7 @@ All live-checked on 24 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booki
 - **Guanacaste in February is hot and dry** (low 30s °C): start early, carry 3 L of water.
 - ⚠️ Pay the **CR land exit tax ($8) online** before leaving Liberia (stop 32).
 
-## 🚌 Leaving: Liberia → the Nicaraguan border, Day 80
+## 🚌 Leaving: Liberia → the Nicaraguan border, Day 78
 
 - The cheap bus to the border leaves from Liberia. Times, the border crossing and the onward leg are in the [San Juan del Sur guide](san-juan-del-sur.md).
 - Pay the **$8 land exit tax online** first.

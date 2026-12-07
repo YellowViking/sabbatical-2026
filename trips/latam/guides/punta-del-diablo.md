@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 > ⏸️ **Dropped 4 Dec.** Christmas is now in [Montevideo](montevideo.md) (a big city with plenty of beds), and Uruguay's east coast is out of the plan. This guide is kept as an alternative; its days and prices are from the old plan and haven't been rechecked.
 
-> **Dropped 4 Dec (was Stop 9) · Day 20 → 21 · 1 night · New Year week (peak)**<br>
+> **Dropped 4 Dec (was Stop 9) · Day 18 → 19 · 1 night · New Year week (peak)**<br>
 > 🏞️ A fishing village turned surf town on the Atlantic, next to Santa Teresa National Park; first night in Uruguay<br>
 > 🛏️ **[Pueblo Arriba Hostel](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49)**, a bed in an 8-bed mixed dorm, $30 (location 9.1; 🚕 5 min or a summer shuttle van from the bus terminal)<br>
 > 🚌 **In:** Planalto night bus to Chuí (09:00), border on foot, COT 11:30 Chuy → Punta del Diablo 12:15 · **Out:** Rutas del Sol 09:20 → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee), then 13:30 → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30
@@ -23,9 +23,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 | Day | Plan |
 |---|---|
-| **Day 19** | 🚌 **Planalto 23:30** night bus from Porto Alegre (see the [Porto Alegre guide](porto-alegre.md)). |
-| **Day 20** | Chuí 09:00. 🛂 Brazilian exit stamp, walk over the border avenue, 🚌 **COT 11:30** [Chuy](https://www.google.com/maps?ftid=0x950cdffbcc17e795:0xc97c60fc64116724) → Uruguayan entry stamp at [Migración](https://www.google.com/maps?ftid=0x9574bb342f4983b9:0xd5882c57bec83fbc) → Punta del Diablo 12:15. 🚕 Taxi or summer shuttle van from the terminal (5 min) and drop the pack at [Pueblo Arriba](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49). Afternoon: 🌳 **[Santa Teresa National Park](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4)** and [fort](https://www.google.com/maps?ftid=0x950d1dcb7cbb5fad:0xa812dbb5abe809) (COT 14:05, back 17:05 or 18:50) **or** the beach walk north on [Playa Grande](https://www.google.com/maps?ftid=0x95732d146ce495cb:0xba2a0dfb7f1f5b26). 🌅 Sunset at the [fishermen's point](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67), buñuelos de algas. |
-| **Day 21** | Early swim at [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) (10 min on foot). 🚕 Taxi to the terminal (book it the evening before), then 🚌 **Rutas del Sol 09:20 → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00**, then **13:30 → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30** and the 4x4 truck into [Cabo Polonio](cabo-polonio.md). |
+| **Day 17** | 🚌 **Planalto 23:30** night bus from Porto Alegre (see the [Porto Alegre guide](porto-alegre.md)). |
+| **Day 18** | Chuí 09:00. 🛂 Brazilian exit stamp, walk over the border avenue, 🚌 **COT 11:30** [Chuy](https://www.google.com/maps?ftid=0x950cdffbcc17e795:0xc97c60fc64116724) → Uruguayan entry stamp at [Migración](https://www.google.com/maps?ftid=0x9574bb342f4983b9:0xd5882c57bec83fbc) → Punta del Diablo 12:15. 🚕 Taxi or summer shuttle van from the terminal (5 min) and drop the pack at [Pueblo Arriba](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49). Afternoon: 🌳 **[Santa Teresa National Park](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4)** and [fort](https://www.google.com/maps?ftid=0x950d1dcb7cbb5fad:0xa812dbb5abe809) (COT 14:05, back 17:05 or 18:50) **or** the beach walk north on [Playa Grande](https://www.google.com/maps?ftid=0x95732d146ce495cb:0xba2a0dfb7f1f5b26). 🌅 Sunset at the [fishermen's point](https://www.google.com/maps?ftid=0x95732dbca4e40137:0xdf7cb972b9e4ec67), buñuelos de algas. |
+| **Day 19** | Early swim at [Playa del Rivero](https://www.google.com/maps?ftid=0x95732dc2e6f2ee8b:0x1f05aa135cd9763c) (10 min on foot). 🚕 Taxi to the terminal (book it the evening before), then 🚌 **Rutas del Sol 09:20 → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00**, then **13:30 → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30** and the 4x4 truck into [Cabo Polonio](cabo-polonio.md). |
 
 ## 🔖 Book (one click)
 
@@ -33,7 +33,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 
 **Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk from where you arrive (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints). Then the cheapest bed wins. Bed curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** No dorm here has curtains. [Mar de Fondo](https://www.google.com/maps?ftid=0x95732d90822cad85:0xe9e27c7586034aa5)'s dorm is $4 cheaper and better placed, but a Feb 2026 review reports bed bugs in that 4-bed dorm, so the pick is **[Pueblo Arriba](https://www.google.com/maps?ftid=0x95732d9e7b13f925:0xbb88b68171022d49)'s 8-bed dorm**. Mar de Fondo's double, the pick under the old curtain rule, stays as the private option.
 
-**Beds** (Day 20 → 21, 1 night)
+**Beds** (Day 18 → 19, 1 night)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -48,13 +48,13 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | 🚌 **Planalto** · Porto Alegre → Chuí | **Day 19 23:30 → Day 20 09:00** | R$267.95 (≈ $45) convencional | [ClickBus](https://www.clickbus.com.br/onibus/porto-alegre-rs/chui-rs?departureDate=2026-12-26) |
-| In | 🚌 **COT** · [Chuy](https://www.google.com/maps?ftid=0x950cdffbcc17e795:0xc97c60fc64116724) → Punta del Diablo (via [Migración](https://www.google.com/maps?ftid=0x9574bb342f4983b9:0xd5882c57bec83fbc) and [Santa Teresa](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4)) | **Day 20 11:30 → 12:15** (also Cynsa 10:15 → 11:30, Rutas del Sol 12:45 → 13:50) | ≈ UYU 200 (≈ $5) | at the Chuy terminal · [COT timetable](https://www.cot.com.uy/horarios-y-tarifas) |
-| Out | 🚌 **Rutas del Sol** · Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) | **Day 21 09:20 → 11:00** (or Cynsa 11:30 → 13:00) | ≈ | [Rutas del Sol](https://www.rutasdelsol.com.uy/rutas-horarios) |
-| Out | 🚌 **Rutas del Sol** · [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) (the 10:10 from Montevideo, via La Paloma) | **Day 21 13:30 → 14:30** | ≈ | [Rutas del Sol](https://www.rutasdelsol.com.uy/rutas-horarios) |
+| In | 🚌 **Planalto** · Porto Alegre → Chuí | **Day 17 23:30 → Day 18 09:00** | R$267.95 (≈ $45) convencional | [ClickBus](https://www.clickbus.com.br/onibus/porto-alegre-rs/chui-rs?departureDate=2026-12-26) |
+| In | 🚌 **COT** · [Chuy](https://www.google.com/maps?ftid=0x950cdffbcc17e795:0xc97c60fc64116724) → Punta del Diablo (via [Migración](https://www.google.com/maps?ftid=0x9574bb342f4983b9:0xd5882c57bec83fbc) and [Santa Teresa](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4)) | **Day 18 11:30 → 12:15** (also Cynsa 10:15 → 11:30, Rutas del Sol 12:45 → 13:50) | ≈ UYU 200 (≈ $5) | at the Chuy terminal · [COT timetable](https://www.cot.com.uy/horarios-y-tarifas) |
+| Out | 🚌 **Rutas del Sol** · Punta del Diablo → [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) | **Day 19 09:20 → 11:00** (or Cynsa 11:30 → 13:00) | ≈ | [Rutas del Sol](https://www.rutasdelsol.com.uy/rutas-horarios) |
+| Out | 🚌 **Rutas del Sol** · [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) → [Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) (the 10:10 from Montevideo, via La Paloma) | **Day 19 13:30 → 14:30** | ≈ | [Rutas del Sol](https://www.rutasdelsol.com.uy/rutas-horarios) |
 | Out | 🚚 4x4 truck · [Puerta del Polonio](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) → village | ≈ 20 min | UYU 470 return ≈ $12 | at the gate; see [Cabo Polonio](cabo-polonio.md) |
 
-## 🚌 Getting here: Porto Alegre → Chuí → Punta del Diablo, Day 19 → 20
+## 🚌 Getting here: Porto Alegre → Chuí → Punta del Diablo, Day 17 → 18
 
 **The night bus:** **Planalto 23:30 → Chuí 09:00** (convencional R$267.95 ≈ $45, executivo R$347.95 ✅ [ClickBus](https://www.clickbus.com.br/onibus/porto-alegre-rs/chui-rs?departureDate=2026-12-26), 26 Nov). Details in the [Porto Alegre guide](porto-alegre.md).
 
@@ -67,7 +67,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 - **2. 🇺🇾 Entry: Migración, on Ruta 9 just south of Chuy** ([on Maps](https://www.google.com/maps?ftid=0x9574bb342f4983b9:0xd5882c57bec83fbc); the official page puts the control area at Ruta 9 km 336; phone 4474 2072 per AhiVoy). **The southbound Uruguayan buses stop there**: the driver calls out "migración". **Get off and get the entry stamp.** A 2017 trip report on this exact route says the bus drives on if no one asks, and the missing entry cost a UYU 2,800 fine on the way out (Mochileiros, lead). Another report says the stop "takes over an hour" in total with the stamp (2015, lead).
 - **Allow ≈ 30–60 min** for both stamps (≈, south-brazil check).
 
-**Into Uruguay by bus (Day 20):**
+**Into Uruguay by bus (Day 18):**
 
 | Operator | Chuy → Santa Teresa → Punta del Diablo | Source |
 |---|---|---|
@@ -85,7 +85,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 
 ## 🛏️ Where to sleep
 
-**Live-checked 27 Nov on Booking and Hostelworld for Day 20 → 21, 1 adult; the beds again on 2 Dec.** Booking had 30 properties rated 8+ in town but only 4 hostels; Hostelworld lists only 2. **Rule v3 (user, 2 Dec):** location ≥ 9.0 (≥ 9.4 preferred), reachable by bus or a short walk (a short taxi as the last mile is fine), and good reviews, then the cheapest bed; curtains are only a tie-breaker. No dorm in town has bed curtains (photos and reviews, 2 Dec), and it no longer matters.
+**Live-checked 27 Nov on Booking and Hostelworld for Day 18 → 19, 1 adult; the beds again on 2 Dec.** Booking had 30 properties rated 8+ in town but only 4 hostels; Hostelworld lists only 2. **Rule v3 (user, 2 Dec):** location ≥ 9.0 (≥ 9.4 preferred), reachable by bus or a short walk (a short taxi as the last mile is fine), and good reviews, then the cheapest bed; curtains are only a tie-breaker. No dorm in town has bed curtains (photos and reviews, 2 Dec), and it no longer matters.
 
 ### ⭐ Pick (since 2 Dec, evening): Pueblo Arriba Hostel
 - **Unit:** a bed in an 8-bed mixed dorm, **$30** on Booking (room table, ✅ 2 Dec; [book](https://www.booking.com/hotel/uy/pueblo-arriba-hostel-punta-del-diablo1.html?checkin=2026-12-27&checkout=2026-12-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)). Hostelworld shows $29.41 before its booking fee. The 4-bed dorm is $54.
@@ -109,12 +109,12 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 
 ### Private alt: Bahía
 - **[Bahía](https://www.google.com/maps/search/?api=1&query=-34.0439856,-53.5523614)**, a 1-bedroom apartment, **$79**, 9.2 (68; 1% below 7), location 9.3. 🚶 19 min (1.4 km) from the bus terminal.
-- **[Posada de la Viuda](https://www.google.com/maps?ftid=0x95a794acff53220f:0x8a7276cf78ca4b2f)** (the Broke Backpacker's pick; 456 reviews, 0% below 7, location 8.9): ❌ **"no availability" for Day 20 → 21** on Booking (27 Nov).
+- **[Posada de la Viuda](https://www.google.com/maps?ftid=0x95a794acff53220f:0x8a7276cf78ca4b2f)** (the Broke Backpacker's pick; 456 reviews, 0% below 7, location 8.9): ❌ **"no availability" for Day 18 → 19** on Booking (27 Nov).
 - Other ≥ 9.0 privates cost more: [Complejo Oceánico](https://www.google.com/maps?ftid=0x95732d9fb00ceed5:0xe1c2688ce5698fa9) double $145 (location 9.1), [Entre Dos Mares](https://www.google.com/maps?ftid=0x95732da2ed13d2d5:0xa78616d078ed4633) apartment $171 (9.6).
 
 ### 🎆 Peak-week backup
 - **The squeeze:** the Cabo Polonio check found Punta del Diablo 83% unavailable for the following night (itinerary holiday table).
-- **Another town: Chuy**, where the bus arrives. **[Pura Vida](https://www.google.com/maps?ftid=0x950cdf91a96a111f:0xad53603c3b855d1f)**, a 1-bedroom apartment, **$85**, 9.3 (117; 1% below 7), location 9.8. Chuy had 13 properties on Booking for the night. From Chuy the same morning buses reach [Santa Teresa](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4) (Cynsa 10:15 → 11:15, COT 11:30 → 12:05), and Day 21 starts with the 07:30-ish Rutas del Sol (Chuy 08:00 → Punta del Diablo 09:20 → Rocha 11:00) for the same Cabo Polonio connection.
+- **Another town: Chuy**, where the bus arrives. **[Pura Vida](https://www.google.com/maps?ftid=0x950cdf91a96a111f:0xad53603c3b855d1f)**, a 1-bedroom apartment, **$85**, 9.3 (117; 1% below 7), location 9.8. Chuy had 13 properties on Booking for the night. From Chuy the same morning buses reach [Santa Teresa](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4) (Cynsa 10:15 → 11:15, COT 11:30 → 12:05), and Day 19 starts with the 07:30-ish Rutas del Sol (Chuy 08:00 → Punta del Diablo 09:20 → Rocha 11:00) for the same Cabo Polonio connection.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -127,7 +127,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
 **Or [Laguna Negra](https://www.google.com/maps?ftid=0x950ccdd229dfb22f:0xc36ceafcc290fed5)** (free; flamingos, capybaras):
 - Turismo Rocha: from the **Ruta 9 km 302 roundabout** at the park entrance, take the road on the opposite side and follow "a few km of winding dirt road" ✅ [Turismo Rocha](https://turismorocha.gub.uy/atractivos/lagunas/laguna-negra).
 - The "mirador natural" [viewpoint](https://www.google.com/maps?ftid=0x950ccdd229dfb22f:0xc36ceafcc290fed5) is **≈ 5 km from Ruta 9, ≈ 1 h 10 each way** on foot (OSM, ≈). No bus, and no taxi price found ("[Taxi y Remise de Punta](https://www.google.com/maps?ftid=0x95732df878cec0e7:0x5147d07bd0bf892d)" +598 99 876 300).
-- With the 14:15 arrival it's the park **or** the lagoon on Day 20, not both.
+- With the 14:15 arrival it's the park **or** the lagoon on Day 18, not both.
 
 **In town** (tips from the Broke Backpacker, lead):
 - 🚶 **The beach walk towards Brazil:** north-east along **[Playa Grande](https://www.google.com/maps?ftid=0x95732d146ce495cb:0xba2a0dfb7f1f5b26)** to [Santa Teresa](https://www.google.com/maps?ftid=0x950cd2b89c418b45:0x90f1944d6ca144e4) ([AllTrails](https://www.alltrails.com/trail/uruguay/rocha/parque-nacional-santa-teresa): 28.6 km loop through the park, +336 m), often empty; sea lions, and penguins are possible.
@@ -152,7 +152,7 @@ Dates and 1 adult are pre-filled. Prices were checked on 27 Nov and the beds aga
   - **Cabo Polonio:** Turismo Rocha lists a summer-only ATM at the **[Puerta del Polonio](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471)** gate (Ruta 10 km 264.5); there is none in the village.
 - **Peak season:** late December is the start of Uruguay's summer high season; book the bed now.
 
-## 🚌 Leaving: Punta del Diablo → Cabo Polonio, Day 21
+## 🚌 Leaving: Punta del Diablo → Cabo Polonio, Day 19
 
 There is **no direct bus**. Change at **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee)** onto the Montevideo → Cabo Polonio line (winter 2026 timetable; the summer one isn't out yet):
 

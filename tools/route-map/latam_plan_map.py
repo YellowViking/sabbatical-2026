@@ -2,51 +2,48 @@
 #   curl -sLo /tmp/countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
 # Edit S (stops), L (legs by mode) and the Central America inset to redraw the plan.
-# Each stop links to its guide on the latam-route-v5 branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
+# Each stop links to its guide on the latam-route-v7 branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
 import json, math, sys, os
 GEO = sys.argv[1]; OUT = sys.argv[2]
-LON0, LON1, LAT0, LAT1 = -95.0, -24.0, -36.5, 19.5
+LON0, LON1, LAT0, LAT1 = -95.0, -24.0, -53.0, 19.5
 W = 1000; K = math.cos(math.radians(-8)); SX = W / ((LON1 - LON0) * K); H_MAP = (LAT1 - LAT0) * SX
 TOP = 96; PAD_B = 400; H = int(TOP + H_MAP + PAD_B)
 def P(lat, lon): return ((lon - LON0) * K * SX, TOP + (LAT1 - lat) * SX)
 
 # --- stops: (n, name, dates, lat, lon, label dx, dy, anchor); CA=True → drawn in the inset
 S = [
- (1,'Teresópolis','1',-21.75,-42.75, 12,4,'start'),
- (2,'Rio de Janeiro','1',-22.75,-42.9, 12,10,'start'),
- (3,'Ilha Grande','1',-23.8,-44.0, 12,12,'start'),
- (4,'Paraty','1',-23.1,-45.45, -2,-14,'end'),
- (5,'São Paulo','1',-23.7,-47.0, -12,-6,'end'),
- (6,'Foz do Iguaçu','1',-25.55,-54.58, 12,4,'start'),
- (7,'Asunción','1',-25.28,-57.63, -12,4,'end'),
- (8,'Montevideo','1',-34.9,-56.16, 4,22,'start'),
- (9,'Córdoba + Los Gigantes','1',-31.42,-64.18, -12,4,'end'),
- (10,'Cafayate','1',-26.07,-65.98, -12,6,'end'),
- (11,'Salta','1',-24.79,-65.41, 12,6,'start'),
- (12,'Tilcara + Iruya + Purmamarca','1',-23.6,-65.4, 12,-2,'start'),
- (13,'San Pedro de Atacama','15–18 Jan',-22.91,-68.2, -12,6,'end'),
- (14,'Uyuni','jeep tour 18–20 Jan',-20.46,-66.83, -12,8,'end'),
- (15,'Potosí','20–22 Jan',-19.95,-66.0, 12,10,'start'),
- (16,'Sucre','22–25 Jan',-18.75,-64.8, 12,-2,'start'),
- (17,'La Paz','25–28 Jan',-16.5,-68.15, 12,4,'start'),
- (18,'Isla del Sol','28–29 Jan',-16.0,-69.1, 8,-13,'start'),
- (19,'Puno','29–30 Jan',-15.6,-70.1, 0,-14,'middle'),
- (20,'Colca (Chivay, Sangalle)','30 Jan–1 Feb',-15.4,-72.1, -12,-4,'end'),
- (21,'Arequipa','1–3 Feb',-16.7,-71.4, -12,12,'end'),
- (22,'Panama City','3–5 Feb',8.98,-79.52, 0,0,'start'),
- (23,'San Blas','62–63',9.8,-79.25, 0,0,'start'),
- (24,'Boquete','5–8 Feb',8.78,-82.43, 0,0,'start'),
- (25,'San Gerardo de Rivas (Chirripó)','8–11 Feb',9.47,-83.58, 0,0,'start'),
- (26,'Uvita','11–13 Feb',9.16,-83.74, 0,0,'start'),
- (27,'Monteverde','13–15 Feb',10.3,-84.82, 0,0,'start'),
- (28,'La Fortuna / Arenal','15–18 Feb',10.47,-84.64, 0,0,'start'),
- (29,'Rincón de la Vieja (Liberia)','18–20 Feb',10.77,-85.35, 0,0,'start'),
- (30,'San Juan del Sur / Playa Maderas','20–22 Feb',11.25,-85.87, 0,0,'start'),
- (31,'Ometepe','22–25 Feb',11.5,-85.6, 0,0,'start'),
- (32,'Granada + Laguna de Apoyo','25–27 Feb',11.93,-85.96, 0,0,'start'),
- (33,'León','27 Feb–2 Mar',12.43,-86.88, 0,0,'start'),
- (34,'Estelí','89–92 (+ airport night)',13.09,-86.35, 0,0,'start'),
- (35,'Somoto canyon','day trip, Day 92',13.48,-86.58, 0,0,'start'),
+ (1,'Santiago','1',-33.45,-70.66, -12,4,'end'),
+ (2,'Torres del Paine (Puerto Natales)','1',-51.0,-72.9, 12,4,'start'),
+ (3,'Foz do Iguaçu','1',-25.55,-54.58, 12,4,'start'),
+ (4,'Asunción','1',-25.28,-57.63, -12,4,'end'),
+ (5,'Montevideo','1',-34.9,-56.16, 4,22,'start'),
+ (6,'Córdoba + Los Gigantes','1',-31.42,-64.18, -12,4,'end'),
+ (7,'Cafayate','1',-26.07,-65.98, -12,6,'end'),
+ (8,'Salta','1',-24.79,-65.41, 12,6,'start'),
+ (9,'Tilcara + Iruya + Purmamarca','1',-23.6,-65.4, 12,-2,'start'),
+ (10,'San Pedro de Atacama','15–18 Jan',-22.91,-68.2, -12,6,'end'),
+ (11,'Uyuni','jeep tour 18–20 Jan',-20.46,-66.83, -12,8,'end'),
+ (12,'Potosí','20–22 Jan',-19.95,-66.0, 12,10,'start'),
+ (13,'Sucre','22–25 Jan',-18.75,-64.8, 12,-2,'start'),
+ (14,'La Paz','25–28 Jan',-16.5,-68.15, 12,4,'start'),
+ (15,'Isla del Sol','28–29 Jan',-16.0,-69.1, 8,-13,'start'),
+ (16,'Puno','29–30 Jan',-15.6,-70.1, 0,-14,'middle'),
+ (17,'Colca (Chivay, Sangalle)','30 Jan–1 Feb',-15.4,-72.1, -12,-4,'end'),
+ (18,'Arequipa','1–3 Feb',-16.7,-71.4, -12,12,'end'),
+ (19,'Panama City','3–5 Feb',8.98,-79.52, 0,0,'start'),
+ (20,'San Blas','62–63',9.8,-79.25, 0,0,'start'),
+ (21,'Boquete','5–8 Feb',8.78,-82.43, 0,0,'start'),
+ (22,'San Gerardo de Rivas (Chirripó)','8–11 Feb',9.47,-83.58, 0,0,'start'),
+ (23,'Uvita','11–13 Feb',9.16,-83.74, 0,0,'start'),
+ (24,'Monteverde','13–15 Feb',10.3,-84.82, 0,0,'start'),
+ (25,'La Fortuna / Arenal','15–18 Feb',10.47,-84.64, 0,0,'start'),
+ (26,'Rincón de la Vieja (Liberia)','18–20 Feb',10.77,-85.35, 0,0,'start'),
+ (27,'San Juan del Sur / Playa Maderas','20–22 Feb',11.25,-85.87, 0,0,'start'),
+ (28,'Ometepe','22–25 Feb',11.5,-85.6, 0,0,'start'),
+ (29,'Granada + Laguna de Apoyo','25–27 Feb',11.93,-85.96, 0,0,'start'),
+ (30,'León','27 Feb–2 Mar',12.43,-86.88, 0,0,'start'),
+ (31,'Estelí','89–92 (+ airport night)',13.09,-86.35, 0,0,'start'),
+ (32,'Somoto canyon','day trip, Day 90',13.48,-86.58, 0,0,'start'),
 ]
 OPTIONAL = set()
 # Dates come from trips/latam/schedule.json when it exists (stop n → guide → its stays), so the map follows a reschedule.
@@ -64,7 +61,7 @@ def from_schedule(S_):
     TRIP_END = d
     global DAY1
     DAY1 = _dt.date.fromisoformat(sch.get('trip_day_1', sch['start']))
-    TD_ = lambda x: (x - DAY1).days + 1          # trip day (Day 1 = arrival in Rio)
+    TD_ = lambda x: (x - DAY1).days + 1          # trip day (Day 1 = arrival in Santiago)
     def rng(a, b): return f'Day {TD_(a)}–{TD_(b)}'
     out = []
     gmap = {v: k for k, v in GUIDES.items()}
@@ -76,14 +73,17 @@ def from_schedule(S_):
         if g == 'colonia': txt = f'Day {TD_(bl[0][0])}'
         old = s_[2]; pre = _re.match(r'^[^\d]*', old).group(0); post = _re.search(r'[^\d A-Za-z–·]*(?:\s*\(.*\))?$', old).group(0) if '(' in old else ''
         out.append(s_[:2] + (pre + txt + post,) + s_[3:])
+    global COL_DAY
+    cb = blocks.get('colonia'); COL_DAY = f'Day {TD_(cb[0][0])}' if cb else 'Day ?'
     return out
 
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
-GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v5/trips/latam/')
-GUIDES = dict(enumerate(['teresopolis','rio-de-janeiro','ilha-grande','paraty','sao-paulo','foz-do-iguacu','asuncion','montevideo',
+GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7/trips/latam/')
+GUIDES = dict(enumerate(['santiago','torres-del-paine','foz-do-iguacu','asuncion','montevideo',
   'cordoba','cafayate','salta','quebrada-de-humahuaca','san-pedro-de-atacama','uyuni-jeep-tour','potosi','sucre','la-paz','copacabana-isla-del-sol','puno','colca-canyon',
   'arequipa','panama-city','san-blas','boquete','san-gerardo-de-rivas','uvita','monteverde','la-fortuna','rincon-de-la-vieja','san-juan-del-sur','ometepe','granada','leon','esteli','somoto'], 1))
 import datetime as _dt0
+COL_DAY = 'Day ?'
 TRIP_END = _dt0.date(2027, 3, 4)
 S = from_schedule(S); st = {s[1]: s for s in S}
 _WD = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun']; _MN = {12:'Dec',1:'Jan',2:'Feb',3:'Mar'}
@@ -91,7 +91,7 @@ DAY1 = globals().get('DAY1', _dt0.date(2026, 12, 8)); TDN = lambda x: (x - DAY1)
 HOME = f"Day {TDN(TRIP_END)}"; CA_RANGE = st['Panama City'][2].split('–')[0] + f' → {TDN(TRIP_END)}'; SPARE = (_dt0.date(2027, 3, 15) - TRIP_END).days
 def gurl(page): return GUIDE_BASE + page if page.endswith('.md') or '#' in page else GUIDE_BASE + 'guides/' + page + '.md'
 def alink(page, inner): return f'<a href="{gurl(page)}" xlink:href="{gurl(page)}" target="_top">{inner}</a>'
-CA = {s[1] for s in S if s[0] >= 22}
+CA = {s[1] for s in S if s[0] >= 19}
 st = {s[1]: s for s in S}
 FOR, NAT, GOI, POA, CHUY, BA, POS, CDE = (-3.73,-38.52), (-5.79,-35.21), (-6.27,-35.21), (-30.03,-51.23), (-33.69,-53.46), (-34.6,-58.38), (-27.37,-55.9), (-25.51,-54.61)
 COLONIA = (-34.47,-57.84)
@@ -99,10 +99,8 @@ TUC, JAMA, NAZ, SJO = (-26.82,-65.22), (-23.24,-67.03), (-14.83,-74.94), (9.93,-
 LAG = (-22.2,-67.8); SALAR = (-20.2,-67.6); IRUYA = (-22.79,-65.21); MGA = (12.14,-86.17)
 CONC, SALTO_UY, JUJ, LIMA, PTY = (-31.39,-58.02), (-31.38,-57.96), (-24.19,-65.3), (-12.02,-77.11), (8.98,-79.52)
 L = [
- ('bus',['Teresópolis','Rio de Janeiro']),
- ('boat',['Rio de Janeiro','Ilha Grande','Paraty']),
- ('bus',['Paraty','São Paulo']),
- ('flight',['São Paulo','Foz do Iguaçu']),
+ ('flight',['Santiago','Torres del Paine (Puerto Natales)']),
+ ('flight',['Santiago','Foz do Iguaçu']),
  ('bus',['Foz do Iguaçu','Asunción']),
  ('flight',['Asunción','Montevideo']),
  ('bus',['Montevideo',COLONIA]),
@@ -194,7 +192,7 @@ def draw_stop(o, proj, s, label=True, dates=True, r=8.5):
     o.append(alink(GUIDES[n], g) if n in GUIDES else g)
 
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America route v5: Teresópolis → Rio → Iguaçu → Asunción → Montevideo → NW Argentina → Atacama → Bolivia → Peru → Panama → Costa Rica → Nicaragua</title>', f'<style>{CSS}</style>',
+   '<title>Latin America route v7: Santiago → Torres del Paine → Santiago → Iguaçu → Asunción → Montevideo → NW Argentina → Atacama → Bolivia → Peru → Panama → Costa Rica → Nicaragua</title>', f'<style>{CSS}</style>',
    f'<rect width="{W}" height="{H}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
@@ -208,12 +206,12 @@ for s_ in S:
         x,y=P(*s_[3:5]); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{s_[0]}. {s_[1]}: {s_[2]}</title></circle>')
     else:
         draw_stop(o, P, s_, dates=False)
-        if s_[0] == 12: o[-1]=o[-1].replace('>Tilcara + Iruya + Purmamarca</text>','>Quebrada</text>')
-x,y=P(*COLONIA); o.append(alink('colonia', f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>Colonia: stopover and ferry, Day 19 (click for the guide)</title></circle><text x="{x-8:.0f}" y="{y-6:.0f}" class="ink2 t-date halo" text-anchor="end">Colonia · ferry</text>'))
+        if s_[0] == 9: o[-1]=o[-1].replace('>Tilcara + Iruya + Purmamarca</text>','>Quebrada</text>')
+x,y=P(*COLONIA); o.append(alink('colonia', f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>Colonia: stopover and ferry, {COL_DAY} (click for the guide)</title></circle><text x="{x-8:.0f}" y="{y-6:.0f}" class="ink2 t-date halo" text-anchor="end">Colonia · ferry</text>'))
 x,y=P(*LIMA); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>Lima: change planes</title></circle><text x="{x-8:.0f}" y="{y+4:.0f}" class="ink2 t-date halo" text-anchor="end">Lima (change planes)</text>')
 # Seattle arrows
-x,y=P(*st['Rio de Janeiro'][3:5]); o.append(f'<path class="m-flight" d="M{x-170:.0f},{y-250:.0f} Q{x-110:.0f},{y-90:.0f} {x-6:.0f},{y-6:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
-o.append(f'<text x="{x-170:.0f}" y="{y-256:.0f}" class="ink2 t-date halo" text-anchor="middle">✈ from Seattle, Day 0 (Alaska award, business)</text>')
+x,y=P(*st['Santiago'][3:5]); o.append(f'<path class="m-flight" d="M{x-250:.0f},{y-30:.0f} Q{x-120:.0f},{y-40:.0f} {x-8:.0f},{y-2:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
+o.append(f'<text x="{x-250:.0f}" y="{y-60:.0f}" class="ink2 t-date halo" text-anchor="start">✈ from Seattle, Day 0</text><text x="{x-250:.0f}" y="{y-45:.0f}" class="ink2 t-date halo" text-anchor="start">(Alaska award; lands Day 1, 09:15)</text>')
 for nm,(la,lo),dx,dy,anc in [('Buenos Aires (ferry, then night bus)',BA,-10,20,'end')]:
     x,y=P(la,lo); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{nm}</title></circle><text x="{x+dx:.0f}" y="{y+dy:.0f}" class="ink2 t-date halo" text-anchor="{anc}">{nm}</text>')
 bx0,by0=P(13.9,-88.6); bx1,by1=P(7.7,-79.0)
@@ -234,7 +232,7 @@ for name,la,lo in [('HONDURAS',13.75,-86.0),('NICARAGUA',12.9,-85.0),('COSTA RIC
     x,y=PI(la,lo); o.append(f'<text x="{x:.0f}" y="{y:.0f}" class="ink3 t-date" text-anchor="middle" letter-spacing="1.5">{name}</text>')
 draw_legs(o, PI, CAL)
 draw_legs(o, PI, CAL_OPT)
-ISTOP={22:(-10,-9,'end'),23:(-10,-4,'end'),24:(10,8,'start'),25:(-10,-4,'end'),26:(-10,10,'end'),27:(-10,4,'end'),28:(10,-6,'start'),29:(-10,-4,'end'),30:(-10,-2,'end'),31:(10,8,'start'),32:(10,2,'start'),33:(-10,4,'end'),34:(10,-2,'start'),35:(10,4,'start')}
+ISTOP={19:(-10,-9,'end'),20:(-10,-4,'end'),21:(10,8,'start'),22:(-10,-4,'end'),23:(-10,10,'end'),24:(-10,4,'end'),25:(10,-6,'start'),26:(-10,-4,'end'),27:(-10,-2,'end'),28:(10,8,'start'),29:(10,2,'start'),30:(-10,4,'end'),31:(10,-2,'start'),32:(10,4,'start')}
 for s_ in S:
     if s_[1] in CA:
         dx,dy,anc=ISTOP[s_[0]]; short=s_[1].split(' (')[0].split(' / ')[0].split(' +')[0]
@@ -246,22 +244,22 @@ x,y=PI(*MGA); o.append(alink('flight-home', f'<circle cx="{x:.1f}" cy="{y:.1f}" 
 
 o.append('</g>')
 # title
-o.append(f'<text x="32" y="40" class="ink t-title">Latin America route v5: Rio → Paraguay → Uruguay → the Andes → Central America</text>')
-o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = {_WD[DAY1.weekday()]} {DAY1.day} {_MN[DAY1.month]} {DAY1.year} (land in Rio, bus up to Teresópolis) · ✈ home on {HOME} · {SPARE} spare days · faded = optional · dots nudged apart where crowded · nothing booked</text>')
+o.append(f'<text x="32" y="40" class="ink t-title">Latin America route v7: Chile → Iguaçu → Uruguay → the Andes → Central America</text>')
+o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = {_WD[DAY1.weekday()]} {DAY1.day} {_MN[DAY1.month]} {DAY1.year} (land in Santiago 09:15) · ✈ home on {HOME} · {SPARE} spare days · faded = optional · dots nudged apart where crowded · nothing booked</text>')
 # legend + itinerary list
 ly=TOP+H_MAP+30; lx=32
 o.append(f'<text x="{lx}" y="{ly}" class="ink t-stop">How each leg is travelled</text>')
 for i,(k,v) in enumerate(MODES.items()):
     x0=lx+i*200; y0=ly+20; dash=f' stroke-dasharray="{v[2]}"' if v[2] else ''
     o.append(f'<line x1="{x0}" y1="{y0}" x2="{x0+44}" y2="{y0}" class="m-{k}" stroke-width="{v[3]+0.5}" stroke-linecap="round"{dash}/><text x="{x0+52}" y="{y0+4}" class="ink t-leg">{v[4]}</text>')
-ty=ly+56; cols=[S[:13],S[13:26],S[26:]]
+ty=ly+56; cols=[S[:11],S[11:22],S[22:]]
 o.append(f'<text x="{lx}" y="{ty}" class="ink t-stop">Stops (trip days)</text>')
 for ci,col in enumerate(cols):
     for ri,s_ in enumerate(col):
-        x0=lx+ci*320; y0=ty+20+ri*17
+        x0=lx+(0,290,575)[ci]; y0=ty+20+ri*17
         o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2] or "≈ mid-Feb"}</tspan></text>'))
-o.append(f'<text x="{lx}" y="{ty+20+13*17+10}" class="ink2 t-note">Flights: São Paulo → Foz, Asunción → Montevideo, Sucre → La Paz, Arequipa → Lima → Panama City, Panama City → David (Carnaval). Overland everywhere else.</text>')
-o.append(f'<text x="{lx}" y="{ty+20+13*17+28}" class="ink2 t-note">Holidays in big cities: Christmas in Montevideo, New Year in Córdoba. Night buses: Buenos Aires → Córdoba, Córdoba → Tucumán. Spurs: Iruya, the Ometepe ferry.</text>')
-o.append(f'<text x="{lx}" y="{ty+20+13*17+46}" class="ink2 t-note">Beds, buses and flights checked live 24 Nov – 4 Dec (see itinerary.md). Click a stop for its guide. Options and add-ons are in alternatives.md and its map. Nothing booked.</text>')
+o.append(f'<text x="{lx}" y="{ty+20+11*17+10}" class="ink2 t-note">Flights: Santiago ⇄ Puerto Natales, Santiago → Foz, Asunción → Montevideo, Sucre → La Paz, Arequipa → Lima → Panama, Panama City → David. The rest is overland.</text>')
+o.append(f'<text x="{lx}" y="{ty+20+11*17+28}" class="ink2 t-note">Holidays in big cities: Christmas in Montevideo, New Year in Córdoba. Night buses: Buenos Aires → Córdoba, Córdoba → Tucumán. Spurs: Iruya, the Ometepe ferry.</text>')
+o.append(f'<text x="{lx}" y="{ty+20+11*17+46}" class="ink2 t-note">Beds, buses and flights checked live 24 Nov – 6 Dec (see itinerary.md). Click a stop for its guide. Options and add-ons are in alternatives.md and its map. Nothing booked.</text>')
 o.append('</svg>')
 open(OUT,'w').write('\n'.join(o)); print(OUT, W, H)

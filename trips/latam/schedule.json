@@ -1,32 +1,33 @@
 {
- "_doc": "Single source of truth for the v5 dates. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; calendar dates, booking-link dates and holiday tags are regenerated. Optional/Plan B guides move with their anchor stay.",
- "start": "2026-12-08",
- "trip_day_1": "2026-12-08",
+ "_doc": "Single source of truth for the v7 dates (v5 + Santiago entry since 6 Dec 2026). Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; calendar dates, booking-link dates and holiday tags are regenerated. Optional/Plan B guides move with their anchor stay.",
+ "start": "2026-12-10",
+ "trip_day_1": "2026-12-10",
  "stays": [
   {
-   "id": "teresopolis",
-   "guide": "teresopolis",
-   "nights": 2
-  },
-  {
-   "id": "rio",
-   "guide": "rio-de-janeiro",
-   "nights": 4
-  },
-  {
-   "id": "ilha-grande",
-   "guide": "ilha-grande",
-   "nights": 2
-  },
-  {
-   "id": "paraty",
-   "guide": "paraty",
+   "id": "santiago",
+   "guide": "santiago",
    "nights": 1
   },
   {
-   "id": "sao-paulo",
-   "guide": "sao-paulo",
-   "nights": 2
+   "id": "natales",
+   "guide": "torres-del-paine",
+   "nights": 1
+  },
+  {
+   "id": "w-trek",
+   "guide": "torres-del-paine",
+   "nights": 3,
+   "kind": "W trek, own tent"
+  },
+  {
+   "id": "natales-2",
+   "guide": "torres-del-paine",
+   "nights": 1
+  },
+  {
+   "id": "santiago-2",
+   "guide": "santiago",
+   "nights": 3
   },
   {
    "id": "foz",
@@ -278,6 +279,31 @@
    "guide": "cabo-polonio",
    "anchor": "foz",
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "teresopolis",
+   "anchor": "foz",
+   "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "rio-de-janeiro",
+   "anchor": "foz",
+   "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "ilha-grande",
+   "anchor": "foz",
+   "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "paraty",
+   "anchor": "foz",
+   "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "sao-paulo",
+   "anchor": "foz",
+   "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   }
  ],
  "fixed_events": [

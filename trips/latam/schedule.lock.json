@@ -1,31 +1,32 @@
 {
- "start": "2026-12-08",
- "trip_day_1": "2026-12-08",
+ "start": "2026-12-10",
+ "trip_day_1": "2026-12-10",
  "stays": [
   {
-   "id": "teresopolis",
-   "guide": "teresopolis",
-   "nights": 2
-  },
-  {
-   "id": "rio",
-   "guide": "rio-de-janeiro",
-   "nights": 4
-  },
-  {
-   "id": "ilha-grande",
-   "guide": "ilha-grande",
-   "nights": 2
-  },
-  {
-   "id": "paraty",
-   "guide": "paraty",
+   "id": "santiago",
+   "guide": "santiago",
    "nights": 1
   },
   {
-   "id": "sao-paulo",
-   "guide": "sao-paulo",
-   "nights": 2
+   "id": "natales",
+   "guide": "torres-del-paine",
+   "nights": 1
+  },
+  {
+   "id": "w-trek",
+   "guide": "torres-del-paine",
+   "nights": 3,
+   "kind": "W trek, own tent"
+  },
+  {
+   "id": "natales-2",
+   "guide": "torres-del-paine",
+   "nights": 1
+  },
+  {
+   "id": "santiago-2",
+   "guide": "santiago",
+   "nights": 3
   },
   {
    "id": "foz",

@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md)
 
-> **In the plan since 27 Nov · a day trip from Estelí · Day 92 · no extra night (you sleep in [Estelí](esteli.md))**<br>
+> **In the plan since 27 Nov · a day trip from Estelí · Day 90 · no extra night (you sleep in [Estelí](esteli.md))**<br>
 > 🏞️ A narrow granite canyon of the Río Coco by the Honduran border: hike in, then float, swim and jump<br>
 > 🛏️ Sleep in Estelí ([Melody 78](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)); the tour company also rents $8 cabin beds near the canyon (WhatsApp only)<br>
-> 🚌 **In:** 05:30 *ruteado* [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed), Estelí → Somoto, Day 92 · **Out:** back to Estelí 13:40–17:00; Managua on Day 93, ✈ Day 94
+> 🚌 **In:** 05:30 *ruteado* [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed), Estelí → Somoto, Day 90 · **Out:** back to Estelí 13:40–17:00; Managua on Day 91, ✈ Day 92
 
 <table>
 <tr>
@@ -26,23 +26,23 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 📅 Day by day
 
-Since 27 Nov this is **Day 92**, during the [Estelí](esteli.md) stay, a day trip with no extra night (✅ times and prices checked 27 Nov).
+Since 27 Nov this is **Day 90**, during the [Estelí](esteli.md) stay, a day trip with no extra night (✅ times and prices checked 27 Nov).
 
 | Day | Plan |
 |---|---|
-| **Day 92** | 🚌 **05:30** *ruteado* from **[COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed)**, Estelí (or 06:30, 07:30; listed 2 h 50, C$46) → [Somoto terminal](https://www.google.com/maps?ftid=0x8f71dfd8603dcb3d:0xa5ca2531557910f) ≈ 08:15. 🛶 **[Somoto Canyon Tours](https://www.google.com/maps?ftid=0x8f71d96bc6b13067:0x3cc0ff6a9046621e)** 4-h standard tour from the terminal ≈ 08:30–12:30 (**$30**: lunch, entry, boat fee, life jacket, dry bag, river shoes, ride to the trailhead). 🚌 Back on the 13:40, 14:45, 16:00 or **17:00 (last)** *ruteado* to COTRAN Norte (C$50–60, ≈ 1 h 30). |
+| **Day 90** | 🚌 **05:30** *ruteado* from **[COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed)**, Estelí (or 06:30, 07:30; listed 2 h 50, C$46) → [Somoto terminal](https://www.google.com/maps?ftid=0x8f71dfd8603dcb3d:0xa5ca2531557910f) ≈ 08:15. 🛶 **[Somoto Canyon Tours](https://www.google.com/maps?ftid=0x8f71d96bc6b13067:0x3cc0ff6a9046621e)** 4-h standard tour from the terminal ≈ 08:30–12:30 (**$30**: lunch, entry, boat fee, life jacket, dry bag, river shoes, ride to the trailhead). 🚌 Back on the 13:40, 14:45, 16:00 or **17:00 (last)** *ruteado* to COTRAN Norte (C$50–60, ≈ 1 h 30). |
 
-- **Why Day 92 (a Tuesday):** the buses run daily, but the guides' site doesn't say whether they work Sundays, and Day 90 is the Sunday. Confirm on WhatsApp (+505 5791 9556, English) and keep **Day 91** as the backup.
+- **Why Day 90 (a Tuesday):** the buses run daily, but the guides' site doesn't say whether they work Sundays, and Day 88 is the Sunday. Confirm on WhatsApp (+505 5791 9556, English) and keep **Day 89** as the backup.
 - **Sleeping by the canyon instead:** [Somoto Canyon Tours](https://www.google.com/maps?ftid=0x8f71d96bc6b13067:0x3cc0ff6a9046621e)' cabins are $8 per person per night (dorm cabins or private doubles, kitchen use; WhatsApp only). Keep one Estelí night if you do it.
 
 ## 🔖 Book (one click)
 
 | | Leg | When | Price | Book |
 |---|---|---|---|---|
-| In | **Estelí → Somoto** *ruteado*, [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) | **Day 92 05:30** (17 a day, 05:30–18:10) | C$46 | [NicaBuses](https://nicabuses.com/rutas/esteli-somoto-ruteado) |
-| Tour | **[Somoto Canyon Tours](https://www.google.com/maps?ftid=0x8f71d96bc6b13067:0x3cc0ff6a9046621e)**, 4-h standard (3-h $25, 6-h $35, rim walk from $15) | Day 92 ≈ 08:30–12:30 | **$30** | [somotocanyontours.org](https://www.somotocanyontours.org/tours) · WhatsApp +505 5791 9556 |
+| In | **Estelí → Somoto** *ruteado*, [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) | **Day 90 05:30** (17 a day, 05:30–18:10) | C$46 | [NicaBuses](https://nicabuses.com/rutas/esteli-somoto-ruteado) |
+| Tour | **[Somoto Canyon Tours](https://www.google.com/maps?ftid=0x8f71d96bc6b13067:0x3cc0ff6a9046621e)**, 4-h standard (3-h $25, 6-h $35, rim walk from $15) | Day 90 ≈ 08:30–12:30 | **$30** | [somotocanyontours.org](https://www.somotocanyontours.org/tours) · WhatsApp +505 5791 9556 |
 | Out | **Somoto → Estelí** *ruteado* | 13:40, 14:45, 16:00, 17:00 (last) | C$50–60 | [NicaBuses](https://nicabuses.com/rutas/somoto-esteli-ruteado) |
-| ✈ | Flight home | **Day 94** | 25k + $94.42 | see [Flight home](flight-home.md) |
+| ✈ | Flight home | **Day 92** | 25k + $94.42 | see [Flight home](flight-home.md) |
 
 ## 🛶 The canyon
 

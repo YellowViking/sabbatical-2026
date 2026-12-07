@@ -8,11 +8,13 @@ exec(SRC[:SRC.index("o=[f'<svg")])          # defines W, H, P, S, L, CAL, MODES,
 FLN, PDD, NAZ_, HUA, PAR = (-27.6,-48.5), (-34.04,-53.54), (-14.83,-74.94), (-14.09,-75.76), (-13.83,-76.25)
 ALT = {  # key: (colour, dash, width, legend label)
  'A':  ('#c2185b', '9 5', 3.4, 'Coast route, dropped 4 Dec: São Paulo → Curitiba (Serra Verde train) → Foz → Florianópolis → Porto Alegre → Punta del Diablo → Cabo Polonio'),
+ 'B':  ('#6a1b9a', '9 5', 3.4, 'Rio–São Paulo corridor, dropped 6 Dec (route v7 flies into Santiago): Rio → Teresópolis → Rio → Ilha Grande → Paraty → São Paulo → ✈ Foz'),
  'C':  ('#2e7d32', '9 5', 3.4, 'Option C: Arequipa → Nazca → Huacachina → Paracas → Lima, award flight from Lima (Day 64)'),
 }
 ASU, ENC = (-25.28,-57.63), (-27.33,-55.87)
 CUR, CABO = (-25.43,-49.27), (-34.4,-53.78)
-ALT_LEGS = [('A',['São Paulo',CUR,'Foz do Iguaçu',FLN,POA,CHUY,PDD,CABO,'Montevideo']), ('C',['Arequipa',NAZ_,HUA,PAR,LIMA])]
+TERE, RIO, ILHA, PRTY, SAO = (-22.41,-42.97), (-22.91,-43.18), (-23.14,-44.17), (-23.22,-44.71), (-23.55,-46.63)
+ALT_LEGS = [('B',[RIO,TERE,RIO,ILHA,PRTY,SAO]), ('A',[SAO,CUR,'Foz do Iguaçu',FLN,POA,CHUY,PDD,CABO,'Montevideo']), ('C',['Arequipa',NAZ_,HUA,PAR,LIMA])]
 # add-ons: (n, short label, legend text, lat, lon, dx, dy, anchor, inset)
 ADD = [
  (1,'Nazca','⭐ Nazca Lines (with option C), +0–1 day',-14.83,-74.94,12,12,'start',False),
@@ -29,7 +31,7 @@ ADD = [
  (12,'Somoto','Somoto Canyon: in the plan since 27 Nov (Estelí day trip)',13.48,-86.58,12,4,'start',True),
  (13,'trek','Monteverde → La Fortuna on foot: ✗ nothing bookable (27 Nov)',10.4,-84.73,12,10,'start',True),
 ]
-ALT_LINK = {'A':'alternatives.md#1-christmas-week-decided-4-dec-paraguay-then-montevideo','C':'huacachina-paracas'}
+ALT_LINK = {'B':'alternatives.md#decided-6-dec-2026-route-v7-fly-into-santiago','A':'alternatives.md#1-christmas-week-decided-4-dec-paraguay-then-montevideo','C':'huacachina-paracas'}
 ADDONS = 'alternatives.md#3-optional-add-ons-4-spare-days-before-15-mar'
 ADD_LINK = {1:'huacachina-paracas', 2:'encarnacion', 12:'somoto'}
 def addlink(n): return ADD_LINK.get(n, ADDONS)
@@ -57,7 +59,7 @@ def add_pin(o, proj, a, r=8.5):
 
 HH = int(TOP + H_MAP + 320)
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {HH}" width="{W}" height="{HH}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America v5: alternatives and add-ons</title>', f'<style>{CSS}</style>',
+   '<title>Latin America v7: alternatives and add-ons</title>', f'<style>{CSS}</style>',
    f'<rect width="{W}" height="{HH}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
@@ -145,6 +147,6 @@ o.append(f'<text x="{lx}" y="{ty}" class="ink t-stop">Add-ons (yellow pins; ⭐ 
 for i,a in enumerate(ADD):
     col,row=divmod(i,7); x0=lx+col*480; y0=ty+20+row*17
     o.append(alink(addlink(a[0]), f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{a[0]}.</tspan> {a[2]}</text>'))
-o.append(f'<text x="{lx}" y="{ty+20+7*17+12}" class="ink2 t-note">Decided 4 Dec: Teresópolis first, ✈ São Paulo → Foz, Asunción, ✈ to Montevideo for Christmas, New Year in Córdoba; the coast route dropped. Home on Day 94.</text>')
+o.append(f'<text x="{lx}" y="{ty+20+7*17+12}" class="ink2 t-note">6 Dec (v7): fly into Santiago, W trek, ✈ Santiago → Foz; Rio corridor dropped. 4 Dec: Christmas in Montevideo, New Year in Córdoba; coast dropped. Home Day 92.</text>')
 o.append('</svg>')
 OUT=sys.argv[2]; open(OUT,'w').write('\n'.join(o)); print(OUT, W, HH)

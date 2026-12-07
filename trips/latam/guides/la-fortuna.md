@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Monteverde](monteverde.md) · [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) →
 
-> **Stop 28 · Day 75 → 78 · 3 nights**<br>
+> **Stop 25 · Day 73 → 76 · 3 nights**<br>
 > 🏞️ Town under the [Arenal volcano](https://www.google.com/maps?ftid=0x8fa00ee98d6d7bd1:0x14dee7247a268963): a [free hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42), lava-flow trails and a day trip to [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53)<br>
 > 🛏️ **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)**, a bed in an 8-bed mixed dorm with privacy curtains, $27 for 3 nights (✅ 2 Dec, location 9.4)<br>
-> 🚐 **In:** jeep-boat-jeep from Monteverde, Day 75 08:00 · **Out:** buses via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) to Liberia, Day 78 morning
+> 🚐 **In:** jeep-boat-jeep from Monteverde, Day 73 08:00 · **Out:** buses via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) to Liberia, Day 76 morning
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TY7qRYx6i950OsuLY_5vqQrY86KFk5a2Yh3GIitPkFHO-lT3CHcDCXR2gab2an_oPH7Ht2KhgK2aupiGvkRmSuJePbGm7ZrMYXqMvRtt_BHrsiYuYKxGr_vGGP1AQIG7GRMp9JBg=w1200-h360-p-k-no" alt="The cone of Volcán Arenal above the forest" width="100%">
 
@@ -29,15 +29,15 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 75** | 🚐 **08:00 jeep-boat-jeep** from Santa Elena (~3½–4 h), for a full afternoon in La Fortuna: ♨️ **[El Chollín](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42)** in daylight. |
-| **Days 76–77** | Two full days: 🌋 a **volcano hike** ([Arenal NP](https://www.google.com/maps?ftid=0x8fa00e962bb51111:0x1062d8c68ecdfecf) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/sendero-volcan-arenal): 5.3 km return, +90 m), [El Silencio](https://www.google.com/maps?ftid=0x8fa00ed53ed247b3:0x15ff71f715caa8e6) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/mirador-el-silencio-circuito-completo): 5.5 km loop, +252 m) or [Arenal 1968](https://www.google.com/maps?ftid=0x8fa00f2181292643:0xa51a38e41efd244c) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/arenal-1968-volcan-sendero-bosque): 4.8 km loop, +137 m); viewpoints are clearest at dawn) and 💧 **[Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/sendero-misterios-del-tenorio): 5.3 km return, +193 m) by tour (no public transport). The **[hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42)** again if you like. |
-| **Day 78** | 🚌 Leave early for **Liberia** via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4). Or see [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53) on the way north via Bijagua (a long day). |
+| **Day 73** | 🚐 **08:00 jeep-boat-jeep** from Santa Elena (~3½–4 h), for a full afternoon in La Fortuna: ♨️ **[El Chollín](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42)** in daylight. |
+| **Days 74–75** | Two full days: 🌋 a **volcano hike** ([Arenal NP](https://www.google.com/maps?ftid=0x8fa00e962bb51111:0x1062d8c68ecdfecf) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/sendero-volcan-arenal): 5.3 km return, +90 m), [El Silencio](https://www.google.com/maps?ftid=0x8fa00ed53ed247b3:0x15ff71f715caa8e6) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/mirador-el-silencio-circuito-completo): 5.5 km loop, +252 m) or [Arenal 1968](https://www.google.com/maps?ftid=0x8fa00f2181292643:0xa51a38e41efd244c) ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/arenal-1968-volcan-sendero-bosque): 4.8 km loop, +137 m); viewpoints are clearest at dawn) and 💧 **[Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/sendero-misterios-del-tenorio): 5.3 km return, +193 m) by tour (no public transport). The **[hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42)** again if you like. |
+| **Day 76** | 🚌 Leave early for **Liberia** via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4). Or see [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53) on the way north via Bijagua (a long day). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 75 → 78, 3 nights)
+**Beds** (Day 73 → 76, 3 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
@@ -50,9 +50,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Green Road** shared jeep-boat-jeep · Santa Elena → La Fortuna | **Day 75 08:00** (or 14:00, $50) | **$45** | greenroadcr.com (or ask the Monteverde hostel: $29–35 ≈) |
+| In | **Green Road** shared jeep-boat-jeep · Santa Elena → La Fortuna | **Day 73 08:00** (or 14:00, $50) | **$45** | greenroadcr.com (or ask the Monteverde hostel: $29–35 ≈) |
 | ⚠️ Tickets | [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53) and [Arenal NP](https://www.google.com/maps?ftid=0x8fa00e962bb51111:0x1062d8c68ecdfecf) (SINAC, online only) | before the day | $13.56 / $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
-| Out | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia | **Day 78**, from ≈ 07:30–08:00 | ≈ $12–14 | details in the [Liberia guide](rincon-de-la-vieja.md) |
+| Out | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia | **Day 76**, from ≈ 07:30–08:00 | ≈ $12–14 | details in the [Liberia guide](rincon-de-la-vieja.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -62,7 +62,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚐 Getting here: jeep-boat-jeep from Monteverde, Day 75
+## 🚐 Getting here: jeep-boat-jeep from Monteverde, Day 73
 
 - **Route:** hotel pickup in Santa Elena → jeep to [Lake Arenal](https://www.google.com/maps?ftid=0x8fa00445d4aa989b:0x8a2f8115437b0e4d) → boat across → jeep to La Fortuna, ~3½–4 h.
 - **Green Road shared: dep 08:00 $45, 14:00 $50** (all fees included) ✅ greenroadcr.com.
@@ -131,7 +131,7 @@ Live-checked on 24 Nov and 27 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec)
   - Pick **the national park** unless the cheaper [El Silencio](https://www.google.com/maps?ftid=0x8fa00ed53ed247b3:0x15ff71f715caa8e6) is the better view on the day: all three show the same volcano.
 - **[Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53) (Parque Nacional Volcán Tenorio)** day trip ([AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/sendero-misterios-del-tenorio)): SINAC **$12 + IVA ≈ $13.56**, entry 08:00–14:00, stay until 16:00 ✅ sinac.go.cr (tickets online on SICORE; same account as Chirripó).
   - **No public transport to the park** (LP), so it's either a tour from La Fortuna (≈ $80–100 incl. entry and lunch, AI lead) or, cheaper, a stop on the way north.
-  - **On the way north:** Day 78 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → **bus Cañas → Bijagua** → taxi ~9 km to the park → back to Cañas → Liberia the same evening (long; check the Cañas–Upala bus times locally).
+  - **On the way north:** Day 76 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → **bus Cañas → Bijagua** → taxi ~9 km to the park → back to Cañas → Liberia the same evening (long; check the Cañas–Upala bus times locally).
   - The bluest water is in the dry season, i.e. February.
 - **[La Fortuna Waterfall](https://www.google.com/maps?ftid=0x8fa00db4da5826ab:0x3c6ad4ac1b7a026)** ≈ $20 (LP; [AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/catarata-rio-fortuna)); only if the hot river and the volcano trails aren't enough.
 
@@ -148,10 +148,10 @@ Live-checked on 24 Nov and 27 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec)
 - **Craft beer:** **[La Fortuna Pub](https://www.google.com/maps?ftid=0x8fa00c8bc2a0449d:0xcb3b226a5317fa3e)** (Tico craft beers incl. their own brews; LP).
 
 ## ℹ️ Good to know
-- **Day 78 (a Tuesday) leaves early** for Liberia.
+- **Day 76 (a Tuesday) leaves early** for Liberia.
 - **Most volcano viewpoints are clearest at dawn.**
 
-## 🚌 Leaving: La Fortuna → Tilarán → Cañas → Liberia, Day 78
+## 🚌 Leaving: La Fortuna → Tilarán → Cañas → Liberia, Day 76
 
 - No direct bus: La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) (weekdays 08:00, 12:15, 17:30; Transpisa) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, ≈ 4½–5½ h and $12–14.
 - Times, the shuttle alternative and the Río Celeste detour are in the [Liberia guide](rincon-de-la-vieja.md) and above.

@@ -2,9 +2,9 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Estelí](esteli.md)
 
-> **Last leg · Day 93 → 94 · 1 night by the airport · ✈ home**<br>
+> **Last leg · Day 91 → 92 · 1 night by the airport · ✈ home**<br>
 > 🛏️ **[Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)**, an apartment ≈ 2 km west of the terminal, $17<br>
-> 🚌 **In:** express bus from Estelí to [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559) ≈ 12:00–13:15, Day 93 · **Out:** ✈ Alaska award [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) 07:00 → MIA → PDX → [SEA](https://www.google.com/maps?ftid=0x5490435542eafefd:0x99d3d9c4c7dc37b7) 22:39, Day 94 (25k + $94.42)
+> 🚌 **In:** express bus from Estelí to [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559) ≈ 12:00–13:15, Day 91 · **Out:** ✈ Alaska award [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) 07:00 → MIA → PDX → [SEA](https://www.google.com/maps?ftid=0x5490435542eafefd:0x99d3d9c4c7dc37b7) 22:39, Day 92 (25k + $94.42)
 
 ## 🗺️ Map
 
@@ -18,14 +18,14 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 93** | Estelí morning walk → 🚌 **express bus ≈ 12:00–13:15** from [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) (C$110, ≈ 2 h 30) → **[Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559)** → 🚕 taxi ≈ 2 km to the [homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384) (agree the fare first). Ask the host to book the morning taxi. |
-| **Day 94** | 🚕 Taxi to [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) **≈ 05:00** → ✈ **AA1318 MGA 07:00 → MIA 10:49** → **AS38 MIA 16:47 → PDX 20:47** → **AS1432 PDX 21:35 → SEA 22:39** (Alaska metal after Miami). |
+| **Day 91** | Estelí morning walk → 🚌 **express bus ≈ 12:00–13:15** from [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) (C$110, ≈ 2 h 30) → **[Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559)** → 🚕 taxi ≈ 2 km to the [homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384) (agree the fare first). Ask the host to book the morning taxi. |
+| **Day 92** | 🚕 Taxi to [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) **≈ 05:00** → ✈ **AA1318 MGA 07:00 → MIA 10:49** → **AS38 MIA 16:47 → PDX 20:47** → **AS1432 PDX 21:35 → SEA 22:39** (Alaska metal after Miami). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
 
-**Beds** (Day 93 → 94, 1 night)
+**Beds** (Day 91 → 92, 1 night)
 
 | | Where | Total | Location | From Mercado Mayoreo | Book |
 |---|---|---:|:---:|---|---|
@@ -38,9 +38,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Estelí → Managua** express, [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) → [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559), then a taxi ≈ 2 km | **Day 93 ≈ 12:00–13:15**, ≈ 2 h 30 | C$110 + taxi | [NicaBuses](https://www.nicabuses.com/bus/esteli/a/managua) |
-| Taxi | [Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384) → [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) | **Day 94 ≈ 05:00** | — | ask the host the evening before |
-| ⚠️ ✈ | **Alaska award [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) → [SEA](https://www.google.com/maps?ftid=0x5490435542eafefd:0x99d3d9c4c7dc37b7)** (AA1318 → AS38 → AS1432), main cabin | **Day 94 07:00 → 22:39** | **25,000 pts + $94.42** | [Alaska award search](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-11&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
+| In | **Estelí → Managua** express, [COTRAN Sur](https://www.google.com/maps?ftid=0x8f718c13825dde4b:0x69c6340e0429bb84) → [Mercado Mayoreo](https://www.google.com/maps?ftid=0x8f73fea02666def3:0xfe3b0806411e4559), then a taxi ≈ 2 km | **Day 91 ≈ 12:00–13:15**, ≈ 2 h 30 | C$110 + taxi | [NicaBuses](https://www.nicabuses.com/bus/esteli/a/managua) |
+| Taxi | [Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384) → [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) | **Day 92 ≈ 05:00** | — | ask the host the evening before |
+| ⚠️ ✈ | **Alaska award [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) → [SEA](https://www.google.com/maps?ftid=0x5490435542eafefd:0x99d3d9c4c7dc37b7)** (AA1318 → AS38 → AS1432), main cabin | **Day 92 07:00 → 22:39** | **25,000 pts + $94.42** | [Alaska award search](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-11&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
 
 <details><summary>How to read these tables</summary>
 
@@ -53,11 +53,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ## 🛏️ Why the airport night
 
 - The award leaves at **07:00**, and Estelí is ≈ 2½ h from Managua with the first bus at 03:30, too late for a 05:00 airport arrival.
-- **Night Day 93 → 94: [Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)** · apartment **$17 on Booking** (✅ 2 Dec) · 9.1 (363 reviews; 1 % below 5), **location 9.5** · ≈ 2 km west of the terminal, **5 min by taxi** (Google Maps, 05:00).
+- **Night Day 91 → 92: [Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)** · apartment **$17 on Booking** (✅ 2 Dec) · 9.1 (363 reviews; 1 % below 5), **location 9.5** · ≈ 2 km west of the terminal, **5 min by taxi** (Google Maps, 05:00).
 - **Backup:** [Casa MONTOCO 114](https://www.google.com/maps?ftid=0x8f73fc08070df05b:0x10075cfeb86a9dc2) (twin $18, ✅ 2 Dec; 8.1/397, location 9.1, 9 % below 5). It's ≈ 0.7 km from the terminal as the crow flies (🚕 ≈ 5 min, 1.9 km by road; 🚶 24 min). Book the twin: two 2026 reviews say the single rooms are walled off from the lounge by a curtain only.
 - **Upgrade (walk to the terminal):** [Best Western Las Mercedes Airport](https://www.booking.com/hotel/ni/best-western-las-mercedes.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD), across the road from [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) (≈ 14 min on foot, Google Maps), king or twin **$94** (✅ 2 Dec); Booking 8.1 (2,343), location 9.4.
 
-## ✈ The flight: Alaska award, Day 94
+## ✈ The flight: Alaska award, Day 92
 
 ✅ alaskaair.com award search (27 Nov, 1 adult, for Thu 11 March 2027): **25,000 pts + $94.42**, main cabin, **9 seats** on each option. Every itinerary starts with **AA1318 MGA 07:00 → MIA 10:49**.
 - **Pick: AS38 MIA 16:47 → PDX 20:47 → AS1432 PDX 21:35 → SEA 22:39**: Alaska metal after Miami, so the Portland change stays in one terminal.
@@ -69,4 +69,4 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## ℹ️ Good to know
 - **Tica Bus San José → Managua** (onward proof for Costa Rica entry): [ticabus.com](https://www.ticabus.com/en/).
-- Somoto Canyon is Day 92, a day trip during the [Estelí](esteli.md) stay (see [Somoto](somoto.md)).
+- Somoto Canyon is Day 90, a day trip during the [Estelí](esteli.md) stay (see [Somoto](somoto.md)).
