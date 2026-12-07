@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md)
 
-> **Candidate stop (route not decided) · tentative Day 86 → 88 · 2 nights · Fri → Sun**<br>
+> **Optional extension, Honduras (only if time allows; the default route flies home from Managua) · tentative Day 86 → 88 · 2 nights · Fri → Sun**<br>
 > 🏞️ Honduras' biggest lake, between two cloud-forest mountains: the 43-m [Pulhapanzak](https://www.google.com/maps?ftid=0x8f6676f12434e3a9:0x3a906f91ef399161) waterfall, the [Cerro Azul Meámbar (PANACAM)](https://www.google.com/maps?ftid=0x8f65dd778355fe11:0x108f3a2a3eb3000b) trails and bird towers, a kayak down the canal to the lake, dawn birding by rowboat, and beer brewed where you sleep<br>
 > 🛏️ **[D&D Brewery, Lodge & Restaurant](https://www.google.com/maps?ftid=0x8f65d73bbdeea4ad:0x7e50145c988c25a9)**, a bed in an 8-bed mixed dorm, **$19.98 for 2 nights direct** (its own booking page), on the El Mochito bus route, [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9479515,-88.0332872&travelmode=walking) from the canal (✅ 6 Dec)<br>
 > 🚌 **In:** Day 86 from [Copán Ruinas](copan-ruinas.md): Casasola 06:00 → San Pedro Sula → El Mochito bus to D&D's gate ≈ 12:30 · **Out:** Day 88 El Mochito bus ≈ 06:00 → San Pedro Sula → Cristina 09:45 → La Ceiba ≈ 14:30 → [Utila](utila.md) ferry 16:30
