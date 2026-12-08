@@ -5,77 +5,35 @@
   {
    "id": "santiago",
    "guide": "santiago",
-   "nights": 1
-  },
-  {
-   "id": "natales",
-   "guide": "torres-del-paine",
-   "nights": 1
-  },
-  {
-   "id": "w-trek",
-   "guide": "torres-del-paine",
-   "nights": 3,
-   "kind": "W trek, own tent"
-  },
-  {
-   "id": "natales-2",
-   "guide": "torres-del-paine",
-   "nights": 1
-  },
-  {
-   "id": "santiago-2",
-   "guide": "santiago",
    "nights": 3
   },
   {
-   "id": "foz",
-   "guide": "foz-do-iguacu",
-   "nights": 2
+   "id": "valparaiso",
+   "guide": "valparaiso",
+   "nights": 3
   },
   {
-   "id": "asuncion",
-   "guide": "asuncion",
-   "nights": 2
+   "id": "cajon",
+   "guide": "cajon-del-maipo",
+   "nights": 3
   },
   {
-   "id": "montevideo",
-   "guide": "montevideo",
+   "id": "uspallata",
+   "guide": "uspallata-aconcagua",
    "nights": 3,
+   "kind": "bus over Paso Cristo Redentor on arrival"
+  },
+  {
+   "id": "potrerillos",
+   "guide": "potrerillos",
+   "nights": 4,
    "label": "Christmas"
   },
   {
-   "id": "colonia-bus",
-   "guide": "colonia",
+   "id": "bus-mendoza-tucuman",
+   "guide": "potrerillos",
    "nights": 1,
-   "kind": "Colonia stopover + ferry + night bus"
-  },
-  {
-   "id": "cordoba-1",
-   "guide": "cordoba",
-   "nights": 1
-  },
-  {
-   "id": "los-gigantes",
-   "guide": "cordoba",
-   "nights": 2
-  },
-  {
-   "id": "cordoba-2",
-   "guide": "cordoba",
-   "nights": 4,
-   "label": "New Year"
-  },
-  {
-   "id": "champaqui",
-   "guide": "cordoba",
-   "nights": 2
-  },
-  {
-   "id": "bus-cordoba-tucuman",
-   "guide": "cordoba",
-   "nights": 1,
-   "kind": "night bus"
+   "kind": "night bus Mendoza → Tucumán, then on to Cafayate"
   },
   {
    "id": "cafayate",
@@ -85,7 +43,8 @@
   {
    "id": "salta",
    "guide": "salta",
-   "nights": 2
+   "nights": 3,
+   "label": "New Year"
   },
   {
    "id": "tilcara",
@@ -120,12 +79,14 @@
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 3
+   "nights": 4,
+   "kind": "+1 night: blockade buffer"
   },
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 3
+   "nights": 5,
+   "kind": "+1 blockade buffer, +1 for the Alasitas opening"
   },
   {
    "id": "isla-del-sol",
@@ -170,7 +131,7 @@
   {
    "id": "boquete",
    "guide": "boquete",
-   "nights": 3
+   "nights": 4
   },
   {
    "id": "san-gerardo",
@@ -178,29 +139,14 @@
    "nights": 4
   },
   {
-   "id": "uvita",
-   "guide": "uvita",
+   "id": "dota",
+   "guide": "san-gerardo-de-dota",
    "nights": 2
   },
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 2
-  },
-  {
-   "id": "la-fortuna",
-   "guide": "la-fortuna",
    "nights": 3
-  },
-  {
-   "id": "rincon",
-   "guide": "rincon-de-la-vieja",
-   "nights": 2
-  },
-  {
-   "id": "san-juan-del-sur",
-   "guide": "san-juan-del-sur",
-   "nights": 2
   },
   {
    "id": "ometepe",
@@ -213,24 +159,53 @@
    "nights": 1
   },
   {
-   "id": "apoyo",
-   "guide": "granada",
-   "nights": 1
-  },
-  {
-   "id": "leon",
-   "guide": "leon",
-   "nights": 3
+   "id": "miraflor",
+   "guide": "miraflor",
+   "nights": 2
   },
   {
    "id": "esteli",
    "guide": "esteli",
-   "nights": 3
+   "nights": 2
   },
   {
-   "id": "airport",
-   "guide": "flight-home",
-   "nights": 1
+   "id": "leon",
+   "guide": "leon",
+   "nights": 1,
+   "kind": "one night for the 03:30 shuttle to Antigua"
+  },
+  {
+   "id": "antigua",
+   "guide": "acatenango",
+   "nights": 2
+  },
+  {
+   "id": "acatenango",
+   "guide": "acatenango",
+   "nights": 1,
+   "kind": "volcano overnight"
+  },
+  {
+   "id": "xela",
+   "guide": "xela-atitlan-trek",
+   "nights": 2
+  },
+  {
+   "id": "xela-trek",
+   "guide": "xela-atitlan-trek",
+   "nights": 2,
+   "kind": "trek homestays"
+  },
+  {
+   "id": "atitlan",
+   "guide": "lake-atitlan",
+   "nights": 2
+  },
+  {
+   "id": "red-eye",
+   "guide": "lake-atitlan",
+   "nights": 1,
+   "kind": "shuttle to Guatemala City airport, 02:26 flight home"
   }
  ]
 }

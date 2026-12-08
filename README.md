@@ -7,7 +7,7 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 | Trip | Dates | Countries | Status |
 |---|---|---|---|
 | [**Europe 2026**](trips/europe-2026/README.md) · [budget forecast](trips/europe-2026/budget-forecast.md) · [actual spend](trips/europe-2026/budget-actual.md): Scandinavia → Baltics → Central Europe → Slovenia/Croatia → Italy → Sicily | 24 Aug – 20 Nov 2026 (89 days, one Schengen stint) | Denmark, Sweden, Norway, Finland, Estonia, Latvia, Lithuania, Poland, Czechia, Austria, Croatia, Slovenia, Italy | ✅ Done |
-| [**Latin America**](trips/latam/README.md) | — | — | 🧭 Next: planning |
+| [**Latin America**](trips/latam/README.md) · [itinerary](trips/latam/itinerary.md) · [budget forecast](trips/latam/budget-forecast.md): Santiago → the Andes → north-west Argentina → Atacama → Bolivia → Titicaca → Colca → ✈ Panama → Costa Rica → Nicaragua → Guatemala | December → mid-March (Day 1 → 88, trip days only) | Chile, Argentina, Bolivia, Peru, Panama, Costa Rica, Nicaragua, Guatemala | 🧭 Route decided; only the flight in is booked |
 
 [![Europe 2026 route map](trips/europe-2026/europe-route.svg)](trips/europe-2026/README.md)
 
@@ -21,6 +21,23 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 | Central Europe | [Białystok](trips/europe-2026/guides/bialystok.md) · [Wrocław](trips/europe-2026/guides/wroclaw.md) · [Prague](trips/europe-2026/guides/prague.md) · [Brno](trips/europe-2026/guides/brno.md) · [Graz](trips/europe-2026/guides/graz.md) |
 | Croatia and Slovenia | [Croatia (Zagreb, Plitvice, Split, Dubrovnik)](trips/europe-2026/guides/croatia.md) · [Slovenia (Ljubljana, Bled, Bohinj)](trips/europe-2026/guides/slovenia.md) · [Trieste](trips/europe-2026/guides/trieste.md) |
 | Italy | [Italy, mainland north to south](trips/europe-2026/guides/italy.md) (Padua, Venice, Verona, Bologna, Florence, Cinque Terre, Naples, Calabria) · [Sicily](trips/europe-2026/guides/sicily.md) (Catania, Syracuse, Taormina, Cefalù, Palermo) |
+
+## City and region guides (Latin America)
+
+In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, Day 1 → 88). Fallbacks and dropped stops, whose guides are kept: [alternatives](trips/latam/alternatives.md).
+
+| Region | Guides |
+|---|---|
+| Central Chile | [Santiago](trips/latam/guides/santiago.md) · [Valparaíso](trips/latam/guides/valparaiso.md) · [Cajón del Maipo](trips/latam/guides/cajon-del-maipo.md) |
+| Mendoza's mountains | [Uspallata + Aconcagua](trips/latam/guides/uspallata-aconcagua.md) · [Las Vegas / Potrerillos (Christmas)](trips/latam/guides/potrerillos.md) |
+| North-west Argentina | [Cafayate](trips/latam/guides/cafayate.md) · [Salta](trips/latam/guides/salta.md) · [Quebrada de Humahuaca](trips/latam/guides/quebrada-de-humahuaca.md) |
+| Atacama and Bolivia | [San Pedro de Atacama](trips/latam/guides/san-pedro-de-atacama.md) · [Jeep tour to Uyuni](trips/latam/guides/uyuni-jeep-tour.md) · [Potosí](trips/latam/guides/potosi.md) · [Sucre](trips/latam/guides/sucre.md) · [La Paz](trips/latam/guides/la-paz.md) · [Copacabana + Isla del Sol](trips/latam/guides/copacabana-isla-del-sol.md) |
+| Southern Peru | [Puno](trips/latam/guides/puno.md) · [Colca Canyon](trips/latam/guides/colca-canyon.md) · [Arequipa](trips/latam/guides/arequipa.md) |
+| Panama | [Panama City](trips/latam/guides/panama-city.md) · [San Blas](trips/latam/guides/san-blas.md) · [Boquete](trips/latam/guides/boquete.md) |
+| Costa Rica | [San Gerardo de Rivas (Chirripó)](trips/latam/guides/san-gerardo-de-rivas.md) · [San Gerardo de Dota](trips/latam/guides/san-gerardo-de-dota.md) · [Monteverde](trips/latam/guides/monteverde.md) |
+| Nicaragua | [Ometepe](trips/latam/guides/ometepe.md) · [Granada](trips/latam/guides/granada.md) · [Miraflor](trips/latam/guides/miraflor.md) · [Estelí](trips/latam/guides/esteli.md) · [Somoto Canyon](trips/latam/guides/somoto.md) · [León](trips/latam/guides/leon.md) |
+| Guatemala | [Antigua + Acatenango](trips/latam/guides/acatenango.md) · [Xela + the trek to Lake Atitlán](trips/latam/guides/xela-atitlan-trek.md) · [Lake Atitlán](trips/latam/guides/lake-atitlan.md) |
+| Region notes | [Argentina](trips/latam/guides/argentina.md) · [Chile + Bolivia](trips/latam/guides/chile-bolivia.md) · [Southern Peru + Panama](trips/latam/guides/peru-panama.md) · [Costa Rica + Nicaragua](trips/latam/guides/costa-rica-nicaragua.md) (parts are from earlier routes) |
 
 ## Research notes
 

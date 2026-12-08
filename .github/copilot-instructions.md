@@ -16,6 +16,10 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 ## Rules for trip files
 
 - **One source of truth per trip:** `trips/<trip>/README.md`. Detail lives in the guides; the trip README summarises and links. Don't keep a parallel plan in chat-only notes, and don't add new root-level status files (no RESUME, next-bookings or similar).
+- **Trip days, never calendar dates (user, 7 Dec 2026: "don't write absolute dates anywhere so that I can shift days and share the guides easily").** In plans, guides, the itinerary, route notes and Google Maps list notes, write "Day 8" or "Day 13 → 17" only. Real dates live in exactly two places, both maintained by the trip's reschedule tool (e.g. `tools/latam/reschedule.py`): its `schedule.json` (`start`, `fixed_events`) and the dates inside booking-link URLs.
+  - No weekday labels on plan days. Write a weekday rule as a rule ("closed on Mondays", "summit trail Fri–Sun only"); the reschedule tool lists the lines to re-check after a shift.
+  - Holidays and festivals by name and trip day only ("🎄 Christmas Eve, Day 15"); their dates are in `fixed_events`.
+  - Price freshness: a plain ✅ in the text and one "Prices last checked: <month year>" line under each guide's header, not "✅ 6 Dec" on every line.
 - **While a trip is live,** booked/pending markers are fine in the trip README. **When it ends,** rewrite the README as the record of what happened and make the guides timeless. Remove "today / tomorrow / pending / unbooked / last checked" lines. Prices stay, with the month and year they were seen.
 - **New guide checklist:**
   1. Create `trips/<trip>/guides/<place>.md`.

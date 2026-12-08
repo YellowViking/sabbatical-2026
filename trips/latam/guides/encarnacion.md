@@ -1,8 +1,12 @@
 # 🇵🇾 Encarnación (dropped)
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Asunción](asuncion.md) · [Montevideo](montevideo.md) →
 
-> ⏸️ **Dropped 27 Nov, still out after the 4 Dec change.** [Asunción](asuncion.md) is back on the route (4 Dec), but the trip now flies from Asunción straight to [Montevideo](montevideo.md), where Christmas is. Encarnación stays out. This guide is kept as an alternative; its days, prices and bookings were checked 24–26 Nov and haven't been rechecked.
+> ⏸️ **Dropped, still out after the route change.** [Asunción](asuncion.md) is back on the route, but the trip now flies from Asunción straight to [Montevideo](montevideo.md), where Christmas is. Encarnación stays out. This guide is kept as an alternative; its days, prices and bookings were checked and haven't been rechecked.
+
+<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
 
 > **Dropped (old plan) · Day 14 → 17 · 3 nights · Christmas**<br>
@@ -24,7 +28,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 **Around:** ★ Encarnación · **6** [La Casa de Sol](https://www.google.com/maps?ftid=0x9457bfb4b6e05c73:0x7d86ff4c0ff3d81e) in Posadas (🎄 holiday backup, across the bridge, [book](https://www.booking.com/hotel/ar/la-casa-de-sol.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **7** [Trinidad mission](https://www.google.com/maps?ftid=0x9457f0281002dcef:0x254e952c8c133fb) [🚗 ≈ 43 min by road](https://www.google.com/maps/dir/?api=1&origin=-27.3290699,-55.8712289&destination=-27.1323306,-55.7021508&travelmode=driving) (≈ 27 km) · **8** [Jesús mission](https://www.google.com/maps?ftid=0x9457f6a927979049:0x71a255ba02d5cc94) [🚗 ≈ 53 min by road](https://www.google.com/maps/dir/?api=1&origin=-27.3290699,-55.8712289&destination=-27.055985,-55.7526346&travelmode=driving) (≈ 32 km)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
 **Open the live map:** [town](https://www.google.com/maps/@-27.3305,-55.8680,15z) · [area](https://www.google.com/maps/@-27.20,-55.80,10z). When you're signed in, every place here also shows as a saved pin: the pick is ⭐ Starred, backups are in 🛏️ Beds – LatAm backups, sights are in Want to go and food is in Restaurants.
 
@@ -33,13 +37,13 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 | Day | Plan |
 |---|---|
 | **Day 14** | 🚌 08:30 La Encarnacena from Asunción, arriving ≈ 14:00. Walk 24 min to the flat, or take a taxi (≈ 8 min). Sunset on the **[Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa)**. |
-| **Day 15** · 🎄 Christmas Eve | 🏛️ **Jesuit missions of [Trinidad](https://www.google.com/maps?ftid=0x9457f0281002dcef:0x254e952c8c133fb) and [Jesús](https://www.google.com/maps?ftid=0x9457f6a927979049:0x71a255ba02d5cc94)** (5–6 h, bus + moto-taxi). 🛒 Shop for the 25th before the shops close in the afternoon. 🎆 Nochebuena fireworks over the river at midnight. |
+| **Day 15** · 🎄 Christmas Eve | 🏛️ **Jesuit missions of [Trinidad](https://www.google.com/maps?ftid=0x9457f0281002dcef:0x254e952c8c133fb) and [Jesús](https://www.google.com/maps?ftid=0x9457f6a927979049:0x71a255ba02d5cc94)** (5–6 h, bus + moto-taxi). 🛒 Shop for Christmas Day before the shops close in the afternoon. 🎆 Nochebuena fireworks over the river at midnight. |
 | **Day 16** · 🎄 Christmas Day | Most restaurants are shut, so cook at the flat. 🏖️ **[Playa San José](https://www.google.com/maps?ftid=0x9457956f1e6afc0b:0x368e81fee5b5ec22)** and the [Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa). |
 | **Day 17** | A last [Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa) walk, then the 🚌 **13:30 EGA** overnight to Montevideo. |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
 **Beds** (Day 14 → 17, 3 nights)
 
@@ -55,14 +59,14 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
 | In | La Encarnacena · Asunción → Encarnación | **Day 14 08:30** (or 12:00) → ≈ 14:00 | ≈ $19 | [La Encarnacena](https://compraonline.sittnet.net/py/5596/) |
-| ⚠️ Out | **EGA** · Encarnación → Montevideo [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) | **Day 17 13:30 → Sun 07:15** | **$124** semi-cama | [EGA Paraguay shop](https://reservadirecta.sittnet.net/Commerce/egapy) · [timetable](https://ega.com.uy/destino/asuncion/) |
-| 🎄 Shift | EGA a few days earlier, Christmas in Montevideo | Wed 23 Dec 13:30 → Thu 24 Dec 07:15 (32 semi-cama + 11 cama free on 25 Nov) | $124 | [EGA Paraguay shop](https://reservadirecta.sittnet.net/Commerce/egapy) |
+| ⚠️ Out | **EGA** · Encarnación → Montevideo [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) | **Day 17 13:30 → Day 18 07:15** | **$124** semi-cama | [EGA Paraguay shop](https://reservadirecta.sittnet.net/Commerce/egapy) · [timetable](https://ega.com.uy/destino/asuncion/) |
+| 🎄 Shift | EGA a few days earlier, Christmas in Montevideo | Day 14 13:30 → Day 15 07:15 (32 semi-cama + 11 cama free) | $124 | [EGA Paraguay shop](https://reservadirecta.sittnet.net/Commerce/egapy) |
 | 🎄 Other route | Crucero del Norte · Posadas → Concordia, then Concordia → Salto → Montevideo | Day 17 17:00 → 01:30 (34 seats free) | $53 + $7 + $40 | [Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Posadas/Concordia/1471/3030/26-12-2026/_/1/0/0) |
 
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
-- **From the bus terminal** comes from Google Maps on 24 Nov: the property found on Maps and routed from where you arrive at midday on the check-in date.
+- **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
 </details>
@@ -77,7 +81,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-**Why a flat:** no hostel bed is left for Christmas (checked 24 Nov).
+**Why a flat:** no hostel bed is left for Christmas.
 - Hostelworld lists **nothing** for Encarnación on these dates.
 - On Agoda, the two good hostels, **[Frida Hostel](https://www.google.com/maps?ftid=0x9457950011b63515:0x6b69a4991a998294) (9.1, 120 reviews) and [La Casa de Pedro](https://www.google.com/maps?ftid=0x9457955d1edb7103:0x7942e24bf543a983) (9.1, 200), are sold out**.
 - Booking's three "hostels" are 3 km out, with 15 reviews or fewer or a 5–6 rating.
@@ -100,8 +104,8 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - At the [Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa) end of the centre.
 
 ### 🎄 Holiday backups
-- **Another town:** [La Casa de Sol](https://www.google.com/maps?ftid=0x9457bfb4b6e05c73:0x7d86ff4c0ff3d81e) in **Posadas**, across the bridge in Argentina. A whole flat, location 9.5, $67 (241 reviews, none below 7). On 25 Nov Posadas had 141 places free, against 65 in Encarnación.
-- **Shifted dates:** spend Christmas in Asunción instead. It had 379 places free and dorms from $27 for 3 nights, and the EGA bus starts there at 08:00 on the 26th.
+- **Another town:** [La Casa de Sol](https://www.google.com/maps?ftid=0x9457bfb4b6e05c73:0x7d86ff4c0ff3d81e) in **Posadas**, across the bridge in Argentina. A whole flat, location 9.5, $67 (241 reviews, none below 7). At an earlier check, Posadas had 141 places free, against 65 in Encarnación.
+- **Shifted dates:** spend Christmas in Asunción instead. It had 379 places free and dorms from $27 for 3 nights, and the EGA bus starts there at 08:00 on Day 17.
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -127,7 +131,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 **More, from Lonely Planet (not live-checked; good for Day 16 or Day 17 morning):**
 - 🌳 **[Escalinata San Pedro](https://www.google.com/maps?ftid=0x9457953dae0007d5:0xfe275f7d4d7c5ec6)**: a Gaudí-style decorated stairway in a residential street at the far end of the [Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa). Free (LP).
-- 🏖️ **A quieter beach:** if [Playa San José](https://www.google.com/maps?ftid=0x9457956f1e6afc0b:0x368e81fee5b5ec22) is packed from the 25th, LP suggests the beach at **[Quiteria](https://www.google.com/maps?ftid=0x945794ff3a9659fb:0x8ac011dc84c659f4)**, a short taxi ride away (LP).
+- 🏖️ **A quieter beach:** if [Playa San José](https://www.google.com/maps?ftid=0x9457956f1e6afc0b:0x368e81fee5b5ec22) is packed from Christmas Day, LP suggests the beach at **[Quiteria](https://www.google.com/maps?ftid=0x945794ff3a9659fb:0x8ac011dc84c659f4)**, a short taxi ride away (LP).
 - 🌳 **[Hotel Tirol](https://www.google.com/maps?ftid=0x9457edc7d051d02f:0x7419dbb571cfe37a)** (Capitán Miranda, Ruta 6 km 20): 20 ha of humid forest with trails and 300+ bird species recorded; non-guests can use its pools for a small fee. Local bus 1y2 ("Capitán Miranda") from Av Artigas ends at the gate, and Trinidad-bound buses pass it, so it can be a stop on the missions day (LP).
 - 🌳 **[Parque Manantial](https://www.google.com/maps?ftid=0x9457fa841b0f0dd5:0x17a9c726cc0a2e0f)** near Hohenau (35 km, on the Ruta 6 bus line): 200 ha with walking trails and pools; small entry and pool fees; Tue–Sun ≈ 09:00–20:00 (LP).
 - **[Ita Cajón](https://www.google.com/maps?ftid=0x9457efd58fca8f8f:0xaa2ac9a17e61ae89)**, near Trinidad: the quarry that supplied the missions' red stone, now a small eco-park with a small fee (LP).
@@ -158,8 +162,8 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 Prices are ≈.
 
 ## ℹ️ Good to know
-- **24 Dec is a half day.** Shops and supermarkets close in the afternoon. Nochebuena is celebrated at midnight with fireworks over the river.
-- **25 Dec is a public holiday** and most restaurants close, so shop on the 24th (hence the flat). Around 20 Dec, the Municipalidad de Encarnación's tourism office posts on Facebook a list of the restaurants open on 24 and 25 Dec.
+- **Day 15 is a half day.** Shops and supermarkets close in the afternoon. Nochebuena is celebrated at midnight with fireworks over the river.
+- **Day 16 is a public holiday** and most restaurants close, so shop on Christmas Eve (hence the flat). Around Day 11, the Municipalidad de Encarnación's tourism office posts on Facebook a list of the restaurants open on Christmas Eve and Christmas Day.
 - **It's hot:** ≈ 33–35 °C. LP's advice: pay for air-con, and carry a warm layer on the buses, where drivers run it cold (LP). That includes the 18-h EGA ride.
 - **Carnaval Encarnaceno** runs on January and February weekends, so it isn't on these dates.
 - **Money:** the banks around [Plaza de Armas](https://www.google.com/maps?ftid=0x9457955cd27f0d4f:0x4715de2d88c9834e) all have ATMs. Money changers work at the bus terminal and the border; check their rate first (LP).
@@ -169,7 +173,7 @@ Prices are ≈.
   - The quicker **[air-conditioned train](https://www.google.com/maps?ftid=0x9457bf8a9e5f95e9:0xdc7d06c2959060e3)** leaves from Av Von Winkel near the bridge; both countries' formalities happen in one office on the Argentine side (LP; check it's running).
   - **Ferries** also cross from the eastern end of the [Costanera](https://www.google.com/maps?ftid=0x9457956eb8eda16f:0xb2a18ead954b59aa) to Posadas' riverfront (LP).
   - A taxi over the bridge can get stuck in long queues; the bus skips them (LP).
-- ⚠️ **Buy the EGA ticket online early.** Cama is already sold out for Day 17, and 17 semi-cama seats were left on 24 Nov.
+- ⚠️ **Buy the EGA ticket online early.** Cama is already sold out for Day 17, and 17 semi-cama seats were left.
 
 ## 🚌 Leaving: EGA overnight to Montevideo, Day 17 → 18
 

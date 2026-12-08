@@ -182,7 +182,8 @@ WEEKDAY_SENSITIVE = re.compile(r'\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)(?:day)?s? onl
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--apply', action='store_true'); ap.add_argument('--to-relative', action='store_true')
-    a = ap.parse_args()
+    ap.add_argument('--skip', default='', help='comma-separated guide names (or itinerary, alternatives, budget-forecast) to leave untouched, e.g. ones rewritten by hand')
+    a = ap.parse_args(); skip = {x.strip() for x in a.skip.split(',') if x.strip()}
     S = json.load(open(SCHED)); new_stays = compute(S); events = S.get('fixed_events', [])
     start_new = D.fromisoformat(S.get('trip_day_1', S['start']))
     end_new = new_stays[-1]['dep']
@@ -220,11 +221,21 @@ def main():
         print(f"  Day {Tn(s['arr']):>2} → {Tn(s['dep']):>2}  ({fmt(s['arr'])} → {fmt(s['dep'])})  {s['nights']} n  {s['id']:22} {s.get('kind','')}{flag}{'  ⚑ ' + ', '.join(sorted(set(ev))) if ev else ''}")
         shifts[s['guide']] = shifts.get(s['guide']) or (delta not in (0, None))
     opt = {o['guide']: o for o in S.get('optional', [])}
+    # Guides whose stays are all new were written for the new trip days already; optional guides with no
+    # anchor (dropped or candidate stops) are frozen at their old-plan days.
+    old_guides = {s['guide'] for s in old_stays}
+    fresh = {s['guide'] for s in new_stays} - old_guides
+    frozen = {k for k, o in opt.items() if not o.get('anchor')}
     report = []
     for p in FILES():
         gname = os.path.basename(p)[:-3]; ff, gg = f, g
+        if gname in skip | fresh | frozen:
+            continue
         if gname in opt:   # optional guides move with their anchor
-            anc = opt[gname]['anchor']; nd = next(s for s in new_stays if s['id'] == anc)['arr'] - old_by[anc]['arr']
+            anc = opt[gname]['anchor']; nw = next(s for s in new_stays if s['id'] == anc)
+            # an anchor that is itself new has no old position: the guide was written for the new days
+            if anc not in old_by: continue
+            nd = nw['arr'] - old_by[anc]['arr']
             ff = (lambda dlt: (lambda d: d + dlt if D(2026, 12, 1) <= d <= D(2027, 3, 31) else d))(nd)
             gg = lambda t, ff=ff: Tn(ff(start_old + TD(days=t - 1)))
         old = open(p).read(); out = []

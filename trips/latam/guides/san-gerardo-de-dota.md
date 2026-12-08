@@ -1,11 +1,13 @@
 # 🇨🇷 San Gerardo de Dota (quetzal valley)
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md)
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Gerardo de Rivas (Chirripó)](san-gerardo-de-rivas.md) · [Monteverde](monteverde.md) →
 
-> **Candidate stop (route not decided) · tentative Day 64 → 66 · 2 nights · Thu → Sat**<br>
+> **Stop 22 · Day 64 → 66 · 2 nights**<br>
 > 🦜 **Day 64** bus up the Cerro de la Muerte road from [San Gerardo de Rivas](san-gerardo-de-rivas.md) to km 80, then down into the valley; an afternoon walk on the valley road · 🥾 **Day 65** quetzals at dawn (late January to April is nesting season, LP), then the free [Catarata Río Savegre](https://www.google.com/maps?ftid=0x8fa139c0c1759397:0xed27ae3908de7132) trail at the foot of the valley<br>
 > 🛏️ **[Quetzal Valley Cabins](https://www.google.com/maps?ftid=0x8fa13a29943decd5:0x4e0ddac05aa0b39a)** · a whole basic cabin with a kitchen · **$80 for 2 nights** on Booking · 8.3 from 119, location 9.4 · ⚠️ older mouse complaints (see *Where to sleep*) · backup [Miriam's Quetzals](https://www.google.com/maps?ftid=0x8fa13a2ebcffb8d3:0x2253b4554bb0aea2), $190 (8.9 from 153)<br>
 > 🚌 **In:** Hernández Solís 06:30 to San Isidro, then **Tracopa 08:15** north, off at [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) ≈ 09:35; the lodge picks you up · **Out:** lodge ride to km 80, a San José bus, then **Transmonteverde 14:30** to [Monteverde](monteverde.md), Day 66
+
+<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Soiy9sPvWuO4qfkZLaj48YF323AYuOst1i2CzpSFbERh2R_2mqwSmwkSu7pIR9NbPGVrQPQU_iyspLsTHScAmM1SEtvlezGdEN6Sh47_MfqlbqQytB0POC9mZaPwVipZr9KOyb=w1200-h360-p-k-no" alt="A resplendent quetzal in flight, its long green tail streaming behind it" width="100%">
 
@@ -23,50 +25,50 @@ The valley of the Río Savegre drops from the Interamericana at 3,000 m to about
 
 **Along the highway:** ★ the valley · **B** [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) · **7** [Parque Nacional Los Quetzales](https://www.google.com/maps?ftid=0x8fa13e95f5cedf51:0xa68961f6eac6a147) ranger station at km 76 (🚶 1 h 19 from km 80 on the highway shoulder; ask the bus to stop there instead) · **D** [Iyok Ami](https://www.google.com/maps?ftid=0x8fa13b63f59265b3:0xb4b2e6e677d6f196) (highway backup bed, bus to the door) · **8** [Mirador de Quetzales](https://www.google.com/maps?ftid=0x8fa0dff06d5a71d7:0x38964846128346e0) (quetzal tours) · **9** [Cerro de la Muerte](https://www.google.com/maps?ftid=0x8fa1374563ae1c91:0xa55e07c718b6ac8b) (3,491 m summit beside the highway's highest pass) · **2** the waterfall.
 
-🧭 Times are from the ★ cabin (Google Maps, 7 Dec): 🚶 walk · 🚗 by road (the lodge's pickup or a taxi).
+🧭 Times are from the ★ cabin (Google Maps): 🚶 walk · 🚗 by road (the lodge's pickup or a taxi).
 
 ## 📅 Day by day
 
 | Day | Plan |
 |---|---|
-| **Day 64** (Thu) | 🚌 **06:30 Hernández Solís** from San Gerardo de Rivas → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) ≈ 07:20. Buy two days of food in San Isidro for the cabin's kitchen (the valley has lodge restaurants but few shops), and cash for the pickup. Walk to the [Tracopa terminal](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) on the Interamericana. 🚌 **Tracopa 08:15** (or 09:00) towards San José; tell the driver **"kilómetro 80, entrada a San Gerardo"**, ≈ 1 h 20 up the Cerro de la Muerte road. The cabin's owner picks you up at [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) (arrange the time and fee on WhatsApp when you book). Afternoon: walk the valley road down to the village and lunch at [Doña Marlen](https://www.google.com/maps?ftid=0x8fa1399cac441f31:0xe332158ad7cc859c) [🚶 ≈ 50 min](https://www.google.com/maps/dir/?api=1&origin=9.582663,-83.7974732&destination=9.5675952,-83.8001604&travelmode=walking); back up before dark (≈ 17:45). Bring every warm layer: nights are near freezing. |
-| **Day 65** (Fri) | 🦜 **06:00 quetzals**, free: walk the cabin's own trail and the road past the aguacatillo (wild avocado) trees, where the birds feed at first light; or pay ≈ $35 for a 2-hour guided walk (ask at [Miriam's](https://www.google.com/maps?ftid=0x8fa13a2ebcffb8d3:0x2253b4554bb0aea2)). 🥾 **08:00** walk down the valley road to the [waterfall trailhead](https://www.google.com/maps/search/?api=1&query=9.5466253,-83.8113137) [🚶 1 h 34](https://www.google.com/maps/dir/?api=1&origin=9.582663,-83.7974732&destination=9.5466253,-83.8113137&travelmode=walking) and do the **[Catarata Río Savegre](https://www.google.com/maps?ftid=0x8fa139c0c1759397:0xed27ae3908de7132)** trail, free ([AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/rio-savegre-catarata-1-y-2): 4 km loop, +138 m, ★ 4.4 from 154). Lunch at [Lauraceas](https://www.google.com/maps?ftid=0x8fa13981950ca5df:0xb4113a36570486a5) by the trailhead. Keen: the [Savegre reserve](https://www.google.com/maps?ftid=0x8fa139099d43baf3:0x9198ee594b6ccf86)'s La Quebrada trail on a $12 day pass ([AllTrails](https://www.alltrails.com/trail/costa-rica/limon/sendero-la-quebrada): 5.1 km loop, +267 m). Walk back up (≈ 1½ h, +350 m) or ask the cabin to collect you. |
-| **Day 66** (Sat) | 🚌 Lodge ride to km 80 by ≈ 08:30; flag any San José-bound Tracopa or Musoc (Tracopa's 07:30 and 08:15 from San Isidro pass ≈ 08:50 and 09:35) → San José ≈ 10:30–11:00. Taxi across town to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) by the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27); **Transmonteverde 14:30** → Santa Elena ≈ 19:00. → [Monteverde](monteverde.md). |
+| **Day 64** | 🚌 **06:30 Hernández Solís** from San Gerardo de Rivas → [San Isidro](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) ≈ 07:20. Buy two days of food in San Isidro for the cabin's kitchen (the valley has lodge restaurants but few shops), and cash for the pickup. Walk to the [Tracopa terminal](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5) on the Interamericana. 🚌 **Tracopa 08:15** (or 09:00) towards San José; tell the driver **"kilómetro 80, entrada a San Gerardo"**, ≈ 1 h 20 up the Cerro de la Muerte road. The cabin's owner picks you up at [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) (arrange the time and fee on WhatsApp when you book). Afternoon: walk the valley road down to the village and lunch at [Doña Marlen](https://www.google.com/maps?ftid=0x8fa1399cac441f31:0xe332158ad7cc859c) [🚶 ≈ 50 min](https://www.google.com/maps/dir/?api=1&origin=9.582663,-83.7974732&destination=9.5675952,-83.8001604&travelmode=walking); back up before dark (≈ 17:45). Bring every warm layer: nights are near freezing. |
+| **Day 65** | 🦜 **06:00 quetzals**, free: walk the cabin's own trail and the road past the aguacatillo (wild avocado) trees, where the birds feed at first light; or pay ≈ $35 for a 2-hour guided walk (ask at [Miriam's](https://www.google.com/maps?ftid=0x8fa13a2ebcffb8d3:0x2253b4554bb0aea2)). 🥾 **08:00** walk down the valley road to the [waterfall trailhead](https://www.google.com/maps/search/?api=1&query=9.5466253,-83.8113137) [🚶 1 h 34](https://www.google.com/maps/dir/?api=1&origin=9.582663,-83.7974732&destination=9.5466253,-83.8113137&travelmode=walking) and do the **[Catarata Río Savegre](https://www.google.com/maps?ftid=0x8fa139c0c1759397:0xed27ae3908de7132)** trail, free ([AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/rio-savegre-catarata-1-y-2): 4 km loop, +138 m, ★ 4.4 from 154). Lunch at [Lauraceas](https://www.google.com/maps?ftid=0x8fa13981950ca5df:0xb4113a36570486a5) by the trailhead. Keen: the [Savegre reserve](https://www.google.com/maps?ftid=0x8fa139099d43baf3:0x9198ee594b6ccf86)'s La Quebrada trail on a $12 day pass ([AllTrails](https://www.alltrails.com/trail/costa-rica/limon/sendero-la-quebrada): 5.1 km loop, +267 m). Walk back up (≈ 1½ h, +350 m) or ask the cabin to collect you. |
+| **Day 66** | 🚌 Lodge ride to km 80 by ≈ 08:30; flag any San José-bound Tracopa or Musoc (Tracopa's 07:30 and 08:15 from San Isidro pass ≈ 08:50 and 09:35) → San José ≈ 10:30–11:00. Taxi across town to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) by the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27); **Transmonteverde 14:30** → Santa Elena ≈ 19:00. → [Monteverde](monteverde.md). |
 
 ## 🔖 Book (one click)
 
 <details><summary>How to read these tables</summary>
 
-⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed on 7 Dec for 1 adult, in USD.
+⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed for 1 adult, in USD.
 </details>
 
-| When | What | Time | Price (checked 7 Dec) | Link |
+| When | What | Time | Price | Link |
 |---|---|---|---|---|
 | ⚠️ now | 🛏️ ⭐ **Quetzal Valley Cabins**, basic cabin with a kitchen | Day 64 → 66 | **$80** total | [Booking](https://www.booking.com/hotel/cr/quetzal-valley-cabins.html?checkin=2027-02-11&checkout=2027-02-13&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (not on Agoda) |
 | or | 🛏️ **Miriam's Quetzals**, private room with bathroom, restaurant on site | Day 64 → 66 | **$190** on Booking; Agoda ≈ $95 a night before coupons | [Booking](https://www.booking.com/hotel/cr/quetzaly-cabins.html?checkin=2027-02-11&checkout=2027-02-13&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=6349989&checkin=2027-02-11&checkout=2027-02-13&NumberofAdults=1&Rooms=1) · [own site](https://miriamquetzals.com/) |
 | or | 🛏️ **Iyok Ami**, budget single, on the highway | Day 64 → 66 | **$56** on Booking; Agoda ≈ $35 a night before coupons | [Booking](https://www.booking.com/hotel/cr/iyok-ami-madre-tierra.html?checkin=2027-02-11&checkout=2027-02-13&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1672939&checkin=2027-02-11&checkout=2027-02-13&NumberofAdults=1&Rooms=1) |
 | right after booking | 🚗 **Pickup at km 80** and the ride back | Day 64 ≈ 09:35 · Day 66 ≈ 08:30 | a fee, agreed with the owner (not published) | message the property through Booking, or WhatsApp |
-| on the day | 🚌 **Tracopa** San Isidro → San José, off at km 80 | Day 64, 08:15 or 09:00 | pay at the counter (fare to km 80 not checked) | [Tracopa timetable](https://www.tracopacr.com/) (✅ 7 Dec for Day 64) |
+| on the day | 🚌 **Tracopa** San Isidro → San José, off at km 80 | Day 64, 08:15 or 09:00 | pay at the counter (fare to km 80 not checked) | [Tracopa timetable](https://www.tracopacr.com/) (✅ for Day 64) |
 | on the day | 🚌 **Transmonteverde** San José → Santa Elena | Day 66, 14:30 | ≈ ₡4,170 (≈ $8) | ticket at the San José office; times from bus-guide sites, not its own page |
 | optional | 🎟️ **Savegre reserve** day pass (La Quebrada, Los Robles trails) | Day 65 | $12 | at the [Savegre Hotel](https://www.google.com/maps?ftid=0x8fa139099d43baf3:0x9198ee594b6ccf86) reception |
 | optional | 🎟️ **Parque Nacional Los Quetzales** | 08:00 slots | $11.30 for non-residents | [SINAC online tickets](https://serviciosenlinea.sinac.go.cr/) |
 
 ## 🚌 Getting here
 
-**From [San Gerardo de Rivas](san-gerardo-de-rivas.md), Day 64 (Thu), ≈ 3½ h door to door:**
+**From [San Gerardo de Rivas](san-gerardo-de-rivas.md), Day 64, ≈ 3½ h door to door:**
 
 1. 🚌 **Hernández Solís 06:30** from the village → [San Isidro de El General terminal](https://www.google.com/maps?ftid=0x8fa14f0017119a55:0x5b248745fbc1cf41) ≈ 07:20 (weekday timetable; see the Rivas guide).
-2. Walk or taxi to the **[Tracopa terminal](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** on the Interamericana and buy a ticket to San José; say you're getting off at **km 80, "Entrada San Gerardo"**. Tracopa's San Isidro → San José departures on Day 64 (Thu): **07:30, 08:15, 09:00**, 09:05, 10:20, 10:30, 12:50, 13:00, 13:15, 16:00, 17:45, 18:00 (Tracopa's own timetable, ✅ 7 Dec). Musoc also runs San Isidro → San José about hourly on the same road.
+2. Walk or taxi to the **[Tracopa terminal](https://www.google.com/maps?ftid=0x8fa14eeb9b8edf75:0x9f894e6689c79c5)** on the Interamericana and buy a ticket to San José; say you're getting off at **km 80, "Entrada San Gerardo"**. Tracopa's San Isidro → San José departures on Day 64: **07:30, 08:15, 09:00**, 09:05, 10:20, 10:30, 12:50, 13:00, 13:15, 16:00, 17:45, 18:00 (Tracopa's own timetable, ✅). Musoc also runs San Isidro → San José about hourly on the same road.
 3. The climb to km 80 takes **≈ 1 h 20** (Tracopa's stop list puts El Empalme, further on, ≈ 2 h out). The **[km 80 stop](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a)** is a turn-off high on the ridge with nothing but a sign.
 4. 🚗 The cabin picks you up there ([🚗 9 min](https://www.google.com/maps/dir/?api=1&origin=9.6035301,-83.7894925&destination=9.582663,-83.7974732&travelmode=driving); fee agreed in advance). Walking is possible with a light pack: [🚶 57 min](https://www.google.com/maps/dir/?api=1&origin=9.6035301,-83.7894925&destination=9.582663,-83.7974732&travelmode=walking), all downhill on a steep, narrow road, but the way back up is [🚶 1 h 16](https://www.google.com/maps/dir/?api=1&origin=9.582663,-83.7974732&destination=9.6035301,-83.7894925&travelmode=walking) of climbing with the pack.
 
-**From San José instead** (if the route changes): any San Isidro-bound Tracopa or Musoc, ≈ 2 h to km 80.
+**From San José instead:** any San Isidro-bound Tracopa or Musoc, ≈ 2 h to km 80.
 
-⚠️ **Ride the Cerro de la Muerte road by day.** Fog often settles on the pass later in the day, and the only recent crime report for this road is a robbery on a bus at 21:21 on 21 Jul 2025 ([Diario Extra](https://www.diarioextra.com/), Jan 2026). Both bus legs in this plan run in the morning.
+⚠️ **Ride the Cerro de la Muerte road by day.** Fog often settles on the pass later in the day, and the only recent crime report for this road is a robbery on a bus at 21:21 in Jul 2025 ([Diario Extra](https://www.diarioextra.com/), Jan 2026). Both bus legs in this plan run in the morning.
 
 ## 🛏️ Where to sleep
 
-Live-checked on 7 Dec for Day 64 → 66, 1 adult. There is **no hostel**: Hostelworld lists nothing in the valley, and Booking's 41 properties are mostly lodges at $100–340 for 2 nights. The best-reviewed family lodges (Las Cataratas, Cabinas El Quetzal, Lauraceas) show "no availability" on Booking for every February and March date tried, so they either haven't loaded 2027 or sell direct. Location here means distance to the km 80 bus stop (for the pickup) and to the waterfall trail at the bottom of the valley.
+Live-checked for Day 64 → 66, 1 adult. There is **no hostel**: Hostelworld lists nothing in the valley, and Booking's 41 properties are mostly lodges at $100–340 for 2 nights. The best-reviewed family lodges (Las Cataratas, Cabinas El Quetzal, Lauraceas) show "no availability" on Booking for every February and March date tried, so they either haven't loaded 2027 or sell direct. Location here means distance to the km 80 bus stop (for the pickup) and to the waterfall trail at the bottom of the valley.
 
 ### ⭐ Pick: Quetzal Valley Cabins
 
@@ -116,9 +118,9 @@ Live-checked on 7 Dec for Day 64 → 66, 1 adult. There is **no hostel**: Hostel
 - 🎟️ **[Parque Nacional Los Quetzales](https://www.google.com/maps?ftid=0x8fa13e95f5cedf51:0xa68961f6eac6a147)** at km 76, $11.30 for non-residents on [SINAC](https://serviciosenlinea.sinac.go.cr/), short trails such as **Ojo de Agua** ([AllTrails](https://www.alltrails.com/trail/costa-rica/san-jose/ojo-de-agua-trail): 3.5 km, ★ 3.8 from 25). The valley has the same birds for free, so it's only worth it on the way in or out.
 - 🦜 **Guided quetzal walk**, ≈ $35 per person for about 2 hours at dawn (GetYourGuide; ask Miriam's or the cabin for a local guide).
 
-## 🥾 Hiking alone (checked 7 Dec)
+## 🥾 Hiking alone
 
-Searches in Spanish for robberies in San Gerardo de Dota, Parque Nacional Los Quetzales and on the Cerro de la Muerte (2025–26) found nothing on the valley's trails. For context, [CRHoy](https://www.crhoy.com/) counted about 900 assaults on foreign tourists across Costa Rica in 2025, and the only incident on this road was the night-time bus robbery of 21 Jul 2025 ([Diario Extra](https://www.diarioextra.com/)).
+Searches in Spanish for robberies in San Gerardo de Dota, Parque Nacional Los Quetzales and on the Cerro de la Muerte (2025–26) found nothing on the valley's trails. For context, [CRHoy](https://www.crhoy.com/) counted about 900 assaults on foreign tourists across Costa Rica in 2025, and the only incident on this road was the night-time bus robbery of Jul 2025 ([Diario Extra](https://www.diarioextra.com/)).
 
 | Hike | Official hours | Robbery record 2025–26 | Alone? |
 |---|---|---|---|
@@ -147,8 +149,8 @@ The valley's places are lodge and family restaurants; trout is the valley's spec
 
 ## 🚌 Leaving
 
-- **To [Monteverde](monteverde.md) (Day 66, Sat), ≈ 11 h:** lodge ride to [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) by ≈ 08:30, then flag a San José-bound Tracopa or Musoc (Tracopa leaves San Isidro at 07:30, 08:15 and 09:00, passing km 80 ≈ 1 h 20 later; seats aren't guaranteed at a roadside stop, so allow for the next one). San José ≈ 10:30–11:30. Taxi to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) near the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27) and buy the **14:30** to Santa Elena (≈ ₡4,170, ≈ 4½ h, arriving ≈ 19:00). ≈ These Transmonteverde times (06:30 and 14:30) come from bus-guide sites; its own site shows them only in a widget that wasn't read. Check at the office or by phone before Day 66.
+- **To [Monteverde](monteverde.md) (Day 66), ≈ 11 h:** lodge ride to [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) by ≈ 08:30, then flag a San José-bound Tracopa or Musoc (Tracopa leaves San Isidro at 07:30, 08:15 and 09:00, passing km 80 ≈ 1 h 20 later; seats aren't guaranteed at a roadside stop, so allow for the next one). San José ≈ 10:30–11:30. Taxi to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) near the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27) and buy the **14:30** to Santa Elena (≈ ₡4,170, ≈ 4½ h, arriving ≈ 19:00). ≈ These Transmonteverde times (06:30 and 14:30) come from bus-guide sites; its own site shows them only in a widget that wasn't read. Check at the office or by phone before Day 66.
 - **Fallback:** San José → Puntarenas, then the Puntarenas → Santa Elena bus (≈ 14:30 / 15:45), or a tourist shuttle from San José.
-- **Back to the Interamericana south (if the route changes):** any San Isidro-bound bus from km 80.
+- **Back to the Interamericana south:** any San Isidro-bound bus from km 80.
 
 <sub>Photos: Google Maps contributors, via each place's Maps page.</sub>

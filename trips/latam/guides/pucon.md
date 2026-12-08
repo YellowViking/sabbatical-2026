@@ -1,12 +1,16 @@
 # 🇨🇱 Pucón (Villarrica volcano, Huerquehue and El Cañi)
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md)
 
-> **Candidate stop (route not decided) · tentative Day 10 → 14 · 4 nights · Sat → Wed** · the alternative to Altos de Lircay for central Chile's second week<br>
+> **Candidate stop (route not decided) · tentative Day 10 → 14 · 4 nights** · the alternative to Altos de Lircay for central Chile's second week<br>
 > 🌋 **Villarrica crater climb** on the first clear day, guided only (CLP 155,000 ≈ $150), **if climbs are running again** (see ⚠️ below) · 🥾 **Huerquehue**: the Los Lagos trail through araucarias to four lakes (San Sebastián summit only if it has reopened) · 🥾 **El Cañi**: araucaria forest, lagoons and the Melidekiñ viewpoint over volcanoes and lakes · 💧 free: the lakefront and La Poza sunsets; Ojos del Caburgua falls for ≈ CLP 2,000<br>
-> 🛏️ **[Willhouse Hostel](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980)**, a bed in a 10-bed mixed dorm, **$55 for 4 nights on Booking**, location 9.5, 🚶 7 min from the bus terminals (✅ 6 Dec)<br>
+> 🛏️ **[Willhouse Hostel](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980)**, a bed in a 10-bed mixed dorm, **$55 for 4 nights on Booking**, location 9.5, 🚶 7 min from the bus terminals<br>
 > 🚌 **In:** Pullman Bus overnight from Santiago's Terminal Sur, Day 9 23:00 → Day 10 08:40, salón cama CLP 30,900 ($30) · **Out:** JAC overnight to Santiago, Day 14 21:15 → Day 15 07:30, salón cama CLP 54,300 ($53), in Santiago for Christmas Eve<br>
 > ☔ **Weather is the catch:** on these dates 38% of days bring rain in Pucón against 6% at Altos de Lircay (2016–25). ⚠️ **And the crater climb was suspended under the yellow alert from September; whether it runs again is unconfirmed.** See *Is it worth it?*
+
+<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TgA-KYVJ7KIFxXVyvNQ4aqJfbd8piGN1_fD349q3597lfXaCoghTQ6tAmQzV2ZdJaskEHu_t4exoUxaR2z28nPLK6PCeVsKCabqGJL18pis4yzx2WgTP5d310lxdL3pAuYskhR4S0eRdpc=w1200-h360-p-k-no" alt="The snow cone of Volcán Villarrica above Pucón's marina and forest" width="100%">
 
@@ -33,14 +37,14 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 **What else counts:**
 - ⚠️ **The crater climb may not be open.**
   - Sernageomin raised Villarrica to the **yellow** technical alert in early September (Senapred, Emol). Local guides then wrote that **ascents were suspended** and that the protocol allows climbs only under green (Ruta Outdoor, October).
-  - Since late October, Sernageomin no longer uses colours. Its new 0–5 scale puts Villarrica at **EAV 1, "minor instability"** (RNVV, checked 6 Dec; villarricaonline.com, late November). No source says whether CONAF has let climbs restart under the new scale.
+  - Since late October, Sernageomin no longer uses colours. Its new 0–5 scale puts Villarrica at **EAV 1, "minor instability"** (RNVV, checked; villarricaonline.com, late November). No source says whether CONAF has let climbs restart under the new scale.
   - Pases Parques still sells the ascent permit, and the operators' pages show prices but say "ask availability on WhatsApp". **Message Politur and Aguaventura before booking the bus.**
 - **Huerquehue is only partly open:**
   - The San Sebastián and Quinchol trails are closed "for visitors' safety" until Day 6 (CONAF). Pases Parques still says access beyond the Los Lagos trail is restricted "until further notice".
   - The lakeside campsite closed for good in late November. The park is closed on Mondays (Day 12).
 - **Closed elsewhere:** the Pichillancahue glacier trail on the volcano (to Day 22) and the rustic Termas Los Pozones (since March).
 - **Cost:** ≈ $315 for the stop before food: bed $55, buses $83, climb $150, park tickets and local buses ≈ $27.
-- **Crowds:** Day 10 → 14 is just before the late-December to February peak, so beds were easy (all 5 Booking hostels free on 6 Dec). The Day 14 night buses to Santiago are pre-Christmas, so they cost twice the Day 9 fare. Book them early.
+- **Crowds:** Day 10 → 14 is just before the late-December to February peak, so beds were easy (all 5 Booking hostels free). The Day 14 night buses to Santiago are pre-Christmas, so they cost twice the Day 9 fare. Book them early.
 
 ## 🗺️ Map
 
@@ -52,7 +56,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 **Around Pucón** (times by road from ★): **1** [Ojos del Caburgua](https://www.google.com/maps?ftid=0x9689d91ca4c11f87:0x22082c8af9d781ac) [🚗 27 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2374179,-71.8379899&travelmode=driving) · **2** [Playa Blanca, Lago Caburgua](https://www.google.com/maps?ftid=0x96137880f8c59847:0xdb92c1f9d61eefc2) [🚗 31 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.1868878,-71.8152124&travelmode=driving) · **3** [Parque Nacional Huerquehue](https://www.google.com/maps?ftid=0x9613764999d4abb7:0x8bf9c161405e0826) entrance by [Lago Tinquilco](https://www.google.com/maps?ftid=0x961377da92a0a4d3:0x9781fd5096fe202c) [🚗 48 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.168581,-71.725888&travelmode=driving) · **4** [Lago El Toro](https://www.google.com/maps?ftid=0x961377c7e89ab009:0xdabc2f320fbd5036) on the Los Lagos trail, past the [Nido de Águila falls](https://www.google.com/maps?ftid=0x961377bc67412fed:0xe1c394a4eefe8e1) · **5** [Cerro San Sebastián](https://www.google.com/maps?ftid=0x9613766b20861fe1:0x6c226ce60873dd3f) summit · **6** [Santuario El Cañi](https://www.google.com/maps?ftid=0x96139b0b1ad13af5:0x7f9ead7d61d30d94) entrance at Pichares [🚗 27 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2551755,-71.7667322&travelmode=driving) · **7** [Mirador Melidekiñ](https://www.google.com/maps?ftid=0x96139bffe6185f65:0x603183ef4a1a7bcd) · **8** [Centro de Ski Pucón](https://www.google.com/maps?ftid=0x961477f3ddfb86a5:0x614d4e189456c09a), where climbs start [🚗 29 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.3820833,-71.9701667&travelmode=driving) · **9** [Villarrica crater](https://www.google.com/maps?ftid=0x961389c7dc586fa3:0x37939735bfdb0d4b), 2,847 m · **10** [Termas de Huife](https://www.google.com/maps?ftid=0x96139ebf17ff5bcb:0x5e1e918d46466e8a) [🚗 43 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2270261,-71.6487716&travelmode=driving), the end of the Alto Huife bus line.
 
-🧭 The time after each place is from the ★ bed (Google Maps, 6 Dec): 🚶 walk · 🚌 bus · 🚗 by road. Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚗 by road. Click it for the route.
 
 **Open the live map:** [Pucón town](https://www.google.com/maps/@-39.2760,-71.9750,16z) · [Pucón, Caburgua, Huerquehue and the volcano](https://www.google.com/maps/@-39.2800,-71.8300,11z)
 
@@ -62,33 +66,33 @@ The climb goes on the **first day with a dry, low-wind forecast** (book it a day
 
 | Day | Plan |
 |---|---|
-| **Day 9** (Fri) | 🚌 **Pullman Bus 23:00** from Santiago's [Terminal Sur](https://www.google.com/maps?ftid=0x9662c4f5cd039dad:0x7b9be22dd33b4d73) (by Metro Universidad de Santiago), salón cama. No Santiago bed tonight. |
-| **Day 10** (Sat) | Arrive 08:40 at the [Pucón terminal](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239), 🚶 7 min to ★ [Willhouse](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980); drop the bag. ☕ Breakfast at [Bakery El Volcán](https://www.google.com/maps?ftid=0x96147f411656a75d:0x3b1252a2685bf1e0) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2793829,-71.9717772&travelmode=walking). Then to [Politur](https://www.google.com/maps?ftid=0x96147f6a76712029:0x3d1fa7f9038c02b1) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2755826,-71.9727297&travelmode=walking) to fix the climb day with the forecast, and buy the Huerquehue ticket online for the best of Day 11 or 13. Ask at Buses Caburgua (Uruguay 540) for the Huerquehue times. **Afternoon:** 🚌 Buses Caburgua to [Ojos del Caburgua](https://www.google.com/maps?ftid=0x9689d91ca4c11f87:0x22082c8af9d781ac) (≈ 35 min, ≈ CLP 1,500; ask for the Ojos stop and walk in), and on to [Playa Blanca](https://www.google.com/maps?ftid=0x96137880f8c59847:0xdb92c1f9d61eefc2) for a swim if it's hot. 🛒 Food for 4 days at [Lider](https://www.google.com/maps?ftid=0x96147f42eae2d235:0x980cd1b216ffdbb3). Sunset at [La Poza](https://www.google.com/maps?ftid=0x96147f3e3b9feda5:0x8defeae3907b23af) ≈ 21:15; 🍺 a Pucón-brewed schop at [Patacón](https://www.google.com/maps?ftid=0x96147f6b52791db7:0x20d6f1262cafe3b8). |
-| **Day 11** (Sun) | **Clear forecast:** 🌋 **Villarrica crater** with Politur, 06:00 → ≈ 16:00. **Otherwise:** 🥾 **[Huerquehue](https://www.google.com/maps?ftid=0x9613764999d4abb7:0x8bf9c161405e0826), the Los Lagos trail** ([AllTrails](https://www.alltrails.com/trail/chile/araucania/sendero-los-lagos-de-huerquehue) ★ 4.7, 543 reviews): Buses Caburgua from Uruguay 540 on the first run (≈ 1 h), through the araucarias past the [Nido de Águila falls](https://www.google.com/maps?ftid=0x961377bc67412fed:0xe1c394a4eefe8e1) to Lagos Chico, [El Toro](https://www.google.com/maps?ftid=0x961377c7e89ab009:0xdabc2f320fbd5036) and Verde. Allow 6 h return with stops; last entry 14:00, out by 17:30. Lunch packed. |
-| **Day 12** (Mon) | Huerquehue is shut today. **Clear:** the crater (if not done). **Otherwise:** 🥾 **[El Cañi](https://www.google.com/maps?ftid=0x96139b0b1ad13af5:0x7f9ead7d61d30d94)** ([AllTrails](https://www.alltrails.com/trail/chile/araucania/santuario-el-cani-3)): 🚌 Buses Alto Huife **07:00 or 08:20** from the [Palguín terminal](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239) to the Pichares stop at the sanctuary gate (≈ 30 min, ≈ CLP 2,000). Sign in (entry 08:30–12:00), climb to the refuge and the lagoons, then **[Mirador Melidekiñ](https://www.google.com/maps?ftid=0x96139bffe6185f65:0x603183ef4a1a7bcd)** (≈ 1,500 m, LP) for the volcanoes and lakes. ≈ 17 km, ≈ 8 h return (santuariocani.cl). Flag down a bus back from Huife (they leave the Termas 15:30, 17:00, 18:30, 19:30 and pass Pichares ≈ 20 min later ≈). |
-| **Day 13** (Tue) | Whichever of the crater, Huerquehue or El Cañi is still left, by forecast. A wet day: Ojos del Caburgua (if not done on Day 10), the lakefront, or a hot spring (see *Things to do*). |
-| **Day 14** (Wed) | Spare day for a climb that was weathered off (back by ≈ 16:00, still in time for the bus) or the last hike. Check out of Willhouse in the morning and leave the bag. A late lunch at [Tía Idalba](https://www.google.com/maps?ftid=0x96147f442da7a55b:0xad89c80f988a317c) (to 17:00), then supper from the supermarket for the bus. 🚌 **JAC 21:15** from the [JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2782789,-71.9719076&travelmode=walking), salón cama → Santiago 07:30 on Day 15 (Christmas Eve). |
+| **Day 9** | 🚌 **Pullman Bus 23:00** from Santiago's [Terminal Sur](https://www.google.com/maps?ftid=0x9662c4f5cd039dad:0x7b9be22dd33b4d73) (by Metro Universidad de Santiago), salón cama. No Santiago bed tonight. |
+| **Day 10** | Arrive 08:40 at the [Pucón terminal](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239), 🚶 7 min to ★ [Willhouse](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980); drop the bag. ☕ Breakfast at [Bakery El Volcán](https://www.google.com/maps?ftid=0x96147f411656a75d:0x3b1252a2685bf1e0) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2793829,-71.9717772&travelmode=walking). Then to [Politur](https://www.google.com/maps?ftid=0x96147f6a76712029:0x3d1fa7f9038c02b1) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2755826,-71.9727297&travelmode=walking) to fix the climb day with the forecast, and buy the Huerquehue ticket online for the best of Day 11 or 13. Ask at Buses Caburgua (Uruguay 540) for the Huerquehue times. **Afternoon:** 🚌 Buses Caburgua to [Ojos del Caburgua](https://www.google.com/maps?ftid=0x9689d91ca4c11f87:0x22082c8af9d781ac) (≈ 35 min, ≈ CLP 1,500; ask for the Ojos stop and walk in), and on to [Playa Blanca](https://www.google.com/maps?ftid=0x96137880f8c59847:0xdb92c1f9d61eefc2) for a swim if it's hot. 🛒 Food for 4 days at [Lider](https://www.google.com/maps?ftid=0x96147f42eae2d235:0x980cd1b216ffdbb3). Sunset at [La Poza](https://www.google.com/maps?ftid=0x96147f3e3b9feda5:0x8defeae3907b23af) ≈ 21:15; 🍺 a Pucón-brewed schop at [Patacón](https://www.google.com/maps?ftid=0x96147f6b52791db7:0x20d6f1262cafe3b8). |
+| **Day 11** | **Clear forecast:** 🌋 **Villarrica crater** with Politur, 06:00 → ≈ 16:00. **Otherwise:** 🥾 **[Huerquehue](https://www.google.com/maps?ftid=0x9613764999d4abb7:0x8bf9c161405e0826), the Los Lagos trail** ([AllTrails](https://www.alltrails.com/trail/chile/araucania/sendero-los-lagos-de-huerquehue) ★ 4.7, 543 reviews): Buses Caburgua from Uruguay 540 on the first run (≈ 1 h), through the araucarias past the [Nido de Águila falls](https://www.google.com/maps?ftid=0x961377bc67412fed:0xe1c394a4eefe8e1) to Lagos Chico, [El Toro](https://www.google.com/maps?ftid=0x961377c7e89ab009:0xdabc2f320fbd5036) and Verde. Allow 6 h return with stops; last entry 14:00, out by 17:30. Lunch packed. |
+| **Day 12** | Huerquehue is shut today. **Clear:** the crater (if not done). **Otherwise:** 🥾 **[El Cañi](https://www.google.com/maps?ftid=0x96139b0b1ad13af5:0x7f9ead7d61d30d94)** ([AllTrails](https://www.alltrails.com/trail/chile/araucania/santuario-el-cani-3)): 🚌 Buses Alto Huife **07:00 or 08:20** from the [Palguín terminal](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239) to the Pichares stop at the sanctuary gate (≈ 30 min, ≈ CLP 2,000). Sign in (entry 08:30–12:00), climb to the refuge and the lagoons, then **[Mirador Melidekiñ](https://www.google.com/maps?ftid=0x96139bffe6185f65:0x603183ef4a1a7bcd)** (≈ 1,500 m, LP) for the volcanoes and lakes. ≈ 17 km, ≈ 8 h return (santuariocani.cl). Flag down a bus back from Huife (they leave the Termas 15:30, 17:00, 18:30, 19:30 and pass Pichares ≈ 20 min later ≈). |
+| **Day 13** | Whichever of the crater, Huerquehue or El Cañi is still left, by forecast. A wet day: Ojos del Caburgua (if not done on Day 10), the lakefront, or a hot spring (see *Things to do*). |
+| **Day 14** | Spare day for a climb that was weathered off (back by ≈ 16:00, still in time for the bus) or the last hike. Check out of Willhouse in the morning and leave the bag. A late lunch at [Tía Idalba](https://www.google.com/maps?ftid=0x96147f442da7a55b:0xad89c80f988a317c) (to 17:00), then supper from the supermarket for the bus. 🚌 **JAC 21:15** from the [JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2782789,-71.9719076&travelmode=walking), salón cama → Santiago 07:30 on Day 15 (Christmas Eve). |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 6 Dec. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
 **Beds** (Day 10 → 14, 4 nights)
 
 | | Where | Total | Location | From the bus | Book |
 |---|---|---:|:---:|---|---|
-| ⚠️ ⭐ **Pick** | **[Willhouse Hostel](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980)** · bed in a 10-bed mixed dorm; free cancellation | **$55** ✅ 6 Dec | 9.5 | [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.2788524,-71.9763383&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/willhouse.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/101856/willhouse/?from=2026-12-19&to=2026-12-23&guests=1) $55.20 · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1128555&checkin=2026-12-19&checkout=2026-12-23&NumberofAdults=1&Rooms=1) $65.69 |
-| Backup 1 | **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)** · bed in a 4-bed dorm; the best reviews in town | $80 ✅ 6 Dec | 9.7 | [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.2719341,-71.9721527&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/lucky-39-s-hostel.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/321166/luckys-hostel/?from=2026-12-19&to=2026-12-23&guests=1) $89.48 · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=3319255&checkin=2026-12-19&checkout=2026-12-23&NumberofAdults=1&Rooms=1) $94.61 |
-| Backup 2 | **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)** · bed in a 6-bed mixed dorm, on the lake at La Poza. **Or a private single room with shared bath, $85.24 on Hostelworld** | $75 ✅ 6 Dec | 9.8 | [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.277189,-71.9794301&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/soley-hostel.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/335259/soley-hostel/?from=2026-12-19&to=2026-12-23&guests=1) $80.96 dorm / $85.24 single |
+| ⚠️ ⭐ **Pick** | **[Willhouse Hostel](https://www.google.com/maps?ftid=0x96147f3f7872853d:0xafe76f6fbc9c9980)** · bed in a 10-bed mixed dorm; free cancellation | **$55** ✅ | 9.5 | [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.2788524,-71.9763383&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/willhouse.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/101856/willhouse/?from=2026-12-19&to=2026-12-23&guests=1) $55.20 · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1128555&checkin=2026-12-19&checkout=2026-12-23&NumberofAdults=1&Rooms=1) $65.69 |
+| Backup 1 | **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)** · bed in a 4-bed dorm; the best reviews in town | $80 ✅ | 9.7 | [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.2719341,-71.9721527&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/lucky-39-s-hostel.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/321166/luckys-hostel/?from=2026-12-19&to=2026-12-23&guests=1) $89.48 · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=3319255&checkin=2026-12-19&checkout=2026-12-23&NumberofAdults=1&Rooms=1) $94.61 |
+| Backup 2 | **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)** · bed in a 6-bed mixed dorm, on the lake at La Poza. **Or a private single room with shared bath, $85.24 on Hostelworld** | $75 ✅ | 9.8 | [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-39.2774032,-71.9725172&destination=-39.277189,-71.9794301&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/soley-hostel.html?checkin=2026-12-19&checkout=2026-12-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/335259/soley-hostel/?from=2026-12-19&to=2026-12-23&guests=1) $80.96 dorm / $85.24 single |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| ⚠️ In | 🚌 **Pullman Bus** · Santiago [Terminal Sur](https://www.google.com/maps?ftid=0x9662c4f5cd039dad:0x7b9be22dd33b4d73) → [Pucón, Palguín 555](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239), salón cama; flexible ticket | **Day 9 23:00 → Day 10 08:40** | **CLP 30,900** ($30) ✅ 6 Dec | [pullmanbus.cl](https://www.pullmanbus.cl/es/pasajes-bus/santiago,chile/puc%C3%B3n,chile?date_onward=18-12-2026) |
-| ⚠️ Out | 🚌 **JAC** · [Pucón JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) → Santiago, salón cama | **Day 14 21:15 → Day 15 07:30** | **CLP 54,300** ($53) ✅ 6 Dec | [turbus.cl](https://www.turbus.cl/es/pasajes-bus/puc%C3%B3n,-chile/santiago,-chile?date_onward=23-12-2026) (sells JAC too) · [jac.cl](https://www.jac.cl/) |
-| Out, cheaper | 🚌 **Turbus** · [Pucón Turbus terminal](https://www.google.com/maps?ftid=0x96147f42f5527ca7:0x739e368f2625d6d6) → Santiago, semi cama | Day 14 21:05 → Day 15 07:05 | CLP 38,900 ($38) ✅ 6 Dec | [turbus.cl](https://www.turbus.cl/es/pasajes-bus/puc%C3%B3n,-chile/santiago,-chile?date_onward=23-12-2026) |
-| Fallback only | ✈️ JetSMART / LATAM / Sky · SCL ⇄ Temuco (ZCO), then ≈ 2 h by bus to Pucón | in: Day 9 (JetSMART 23:03 $44, LATAM 06:00 $51, Sky 08:39 $59) · out: Day 14 (Sky 10:13 $42, LATAM 22:08 $45) | basic fares, no cabin bag ✅ 6 Dec | [Google Flights in](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMThqBRIDU0NMcgUSA1pDT0ABSAGYAQI&curr=USD) · [out](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDWkNPcgUSA1NDTEABSAGYAQI&curr=USD) |
+| ⚠️ In | 🚌 **Pullman Bus** · Santiago [Terminal Sur](https://www.google.com/maps?ftid=0x9662c4f5cd039dad:0x7b9be22dd33b4d73) → [Pucón, Palguín 555](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239), salón cama; flexible ticket | **Day 9 23:00 → Day 10 08:40** | **CLP 30,900** ($30) ✅ | [pullmanbus.cl](https://www.pullmanbus.cl/es/pasajes-bus/santiago,chile/puc%C3%B3n,chile?date_onward=18-12-2026) |
+| ⚠️ Out | 🚌 **JAC** · [Pucón JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) → Santiago, salón cama | **Day 14 21:15 → Day 15 07:30** | **CLP 54,300** ($53) ✅ | [turbus.cl](https://www.turbus.cl/es/pasajes-bus/puc%C3%B3n,-chile/santiago,-chile?date_onward=23-12-2026) (sells JAC too) · [jac.cl](https://www.jac.cl/) |
+| Out, cheaper | 🚌 **Turbus** · [Pucón Turbus terminal](https://www.google.com/maps?ftid=0x96147f42f5527ca7:0x739e368f2625d6d6) → Santiago, semi cama | Day 14 21:05 → Day 15 07:05 | CLP 38,900 ($38) ✅ | [turbus.cl](https://www.turbus.cl/es/pasajes-bus/puc%C3%B3n,-chile/santiago,-chile?date_onward=23-12-2026) |
+| Fallback only | ✈️ JetSMART / LATAM / Sky · SCL ⇄ Temuco (ZCO), then ≈ 2 h by bus to Pucón | in: Day 9 (JetSMART 23:03 $44, LATAM 06:00 $51, Sky 08:39 $59) · out: Day 14 (Sky 10:13 $42, LATAM 22:08 $45) | basic fares, no cabin bag ✅ | [Google Flights in](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMThqBRIDU0NMcgUSA1pDT0ABSAGYAQI&curr=USD) · [out](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDWkNPcgUSA1NDTEABSAGYAQI&curr=USD) |
 
 **Climb and park tickets**
 
@@ -103,16 +107,16 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
-- **From the bus** is the walk from the Pullman terminal on Palguín, where the Day 10 bus arrives (Google Maps, 6 Dec).
-- Prices are totals in USD for 1 adult. CLP → USD at 1,031 (6 Dec).
-- Bus fares are from the operators' own results pages on 6 Dec. Flights are from Google Flights' own search pages on 6 Dec.
+- **From the bus** is the walk from the Pullman terminal on Palguín, where the Day 10 bus arrives (Google Maps).
+- Prices are totals in USD for 1 adult. CLP → USD at 1,031.
+- Bus fares are from the operators' own results pages. Flights are from Google Flights' own search pages.
 - Symbols: 🚶 walk · 🚌 bus · 🚗 by road · ⚠️ time-sensitive · ≈ not confirmed on an official page.
 
 </details>
 
 ## 🚌 Getting here
 
-**Day 9 → 10: Santiago → Pucón overnight, Pullman Bus 23:00 → 08:40, salón cama CLP 30,900 ($30)** ✅ pullmanbus.cl, 6 Dec (41 of 43 seats free).
+**Day 9 → 10: Santiago → Pucón overnight, Pullman Bus 23:00 → 08:40, salón cama CLP 30,900 ($30)** ✅ pullmanbus.cl (41 of 43 seats free).
 - **Where:** Santiago's [Terminal Sur](https://www.google.com/maps?ftid=0x9662c4f5cd039dad:0x7b9be22dd33b4d73) (Terminal Santiago, on the Alameda by Metro Universidad de Santiago) → Pucón's terminal at Palguín 555, 🚶 7 min from the bed.
 - **Ticket:** Pullman's flexible ticket can be changed free, or cancelled online, up to 4 h before departure. The refund goes to its PullmanPay wallet.
 - **Why this one:**
@@ -128,7 +132,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked on 6 Dec for Day 10 → 14.
+Live-checked for Day 10 → 14.
 - **Booking:** only 5 hostels list Pucón, and all were free.
 - **Hostelworld:** 15 listings.
 - **Google Hotels:** its 22 hostel results missed Willhouse and Lucky's.
@@ -137,7 +141,7 @@ Live-checked on 6 Dec for Day 10 → 14.
 
 ### ⭐ Pick: Willhouse Hostel
 - **Unit:** a bed in the 10-bed mixed dorm. Lincoyán 575, two blocks from the lake at La Poza.
-- **Price:** **Booking $55 for 4 nights**, free cancellation ✅ 6 Dec.
+- **Price:** **Booking $55 for 4 nights**, free cancellation ✅.
   - The 4-bed dorm is $59. A double with shared bath is $133.
   - Hostelworld is $55.20 ($13.80 a night, plus its booking fee). Agoda signed in is $65.69.
 - **Reviews:** Booking 8.4 (263; **10% below 7**), location **9.5**. Hostelworld 95% (212), atmosphere 100.
@@ -149,7 +153,7 @@ Live-checked on 6 Dec for Day 10 → 14.
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qqfxny9XiB47SrOgpxLRDXMG-U6e02Unv_xwgocBZhnhjCHbtwNmmNkM78Rs4-dzE3GbIhZWv6xtQy0xKp3xMLXGBljdGUe4RP1Wmd7EuDTpscwrsfW6jxfD_oVBfKwJmCC21hBg=w640-h400-p-k-no" width="50%" alt="Willhouse Hostel's wooden house with balconies">
 
 ### Backup 1: Lucky's Hostel (best reviews)
-- **Unit:** a bed in a 4-bed dorm. **Booking $80** ✅ 6 Dec. Hostelworld is $89.48 and Agoda $94.61. Booking also shows "privacy curtain" for it.
+- **Unit:** a bed in a 4-bed dorm. **Booking $80** ✅. Hostelworld is $89.48 and Agoda $94.61. Booking also shows "privacy curtain" for it.
 - **Reviews:** Booking **9.5 (740; 0.7% below 7)**, location 9.7. Hostelworld 100% (86).
 - **Checks:** reviews call it quiet and spotless, with a big kitchen. Creaky bunks.
 - **Why not the pick:** it costs $25 more, and it's a 16-min walk from the lake side of town where the agencies and terminals are.
@@ -157,7 +161,7 @@ Live-checked on 6 Dec for Day 10 → 14.
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqoACmpbzC8mTVqrPwmzQt6UCgupV97jj-a6IjJnqUQg3pM5qZGL6pOLpfvJo-JwGm0tpkiKGt9E3olm10cBqpdk-75erbu2ezQk_WJr8iMzOrsntwKWhQGyNFRFBHhKWhSqR1=w640-h400-p-k-no" width="50%" alt="Lucky's Hostel's wooden kitchen with a gas cooker">
 
 ### Backup 2: Soley Hostel (on the lake, or a private room)
-- **Unit:** a bed in a 6-bed mixed dorm, **Booking $75** ✅ 6 Dec (Hostelworld $80.96).
+- **Unit:** a bed in a 6-bed mixed dorm, **Booking $75** ✅ (Hostelworld $80.96).
   - Some of the 4-bed dorms have curtains.
   - **A single private room with shared bath is $85.24 on Hostelworld** ($21.31 a night). The same room is $162 on Booking.
 - **Reviews:** Booking 8.7 (194; 7.2% below 7), location **9.8**. Hostelworld 95% (128).
@@ -199,7 +203,7 @@ Live-checked on 6 Dec for Day 10 → 14.
 - The others cost CLP 20,000–48,500 ($19–47) for a day. Termas Quimey-Co sells 4-hour blocks from CLP 24,600 on promotion, but not in high season (elcaminopucon.com, October). Termas Geométricas is 1 h 44 away by road.
 - There is no free version. Lago Caburgua is the free swim.
 
-**🥾 Hiking alone (checked 6 Dec)**
+**🥾 Hiking alone**
 
 | Trail or area | Alone? | Why |
 |---|---|---|
@@ -213,7 +217,7 @@ Live-checked on 6 Dec for Day 10 → 14.
 
 ## 🍽️ Eat and drink
 
-Prices from menus and Google Maps on 6 Dec (USD at CLP 1,031). **Locals' price against tourist price:**
+Prices from menus and Google Maps (USD at CLP 1,031). **Locals' price against tourist price:**
 - **Ceviche de salmón:** CLP 15,900 at Marié (home cooking, 🚶 8 min) against 18,900 at [Trawen](https://www.google.com/maps?ftid=0x96147f3ff982ab75:0xd8676994d9ca4cff), Pucón's best-known restaurant (+19%).
 - **A schop of local craft beer:** CLP 4,990 for 473 cc at Patacón against 5,900 for 500 cc at Trawen (+18%).
 - **Set lunches:** these are the real saving. LP's "La Picada" (now Tía Idalba) was CLP 4,500 in 2019; Google puts it at CLP 10–15K a head today.
@@ -259,7 +263,7 @@ Prices from menus and Google Maps on 6 Dec (USD at CLP 1,031). **Locals' price a
 
 ## 🚌 Leaving
 
-**Day 14 → 15: Pucón → Santiago overnight, JAC 21:15 → 07:30, salón cama CLP 54,300 ($53)** ✅ on turbus.cl, 6 Dec. It leaves from the [JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2782789,-71.9719076&travelmode=walking) and arrives in Santiago at JAC's terminal by Metro Universidad de Santiago ≈, in time for Christmas Eve.
+**Day 14 → 15: Pucón → Santiago overnight, JAC 21:15 → 07:30, salón cama CLP 54,300 ($53)** ✅ on turbus.cl. It leaves from the [JAC terminal](https://www.google.com/maps?ftid=0x96147f4107ef0223:0xdc6c7bc6678e98d4) [🚶 7 min](https://www.google.com/maps/dir/?api=1&origin=-39.2788524,-71.9763383&destination=-39.2782789,-71.9719076&travelmode=walking) and arrives in Santiago at JAC's terminal by Metro Universidad de Santiago ≈, in time for Christmas Eve.
 - **Cheaper:** Turbus 21:05 → 07:05, semi cama CLP 38,900 ($38). It arrives at the [Terminal Alameda](https://www.google.com/maps?ftid=0x9662c4f675c1542b:0x443fcf6e4d76c0e0) unless the ticket says Vitacura.
 - **Other salón cama options:**
   - JAC 21:15 → 07:00 for CLP 57,800, and JAC 21:45 → 07:35 for 54,300.

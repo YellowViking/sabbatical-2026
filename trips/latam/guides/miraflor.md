@@ -1,11 +1,13 @@
 # 🇳🇮 Miraflor (cloud-forest farm stay above Estelí)
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · base town: [Estelí](esteli.md)
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Granada](granada.md) · [Estelí](esteli.md) →
 
-> **Candidate stop (route not decided) · tentative Day 73 → 75 · 2 nights · Sat → Mon · a side trip inside the [Estelí](esteli.md) block, not a stop of its own**<br>
-> 🚌 **Day 73** up from Estelí on the Yalí bus, then the orchid garden and the Laguna del Cebollal on foot · 🥾 **Day 74** the Cascada La Pila and a viewpoint with the finca's guide, then the Laguna de Miraflor · 🚌 **Day 75** the 07:15 bus down, then on from Estelí (north, or south to Managua)<br>
+> **Stop 26 · Day 73 → 75 · 2 nights · cloud forest above [Estelí](esteli.md)**<br>
+> 🚌 **Day 73** from Granada via Managua and Estelí, up on the Yalí bus, then the orchid garden and the Laguna del Cebollal on foot · 🥾 **Day 74** the Cascada La Pila and a viewpoint with the finca's guide, then the Laguna de Miraflor · 🚌 **Day 75** the 07:15 bus down to Estelí<br>
 > 🛏️ **[Finca Fuente de Vida](https://www.google.com/maps?ftid=0x8f71f60009f90a97:0x2d0a17f86232eaf4)** · single room with its own bathroom and a balcony · **$25 for 2 nights** on Booking (Agoda ≈ the same) · Booking 8.8 from 70, location 9.0 · Google 4.8 from 69 · backup [Finca Neblina del Bosque](https://www.google.com/maps?ftid=0x8f721bf4f00ebc21:0x8897db68445e2276), a chalet with 3 meals a day, ≈ $70<br>
-> 🚌 **In:** the Yalí bus from [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed), 06:00 or 12:00, ≈ 1¼–1½ h, C$20–35 (≈ $1) · **Out:** the same bus back at 07:15, 11:30 or 16:15
+> 🚌 **In:** from [Granada](granada.md): microbus to Managua, expreso to Estelí, then the Yalí bus from [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed), 12:00 (or 15:45), ≈ 1¼–1½ h, C$20–35 (≈ $1), Day 73 · **Out:** the same bus back to Estelí at 07:15 (or 11:30, 16:15), Day 75
+
+<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q5G4XWW2adNWIOZQAWezUrrEBDGMxOv7ACP6Hpx8G6sVKicrbNCQIcuN3JtCcNMhHt_1lSlWKgW7mQFvzOrEnaZ14EIIzQpK3ifiE-N1vz1mtmBNLJtYt20LKd5k5kYZWqdl8QdsofMJGn=w1200-h360-p-k-no" alt="The Laguna de Miraflor: a green marsh meadow with a winding pond, ringed by forest" width="100%">
 
@@ -25,22 +27,22 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 73** (Sat) | 🚌 **From Granada, up to Miraflor.** WhatsApp the finca the day before so they meet you at the stop. Leave Granada by ≈ 06:30: a microbus to Managua's UCA, then on to Mercado Mayoreo for the expreso to Estelí, ≈ 4 h 20 in all (see the [Granada guide](granada.md)). The expresos stop at COTRAN Sur; walk 600 m to [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) and take the **12:00** Yalí bus (the 15:45 is the fallback), C$20–35, pay on board. Ask the driver for **Finca Fuente de Vida, El Cebollal**, at km 27 of the Yalí road; you arrive ≈ 13:15–13:30. Late lunch at the finca. Afternoon, free and on the farm road: the **[Orquideario Potenza](https://www.google.com/maps?ftid=0x8f71f5092dbcb045:0xfaa3641652a06047)** orchid garden [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2372454,-86.2595284&travelmode=walking), then down to the **[Laguna del Cebollal](https://www.google.com/maps?ftid=0x8f71f5003eed1fdf:0x925645a4ce48c3e3)** [🚶 15 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2303535,-86.2599683&travelmode=walking). Dinner at the finca (≈ $5). Arrange tomorrow's guide. |
-| **Day 74** (Sun) | 🥾 **Waterfall and viewpoint, with the finca's guide.** Morning: down to the **[Cascada La Pila](https://www.google.com/maps?ftid=0x8f71f5007bb2b4d9:0x63f01d2ef738f1ee)** [🚶 39 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2200169,-86.2629586&travelmode=walking) and on to the **Los Apantes** or **La Pita** viewpoint over Miraflor's valleys. This is the route of the finca's own Sunday tours. Lunch back at the finca. Afternoon: the **[Laguna de Miraflor](https://www.google.com/maps?ftid=0x8f721daa8271eb7f:0xe44d0201383568a3)** [🚶 51 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2568969,-86.251806&travelmode=walking), north on the community road through Puertas Azules, past [Neblina del Bosque](https://www.google.com/maps?ftid=0x8f721bf4f00ebc21:0x8897db68445e2276) (its 1.6-km farm trail is the only Miraflor walk on [AllTrails](https://www.alltrails.com/trail/nicaragua/esteli/sendero-finca-neblina-del-bosque)). Back before dark (≈ 18:00). |
-| **Day 75** (Mon) | 🚌 **Down and on.** The **07:15** bus to Estelí; ask the finca when it passes El Cebollal. It reaches [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) ≈ 08:30–08:45, Buses north to Somoto and Ocotal and the expresses to Managua leave from the same terminal (see *Leaving*). |
+| **Day 73** | 🚌 **From Granada, up to Miraflor.** WhatsApp the finca the day before so they meet you at the stop. Leave Granada by ≈ 06:30: a microbus to Managua's UCA, then on to Mercado Mayoreo for the expreso to Estelí, ≈ 4 h 20 in all (see the [Granada guide](granada.md), Leaving). The expresos stop at COTRAN Sur; walk 600 m to [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) and take the **12:00** Yalí bus (the 15:45 is the fallback), C$20–35, pay on board. Ask the driver for **Finca Fuente de Vida, El Cebollal**, at km 27 of the Yalí road; you arrive ≈ 13:15–13:30. Late lunch at the finca. Afternoon, free and on the farm road: the **[Orquideario Potenza](https://www.google.com/maps?ftid=0x8f71f5092dbcb045:0xfaa3641652a06047)** orchid garden [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2372454,-86.2595284&travelmode=walking), then down to the **[Laguna del Cebollal](https://www.google.com/maps?ftid=0x8f71f5003eed1fdf:0x925645a4ce48c3e3)** [🚶 15 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2303535,-86.2599683&travelmode=walking). Dinner at the finca (≈ $5). Arrange tomorrow's guide. |
+| **Day 74** | 🥾 **Waterfall and viewpoint, with the finca's guide.** Morning: down to the **[Cascada La Pila](https://www.google.com/maps?ftid=0x8f71f5007bb2b4d9:0x63f01d2ef738f1ee)** [🚶 39 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2200169,-86.2629586&travelmode=walking) and on to the **Los Apantes** or **La Pita** viewpoint over Miraflor's valleys. This is the route of the finca's own Sunday tours. Lunch back at the finca. Afternoon: the **[Laguna de Miraflor](https://www.google.com/maps?ftid=0x8f721daa8271eb7f:0xe44d0201383568a3)** [🚶 51 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2568969,-86.251806&travelmode=walking), north on the community road through Puertas Azules, past [Neblina del Bosque](https://www.google.com/maps?ftid=0x8f721bf4f00ebc21:0x8897db68445e2276) (its 1.6-km farm trail is the only Miraflor walk on [AllTrails](https://www.alltrails.com/trail/nicaragua/esteli/sendero-finca-neblina-del-bosque)). Back before dark (≈ 18:00). |
+| **Day 75** | 🚌 **Down to Estelí.** The **07:15** bus; ask the finca when it passes El Cebollal. It reaches [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) ≈ 08:30–08:45; taxi to [Melody 78](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2) and leave the bags (see [Estelí](esteli.md)). |
 
 ## 🔖 Book (one click)
 
 <details><summary>How to read these tables</summary>
 
-⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed on 7 Dec for 1 adult. Córdobas are converted at C$36.6 = US$1, the central bank's official rate for 2027 (the market rate was 36.8 on 7 Dec).
+⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed for 1 adult. Córdobas are converted at C$36.6 = US$1, the central bank's official rate for 2027 (the market rate was 36.8).
 </details>
 
-| When | What | Time | Price (checked 7 Dec) | Link |
+| When | What | Time | Price | Link |
 |---|---|---|---|---|
 | ⚠️ now | 🛏️ ⭐ **Finca Fuente de Vida**, Deluxe Single Room with Balcony (own bathroom) | Day 73 → 75 | **$25** total; breakfast $6 extra; pay at the property, no card needed; cancelling costs the first night | [Booking](https://www.booking.com/hotel/ni/hostal-fuente-de-vida-esteli.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=34336719&checkin=2027-02-20&checkout=2027-02-22&NumberofAdults=1&Rooms=1) (≈ $12.60 a night before coupons) |
 | or | 🛏️ Finca Neblina del Bosque, chalet, all 3 meals | Day 73 → 75 | $61 + 15% tax ≈ $70; non-refundable, paid before arrival | [Booking](https://www.booking.com/hotel/ni/finca-neblina-del-bosque-el-rodeo1.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| or | 🛏️ Finca Lindos Ojos, bungalow with a kitchenette | Day 73 → 75 | $65; free cancellation until Day 68 (15 Feb on Booking) | [Booking](https://www.booking.com/hotel/ni/finca-lindos-ojos.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| or | 🛏️ Finca Lindos Ojos, bungalow with a kitchenette | Day 73 → 75 | $65; free cancellation until Day 68 | [Booking](https://www.booking.com/hotel/ni/finca-lindos-ojos.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Day 72 | 💬 Fuente de Vida: confirm the bus stop and the pick-up, and book the Day 74 guide | — | guide price not published; ask | [WhatsApp +505 8160 0350](https://wa.me/50581600350) · miraflorfuentedevida@gmail.com |
 | on board | 🚌 Yalí bus, COTRAN Norte → El Cebollal | Day 73, 06:00 / 12:00 / 15:45 | C$20–35 (≈ $1) | pay the driver ([NicaBuses](https://www.nicabuses.com/bus/esteli/a/miraflor)) |
 
@@ -54,11 +56,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 - **The finca's Sunday van:** the finca runs Sunday group tours from Estelí (Radio ABC, local radio).
   - The van leaves at 07:00 from the UNO petrol station at Estelí's north exit and comes back at 16:00.
   - **C$945 ($26) a head**, including transport, breakfast, lunch, a local guide and entry to the Cascada La Pila and the Los Apantes or La Pita viewpoint.
-  - Day 72 is a Sunday, so the finca runs this tour that day: ask to join its guided walk from the farm.
+  - The finca runs this tour on Sundays: on a Sunday, ask to join its guided walk from the farm.
 
 ## 🛏️ Where to sleep
 
-Live-checked on 7 Dec for Day 73 → 75, 1 adult.
+Live-checked for Day 73 → 75, 1 adult.
 - **What exists:** Miraflor has no hostels and **no Hostelworld listings**. It has family *fincas* in the communities. [UCA Miraflor](https://www.ucamiraflor.org/turismo) lists 11, none with prices.
 - **What's online:** only three are on Booking. All three are in El Cebollal, the stop on the Yalí road. They are 10–20 min apart on foot, so the location is the same for all of them.
 - **How I ranked them:** price, then the location score and reviews. Meals are cooked by the family and cost ≈ $5, so a kitchen of your own doesn't matter here.
@@ -83,7 +85,7 @@ Live-checked on 7 Dec for Day 73 → 75, 1 adult.
 
 ### Backup 2: Finca Lindos Ojos
 
-**[Finca Lindos Ojos](https://www.google.com/maps?ftid=0x8f721dff81b414df:0x96b02e48153e91c4)** [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2418098,-86.2563172&travelmode=walking) · bungalow with a kitchenette, **$65 for 2 nights**, free cancellation until Day 68 (15 Feb on Booking) · Booking 8.2 from 16, location 8.6. [Booking](https://www.booking.com/hotel/ni/finca-lindos-ojos.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD).
+**[Finca Lindos Ojos](https://www.google.com/maps?ftid=0x8f721dff81b414df:0x96b02e48153e91c4)** [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=13.2390625,-86.2574375&destination=13.2418098,-86.2563172&travelmode=walking) · bungalow with a kitchenette, **$65 for 2 nights**, free cancellation until Day 68 · Booking 8.2 from 16, location 8.6. [Booking](https://www.booking.com/hotel/ni/finca-lindos-ojos.html?checkin=2027-02-20&checkout=2027-02-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD).
 
 <details><summary>Also looked at</summary>
 
@@ -114,7 +116,7 @@ Miraflor is a protected landscape of private farms, **28,706 ha** of dry forest,
 - **Horse riding:** Fuente de Vida and most UCA farms offer it; the price isn't published.
 - **Not worth it here:** [Mirador El Robledal](https://www.google.com/maps?ftid=0x8f71f50074b6b1cb:0xf4b2e378583bb9f9) is 12.7 km away (3 h each way). Salto La Chorrera, which INTUR lists, has "difficult access".
 
-## 🥾 Hiking alone (checked 7 Dec)
+## 🥾 Hiking alone
 
 | Hike | Official hours | Robbery record 2025–26 | Alone? |
 |---|---|---|---|
@@ -133,11 +135,11 @@ Miraflor is a protected landscape of private farms, **28,706 ha** of dry forest,
 
 ## ℹ️ Good to know
 
-- **Why a side trip and not a stop of its own:** Miraflor is a 1¼-h, C$25 bus ride from Estelí, and every route in or out goes through Estelí's COTRAN Norte. Estelí also has the beds, the shops and the onward buses. So Miraflor fits best as **2 nights inside the Estelí block**:
-  - Day 71: from Granada via Managua to Estelí (≈ 4 h 20), then straight up on the 12:00 Yalí bus;
-  - Miraflor Day 71 → 75;
-  - Estelí Day 73 → 75, with the Somoto Canyon day on Day 74;
-  - Day 75: the 06:45 expreso to León for one night, then the 03:30 shuttle to Antigua on Day 78 (see the [Acatenango guide](acatenango.md)).
+- **How it fits the plan:** Miraflor is a 1¼-h, C$25 bus ride from Estelí, and every route in or out goes through Estelí's COTRAN Norte. Estelí has the beds, the shops and the onward buses, so Miraflor goes first:
+  - Day 73: from Granada via Managua to Estelí, then straight up on the 12:00 Yalí bus;
+  - Miraflor Day 73 → 75;
+  - [Estelí](esteli.md) Day 75 → 77, with the optional Somoto Canyon day on Day 76;
+  - Day 77: the 06:45 expreso to [León](leon.md) for one night, then the 03:30 shuttle to Antigua on Day 78 (see the [Acatenango guide](acatenango.md)).
   - Why not 1 night: only one day in the cloud forest, with the bus eating both ends. Why not 3: the walks run out after two.
 - **Weather (late February, 2016–25 normals for the finca's spot, ≈ 1,390 m):**
   - highs ≈ 23 °C, nights ≈ 14 °C, and down to 8 °C on the coldest;
@@ -150,9 +152,8 @@ Miraflor is a protected landscape of private farms, **28,706 ha** of dry forest,
 
 ## 🚌 Leaving
 
-- **Day 75 (Mon), down to Estelí:** the **07:15** bus (also 11:30, 16:15), C$20–25 (≈ $1), ≈ 1¼ h to [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) ([NicaBuses](https://nicabuses.com/rutas/miraflor-esteli-ruteado), *referencial*).
-- **Onward north from the same terminal** (NicaBuses times checked at the terminal in Nov):
+- **Day 75, down to Estelí:** the **07:15** bus (also 11:30, 16:15), C$20–25 (≈ $1), ≈ 1¼ h to [COTRAN Norte](https://www.google.com/maps?ftid=0x8f718c6c8f2298e7:0x855d282eb62cfeed) ([NicaBuses](https://nicabuses.com/rutas/miraflor-esteli-ruteado), *referencial*).
+- **Onward from Estelí, for reference** (the plan spends Day 75 → 77 in [Estelí](esteli.md), then goes to León). North from the same terminal (NicaBuses times checked at the terminal in Nov):
   - **Ocotal:** 12 a day, 06:00–17:40, C$60–70, ≈ 2 h. Then on to the **Las Manos** border for Honduras: 21 a day, 05:00–16:45, C$25–30, 45 min.
   - **Somoto:** buses from 05:30 about hourly until 18:10, C$46, ≈ 2 h 50 (stopping). Then on to the **El Espino** border.
-  - **South to Managua** (the flight home, or the international coaches north): expresses from COTRAN Norte, 9 a day, 04:45–15:45, C$110 (≈ $3), ≈ 2 h 25 ([NicaBuses](https://www.nicabuses.com/bus/esteli/a/managua)).
-  - Which way the plan goes is still open; see the [route options](../route-v7-options.md).
+  - **South to Managua:** expresses from COTRAN Norte, 9 a day, 04:45–15:45, C$110 (≈ $3), ≈ 2 h 25 ([NicaBuses](https://www.nicabuses.com/bus/esteli/a/managua)).

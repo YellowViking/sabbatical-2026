@@ -1,11 +1,15 @@
 # 🇨🇱 Altos de Lircay (Vilches Alto, near Talca)
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md)
 
-> **Candidate stop (route not decided) · tentative Day 10 → 13 · 3 nights · Sat → Tue**<br>
+> **Candidate stop (route not decided) · tentative Day 10 → 13 · 3 nights**<br>
 > 🥾 **Day 11** the [Enladrillado](https://www.google.com/maps?ftid=0x966565e7b8fe8973:0xfba3b19ec0062f74), a flat plateau of cracked basalt at ≈ 2,300 m facing the Descabezado Grande volcano, perhaps the best day hike in central Chile (LP) · ⚠️ the reserve is **closed on Mondays** (Day 12 = village day) · 🥾 **Day 13** short forest trails, then the bus out<br>
-> 🛏️ **[Hotel Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a)**, single room with breakfast, **CLP 252,000 ≈ $244** for 3 nights on its own site (VAT included), Google 4.6 (95), 🚶 45 min to the CONAF control (✅ 6 Dec)<br>
+> 🛏️ **[Hotel Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a)**, single room with breakfast, **CLP 252,000 ≈ $244** for 3 nights on its own site (VAT included), Google 4.6 (95), 🚶 45 min to the CONAF control<br>
 > 🚆 **In:** EFE train Santiago 09:40 → Talca 12:31, rural bus 13:55 → Vilches Alto ≈ 15:55 · **Out:** Day 13 rural bus 14:00 → Talca, EFE train 17:30 → Santiago 20:25
+
+<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt-d2oqq-5zjgVwUDEh0fHUnpo-0iWhC3icyXUnXDBzjNhI1I7psc2MclR32wl9av6NCFNitBpMLWw8-vZ2VjpuJhRuQrLvrCGBBCk2V-ckvJuDSK3Fk1gw3iCXp6qn9aYLS9HJQ=w1200-h360-p-k-no" alt="A hiker crossing the flat, cracked basalt of the Enladrillado plateau toward a snow-capped volcano, past the CONAF sign" width="100%">
 
@@ -25,13 +29,13 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 **Talca (Day 10 and Day 13; times from the train station):** **T1** 🚆 [Talca station (EFE)](https://www.google.com/maps?ftid=0x9665c6bbdbe8a459:0xfee93a0bda595621) · **T2** 🚌 [Terminal de Buses de Talca](https://www.google.com/maps?ftid=0x9665c6b907c33eff:0x73e386417eaf7fe9), where the Vilches buses leave, with an [Unimarc](https://www.google.com/maps?ftid=0x9665c6b90515549b:0x31297380a4c5a14a) inside, [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-35.4296621,-71.6497623&destination=-35.42987,-71.64752&travelmode=walking) (600 m) · **T3** 🚌 [Turbus terminal](https://www.google.com/maps?ftid=0x9665c6b9b6910e69:0x52fc6ea8ec6adbe0) [🚶 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=-35.4296621,-71.6497623&destination=-35.4313195,-71.6472913&travelmode=walking) · **T4** 🛒 [Express de Lider](https://www.google.com/maps?ftid=0x9665c7c4dd1c866d:0xdd4ac6e12d7067d6) [🚶 ≈ 5 min](https://www.google.com/maps/dir/?api=1&origin=-35.4296621,-71.6497623&destination=-35.4294913,-71.6463351&travelmode=walking) · **T5** 🍽️ [Mercado Central](https://www.google.com/maps?ftid=0x9665c6a232cc8133:0xb507bdc3c82dcbb2) [🚶 ≈ 15 min](https://www.google.com/maps/dir/?api=1&origin=-35.4296621,-71.6497623&destination=-35.4268191,-71.6604752&travelmode=walking)
 
-🧭 The time after each place is from the ★ bed unless said otherwise (Google Maps, 6 Dec): 🚶 walk · 🚌 bus · 🚆 train. Click it for the route. Trail times come from CONAF and AllTrails, not Google.
+🧭 The time after each place is from the ★ bed unless said otherwise (Google Maps): 🚶 walk · 🚌 bus · 🚆 train. Click it for the route. Trail times come from CONAF and AllTrails, not Google.
 
 **Open the live map:** [the reserve](https://www.google.com/maps/@-35.6050,-71.0250,13z/data=!5m1!1e4) · [Vilches Alto](https://www.google.com/maps/@-35.6040,-71.0650,15z) · [Talca, station and terminals](https://www.google.com/maps/@-35.4300,-71.6500,16z)
 
-## ⚠️ Park rules that shape the plan (✅ CONAF + Pases Parques, 6 Dec)
+## ⚠️ Park rules that shape the plan (✅ CONAF + Pases Parques)
 
-- **Closed on Mondays** for now: [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) sells passes for Sat, Sun and Tue of this week but none for the Monday (Day 12).
+- **Closed on Mondays** for now: [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) sells passes for Sat, Sun and Tue of this week but none for Day 12.
 - **Hours:** Tue–Sun 09:00–17:30. Last entry to the **long trails** (Enladrillado, Laguna del Alto, Mirador Valle del Venado) **10:00** on Pases Parques; CONAF's own page says 10:30, so plan on 10:00. Short trails by 15:30. Everyone out by 17:30.
 - **Fee:** foreign adult **CLP 9,400 ($9.12) a day**, online only at Pases Parques, no refunds. 100 entries a day.
 - **Camping is closed** until further notice, and the Valle del Venado trail is closed.
@@ -41,45 +45,45 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Day | Plan |
 |---|---|
-| **Day 10** (Sat) | From the [Cajón del Maipo](cajon-del-maipo.md): bus 72A from Baños Morales 06:00 → [Las Mercedes](https://www.google.com/maps?ftid=0x9662d70175b9b20f:0xeed1ac14a71c2e1d) ≈ 07:30 → Metro L4 + L1 to [Estación Central](https://www.google.com/maps?ftid=0x9662c50066ef5cb3:0xf13183733bffb21f) ≈ 08:45. 🚆 **EFE 09:40 → Talca 12:31** (Standard CLP 15,000). 🚶 8 min to the [bus terminal](https://www.google.com/maps?ftid=0x9665c6b907c33eff:0x73e386417eaf7fe9); 🛒 food for three days at the [Unimarc](https://www.google.com/maps?ftid=0x9665c6b90515549b:0x31297380a4c5a14a) inside it (see *Eat and drink*). 🚌 **Rural bus 13:55 → Vilches Alto ≈ 15:55** (≈ CLP 1,600, cash; times not confirmed, see *Getting here*); get off at ★ [Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a) near the end of the road. Check-in from 15:00. Evening: [Laguna Encantada](https://www.google.com/maps?ftid=0x96657b79c637ff23:0xb9f18f060367ba62) 🚶 8 min and the [Punta del Águila viewpoint](https://www.google.com/maps?ftid=0x96657b0027b7f393:0xe240e883a6a95d0e) 🚶 6 min. The reserve's short trails close to new entries at 15:30, so they wait for Day 13. |
-| **Day 11** (Sun) | 🥾 **Enladrillado.** Leave at 08:15, 🚶 45 min up to the [CONAF control](https://www.google.com/maps?ftid=0x9665707f4f110c57:0xa1f6b8cbfd5b2293) for 09:00; register and show the pass. Out and back: [AllTrails](https://www.alltrails.com/trail/chile/maule/enladrillado) ★ 5 (46): 20.3 km, +954 m, 7–8 h. Forest of hualo, coigüe and lenga to the tree line, then the open plateau. Fill bottles at the streams in the first hour; there is no water on top. **Turn round by 13:30** to be back at the control before 17:30. ★ by ≈ 18:15. |
-| **Day 12** (Mon) | 🚫 **Reserve closed.** Rest day after the big hike: swim at [Laguna Encantada](https://www.google.com/maps?ftid=0x96657b79c637ff23:0xb9f18f060367ba62), read at the viewpoint, top up at [O'nde Juanito](https://www.google.com/maps?ftid=0x9665716dd67a7de5:0x45c79d9520200457). [Piedras Blancas](https://www.google.com/maps?ftid=0x96657b45d105019d:0xf5675766702ab3be) starts near the village, but AllTrails places it in the reserve, so only go if Picamaderos confirms it's open on a Monday (not checked). |
-| **Day 13** (Tue) | Check out at 08:30 and leave the bag at reception (ask when booking; check-out is 12:00). 🚶 45 min to the control for 09:15. 🥾 [Aliwenmahuida + El Peine](https://www.alltrails.com/trail/chile/maule/sendero-aliwenmahuida-sendero-del-peine) (6.6 km, +416 m, 2.5–3 h), plus the [Antumawida](https://www.alltrails.com/trail/chile/maule/mirador-antumawida) loop (1.6 km) if there's time. Back at ★ by 13:15. 🚌 **Rural bus 14:00 → Talca ≈ 15:40** (not confirmed). 🚆 **EFE 17:30 → Estación Central 20:25** (Standard CLP 19,000), or 🚌 Turbus 17:30 → 20:50 (CLP 10,400). On to the [Santiago guide](santiago.md). |
+| **Day 10** | From the [Cajón del Maipo](cajon-del-maipo.md): bus 72A from Baños Morales 06:00 → [Las Mercedes](https://www.google.com/maps?ftid=0x9662d70175b9b20f:0xeed1ac14a71c2e1d) ≈ 07:30 → Metro L4 + L1 to [Estación Central](https://www.google.com/maps?ftid=0x9662c50066ef5cb3:0xf13183733bffb21f) ≈ 08:45. 🚆 **EFE 09:40 → Talca 12:31** (Standard CLP 15,000). 🚶 8 min to the [bus terminal](https://www.google.com/maps?ftid=0x9665c6b907c33eff:0x73e386417eaf7fe9); 🛒 food for three days at the [Unimarc](https://www.google.com/maps?ftid=0x9665c6b90515549b:0x31297380a4c5a14a) inside it (see *Eat and drink*). 🚌 **Rural bus 13:55 → Vilches Alto ≈ 15:55** (≈ CLP 1,600, cash; times not confirmed, see *Getting here*); get off at ★ [Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a) near the end of the road. Check-in from 15:00. Evening: [Laguna Encantada](https://www.google.com/maps?ftid=0x96657b79c637ff23:0xb9f18f060367ba62) 🚶 8 min and the [Punta del Águila viewpoint](https://www.google.com/maps?ftid=0x96657b0027b7f393:0xe240e883a6a95d0e) 🚶 6 min. The reserve's short trails close to new entries at 15:30, so they wait for Day 13. |
+| **Day 11** | 🥾 **Enladrillado.** Leave at 08:15, 🚶 45 min up to the [CONAF control](https://www.google.com/maps?ftid=0x9665707f4f110c57:0xa1f6b8cbfd5b2293) for 09:00; register and show the pass. Out and back: [AllTrails](https://www.alltrails.com/trail/chile/maule/enladrillado) ★ 5 (46): 20.3 km, +954 m, 7–8 h. Forest of hualo, coigüe and lenga to the tree line, then the open plateau. Fill bottles at the streams in the first hour; there is no water on top. **Turn round by 13:30** to be back at the control before 17:30. ★ by ≈ 18:15. |
+| **Day 12** | 🚫 **Reserve closed.** Rest day after the big hike: swim at [Laguna Encantada](https://www.google.com/maps?ftid=0x96657b79c637ff23:0xb9f18f060367ba62), read at the viewpoint, top up at [O'nde Juanito](https://www.google.com/maps?ftid=0x9665716dd67a7de5:0x45c79d9520200457). [Piedras Blancas](https://www.google.com/maps?ftid=0x96657b45d105019d:0xf5675766702ab3be) starts near the village, but AllTrails places it in the reserve, so only go if Picamaderos confirms it's open on Day 12 (not checked). |
+| **Day 13** | Check out at 08:30 and leave the bag at reception (ask when booking; check-out is 12:00). 🚶 45 min to the control for 09:15. 🥾 [Aliwenmahuida + El Peine](https://www.alltrails.com/trail/chile/maule/sendero-aliwenmahuida-sendero-del-peine) (6.6 km, +416 m, 2.5–3 h), plus the [Antumawida](https://www.alltrails.com/trail/chile/maule/mirador-antumawida) loop (1.6 km) if there's time. Back at ★ by 13:15. 🚌 **Rural bus 14:00 → Talca ≈ 15:40** (not confirmed). 🚆 **EFE 17:30 → Estación Central 20:25** (Standard CLP 19,000), or 🚌 Turbus 17:30 → 20:50 (CLP 10,400). On to the [Santiago guide](santiago.md). |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled where the site allows it. The first channel listed was the cheapest when checked on 6 Dec. ⚠️ = time-sensitive. CLP → USD at 1,031.
+Dates and 1 adult are pre-filled where the site allows it. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive. CLP → USD at 1,031.
 
 **Bed** (Day 10 → 13, 3 nights)
 
 | | Where | Total | Location | To the CONAF control | Book |
 |---|---|---:|:---:|---|---|
-| ⚠️ ⭐ **Pick** | **[Hotel Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a)** · single room, private bathroom, heating, **breakfast included**; no guest kitchen | **CLP 252,000 ≈ $244**, VAT included ✅ 6 Dec | not on Booking; Google 4.6 (95) | 🚶 [45 min](https://www.google.com/maps/dir/?api=1&origin=-35.603581,-71.0699514&destination=-35.5999736,-71.0444541&travelmode=walking) | [own site, booking request](https://www.hotelpicamaderos.cl/reservar) (pick Day 10 → 13, 1 adult) · WhatsApp [+56 9 4233 3014](https://wa.me/56942333014) |
-| Backup | **[Cabaña en el bosque](https://www.google.com/maps?q=-35.6008426,-71.0811663)** · a whole one-bedroom cabin with a **full kitchen**; new listing, no reviews yet; 50% cancellation charge | $286 + 19% VAT $54 = **$340** ✅ 6 Dec | no score yet | 🚶 [1 h 4 min](https://www.google.com/maps/dir/?api=1&origin=-35.6008426,-71.0811663&destination=-35.5999736,-71.0444541&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/cabana-en-el-bosque-vilches-alto.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⚠️ ⭐ **Pick** | **[Hotel Picamaderos](https://www.google.com/maps?ftid=0x9665709e48962faf:0xa72fdbf6890a903a)** · single room, private bathroom, heating, **breakfast included**; no guest kitchen | **CLP 252,000 ≈ $244**, VAT included ✅ | not on Booking; Google 4.6 (95) | 🚶 [45 min](https://www.google.com/maps/dir/?api=1&origin=-35.603581,-71.0699514&destination=-35.5999736,-71.0444541&travelmode=walking) | [own site, booking request](https://www.hotelpicamaderos.cl/reservar) (pick Day 10 → 13, 1 adult) · WhatsApp [+56 9 4233 3014](https://wa.me/56942333014) |
+| Backup | **[Cabaña en el bosque](https://www.google.com/maps?q=-35.6008426,-71.0811663)** · a whole one-bedroom cabin with a **full kitchen**; new listing, no reviews yet; 50% cancellation charge | $286 + 19% VAT $54 = **$340** ✅ | no score yet | 🚶 [1 h 4 min](https://www.google.com/maps/dir/?api=1&origin=-35.6008426,-71.0811663&destination=-35.5999736,-71.0444541&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/cabana-en-el-bosque-vilches-alto.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| ⚠️ In | 🚆 **EFE train 22335** · [Estación Central](https://www.google.com/maps?ftid=0x9662c50066ef5cb3:0xf13183733bffb21f) → [Talca](https://www.google.com/maps?ftid=0x9665c6bbdbe8a459:0xfee93a0bda595621), direct | **Day 10 09:40 → 12:31** | **Standard CLP 15,000 ($14.55)** · Confort 18,000 · Plus 19,000 ✅ 6 Dec | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=AM&destino=TA&fechaIda=2026-12-19&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) |
-| In, fallback | 🚌 **Turbus** · [Terminal Alameda](https://www.google.com/maps?ftid=0x9662c4f675c1542b:0x443fcf6e4d76c0e0) → [Talca Turbus terminal](https://www.google.com/maps?ftid=0x9665c6b9b6910e69:0x52fc6ea8ec6adbe0) | Day 10 **10:00 → 13:20** (makes the 13:55 rural bus) · 10:30 → 13:50 (tight) | semi-cama **CLP 10,400 ($10.09)** ✅ 6 Dec | [Turbus](https://www.turbus.cl/es/pasajes-bus/santiago,-chile/talca,-chile?date_onward=19-12-2026) |
-| In, late | 🚆 EFE 12:20 → 15:20 (CLP 15,000) or 🚌 Pullman 14:30 → 17:50 (CLP 10,300); then the 16:50 or 19:40 rural bus | Day 10 | as listed ✅ 6 Dec | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=AM&destino=TA&fechaIda=2026-12-19&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) · [Pullman](https://www.pullmanbus.cl/es/pasajes-bus/santiago,chile/talca,chile?date_onward=19-12-2026) |
+| ⚠️ In | 🚆 **EFE train 22335** · [Estación Central](https://www.google.com/maps?ftid=0x9662c50066ef5cb3:0xf13183733bffb21f) → [Talca](https://www.google.com/maps?ftid=0x9665c6bbdbe8a459:0xfee93a0bda595621), direct | **Day 10 09:40 → 12:31** | **Standard CLP 15,000 ($14.55)** · Confort 18,000 · Plus 19,000 ✅ | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=AM&destino=TA&fechaIda=2026-12-19&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) |
+| In, fallback | 🚌 **Turbus** · [Terminal Alameda](https://www.google.com/maps?ftid=0x9662c4f675c1542b:0x443fcf6e4d76c0e0) → [Talca Turbus terminal](https://www.google.com/maps?ftid=0x9665c6b9b6910e69:0x52fc6ea8ec6adbe0) | Day 10 **10:00 → 13:20** (makes the 13:55 rural bus) · 10:30 → 13:50 (tight) | semi-cama **CLP 10,400 ($10.09)** ✅ | [Turbus](https://www.turbus.cl/es/pasajes-bus/santiago,-chile/talca,-chile?date_onward=19-12-2026) |
+| In, late | 🚆 EFE 12:20 → 15:20 (CLP 15,000) or 🚌 Pullman 14:30 → 17:50 (CLP 10,300); then the 16:50 or 19:40 rural bus | Day 10 | as listed ✅ | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=AM&destino=TA&fechaIda=2026-12-19&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) · [Pullman](https://www.pullmanbus.cl/es/pasajes-bus/santiago,chile/talca,chile?date_onward=19-12-2026) |
 | In / out | 🚌 **Rural bus** · [Talca terminal](https://www.google.com/maps?ftid=0x9665c6b907c33eff:0x73e386417eaf7fe9) ⇄ Vilches Alto, ≈ 2 h up | up 07:15, 12:00, **13:55**, 16:50, 19:40 · down 07:15, 09:15, **14:00**, 17:10, 19:10 (≈ Wikiexplora, not confirmed) | ≈ CLP 1,600 each way, cash | pay on board; confirm times on +56 71 224 3366 (rural bus association) or with Picamaderos |
-| ⚠️ Out | 🚆 **EFE train 22334** · Talca → Estación Central, direct | **Day 13 17:30 → 20:25** | **Standard CLP 19,000 ($18.43)** ✅ 6 Dec | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=TA&destino=AM&fechaIda=2026-12-22&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) |
-| Out, cheaper | 🚌 **Turbus** · Talca → Terminal Alameda | Day 13 15:40 → 18:50 (CLP 9,900, if the rural bus is early) · **17:30 → 20:50 (CLP 10,400)** · 18:20 → 21:40 (9,900) | ✅ 6 Dec | [Turbus](https://www.turbus.cl/es/pasajes-bus/talca,-chile/santiago,-chile?date_onward=22-12-2026) |
+| ⚠️ Out | 🚆 **EFE train 22334** · Talca → Estación Central, direct | **Day 13 17:30 → 20:25** | **Standard CLP 19,000 ($18.43)** ✅ | [EFE](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=TA&destino=AM&fechaIda=2026-12-22&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD) |
+| Out, cheaper | 🚌 **Turbus** · Talca → Terminal Alameda | Day 13 15:40 → 18:50 (CLP 9,900, if the rural bus is early) · **17:30 → 20:50 (CLP 10,400)** · 18:20 → 21:40 (9,900) | ✅ | [Turbus](https://www.turbus.cl/es/pasajes-bus/talca,-chile/santiago,-chile?date_onward=22-12-2026) |
 
 **Park passes**
 
 | | Day | Price | Book |
 |---|---|---:|---|
-| ⚠️ | **Day 11** (Sun), long trails, in by 10:00 | CLP 9,400 ($9.12) | [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) |
-| ⚠️ | **Day 13** (Tue), short trails, in by 15:30 | CLP 9,400 ($9.12) | [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) |
+| ⚠️ | **Day 11**, long trails, in by 10:00 | CLP 9,400 ($9.12) | [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) |
+| ⚠️ | **Day 13**, short trails, in by 15:30 | CLP 9,400 ($9.12) | [Pases Parques](https://www.pasesparques.cl/es/san-clemente-241/reserva-nacional-altos-de-lircay-3441) |
 
 <details><summary>How to read this</summary>
 
 - **⚠️ Picamaderos is a request, not an instant booking:** send the form (or a WhatsApp message), then pay a **70% deposit**; the rest is due 24 h before arrival. Free cancellation up to 7 days before; after that, the first night (5 days) or everything (72 h). If they want a Chilean bank transfer you can't make, book the backup on Booking instead.
 - **EFE:** Standard has an assigned seat and "basic luggage", with 60% back on cancellation. A checked bag is CLP 5,000 extra. The EFE link opens the results for that day; pick the train and the Standard fare.
-- **Holiday week:** the Day 13 fares were the same as a normal Tuesday (Pullman CLP 10,300 on both an ordinary Tuesday a week earlier and Day 13; Turbus 9,900–10,400), so there was no pre-Christmas surge on 6 Dec. Still, buy the train once the stop is decided: the 17:30 is already dearer than the 18:38 (CLP 14,000 → 21:30).
+- **Holiday week:** the Day 13 fares were the same as a normal week (Pullman CLP 10,300 on both an ordinary Tuesday a week earlier and Day 13; Turbus 9,900–10,400), so there was no pre-Christmas surge. Still, buy the train once the stop is decided: the 17:30 is already dearer than the 18:38 (CLP 14,000 → 21:30).
 - **Pases Parques:** one pass per day; buy both before leaving Santiago (phone signal in the village was not checked).
 </details>
 
@@ -100,7 +104,7 @@ The 07:40 train (→ 10:36) would catch the noon rural bus but can't be reached 
 
 ## 🛏️ Where to sleep
 
-Live-checked on 6 Dec for Day 10 → 13, 1 adult. There is **no hostel** within reach: Hostelworld lists nothing in the area, Google Hotels shows no Vilches prices, and Booking has five properties in Vilches, all private cabins or rooms. **Rule:** good reviews must pass, then the bed with the fewest walking hours to the plan wins, then price. The plan is the control twice (Day 11, Day 13), the bus stop twice and the village walks.
+Live-checked for Day 10 → 13, 1 adult. There is **no hostel** within reach: Hostelworld lists nothing in the area, Google Hotels shows no Vilches prices, and Booking has five properties in Vilches, all private cabins or rooms. **Rule:** good reviews must pass, then the bed with the fewest walking hours to the plan wins, then price. The plan is the control twice (Day 11, Day 13), the bus stop twice and the village walks.
 
 | Bed | Channel, total for 3 nights | Reviews | Walk to the control |
 |---|---|---|---|
@@ -114,13 +118,13 @@ Booking's location scores are for "Vilches" as a whole, so they don't separate t
 
 ### ⭐ Pick: Hotel Picamaderos
 - **Unit:** a single room (or double), private bathroom with shower, towels, heating and double glazing. 19 rooms, outdoor pool of mountain water, hot tubs and a covered grill area (*quincho*). Check-in 15:00, check-out 12:00.
-- **Price:** **CLP 84,000 a night** (low-season rate to 30 Dec, VAT and breakfast included), **CLP 252,000 ≈ $244** for 3 nights. The booking calendar showed Days 10–12 open at that rate on 6 Dec.
+- **Price:** **CLP 84,000 a night** (low-season rate to Day 21, VAT and breakfast included), **CLP 252,000 ≈ $244** for 3 nights. The booking calendar showed Days 10–12 open at that rate.
 - **Channel:** own site only (not on Booking, Agoda or Hostelworld). A booking request plus a 70% deposit, see *Book*.
 - **Reviews:** Google 4.6 (95). Not read one by one (Google reviews have no quick API), and there's no Booking score to cross-check.
 - **Where:** at the east end of Vilches Alto, 🚶 45 min to the CONAF control, 6–11 min to Laguna Encantada, the viewpoint and the shop.
 - **Checks:**
   - ⚠️ **No guest kitchen.** Breakfast is included; the *quincho* is a covered grill. Ask whether dinner is served (not checked) or bring food that needs no cooking.
-  - ⚠️ Ask (1) where the rural bus stops for the hotel, (2) whether they'll keep your bag on Day 13 after the 12:00 check-out, (3) whether Piedras Blancas is open on Monday.
+  - ⚠️ Ask (1) where the rural bus stops for the hotel, (2) whether they'll keep your bag on Day 13 after the 12:00 check-out, (3) whether Piedras Blancas is open on Day 12.
 
 ### Backup: Cabaña en el bosque – Vilches alto
 - **Unit:** a whole one-bedroom cabin (20 m²) with a full kitchen (oven, microwave, coffee machine), terrace and barbecue, on the K-705 in the village.
@@ -150,7 +154,7 @@ Booking's location scores are for "Vilches" as a whole, so they don't separate t
 
 ## 🥾 Hiking alone
 
-Checked 6 Dec: CONAF's reserve page, Pases Parques and a news search (Google News, 2016–2026). No robbery or assault on hikers turned up; the incidents are falls, rescues and closures.
+Checked: CONAF's reserve page, Pases Parques and a news search (Google News, 2016–2026). No robbery or assault on hikers turned up; the incidents are falls, rescues and closures.
 
 | Trail or area | Alone? | Why |
 |---|---|---|
@@ -158,7 +162,7 @@ Checked 6 Dec: CONAF's reserve page, Pases Parques and a news search (Google New
 | Laguna del Alto | ✅ fit hikers | Same registration; the side path is narrow and very steep (Wikiexplora). Not in the plan. |
 | Short trails (Day 13) | ✅ | Short, busy, close to the control. |
 | Piedras Blancas | ✅ if open | Signposted; 36 AllTrails reviews. |
-| Cerro El Peine summit | ❌ | No trail. A mountaineer died after falling into a ravine there in Sep 2026 (Séptima Página, 7 Sep 2026; the Carabineros air rescue the day before is in Diario Talca); another fell near the summit in Oct 2024 (Meganoticias). |
+| Cerro El Peine summit | ❌ | No trail. A mountaineer died after falling into a ravine there in Sep 2026 (Séptima Página, Sep 2026; the Carabineros air rescue the day before is in Diario Talca); another fell near the summit in Oct 2024 (Meganoticias). |
 | Any trail on a fire-risk or storm day | ❌ | CONAF closes the reserve then (Feb 2023, Jan 2025, Dec 2025). Check Pases Parques the evening before. |
 
 ## 🍽️ Eat and drink
@@ -169,7 +173,7 @@ Vilches Alto has small shops but no supermarket, so **shop in Talca on Day 10**:
 - 🍽️ **Lunch in Talca:** the [Mercado Central](https://www.google.com/maps?ftid=0x9665c6a232cc8133:0xb507bdc3c82dcbb2) (🚶 ≈ 15 min from the station) and [La Picá](https://www.google.com/maps?ftid=0x9665c79432c0739b:0xa4a84e368e7365d8), a home-cooking place, are the locals' options; with the 13:55 connection there's only time for one if the train is on time. Prices not checked.
 - 🛒 **In the village:** [O'nde Juanito](https://www.google.com/maps?ftid=0x9665716dd67a7de5:0x45c79d9520200457) (shop and cabins, Google 4.5, 27) 🚶 11 min; [Almacén Don Gilberto](https://www.google.com/maps?ftid=0x96657159c76dd84b:0xf43db7b757d13c76) and [Almacén El Pelusa](https://www.google.com/maps?ftid=0x9665770eb9e12209:0x39215d8da10686e6) lower down the road (🚶 42–53 min). Hours and prices not checked; expect village-shop prices.
 - ☕ **Breakfast** is included at Picamaderos. Without a guest kitchen, dinner is food that needs no cooking, the grill if they let you use it, or a meal at the hotel if they serve one (ask).
-- 🍺 **[Cervecería 3kuernos](https://www.google.com/maps?ftid=0x9665775fa508f947:0x1866b19fbe95911a)**, a brewpub down the valley road, opens **Sat–Sun 10:00–20:00 only** (Google). 🚶 [58 min](https://www.google.com/maps/dir/?api=1&origin=-35.603581,-71.0699514&destination=-35.5813011,-71.1078456&travelmode=walking) from ★ (4.8 km), a 2 h round trip on foot. With the Enladrillado on Sunday it only fits if you swap in a shorter hike; it's closed on Day 12 and 13. Talca has more beer: [Ambar](https://www.google.com/maps?ftid=0x9665c420f5e33f67:0x1d5ba3de85dff4e5) and [La Fábrica](https://www.google.com/maps?ftid=0x9665c70817f6187d:0x5b596cc634130c65).
+- 🍺 **[Cervecería 3kuernos](https://www.google.com/maps?ftid=0x9665775fa508f947:0x1866b19fbe95911a)**, a brewpub down the valley road, opens **Sat–Sun 10:00–20:00 only** (Google). 🚶 [58 min](https://www.google.com/maps/dir/?api=1&origin=-35.603581,-71.0699514&destination=-35.5813011,-71.1078456&travelmode=walking) from ★ (4.8 km), a 2 h round trip on foot. With the Enladrillado on Day 11 it only fits if you swap in a shorter hike; it's closed on Day 12 and 13. Talca has more beer: [Ambar](https://www.google.com/maps?ftid=0x9665c420f5e33f67:0x1d5ba3de85dff4e5) and [La Fábrica](https://www.google.com/maps?ftid=0x9665c70817f6187d:0x5b596cc634130c65).
 
 ## ℹ️ Good to know
 
@@ -179,13 +183,13 @@ Vilches Alto has small shops but no supermarket, so **shop in Talca on Day 10**:
 - **Camping** in the reserve is closed, and fires and camping stoves are banned (CONAF).
 - **Phone signal** in the village and on the trails was not checked; download the AllTrails map offline.
 
-## 🚌 Leaving (Day 13, Tue)
+## 🚌 Leaving (Day 13)
 
 1. Short trails 09:15 → ≈ 12:30, bag from Picamaderos, **rural bus 14:00 → Talca ≈ 15:40** (not confirmed; the earlier 09:15 bus is the safe choice if you skip the trails).
 2. 🚆 **EFE 17:30 → Estación Central 20:25**, Standard CLP 19,000 ($18.43), [book](https://pasajes.efe.cl/buscar/resultados?tipo=solo-ida&origen=TA&destino=AM&fechaIda=2026-12-22&adultos=1&menores=0&bebes=0&mascotas=0&movilidad=false&paxCodes=adultos%3AAD). Later: EFE 18:38 → 21:30 (CLP 14,000).
 3. Cheaper by bus: [Turbus](https://www.turbus.cl/es/pasajes-bus/talca,-chile/santiago,-chile?date_onward=22-12-2026) 15:40 → 18:50 (CLP 9,900; only if the rural bus is early), **17:30 → 20:50** (CLP 10,400) or 18:20 → 21:40 (9,900), into Terminal Alameda. Pullman's last bus that day is 11:45.
 4. If you take the 09:15 rural bus down (in Talca ≈ 10:45), the 14:26 train is the cheapest of the day: CLP 11,500 → 17:24.
 
-Holiday week: on 6 Dec the Day 13 fares matched a normal Tuesday (see *Book*). Buy the seat once the stop is decided. On to the [Santiago guide](santiago.md).
+Holiday week: the Day 13 fares matched a normal week (see *Book*). Buy the seat once the stop is decided. On to the [Santiago guide](santiago.md).
 
 <sub>Photos: Google Maps contributors (Enladrillado, Laguna del Alto, reserve viewpoint, Piedras Blancas, Laguna Encantada). Maps: Google Maps base with pins from tools/route-map.</sub>

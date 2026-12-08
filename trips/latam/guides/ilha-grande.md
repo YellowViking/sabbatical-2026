@@ -1,11 +1,15 @@
 # 🇧🇷 Ilha Grande
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.md) · ← [Rio de Janeiro](rio-de-janeiro.md) · [Paraty](paraty.md) →
 
-> **Dropped 6 Dec (was Stop 3; route v7 flies into Santiago, so these old days overlap Chile) · Day 5 → 7 · 2 nights · Mon–Wed, weekday boats**<br>
+> **Dropped (was Stop 3; route v7 flies into Santiago, so these old days overlap Chile) · Day 5 → 7 · 2 nights · weekday boats**<br>
 > 🏞️ A car-free island of beaches and forest; every trail starts in [Vila do Abraão](https://www.google.com/maps?ftid=0x9c5c748cf34de9:0x72d7e07a90009cff)<br>
 > 🛏️ **[Balaio Hostel](https://www.google.com/maps?ftid=0x9c5c09aa13622f:0xe7c021b83e1ceaea)**, a bed in a mixed dorm with privacy curtains, $42 for 2 nights (location 9.7)<br>
 > 🚌 **In:** Costa Verde 07:00 to [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd) + Porto Real flex boat 09:30, Day 5 · **Out:** Barcas ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra 10:00, then Colitur to Paraty, Day 7
+
+<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TXD7rjE0KvzYeZBi57Dl1dLxzE4WZEUcY2byXKqzD-wVefQZBBDNHK0HPimftt7O6YIzu2ocIisQ3Kwx03bgJBG99BmQQrAy33YcVDW9D4ew8f0GPZfRsU90tRjZ0cbuODXTdA=w1200-h360-p-k-no" alt="Praia do Abraão: rocks, boats and the forested hills of Ilha Grande" width="100%">
 
@@ -21,7 +25,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 **Trails from the village:** ★ [Abraão](https://www.google.com/maps?ftid=0x9c5c748cf34de9:0x72d7e07a90009cff) · **4** [Praia Preta](https://www.google.com/maps?ftid=0x9c5c74fb5e3ebd:0x23b96ae92ab95cb1) [🚶 21 min](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1315103,-44.1709936&travelmode=walking), [Lazareto ruins](https://www.google.com/maps?ftid=0x9c5c75968af57f:0x5d120ef72ee08fc5) and the [Aqueduto](https://www.google.com/maps?ftid=0x9c5b8ab59aa0ef:0x570f93e622e70a7c) · **5** [Abraãozinho](https://www.google.com/maps?ftid=0x9c5c425a11912b:0xfa7d86230c26ee0c) [⛴️ 13 min by boat](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1353734,-44.1523343&travelmode=walking) · **6** [Palmas](https://www.google.com/maps?ftid=0x9c5c4a2439c6a1:0x6fc76256ad42a8f2) [⛴️ ≈ 29 min by boat](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1444925,-44.1399799&travelmode=walking) · **7** [Pouso](https://www.google.com/maps?ftid=0x9c5c2ea4451049:0x7443d71c75bd9e98) [⛴️ ≈ 33 min by boat](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1590695,-44.1391644&travelmode=walking) · **8** [Lopes Mendes](https://www.google.com/maps?ftid=0x9c5e806c6639db:0x33b22acf6bf930f6) [⛴️ ≈ 50 min (boat to Pouso + walk)](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1669785,-44.1392836&travelmode=walking) · **9** [Pico do Papagaio](https://www.google.com/maps?ftid=0x9c596f6a76a38f:0x8a3c8d9d854a3009) [🥾 2 h 1 min (4.4 km)](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.1548768,-44.1969513&travelmode=walking) · **10** [Dois Rios](https://www.google.com/maps?ftid=0x9c592069427a2b:0x7f0799ba5f249dae) [🚶 2 h 19 min (7.7 km)](https://www.google.com/maps/dir/?api=1&origin=-23.1417339,-44.1697391&destination=-23.181336,-44.1873002&travelmode=walking) and the [Museu do Cárcere](https://www.google.com/maps?ftid=0x9c591f96388be5:0x405198f98df747e4)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 2 Dec): 🚶 walk · 🥾 trail · ⛴️ Google's fastest way is by water taxi (walking the trail takes far longer: Lopes Mendes is 2½–3 h each way, Abraãozinho ≈ 30 min on the shore path ≈). No cars on the island. Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🥾 trail · ⛴️ Google's fastest way is by water taxi (walking the trail takes far longer: Lopes Mendes is 2½–3 h each way, Abraãozinho ≈ 30 min on the shore path ≈). No cars on the island. Click it for the route.
 
 **Open the live map:** [Abraão](https://www.google.com/maps/@-23.1420,-44.1685,17z) · [the island's east](https://www.google.com/maps/@-23.155,-44.165,13z) · [Mangaratiba ferry station](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2)
 
@@ -29,64 +33,64 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Brazil](brazil.
 
 | Day | Plan |
 |---|---|
-| **Day 5** (Mon) | 🚇 Metro + VLT to [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) by ~06:40, **Costa Verde 07:00** (Rio–Paraty bus) → off at **[Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd)** ≈ 09:00, 🚤 **Porto Real flex boat 09:30** → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) ~09:50 (next boat 12:30). 🥾 **[Lopes Mendes trail](https://www.google.com/maps?ftid=0x9c5e806c6639db:0x33b22acf6bf930f6)** (7.3 km, 2½–3 h each way, via [Palmas](https://www.google.com/maps?ftid=0x9c5c4a2439c6a1:0x6fc76256ad42a8f2) and [Pouso](https://www.google.com/maps?ftid=0x9c5c2ea4451049:0x7443d71c75bd9e98); boat back from Pouso ≈ R$ 30–40; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-do-abraao-praia-lopes-mendes): 14.6 km return, +731 m). Arriving late? [Praia Preta](https://www.google.com/maps?ftid=0x9c5c74fb5e3ebd:0x23b96ae92ab95cb1) ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-petra-ruinas-do-lazaretto-praia-do-galego): 2.1 km return, +49 m), the [Lazareto ruins](https://www.google.com/maps?ftid=0x9c5c75968af57f:0x5d120ef72ee08fc5) and the [Aqueduto](https://www.google.com/maps?ftid=0x9c5b8ab59aa0ef:0x570f93e622e70a7c), then sunset on the beach. |
-| **Day 6** (Tue) | 🥾 **[Pico do Papagaio](https://www.google.com/maps?ftid=0x9c596f6a76a38f:0x8a3c8d9d854a3009)** (982 m; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/t13-abraao-to-pico-do-papagaio): 11.6 km return, +934 m) at sunrise: groups leave ~02:00 and are back ~09:30; decide the night before. Afternoon: the 7.2 km dirt road to **[Dois Rios](https://www.google.com/maps?ftid=0x9c592069427a2b:0x7f0799ba5f249dae)** beach ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-abraao-dois-rio): 14.5 km return, +665 m) and the old prison ([Museu do Cárcere](https://www.google.com/maps?ftid=0x9c591f96388be5:0x405198f98df747e4), Tue–Sun 10–16 ≈, so open on Tuesday). |
-| **Day 7** (Wed) | 🌅 07:00 shore walk to [Abraãozinho](https://www.google.com/maps?ftid=0x9c5c425a11912b:0xfa7d86230c26ee0c) ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/estacao-abraao-praia-do-abraaozinho): 5 km return, +105 m), then the ⛴️ **10:00 ferry** to Angra and the bus to Paraty. |
+| **Day 5** | 🚇 Metro + VLT to [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) by ~06:40, **Costa Verde 07:00** (Rio–Paraty bus) → off at **[Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd)** ≈ 09:00, 🚤 **Porto Real flex boat 09:30** → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) ~09:50 (next boat 12:30). 🥾 **[Lopes Mendes trail](https://www.google.com/maps?ftid=0x9c5e806c6639db:0x33b22acf6bf930f6)** (7.3 km, 2½–3 h each way, via [Palmas](https://www.google.com/maps?ftid=0x9c5c4a2439c6a1:0x6fc76256ad42a8f2) and [Pouso](https://www.google.com/maps?ftid=0x9c5c2ea4451049:0x7443d71c75bd9e98); boat back from Pouso ≈ R$ 30–40; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-do-abraao-praia-lopes-mendes): 14.6 km return, +731 m). Arriving late? [Praia Preta](https://www.google.com/maps?ftid=0x9c5c74fb5e3ebd:0x23b96ae92ab95cb1) ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/praia-petra-ruinas-do-lazaretto-praia-do-galego): 2.1 km return, +49 m), the [Lazareto ruins](https://www.google.com/maps?ftid=0x9c5c75968af57f:0x5d120ef72ee08fc5) and the [Aqueduto](https://www.google.com/maps?ftid=0x9c5b8ab59aa0ef:0x570f93e622e70a7c), then sunset on the beach. |
+| **Day 6** | 🥾 **[Pico do Papagaio](https://www.google.com/maps?ftid=0x9c596f6a76a38f:0x8a3c8d9d854a3009)** (982 m; [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/t13-abraao-to-pico-do-papagaio): 11.6 km return, +934 m) at sunrise: groups leave ~02:00 and are back ~09:30; decide the night before. Afternoon: the 7.2 km dirt road to **[Dois Rios](https://www.google.com/maps?ftid=0x9c592069427a2b:0x7f0799ba5f249dae)** beach ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-abraao-dois-rio): 14.5 km return, +665 m) and the old prison ([Museu do Cárcere](https://www.google.com/maps?ftid=0x9c591f96388be5:0x405198f98df747e4), Tue–Sun 10–16 ≈, so open on Day 6). |
+| **Day 7** | 🌅 07:00 shore walk to [Abraãozinho](https://www.google.com/maps?ftid=0x9c5c425a11912b:0xfa7d86230c26ee0c) ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/estacao-abraao-praia-do-abraaozinho): 5 km return, +105 m), then the ⛴️ **10:00 ferry** to Angra and the bus to Paraty. |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov; beds and boat times re-checked for Day 5 → 7 on 4 Dec. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked; beds and boat times re-checked for Day 5 → 7. ⚠️ = time-sensitive.
 
 **Beds** (Day 5 → 7, 2 nights)
 
 | | Where | Total | Location | From the ferry pier | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **[Balaio Hostel](https://www.google.com/maps?ftid=0x9c5c09aa13622f:0xe7c021b83e1ceaea)** · bunk in a mixed dorm, privacy curtains, reading light and socket per bed | **$42** ✅ 4 Dec | 9.7 | 🚶 walk 6 min (435 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1417339,-44.1697391&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/mambembe-hostel-ilha-grande.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/284279/balaio-hostel-ilha-grande/?from=2026-12-14&to=2026-12-16&guests=1) ($45.98 + fee) |
-| Backup | **[Ilha Grande Hostel](https://www.google.com/maps?ftid=0x9c5dbf79e15623:0x298cecd7aa719dc8)** · bed in a 6-bed dorm with privacy curtains | $31 ✅ 4 Dec | 9.6 | 🚶 walk 4 min (310 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1426828,-44.1666242&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/social-ilha-grande-hostel-angra-dos-reis.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ~~Pick~~ | ~~**[Lila Limão Hostel](https://www.google.com/maps?ftid=0x9c5db95de9d34b:0x295b53fc7a024de2)**~~ · 4-bed mixed dorm, **no bed curtains** (dropped 2 Dec) | $53 | 9.4 | 🚶 walk 7 min (500 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141282699999998,-44.1702562&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/314201/lila-limao-hostel/?from=2026-12-14&to=2026-12-16&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=32001446&checkin=2026-12-14&checkout=2026-12-16&NumberofAdults=1&Rooms=1) |
-| Private alt | **[Blue Door Brasil](https://www.google.com/maps?ftid=0x9c5c0916dce8a3:0x9c3f5d31e1ae5795)** · double room for 1 | $92 ✅ 4 Dec | 9.5 | 🚶 walk 5 min (380 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1418095,-44.1687012&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Balaio Hostel](https://www.google.com/maps?ftid=0x9c5c09aa13622f:0xe7c021b83e1ceaea)** · bunk in a mixed dorm, privacy curtains, reading light and socket per bed | **$42** ✅ | 9.7 | 🚶 walk 6 min (435 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1417339,-44.1697391&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/mambembe-hostel-ilha-grande.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/284279/balaio-hostel-ilha-grande/?from=2026-12-14&to=2026-12-16&guests=1) ($45.98 + fee) |
+| Backup | **[Ilha Grande Hostel](https://www.google.com/maps?ftid=0x9c5dbf79e15623:0x298cecd7aa719dc8)** · bed in a 6-bed dorm with privacy curtains | $31 ✅ | 9.6 | 🚶 walk 4 min (310 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1426828,-44.1666242&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/social-ilha-grande-hostel-angra-dos-reis.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Pick~~ | ~~**[Lila Limão Hostel](https://www.google.com/maps?ftid=0x9c5db95de9d34b:0x295b53fc7a024de2)**~~ · 4-bed mixed dorm, **no bed curtains** (dropped) | $53 | 9.4 | 🚶 walk 7 min (500 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.141282699999998,-44.1702562&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/lila-limao-hostel-angra-dos-reis.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/314201/lila-limao-hostel/?from=2026-12-14&to=2026-12-16&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=32001446&checkin=2026-12-14&checkout=2026-12-16&NumberofAdults=1&Rooms=1) |
+| Private alt | **[Blue Door Brasil](https://www.google.com/maps?ftid=0x9c5c0916dce8a3:0x9c3f5d31e1ae5795)** · double room for 1 | $92 ✅ | 9.5 | 🚶 walk 5 min (380 m) from the Abraão pier · [route](https://www.google.com/maps/dir/?api=1&origin=-23.1407022,-44.1670497&destination=-23.1418095,-44.1687012&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/blue-door-brasil.html?checkin=2026-12-14&checkout=2026-12-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Costa Verde** Rio–Paraty bus, [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) → [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd) (ask to get off) | **Day 5 07:00** → ≈ 09:00 (also 08:00, 09:00) | ≤ R$ 55 (Rio → Angra is R$ 55.40 with the boarding fee ✅ 3 Dec; Jacareí is short of Angra) | [Costa Verde timetable](https://www.costaverdetransportes.com.br/linhas-horarios) · buy at Novo Rio |
-| ⚠️ In | **Porto Real** flex boat, [Cais Porto Real](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8) (Conceição de Jacareí) → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) | **Day 5 09:30** → 09:50 (also 12:30, 14:00, 17:00; daily ✅ 4 Dec) | R$ 65 one way (+ ≈ R$ 10.30 boarding fee) | [Porto Real](https://portorealilhagrande.com.br/travessias-flex-boat) · WhatsApp +55 24 99225 4922 |
-| Cheapest | Costa Verde 05:00 → [Mangaratiba](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2) + **Barcas Rio** ferry 08:00 → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) 09:50 | Day 5 (ferry 08:00 daily ✅ 4 Dec) | R$ 78.49 ($13) | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
-| Out | **Barcas Rio** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra | **Day 7 10:00** → ~11:45 (every day ✅ 4 Dec) | R$ 20.50 | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
+| In | **Costa Verde** Rio–Paraty bus, [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) → [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd) (ask to get off) | **Day 5 07:00** → ≈ 09:00 (also 08:00, 09:00) | ≤ R$ 55 (Rio → Angra is R$ 55.40 with the boarding fee ✅; Jacareí is short of Angra) | [Costa Verde timetable](https://www.costaverdetransportes.com.br/linhas-horarios) · buy at Novo Rio |
+| ⚠️ In | **Porto Real** flex boat, [Cais Porto Real](https://www.google.com/maps?ftid=0x9c438f6e00f1e9:0xc647b20136c117b8) (Conceição de Jacareí) → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) | **Day 5 09:30** → 09:50 (also 12:30, 14:00, 17:00; daily ✅) | R$ 65 one way (+ ≈ R$ 10.30 boarding fee) | [Porto Real](https://portorealilhagrande.com.br/travessias-flex-boat) · WhatsApp +55 24 99225 4922 |
+| Cheapest | Costa Verde 05:00 → [Mangaratiba](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2) + **Barcas Rio** ferry 08:00 → [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) 09:50 | Day 5 (ferry 08:00 daily ✅) | R$ 78.49 ($13) | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
+| Out | **Barcas Rio** ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra | **Day 7 10:00** → ~11:45 (every day ✅) | R$ 20.50 | [Barcas Rio timetable](https://barcasrio.com.br/linhas-horarios-e-tarifas/) |
 
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
-- **From the ferry pier** comes from Google Maps on 24 Nov: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
+- **From the ferry pier** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
 </details>
 
 ## 🚌 Getting here: Rio → Ilha Grande, Day 5
 
-Web sweep and operator pages, 27 Nov. The cheap state ferry from [Mangaratiba](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2) runs **once a day at 08:00**, which is why the cheapest option means a 04:00 alarm. The private boats from [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd), 20 minutes across, let you sleep two hours longer and still land at 09:50.
+Web sweep and operator pages. The cheap state ferry from [Mangaratiba](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2) runs **once a day at 08:00**, which is why the cheapest option means a 04:00 alarm. The private boats from [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd), 20 minutes across, let you sleep two hours longer and still land at 09:50.
 
 | Option | Route | Leave the Rio hostel | Arrive Abraão | Cost |
 |---|---|---|---|---|
 | ⭐ **A. Recommended** | Metro + VLT to [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492), **Costa Verde 07:00** (the Rio–Paraty bus; ask for [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd), *lead*) → **Porto Real flex boat 09:30** (✅ times on travessiailhagrande.com; R$ 65 ✅ portorealilhagrande.com.br) | ≈ 06:00 | **09:50** (next boat 12:30 → 12:50) | ≈ R$ 135 ($23) + metro |
 | B. Door-to-door | **Top Transfer** shared van + speedboat from the hostel (GetYourGuide, 4.0 from 903 reviews): pickups 05:45–07:15 or 08:45–10:15; free cancellation to 24 h | hostel pickup | ≈ 10:00 or ≈ 13:00 | **$44** (✅ GetYourGuide for Day 5) |
 | C. Cheapest | Uber to [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) ~04:15, **Costa Verde 05:00 → [Mangaratiba](https://www.google.com/maps?ftid=0x9c14c6467d63fb:0x79cbe082936448f2) 07:10**, **Barcas Rio ferry 08:00** (R$ 20.50 ✅ barcasrio.com.br) | 04:15 | 09:50 | **R$ 78.49 ($13)** + Uber |
-| D. Via Angra | **Costa Verde 07:00 → Angra 11:02**, walk ≈ 1.5 km to [Cais de Santa Luzia](https://www.google.com/maps?ftid=0x9c4e72cba353ef:0x8ae74526a9e39df1), private boat **12:30** (also 13:30, 15:00; 35 min) or the state ferry **15:30** (its weekday time; 13:30 is only at weekends ✅ barcasrio.com.br, 4 Dec) | ≈ 06:00 | 13:05–17:20 | ≈ R$ 160 ($28), or R$ 101 with the ferry |
+| D. Via Angra | **Costa Verde 07:00 → Angra 11:02**, walk ≈ 1.5 km to [Cais de Santa Luzia](https://www.google.com/maps?ftid=0x9c4e72cba353ef:0x8ae74526a9e39df1), private boat **12:30** (also 13:30, 15:00; 35 min) or the state ferry **15:30** (its weekday time; 13:30 is only at weekends ✅ barcasrio.com.br) | ≈ 06:00 | 13:05–17:20 | ≈ R$ 160 ($28), or R$ 101 with the ferry |
 
 - **Why A:** same arrival as C for ≈ $10 more and no 04:00 Uber. You still get most of Monday for the [Lopes Mendes trail](https://www.google.com/maps?ftid=0x9c5e806c6639db:0x33b22acf6bf930f6).
 - ⚠️ **Book the 09:30 boat ahead** on Porto Real's site or WhatsApp. If the bus runs late, other operators at the [Jacareí tourist pier](https://www.google.com/maps?ftid=0x9c43de8f487fd9:0xd5cf4a66954b3406) also cross through the day (*lead*: roughly hourly in summer); Porto Real's next boat is 12:30.
-- Costa Verde's Rio–Paraty departures are 04:00, 05:15, 07:00, 08:00, 09:00, 11:00… (✅ costaverdetransportes.com.br, 27 Nov and again 4 Dec; the page gives no weekday breakdown, so confirm Monday's 07:00 at the [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) counter). Its dedicated Rio → [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd) line has no times online.
+- Costa Verde's Rio–Paraty departures are 04:00, 05:15, 07:00, 08:00, 09:00, 11:00… (✅ costaverdetransportes.com.br; the page gives no weekday breakdown, so confirm Monday's 07:00 at the [Novo Rio](https://www.google.com/maps?ftid=0x997f192e2a1961:0xb77d72447665d492) counter). Its dedicated Rio → [Conceição de Jacareí](https://www.google.com/maps?ftid=0x9c43902dc9ea6f:0x9de4aa8f958262fd) line has no times online.
 - Other shared vans: Transfer Ilha R$ 260; Nomades R$ 285; GetYourGuide's other listings $45–70.
 - Some operators add a Jacareí boarding fee (≈ R$ 10.30).
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24 Nov; the beds again on 2 Dec and, for Day 5 → 7, on 4 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lila Limão failed the curtain check, so Balaio is the pick.
+Live-checked; the beds re-checked for Day 5 → 7. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lila Limão failed the curtain check, so Balaio is the pick.
 
-### ⭐ Pick (since 2 Dec): Balaio Hostel
+### ⭐ Pick: Balaio Hostel
 - **Unit:** a bunk in a mixed dorm (8-bed $46). [Abraão village](https://www.google.com/maps?ftid=0x9c5c748cf34de9:0x72d7e07a90009cff), 435 m (6 min on foot) from the pier.
-- **Price:** **$42 for 2 nights on Booking** (4 Dec; $41 on 2 Dec). Hostelworld $45.98 + fee (4 Dec).
+- **Price:** **$42 for 2 nights on Booking** ($41 earlier). Hostelworld $45.98 + fee.
 - **Reviews:** Booking 8.9 (393; **6% below 7**), location **9.7**. Hostelworld 92% (559).
 - **Checks:**
   - **Privacy curtains ✅.** Booking's review summary: "Comfortable mattresses equipped with **privacy curtains**, individual reading lights, and power outlets" (13 mentions). "Todas as camas possuem luzes e cortinas" (Nov 2026); "the beds have curtains too!" (Oct 2026); 6 Hostelworld mentions.
@@ -97,23 +101,23 @@ Live-checked on 24 Nov; the beds again on 2 Dec and, for Day 5 → 7, on 4 Dec. 
 
 ### Backup: Ilha Grande Hostel
 - **Unit:** a bed in a 6-bed dorm. 310 m from the pier.
-- **Price:** **$31 for 2 nights on Booking** (4 Dec; $39 on 2 Dec).
+- **Price:** **$31 for 2 nights on Booking** ($39 earlier).
 - **Reviews:** Booking 8.5 (432; **13% below 7**), location **9.6**.
 - **Checks:**
   - **Privacy curtains ✅:** "Equipped with privacy curtains and sockets, but the bunk frames are noisy and flimsy" (Booking summary, 22 mentions); "las camas tienen cortinas" (Oct 2026).
   - Kitchen "large and fully equipped" (26 mentions). Quiet ("ambiente tranquilo", Nov 2026).
   - ⚠️ **Bed-bug reports** in Feb 2026, Jul 2025 and Feb 2025, which is why it's only the backup. The newest reviews (Oct–Nov 2026) are clean.
 
-### ~~Pick~~ Dropped 2 Dec: Lila Limão Hostel (no bed curtains)
+### ~~Pick~~ Dropped: Lila Limão Hostel (no bed curtains)
 - **Unit:** a bed in a 4-bed mixed dorm (the 6-bed has gone). [R. Dona Romana 132](https://www.google.com/maps?ftid=0x9c5db95de9d34b:0x295b53fc7a024de2), Abraão.
-- **Price:** **$53 for 2 nights on Booking** (2 Dec; it was $45 on 24 Nov). Hostelworld and Agoda were within a few dollars on 24 Nov.
+- **Price:** **$53 for 2 nights on Booking** (it was $45 earlier). Hostelworld and Agoda were within a few dollars.
 - **Reviews:** Booking 9.4 (908; **1% below 7**), location 9.4. Hostelworld 95% (236).
 - **Checks:** kitchen yes; calm, "not a very social hostel" (Nov 2026). **No bed curtains:** "Unfortunately no curtains for privacy in the beds" (Booking), "some curtains to beds would be nice" (Hostelworld, Dec 2025).
 
 ### Private alt (location first): Blue Door Brasil
 - A double room for one, Abraão centre.
 - Booking 9.2 (542; **4% below 7**), location 9.5.
-- **$92 for 2 nights** from the room table, Booking (4 Dec; a family suite is $122).
+- **$92 for 2 nights** from the room table, Booking (a family suite is $122).
 - **Same money, better location:** [Suítes como uma onda](https://www.google.com/maps?ftid=0x9c5c0eab2da02f:0xcce5cc3e8b2084fb), a suite opposite the pier, **$108**, location 9.8 (8.9, 90 reviews). [Pousada Costa Verde](https://www.google.com/maps?ftid=0x9c5c085a8dc1b7:0x6da49f4902b23b91), $112, location 9.5 (9.5, 334).
 
 **Not chosen:**
@@ -144,7 +148,7 @@ No cars on the island; every trail starts in Abraão.
   - Steep 6 km ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/t13-abraao-to-pico-do-papagaio): 11.6 km return, +934 m). Groups leave ~02:00 and are back ~09:30.
   - A guide is ≈ $20–40. Going solo in daylight is free, but don't climb in the dark alone.
   - Decide the night before from the forecast; the summit is often clouded in December.
-- **Day 6 afternoon:** the 7.2 km dirt road to **[Dois Rios](https://www.google.com/maps?ftid=0x9c592069427a2b:0x7f0799ba5f249dae)** beach ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-abraao-dois-rio): 14.5 km return, +665 m) and the old prison. The **[Museu do Cárcere](https://www.google.com/maps?ftid=0x9c591f96388be5:0x405198f98df747e4) is open Tue–Sun 10–16** (LP ≈), so Day 6 (Tuesday) works.
+- **Day 6 afternoon:** the 7.2 km dirt road to **[Dois Rios](https://www.google.com/maps?ftid=0x9c592069427a2b:0x7f0799ba5f249dae)** beach ([AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/vila-abraao-dois-rio): 14.5 km return, +665 m) and the old prison. The **[Museu do Cárcere](https://www.google.com/maps?ftid=0x9c591f96388be5:0x405198f98df747e4) is open Tue–Sun 10–16** (LP ≈), so Day 6 works.
 - **Day 7:** a 07:00 shore walk only ([Abraãozinho](https://www.google.com/maps?ftid=0x9c5c425a11912b:0xfa7d86230c26ee0c); [AllTrails](https://www.alltrails.com/trail/brazil/rio-de-janeiro--2/estacao-abraao-praia-do-abraaozinho)), before the 10:00 ferry.
 - **Backlog:** the Ilha Grande circuit (about 90 km, 4–6 days) does not fit.
 
@@ -174,8 +178,8 @@ No cars on the island; every trail starts in Abraão.
 
 ## 🚌 Leaving: Abraão → Paraty, Day 7
 
-- **Barcas Rio ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra at 10:00** (daily, weekdays too), R$ 20.50 ✅ barcasrio.com.br, 4 Dec. It arrives ~11:45; then walk or taxi 1.5 km to the [rodoviária](https://www.google.com/maps?ftid=0x9c4e67f8cce6b7:0x360e8c6ae2099e2b).
-- **Colitur L101 Angra → Paraty, 12:40 → ~14:40** (weekday timetable; Day 7 is a Wednesday), R$ 27.50 ([Colitur timetable](https://site.colitur.com.br/)).
+- **Barcas Rio ferry [Abraão](https://www.google.com/maps?ftid=0x9c5c0c13570d3d:0x844a7c570339815f) → Angra at 10:00** (daily, weekdays too), R$ 20.50 ✅ barcasrio.com.br. It arrives ~11:45; then walk or taxi 1.5 km to the [rodoviária](https://www.google.com/maps?ftid=0x9c4e67f8cce6b7:0x360e8c6ae2099e2b).
+- **Colitur L101 Angra → Paraty, 12:40 → ~14:40** (weekday timetable), R$ 27.50 ([Colitur timetable](https://site.colitur.com.br/)).
 - **Total R$ 48 ($8.06).** All the departure times and the shared boat + van alternative are in the [Paraty guide](paraty.md).
 
 ---

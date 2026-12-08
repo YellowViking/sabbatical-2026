@@ -1,11 +1,15 @@
 # 🇺🇾 Montevideo
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Uruguay](paraguay-uruguay.md) · ← [Asunción](asuncion.md) · [Colonia](colonia.md) →
 
 > **Stop 5 · Day 14 → 17 · 3 nights · 🎄 Christmas**<br>
 > 🏞️ A laid-back capital on a long waterfront Rambla, with city beaches, a Christmas Eve street party at the port market and candombe drums on Christmas Day<br>
-> 🛏️ **[MedioMundo Hostel](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b)**, a bed in a 6-bed dorm with bed curtains, $63 for 3 nights (location 9.4; ✅ 4 Dec)<br>
+> 🛏️ **[MedioMundo Hostel](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b)**, a bed in a 6-bed dorm with bed curtains, $63 for 3 nights (location 9.4; ✅)<br>
 > ✈️ **In:** LATAM from Asunción, Day 14, [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) 13:30, then bus 701 + bus 199 (≈ 1 h) · 🚌 **Out:** COT to Colonia, Day 17 09:30
+
+<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rf34w9NDdofo3Kw5g2LglTB80IUcoXJjKWkq5aU8hfACUUlwYryqat_Ko-T4r64sOnCf-3rQivb6Oe7CBeXwYkatmQy7LfUlsGD7XH3HOyHFO74gSKa0zJtBcpUChV2nRUxTBs4w=w1200-h360-p-k-no" alt="Pocitos beach and the Rambla curving along the bay in Montevideo" width="100%">
 
@@ -21,7 +25,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 **Around:** ★ MedioMundo · **B** [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) · **A** [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) [🚌 1 h 3 min (bus 701 + bus 199)](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit) from the airport (≈ 18 km east; not drawn on the map) · **5** [Punta Carretas lighthouse](https://www.google.com/maps?ftid=0x959f822a9e13a7ff:0x388c643a31dfaf62) [🚌 27 min (bus 192)](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.9352544,-56.1606231&travelmode=transit) (Rambla walk) · **6** [Playa Pocitos](https://www.google.com/maps?ftid=0x959f816c4983d23f:0x371de34edac4830d) [🚌 14 min (bus 128)](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.911679,-56.1448388&travelmode=transit) · **8** [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9) [🚌 19 min (bus 407)](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.9070225,-56.1997977&travelmode=transit) · **13** [Cerro de Montevideo, Fortaleza General Artigas](https://www.google.com/maps?ftid=0x959f7e27fa3bce81:0x91081c7cde3f56f0) [🚌 1 h 15 min (bus 17)](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.888457,-56.260023&travelmode=transit) (≈ 40 min by bus)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 26 Nov): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
 **Open the live map:** [town](https://www.google.com/maps/@-34.9070,-56.1780,14z) · [bay](https://www.google.com/maps/@-34.9050,-56.2000,13z)
 
@@ -29,55 +33,55 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 | Day | Plan |
 |---|---|
-| **Day 14** | ✈️ Land at [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) 13:30. 🚌 Bus 701, then bus 199 to the hostel ([≈ 1 h](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit); see Getting here). Afternoon: the free [Museo Nacional de Artes Visuales](https://www.google.com/maps?ftid=0x959f80fe2cbd4047:0xbe0e3d9eab16a8a6) in [Parque Rodó](https://www.google.com/maps?ftid=0x959f81a4e4e649a1:0xeeee2dc3874fb014), 5 min from the hostel (Tue–Sun 13:00–20:00), or, if the flight is on time, the free Wednesday 16:00 tour of the [Teatro Solís](https://www.google.com/maps?ftid=0x959f802adf27edcb:0xe9cdb804f35a1e8a) (LP + the theatre's site). 🛒 Shop for Christmas tonight: supermarkets close early on the 24th and most are shut on the 25th. 🌅 Sunset on the Rambla at [Playa Ramírez](https://www.google.com/maps?ftid=0x959f81bd2c0d85ad:0x5647ad7d1621b33d). |
+| **Day 14** | ✈️ Land at [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) 13:30. 🚌 Bus 701, then bus 199 to the hostel ([≈ 1 h](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit); see Getting here). Afternoon: the free [Museo Nacional de Artes Visuales](https://www.google.com/maps?ftid=0x959f80fe2cbd4047:0xbe0e3d9eab16a8a6) in [Parque Rodó](https://www.google.com/maps?ftid=0x959f81a4e4e649a1:0xeeee2dc3874fb014), 5 min from the hostel (Tue–Sun 13:00–20:00), or, if the flight is on time, the free Wednesday 16:00 tour of the [Teatro Solís](https://www.google.com/maps?ftid=0x959f802adf27edcb:0xe9cdb804f35a1e8a) (LP + the theatre's site). 🛒 Shop for Christmas tonight: supermarkets close early on Christmas Eve and most are shut on Christmas Day. 🌅 Sunset on the Rambla at [Playa Ramírez](https://www.google.com/maps?ftid=0x959f81bd2c0d85ad:0x5647ad7d1621b33d). |
 | **Day 15** · 🎄 Christmas Eve | Morning: bus 407 to 🏛️ [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9) ([19 min](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.9070225,-56.1997977&travelmode=transit)) and walk it: [Plaza Independencia](https://www.google.com/maps?ftid=0x959f802b0e1d1f07:0x7d9cac3abf570af3), the [Puerta de la Ciudadela](https://www.google.com/maps?ftid=0x959f802afe10cee1:0xb95846203de847c5), [Peatonal Sarandí](https://www.google.com/maps?ftid=0x959f7f80806f152b:0x6e2990084a9e2348) and the free [Museo del Gaucho y la Moneda](https://www.google.com/maps?ftid=0x959f802d29b205b3:0xef501a0fe27537b7) (Mon–Sat 10:00–18:00). From ≈ noon: 🍺 the **Christmas Eve street party at the [Mercado del Puerto](https://www.google.com/maps?ftid=0x959f7f8458a9a267:0xab03acd0858658d2)**: music, dancing and a cider-and-water fight in the street, usually until ≈ 15:00. ⚠️ City buses thin out from ≈ 18:00, and the last ones leave the terminals at ≈ 19:30, so be back at the hostel by late afternoon. Evening: hostel Christmas dinner. 🎆 **Midnight:** neighbours let off fireworks all along the Rambla; watch from [Playa Ramírez](https://www.google.com/maps?ftid=0x959f81bd2c0d85ad:0x5647ad7d1621b33d) (16 min on foot). |
 | **Day 16** · 🎄 Christmas Day | Almost everything is shut, and buses run a reduced service, so stay on foot. 🚶 **Rambla walk** [Parque Rodó](https://www.google.com/maps?ftid=0x959f81a4e4e649a1:0xeeee2dc3874fb014) → [Punta Carretas lighthouse](https://www.google.com/maps?ftid=0x959f822a9e13a7ff:0x388c643a31dfaf62) → [Pocitos beach](https://www.google.com/maps?ftid=0x959f816c4983d23f:0x371de34edac4830d) (≈ 6 km) with a swim. Late afternoon: 🥁 **candombe**: comparsas often drum through [Barrio Sur](https://www.google.com/maps?ftid=0x959f81d25397e6a5:0xb04a0acbfefab002) and [Palermo](https://www.google.com/maps?ftid=0x959f81b7db8c0371:0xe22fe40f04c80b07) on Christmas Day (no fixed time; ask at the hostel). |
 | **Day 17** | 🚌 ≈ 08:50 bus 181 to [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) ([19 min](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=transit)) for the **09:30 COT** to [Colonia](colonia.md). The 32-min walk is too far with the pack. |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 4 Dec. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
 **Beds** (Day 14 → 17, 3 nights)
 
 | | Where | Total | Location | From Carrasco airport | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick**, 🎄 Christmas | **[MedioMundo Hostel](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b)** · bed in a 6-bed mixed dorm with bed curtains | **$63** ✅ 4 Dec | 9.4 | 🚌 1 h 3 min: bus 701 → bus 199 (taxi ≈ 36 min); ℹ️ outside the centre, on many bus lines · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/mediomundo-hostel.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/268049/mediomundo-hostel/?from=2026-12-23&to=2026-12-26&guests=1) ($64.11) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1271943&checkin=2026-12-23&checkout=2026-12-26&NumberofAdults=1&Rooms=1) |
-| 🎄 Holiday backup | **[Circus Hotel Montevideo](https://www.google.com/maps?ftid=0x959f7f800d93b873:0x8e35f88b89280ae7)** · bed in a 6-bed mixed dorm, no bed curtains (review); 11% of reviews below 7 | $63 ✅ 4 Dec | 9.2 | 🚌 1 h 3 min by bus 701 (taxi ≈ 42 min); [Plaza Independencia](https://www.google.com/maps?ftid=0x959f802b0e1d1f07:0x7d9cac3abf570af3) 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.908818,-56.204281&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/284118/circus-hostel-montevideo/?from=2026-12-23&to=2026-12-26&guests=1) ($77.22) |
-| Backup 2 | **[Youki Haus Hostel](https://www.google.com/maps?ftid=0x959f818655bd0833:0x81e403f1c674a771)** · bed in a 4-bed mixed dorm, next door to MedioMundo; ⚠️ several 2026 one-star reviews about the owner | $67 ✅ 4 Dec | 9.3 | 🚌 ≈ 1 h, as MedioMundo · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.910729,-56.16636&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/youki-haus-hostel.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/316645/youki-haus-hostel/?from=2026-12-23&to=2026-12-26&guests=1) ($76.29) |
-| Private alt | **[Circus Hotel Montevideo](https://www.google.com/maps?ftid=0x959f7f800d93b873:0x8e35f88b89280ae7)** · double or twin room for 1 | $137 ✅ 4 Dec | 9.2 | as above | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (room table) |
+| ⭐ **Pick**, 🎄 Christmas | **[MedioMundo Hostel](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b)** · bed in a 6-bed mixed dorm with bed curtains | **$63** ✅ | 9.4 | 🚌 1 h 3 min: bus 701 → bus 199 (taxi ≈ 36 min); ℹ️ outside the centre, on many bus lines · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/mediomundo-hostel.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/268049/mediomundo-hostel/?from=2026-12-23&to=2026-12-26&guests=1) ($64.11) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1271943&checkin=2026-12-23&checkout=2026-12-26&NumberofAdults=1&Rooms=1) |
+| 🎄 Holiday backup | **[Circus Hotel Montevideo](https://www.google.com/maps?ftid=0x959f7f800d93b873:0x8e35f88b89280ae7)** · bed in a 6-bed mixed dorm, no bed curtains (review); 11% of reviews below 7 | $63 ✅ | 9.2 | 🚌 1 h 3 min by bus 701 (taxi ≈ 42 min); [Plaza Independencia](https://www.google.com/maps?ftid=0x959f802b0e1d1f07:0x7d9cac3abf570af3) 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.908818,-56.204281&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/284118/circus-hostel-montevideo/?from=2026-12-23&to=2026-12-26&guests=1) ($77.22) |
+| Backup 2 | **[Youki Haus Hostel](https://www.google.com/maps?ftid=0x959f818655bd0833:0x81e403f1c674a771)** · bed in a 4-bed mixed dorm, next door to MedioMundo; ⚠️ several 2026 one-star reviews about the owner | $67 ✅ | 9.3 | 🚌 ≈ 1 h, as MedioMundo · [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.910729,-56.16636&travelmode=transit) | [Booking](https://www.booking.com/hotel/uy/youki-haus-hostel.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/316645/youki-haus-hostel/?from=2026-12-23&to=2026-12-26&guests=1) ($76.29) |
+| Private alt | **[Circus Hotel Montevideo](https://www.google.com/maps?ftid=0x959f7f800d93b873:0x8e35f88b89280ae7)** · double or twin room for 1 | $137 ✅ | 9.2 | as above | [Booking](https://www.booking.com/hotel/uy/circus-hostel-amp-montevideo.html?checkin=2026-12-23&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (room table) |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| ✈️ In | **LATAM** nonstop · Asunción → [Carrasco airport (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) (see the [Asunción guide](asuncion.md)) | **Day 14 11:50 → 13:30** | **$210.80** in the Light fare (with the cabin bag) ✅ 4 Dec | [LATAM](https://www.latamairlines.com/py/es/ofertas-vuelos?origin=ASU&inbound=null&outbound=2026-12-23T12%3A00%3A00.000Z&destination=MVD&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDQVNVcgUSA01WREABSAGYAQI&curr=USD&hl=en) |
+| ✈️ In | **LATAM** nonstop · Asunción → [Carrasco airport (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) (see the [Asunción guide](asuncion.md)) | **Day 14 11:50 → 13:30** | **$210.80** in the Light fare (with the cabin bag) ✅ | [LATAM](https://www.latamairlines.com/py/es/ofertas-vuelos?origin=ASU&inbound=null&outbound=2026-12-23T12%3A00%3A00.000Z&destination=MVD&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjNqBRIDQVNVcgUSA01WREABSAGYAQI&curr=USD&hl=en) |
 | Airport → bed | **Bus 701, then bus 199** · [Carrasco airport](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0) → [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) | Day 14 ≈ 14:15 → 15:20 (1 h 3 min) | a city-bus fare (not checked) | [route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit) · taxi ≈ 36 min ([route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=driving)) |
 | Out | **COT** · [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) → Colonia (see the [Colonia guide](colonia.md)) | **Day 17 09:30 → 12:20** | UYU 609 ≈ $15 | [COT](https://www.cot.com.uy/) |
 
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
-- **From Carrasco airport** comes from Google Maps on 4 Dec: the property found on Maps and routed from the airport at 14:00 on the arrival day (a Wednesday). The **route** link opens the same route.
+- **From Carrasco airport** comes from Google Maps: the property found on Maps and routed from the airport at 14:00 on the arrival day. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
 </details>
 
 ## ✈️ Getting here: Asunción → Montevideo, Day 14
 
-- **LATAM nonstop, 11:50 → 13:30**, into [Carrasco airport (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0). $210.80 in LATAM's Light fare, which includes the cabin bag (✅ 4 Dec); the flight, bags and the bus to Asunción's airport are in the [Asunción guide](asuncion.md).
+- **LATAM nonstop, 11:50 → 13:30**, into [Carrasco airport (MVD)](https://www.google.com/maps?ftid=0x959f87e117a691e3:0x223b5948614efdd0). $210.80 in LATAM's Light fare, which includes the cabin bag; the flight, bags and the bus to Asunción's airport are in the [Asunción guide](asuncion.md).
 - No visa is needed on a US passport.
 - **Airport → [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) by bus, ≈ 1 h** ([route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=transit); Google Maps, routed for 14:00 on the arrival day):
   1. From the airport take **bus 701** (a COPSA suburban line) towards the city.
   2. Change to **bus 199** to [Parque Rodó](https://www.google.com/maps?ftid=0x959f81a4e4e649a1:0xeeee2dc3874fb014) (bus 407 or 174 also work).
   3. Walk the last few minutes to the hostel.
-  - Another way: Cutcsa's **DM1** runs from the airport along Av Italia and Av Rivera to Pocitos and Punta Carretas (not via Tres Cruces), ≈ 75 min end to end, UYU 110 ≈ $2.70 (Cutcsa fare table from 1 Dec 2026; route from AhiVoy ≈). The 701's fare wasn't checked.
+  - Another way: Cutcsa's **DM1** runs from the airport along Av Italia and Av Rivera to Pocitos and Punta Carretas (not via Tres Cruces), ≈ 75 min end to end, UYU 110 ≈ $2.70 (Cutcsa fare table from Dec 2026; route from AhiVoy ≈). The 701's fare wasn't checked.
 - **Taxi or Uber:** ≈ 36 min ([route](https://www.google.com/maps/dir/?api=1&origin=-34.8370966,-56.0161798&destination=-34.9105207,-56.1668596&travelmode=driving)), the fallback with luggage if the flight is late.
 - [MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7e1a9768b) has 24 h reception.
 
 ## 🛏️ Where to sleep
 
-**Live-checked 4 Dec for Day 14 → 17 (3 nights, 1 adult): Hostelworld's city list, then Booking for the location score and reviews.** **Rule v3 (user, 2 Dec): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).**
+**Live-checked for Day 14 → 17 (3 nights, 1 adult): Hostelworld's city list, then Booking for the location score and reviews.** **Rule v3 (user): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).**
 
 The cheaper hostels all fail a must-have:
 - [Casa Copada](https://www.google.com/maps?ftid=0x959f81cc10a076dd:0xb9139807b121c7f8), **$42**: location 9.0, but only 7.8 overall on Booking (553 reviews).
@@ -89,21 +93,21 @@ So **[MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7
 
 ### ⭐ Pick: MedioMundo Hostel
 - **Unit:** a bed in a 6-bed mixed dorm.
-- **Day 14 → 17:** **$63 for 3 nights on Booking** (✅ 4 Dec; HW $64.11). **No Christmas premium** ($21 a night). No minimum-stay rule on HW for these nights.
+- **Day 14 → 17:** **$63 for 3 nights on Booking** (✅ HW $64.11). **No Christmas premium** ($21 a night). No minimum-stay rule on HW for these nights.
 - Its 4-bed dorm is $72.
-- **Reviews:** Booking **9.2 (1,008; 0% below 7 on 2 Dec)**, **location 9.4**; HW 93 (776).
+- **Reviews:** Booking **9.2 (1,008; 0% below 7)**, **location 9.4**; HW 93 (776).
 - **Where:** San Salvador 2211, [Parque Rodó](https://www.google.com/maps?ftid=0x959f81a4e4e649a1:0xeeee2dc3874fb014), 200 m from the Rambla and beach, 3 km from [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9).
-- ✅ **Stove kitchen** (cooker, utensils, BBQ), which matters on Christmas Day, when almost every restaurant is shut. ✅ **Bed curtains, verified 2 Dec:** "The beds… have curtains across the front" (Hostelworld, Aug 2025), "Las camas son cómodas y tienen cortinas" (Mar 2025), "the bed curtains are a nice touch" (Nov 2024); a Booking dorm photo shows a curtained bunk.
+- ✅ **Stove kitchen** (cooker, utensils, BBQ), which matters on Christmas Day, when almost every restaurant is shut. ✅ **Bed curtains, verified:** "The beds… have curtains across the front" (Hostelworld, Aug 2025), "Las camas son cómodas y tienen cortinas" (Mar 2025), "the bed curtains are a nice touch" (Nov 2024); a Booking dorm photo shows a curtained bunk.
 - Not a party hostel. The noise complaints are about street traffic, thin walls and the dorms next to the TV lounge, not parties.
 
 ### 🎄 Holiday backup: Circus Hotel Montevideo
-- A bed in a 6-bed mixed dorm, **$63 for 3 nights on Booking** (✅ 4 Dec; HW $77.22).
+- A bed in a 6-bed mixed dorm, **$63 for 3 nights on Booking** (✅ HW $77.22).
 - Location 9.2; Booking 8.8 (2,860 reviews; **11% below 7**). No bed curtains ("Beds didn't have curtain", Booking review).
 - In [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9), 8 min on foot from [Plaza Independencia](https://www.google.com/maps?ftid=0x959f802b0e1d1f07:0x7d9cac3abf570af3) and close to the Christmas Eve party at the [Mercado del Puerto](https://www.google.com/maps?ftid=0x959f7f8458a9a267:0xab03acd0858658d2), but 4 km from [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) for the Day 17 bus.
 - Its double or twin room is **$137** for the 3 nights, the private option.
 
 ### Backup 2: Youki Haus Hostel
-- Next door to MedioMundo. A bed in a 4-bed mixed dorm, **$67 for 3 nights on Booking** (✅ 4 Dec; the 6-bed dorm $70; HW $76.29). Stove kitchen (HW).
+- Next door to MedioMundo. A bed in a 4-bed mixed dorm, **$67 for 3 nights on Booking** (✅ the 6-bed dorm $70; HW $76.29). Stove kitchen (HW).
 - Location 9.3; Booking 8.7 (477 reviews; 8% below 7). The usual complaint is traffic noise from the junction outside.
 - ⚠️ Several one-star reviews in 2026 describe rude treatment by the owner and extra charges at check-in, so it's the last resort, not the backup.
 - [Viajero Montevideo Hostel](https://www.google.com/maps?ftid=0x959f81d290a982e7:0x4d318138258d4c98) in [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9) ($89.97 on HW, not on Booking) is the next fallback.
@@ -137,20 +141,20 @@ So **[MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7
 - **[Cerro de Montevideo](https://www.google.com/maps?ftid=0x959f7e27fa3bce81:0x91081c7cde3f56f0)**, a short climb to the Fortaleza General Artigas for the classic view back across the bay (bus ≈ 40 min; the climb is free, the fort museum ≈ small fee). Best on Day 14 afternoon or Day 15 morning, while buses run a normal service.
 
 **🎄 Christmas (Day 15–16):**
-- **Christmas Eve, from ≈ noon: the street party at the [Mercado del Puerto](https://www.google.com/maps?ftid=0x959f7f8458a9a267:0xab03acd0858658d2).** Office workers from [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9) and locals fill the street with music and dancing, and it ends in a cider, beer and water fight. It usually lasts until ≈ 15:00. Free; wear clothes you don't mind soaking (Guru'Guay, Sep 2025: the "guerra de sidra" is on both 24 and 31 Dec).
-- **Christmas Eve, midnight: fireworks along the Rambla.** Neighbours let them off all along the waterfront on both 24 and 31 Dec (Guru'Guay), so walk to [Playa Ramírez](https://www.google.com/maps?ftid=0x959f81bd2c0d85ad:0x5647ad7d1621b33d) or [Pocitos beach](https://www.google.com/maps?ftid=0x959f816c4983d23f:0x371de34edac4830d) (10–30 min from the hostel). There is no official city display, and private fireworks are thinning out year by year. Free; nothing to book.
-- **Christmas Day: candombe.** The comparsas often drum through [Barrio Sur](https://www.google.com/maps?ftid=0x959f81d25397e6a5:0xb04a0acbfefab002) and [Palermo](https://www.google.com/maps?ftid=0x959f81b7db8c0371:0xe22fe40f04c80b07) on 25 Dec, a public holiday (a "Llamadas de Navidad" video of the Ansina comparsa, 25 Dec 2025). There's no published time; it's usually late afternoon or towards sunset ≈.
+- **Christmas Eve, from ≈ noon: the street party at the [Mercado del Puerto](https://www.google.com/maps?ftid=0x959f7f8458a9a267:0xab03acd0858658d2).** Office workers from [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9) and locals fill the street with music and dancing, and it ends in a cider, beer and water fight. It usually lasts until ≈ 15:00. Free; wear clothes you don't mind soaking (Guru'Guay, Sep 2025: the "guerra de sidra" is on both Christmas Eve and New Year's Eve).
+- **Christmas Eve, midnight: fireworks along the Rambla.** Neighbours let them off all along the waterfront on both Christmas Eve and New Year's Eve (Guru'Guay), so walk to [Playa Ramírez](https://www.google.com/maps?ftid=0x959f81bd2c0d85ad:0x5647ad7d1621b33d) or [Pocitos beach](https://www.google.com/maps?ftid=0x959f816c4983d23f:0x371de34edac4830d) (10–30 min from the hostel). There is no official city display, and private fireworks are thinning out year by year. Free; nothing to book.
+- **Christmas Day: candombe.** The comparsas often drum through [Barrio Sur](https://www.google.com/maps?ftid=0x959f81d25397e6a5:0xb04a0acbfefab002) and [Palermo](https://www.google.com/maps?ftid=0x959f81b7db8c0371:0xe22fe40f04c80b07) on Day 16, a public holiday (a "Llamadas de Navidad" video of the Ansina comparsa, Dec 2025). There's no published time; it's usually late afternoon or towards sunset ≈.
   - ✅ The city's tourism site (descubrimontevideo.uy/candombe) says street candombe is played mainly at **weekends and on public holidays**. It also offers **Latido Afro**, a free self-guided route through [Barrio Sur](https://www.google.com/maps?ftid=0x959f81d25397e6a5:0xb04a0acbfefab002) and [Palermo](https://www.google.com/maps?ftid=0x959f81b7db8c0371:0xe22fe40f04c80b07).
   - LP: comparsas practise informally at weekends all year, and the drummers mostly parade along **Isla de Flores, from Salto to Gaboto** (LP).
 - **Christmas Day is "Día de la Familia"**, a public holiday: shops, most restaurants and most likely the Mercado del Puerto are shut ≈, and buses run a reduced service. Cook at the hostel, and spend the day on the Rambla and the beaches.
 
-**Outside this stay** (it runs Wednesday afternoon to Saturday morning):
+**Outside this stay** (it runs Day 14 afternoon to Day 17 morning):
 - **[Feria de Tristán Narvaja](https://www.google.com/maps?ftid=0x959f804b2d33107b:0x96c7b9f5e31dc82):** the huge Sunday flea and food market in [Cordón](https://www.google.com/maps?ftid=0x959f804b61dd87fb:0xa618115bb8074eb6), ≈ 09:00–14:00 (LP: to 16:00). Free; 1.5 km from the hostel. It runs north from Av 18 de Julio along Calle Tristán Narvaja and into the side streets (LP).
 - [Sierra de las Ánimas](https://www.google.com/maps?ftid=0x95755b1524daa3f3:0xee316afe76769469) (weekends only, see below).
 
 **More, from Lonely Planet (not live-checked; holiday hours may differ):**
 - **Free, on working days (Day 14 afternoon, Day 15 morning):**
-  - **[Museo del Gaucho y la Moneda](https://www.google.com/maps?ftid=0x959f802d29b205b3:0xef501a0fe27537b7)**: gaucho horse gear, silverwork and maté gourds, plus the national coin collection. LP rates it a top sight. ✅ It moved in Oct 2024 from the Palacio Heber to the Banco República head office (Cerrito 351, [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9)): free, Mon–Sat 10:00–18:00, closed on 25 Dec (Fundación BROU).
+  - **[Museo del Gaucho y la Moneda](https://www.google.com/maps?ftid=0x959f802d29b205b3:0xef501a0fe27537b7)**: gaucho horse gear, silverwork and maté gourds, plus the national coin collection. LP rates it a top sight. ✅ It moved in Oct 2024 from the Palacio Heber to the Banco República head office (Cerrito 351, [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9)): free, Mon–Sat 10:00–18:00, closed on Day 16 (Fundación BROU).
   - **[Museo Figari](https://www.google.com/maps?ftid=0x959f7f809fd1f3c9:0xfa4ae859392b56ec)** (Juan Carlos Gómez 1427, Ciudad Vieja): free, ≈ Tue–Fri 13:00–18:00 (LP).
   - **[Museo Blanes](https://www.google.com/maps?ftid=0x95a02ab4184f34a1:0x152124bbef653ab5)** in the Prado: free, ≈ Tue–Sun 12:00–18:00 (LP).
 - **Paid, but unique to Montevideo** (prices are LP's and long out of date):
@@ -167,13 +171,13 @@ So **[MedioMundo](https://www.google.com/maps?ftid=0x959f81a456ed8df9:0xeb2b6db7
 <sub>[Cerro de las Ánimas](https://www.google.com/maps?ftid=0x95755acb0cc1dcf5:0x58b1134b33b776ea) summit. Photo: Google Maps.</sub>
 
 - It is a private reserve on the Interbalnearia at **km 86** ("Parada Los Cardos", opposite [Parador Los Cardos](https://www.google.com/maps?ftid=0x95755b2116924749:0x5c4ef8dfaf638a20)). Any Punta del Este or Rocha bus stops there, but not the Piriápolis buses.
-- It is open **Saturdays and Sundays only ("not all of them")**, plus Carnival week and Easter week. The stay runs Wednesday to Saturday morning, so **it's closed on every free day**.
+- It is open **Saturdays and Sundays only ("not all of them")**, plus Carnival week and Easter week. The stay runs Day 14 to the Day 17 morning, so **it's closed on every free day**.
 - Booking ahead is **mandatory, by WhatsApp text only** (094 419 891). They confirm whether that weekend is open and what kit is compulsory.
 - Entry is **UYU 250 ≈ $6**. Walks: [Cerro de las Ánimas](https://www.google.com/maps?ftid=0x95755acb0cc1dcf5:0x58b1134b33b776ea) summit (501 m) ≈ 4 h return ([AllTrails](https://www.alltrails.com/trail/uruguay/maldonado/cerro-de-las-animas): 10.5 km return, +436 m); [Cañadón de los Espejos](https://www.google.com/maps?ftid=0x95755bbba6d9f02d:0xd907585a4848c6f8) ≈ 4 h ([AllTrails](https://www.alltrails.com/trail/uruguay/maldonado/canadon-de-los-espejos): 7.1 km return, +255 m); both together 7–8 h.
 - **Foreigners who aren't fluent in Spanish must come with a Spanish speaker.**
 - There is **no luggage storage** and no camping (closed).
 
-So it doesn't fit this stay: the only weekend day is the Saturday you leave for Colonia.
+So it doesn't fit this stay: the only weekend day is Day 17, when you leave for Colonia.
 
 **Recommendation: skip it.**
 
@@ -202,13 +206,13 @@ So it doesn't fit this stay: the only weekend day is the Saturday you leave for 
 - **Eating out cheaply (LP):**
   - The weekday **menú ejecutivo** (fixed-price lunch) is the budget way to eat out; LP puts it at US$10–15 (LP). Most restaurants add a small **cubierto** (cover charge for the bread), and a 10% tip is normal (LP).
   - **[Bar Tasende](https://www.google.com/maps?ftid=0x959f802b38fdae1b:0xb5d577de3cd1af16)** (Ciudadela × San José, since 1931): *muzzarella al tacho* pizza slices, a cheap snack with a beer (LP).
-  - **[Café Brasilero](https://www.google.com/maps?ftid=0x959f7f80b86a69f3:0xd380423f40cd4fb0)** (Ituzaingó 1447, Ciudad Vieja, since 1877; Mon–Sat): a wood-panelled old café with a good-value menú ejecutivo (LP). Day 14 or a Day 15 lunch before the Mercado del Puerto party; it may close early on the 24th ≈.
+  - **[Café Brasilero](https://www.google.com/maps?ftid=0x959f7f80b86a69f3:0xd380423f40cd4fb0)** (Ituzaingó 1447, Ciudad Vieja, since 1877; Mon–Sat): a wood-panelled old café with a good-value menú ejecutivo (LP). Day 14 or a Day 15 lunch before the Mercado del Puerto party; it may close early on Christmas Eve ≈.
   - **[Shawarma Ashot](https://www.google.com/maps?ftid=0x959f81cdb588503f:0x3d5d7c7db341b51a)** (Zelmar Michelini 1295, Centro; closed Sunday): cheap falafel and shawarma (LP).
   - **[La Pulpería](https://www.google.com/maps?ftid=0x959f819de845d93f:0x3b98bc1890bef95d)** (Lagunillas × Nuñez, Punta Carretas): a small neighbourhood parrilla with no sign, open for Sunday lunch ≈ 12:00–16:00, so it doesn't fit this stay (LP).
 - **Near the hostel (LP):** **El Club del Pan** bakery (Pablo de María × Muller, Tue–Sat, lunchtime sandwiches) and **[Escaramuza](https://www.google.com/maps?ftid=0x959f81b1cc4411b7:0x81c00d5b832535e2)**, a bookshop-café (Pablo de María 1185, Mon–Sat). The Parque Rodó–Cordón bars cluster around **Canelones × Juan Jackson**, a few blocks away; [Baker's Bar](https://www.google.com/maps?ftid=0x959f81bcaadba9ad:0xe5ce5cf80ec77611) (Pablo de María 1198) is one (LP).
 - **Craft beer (LP):** **[Mastra](https://www.google.com/maps?ftid=0x959f8171bbd4c059:0x89b5f195f4463f69)**, Uruguay's best-known microbrewery, has its main pub in the [Mercado Agrícola](https://www.google.com/maps?ftid=0x959f803f02e51d29:0xb4008a87a06f914d) (four-beer tasting board on weekdays) and [another in Pocitos](https://www.google.com/maps?ftid=0x959f816d583e5aeb:0xa75a6fe9b4da27cd) (26 de Marzo × Pérez). The **[Shannon Irish Pub](https://www.google.com/maps?ftid=0x959f802af1d12021:0x6ed49547ef0072e1)** (Bartolomé Mitre 1318, Ciudad Vieja) pours Uruguayan microbrews with live music every night (LP).
 - **Tango:** **[Fun Fun](https://www.google.com/maps?ftid=0x959f81d4d08a799b:0x6705038a1cf20046)** (Tue–Sat from 20:00), a tango bar since 1895 known for its *uvita* wine drink. LP had it at Soriano 922 but expected it to move back to the Mercado Central, so check the address (LP). Day 14 is the only night that fits.
-- **Christmas:** shop on **Day 14 or the morning of Day 15**. Supermarkets close early on the 24th, and almost everything is shut on the 25th, so buy for both days.
+- **Christmas:** shop on **Day 14 or the morning of Day 15**. Supermarkets close early on Christmas Eve, and almost everything is shut on Christmas Day, so buy for both days.
 - A **hostel asado or shared dinner on Christmas Eve** is the cheap way to do the night; ask at MedioMundo on arrival whether one is planned.
 
 ## ℹ️ Good to know
@@ -218,13 +222,13 @@ So it doesn't fit this stay: the only weekend day is the Saturday you leave for 
 - **City buses (LP):** the **CA1** from the east side of [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36) runs along Av 18 de Julio to [Ciudad Vieja](https://www.google.com/maps?ftid=0x959f7f81386face9:0x1f573a9cbda191d9); the **174** goes to [Punta Carretas](https://www.google.com/maps?ftid=0x959f819e0be26dff:0x5721a12a2943bc00) and the **183** to [Pocitos](https://www.google.com/maps?ftid=0x959f810da5ba5265:0x7e2c48069abb0e84). The city's "Cómo ir" planner (montevideo.gub.uy) gives routes (LP).
 - **Taxis** are metered and cost 20% more 22:00–06:00 and on Sundays and holidays; Uber is widely used (LP).
 - **Money (LP):** ATMs with the green Banred or blue Redbrou logo take foreign cards. Many also give US dollars, but only in $100 multiples. Where a price is quoted in dollars, paying in pesos often works out cheaper. There is no parallel "blue" rate in Uruguay (LP).
-- ⚠️ **Buses at Christmas:** on Christmas Eve (Day 15) city buses thin out from ≈ 18:00, and none leave the terminals after ≈ 19:30. On Christmas Day (Day 16) they run a reduced holiday service. (El Observador, 24 Dec 2025; the city publishes the 2026 timetable in mid-December, so check the STM "Consulta de líneas y horarios" then ≈.)
-- Taxis get scarce on the evening of the 24th, and Uber is slow.
-- Very few restaurants open on the evening of the 24th or on the 25th. Day 17 (Saturday) is back to normal.
+- ⚠️ **Buses at Christmas:** on Christmas Eve (Day 15) city buses thin out from ≈ 18:00, and none leave the terminals after ≈ 19:30. On Christmas Day (Day 16) they run a reduced holiday service. (El Observador, Dec 2025; the city publishes the 2026 timetable in mid-December, so check the STM "Consulta de líneas y horarios" then ≈.)
+- Taxis get scarce on Christmas Eve evening, and Uber is slow.
+- Very few restaurants open on Christmas Eve evening or on Christmas Day. Day 17 is back to normal.
 
 ## 🚌 Leaving
 
-**Day 17 (a Saturday) → Colonia:**
+**Day 17 → Colonia:**
 - **To [Tres Cruces](https://www.google.com/maps?ftid=0x959f80522ba3212b:0xdc820d37aaf2dd36):** city buses run normally. Take **bus 181** at ≈ 08:50 ([19 min](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=transit): a 9-min ride plus the walks). The 32-min walk (2.2 km) is too far with the pack; a taxi or Uber is ≈ 10 min ([route](https://www.google.com/maps/dir/?api=1&origin=-34.9105207,-56.1668596&destination=-34.8938383,-56.1663727&travelmode=driving)).
 - **COT 09:30 → Colonia 12:20**, UYU 609 ≈ $15. COT's web sales open only ≈ 2 weeks ahead, so the Day 17 timetable isn't online yet. A normal Saturday has buses at 05:00, 06:00, 07:45, 09:30, 11:30, 13:30 and then every ≈ 2 h until 22:00 (✅ COT's own API for a Saturday in mid-December).
 - Details are in the [Colonia guide](colonia.md).

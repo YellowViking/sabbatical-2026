@@ -1,11 +1,15 @@
 # 🇦🇷 Mendoza (Christmas)
 
+> ⚠️ **Christmas fallback for [Las Vegas](potrerillos.md), Day 13 → 17.** Not the plan (see [alternatives](../alternatives.md)).
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](argentina.md)
 
-> **Candidate stop (route not decided) · tentative Day 13 → 17 · 4 nights · Tue → Sat**<br>
-> 🎄 **Christmas Eve (Day 15) and Christmas Day (Day 16)** in a big, easy city with a central bed, shops a minute away and buses till 21:30 on the 24th · new this time, all outside the city: 🏞️ **Day 14** the Potrerillos reservoir walk and ♨️ Cacheuta's riverside hot pools · 🥾 **Day 15** dawn climb of **Cerro Arco** (free) · 🍺 craft beer on Days 13 and 14, before everything shuts<br>
+> **Candidate stop (route not decided) · tentative Day 13 → 17 · 4 nights**<br>
+> 🎄 **Christmas Eve (Day 15) and Christmas Day (Day 16)** in a big, easy city with a central bed, shops a minute away and buses till 21:30 on Christmas Eve · new this time, all outside the city: 🏞️ **Day 14** the Potrerillos reservoir walk and ♨️ Cacheuta's riverside hot pools · 🥾 **Day 15** dawn climb of **Cerro Arco** (free) · 🍺 craft beer on Days 13 and 14, before everything shuts<br>
 > 🛏️ **[Manso Hostel](https://www.google.com/maps?ftid=0x967e091dc66bcb29:0x23e2ce084d552a7a)** · mixed dorm with bed curtains, full kitchen, 3 min from the Mercado Central · **≈ $40 for 4 nights** on Hostelworld · 9.4 from 442 · backups [Pulkay Hostel Folk](https://www.google.com/maps?ftid=0x967e09a9dd7817a7:0x72e27639babadad4) $58 (Booking 9.6, location 9.8) and [Nómade](https://www.google.com/maps?ftid=0x967e092472af0e59:0xa2a71316bf04ba72) $46 (9.2)<br>
 > 🚌 **In:** Andesmar from [Uspallata](uspallata-aconcagua.md), 2¼ h, ARS 19,400 ($12) · **Out (not chosen yet):** bus north to [Salta](salta.md) ≈ 18–20 h ($108) · bus back to Santiago 8 h ($33) · fly to Puerto Iguazú ($528 on Day 17, $136–159 on other days)
+
+<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFkBb5bREHVYbh_Qkfe8yTLV0LhFrlhGfEVervCld_-YOhglBP66JCw9iLeT0Ff-_i7_Qg2b7Uml9_RMPABuTMM8qQ-QarZbJKFezaPNRjrmwD7-KpVCLa5XgEzX66cSbd2V0KKvExX_0l=w1200-h360-p-k-no" alt="The Potrerillos reservoir with the snowy Cordón del Plata behind it" width="100%">
 
@@ -27,20 +31,20 @@ You have been to Mendoza before, so the city sights are left out and the days go
 
 | Day | Plan |
 |---|---|
-| **Day 13** (Tue) | 🚌 Uspallata 10:45 → **Mendoza 13:08**. Bus 532 or 910 from the [terminal](https://www.google.com/maps?ftid=0x967e091b3a14792b:0x9aebf0a39046850) to the bed [🚌 15 min](https://www.google.com/maps/dir/?api=1&origin=-32.894897799,-68.8290725&destination=-32.88355,-68.84193&travelmode=transit) (pay with a SUBE card from a kiosk), or walk [🚶 33 min](https://www.google.com/maps/dir/?api=1&origin=-32.8948978,-68.8290725&destination=-32.8835459,-68.8419271&travelmode=walking). Late lunch in the **[Mercado Central](https://www.google.com/maps?ftid=0x967e091c2e6eb2bb:0x8262939a5f6948b0)** [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8850931,-68.8416354&travelmode=walking). Buy Day 14's picnic at [Vea](https://www.google.com/maps?ftid=0x967e091abdafe19d:0xe1734c05cac54b75) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8822094,-68.8412215&travelmode=walking). 🍺 Tuesday is open at **[Hopfen Beer Market](https://www.google.com/maps?ftid=0x967e09045380f95d:0xbf74c5c21d4019e8)** (19:00–24:00) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910566,-68.8500228&travelmode=walking), **[Tap de Factory](https://www.google.com/maps?ftid=0x967e0900111eea8d:0x554b180a90715b75)** (to 01:00) [🚶 36 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910612,-68.8592058&travelmode=walking) or **[Brader Hops](https://www.google.com/maps?ftid=0x967e0973eacddd8f:0x579f660f1abeb68)** (from 18:30) [🚌 20 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9088686,-68.8511129&travelmode=transit). |
-| **Day 14** (Wed) | 🏞️ **Potrerillos + Cacheuta.** 🚌 Andesmar **08:00 → Potrerillos 09:10** (ARS 7,600) along the Río Mendoza. Walk the **[Sendero Cerro Cocodrilo](https://www.google.com/maps?ftid=0x967ded0520073dd9:0xb09f193da888608)** above the village [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=-32.9607061,-69.1975602&destination=-32.955616,-69.1980472&travelmode=walking) for the view over the turquoise reservoir to the snowy Cordón del Plata, then down to the shore. 🚌 **12:00 → Cacheuta 12:20** (ARS 2,600). ♨️ **[Termas Cacheuta Parque de Agua](https://www.google.com/maps?ftid=0x967de88a51a94af9:0x1b2e91c9a6af0a0)** (10:00–18:00, ARS 17,000 on weekdays): stone hot pools beside the river; buy online. 🚌 Back **15:50 or 18:50 → Mendoza 16:55 / 19:55** (ARS 6,000). 🍺 **[Brünhild](https://www.google.com/maps?ftid=0x967e09747a167461:0xf3c53b14e4b824c2)** [🚶 17 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8915834,-68.8458198&travelmode=walking) (Wed–Sat from 19:30, live music) or **[Pirca Bombal](https://www.google.com/maps?ftid=0x967e09b703269c03:0x2663ec72b466f2ad)** [🚶 39 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9043301,-68.8431616&travelmode=walking). |
-| **Day 15** (Thu, Christmas Eve) | 🥾 **Cerro Arco at dawn**, before the heat (Mendoza reaches 34 °C). Leave ≈ 06:00: bus 302 or 313 towards El Challao → walk up to **[Puerta de la Quebrada](https://www.google.com/maps?ftid=0x967de2cdda1b4507:0x23d05bbb0e4f87ec)** [🚌 1 h 23](https://www.google.com/maps/dir/?api=1&origin=-32.8835459,-68.8419271&destination=-32.8608208,-68.9398514&travelmode=transit). Up the dirt track to the **[summit](https://www.google.com/maps?ftid=0x967dfdd8bd1a5065:0xc67ed5c56b90c608)** (1,668 m): 9 km return, +543 m, 3–5 h; the whole city one side, the Andes the other, paragliders launching below. Back by 11:00. 🛒 **Shop before 14:00** for two days (shops then close until the 26th): Vea or the Mercado Central. 🎄 **Nochebuena:** buses stop ≈ 21:30. Cook or share a dinner at the hostel; Argentines eat around 22:00, toast at midnight and fill the sky with fireworks. |
-| **Day 16** (Fri, Christmas Day) | 🎄 **The quiet day.** No shops; buses on holiday timetables. Free and outdoors: walk west through the **[Parque General San Martín](https://www.google.com/maps?ftid=0x95a326187519947f:0x6d81606321bb0289)** [🚶 48 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8898095,-68.8700868&travelmode=walking) to the lake and, if you didn't last time, up **[Cerro de la Gloria](https://www.google.com/maps?ftid=0x967e0834da3d73f5:0x27da1f4be0cdbb4f)** [🚶 1 h 32](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8887289,-68.8911835&travelmode=walking) for the Andes view. Picnic from Day 15's shopping. Most restaurants close for lunch and many all day; check Google Maps' holiday hours on Day 15. Pack. |
-| **Day 17** (Sat) | 🚌/✈ **Leave** (options in *Leaving*: north to Salta, back to Santiago or fly to Puerto Iguazú). |
+| **Day 13** | 🚌 Uspallata 10:45 → **Mendoza 13:08**. Bus 532 or 910 from the [terminal](https://www.google.com/maps?ftid=0x967e091b3a14792b:0x9aebf0a39046850) to the bed [🚌 15 min](https://www.google.com/maps/dir/?api=1&origin=-32.894897799,-68.8290725&destination=-32.88355,-68.84193&travelmode=transit) (pay with a SUBE card from a kiosk), or walk [🚶 33 min](https://www.google.com/maps/dir/?api=1&origin=-32.8948978,-68.8290725&destination=-32.8835459,-68.8419271&travelmode=walking). Late lunch in the **[Mercado Central](https://www.google.com/maps?ftid=0x967e091c2e6eb2bb:0x8262939a5f6948b0)** [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8850931,-68.8416354&travelmode=walking). Buy Day 14's picnic at [Vea](https://www.google.com/maps?ftid=0x967e091abdafe19d:0xe1734c05cac54b75) [🚶 2 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8822094,-68.8412215&travelmode=walking). 🍺 Tuesday is open at **[Hopfen Beer Market](https://www.google.com/maps?ftid=0x967e09045380f95d:0xbf74c5c21d4019e8)** (19:00–24:00) [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910566,-68.8500228&travelmode=walking), **[Tap de Factory](https://www.google.com/maps?ftid=0x967e0900111eea8d:0x554b180a90715b75)** (to 01:00) [🚶 36 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910612,-68.8592058&travelmode=walking) or **[Brader Hops](https://www.google.com/maps?ftid=0x967e0973eacddd8f:0x579f660f1abeb68)** (from 18:30) [🚌 20 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9088686,-68.8511129&travelmode=transit). |
+| **Day 14** | 🏞️ **Potrerillos + Cacheuta.** 🚌 Andesmar **08:00 → Potrerillos 09:10** (ARS 7,600) along the Río Mendoza. Walk the **[Sendero Cerro Cocodrilo](https://www.google.com/maps?ftid=0x967ded0520073dd9:0xb09f193da888608)** above the village [🚶 14 min](https://www.google.com/maps/dir/?api=1&origin=-32.9607061,-69.1975602&destination=-32.955616,-69.1980472&travelmode=walking) for the view over the turquoise reservoir to the snowy Cordón del Plata, then down to the shore. 🚌 **12:00 → Cacheuta 12:20** (ARS 2,600). ♨️ **[Termas Cacheuta Parque de Agua](https://www.google.com/maps?ftid=0x967de88a51a94af9:0x1b2e91c9a6af0a0)** (10:00–18:00, ARS 17,000 on weekdays): stone hot pools beside the river; buy online. 🚌 Back **15:50 or 18:50 → Mendoza 16:55 / 19:55** (ARS 6,000). 🍺 **[Brünhild](https://www.google.com/maps?ftid=0x967e09747a167461:0xf3c53b14e4b824c2)** [🚶 17 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8915834,-68.8458198&travelmode=walking) (Wed–Sat from 19:30, live music) or **[Pirca Bombal](https://www.google.com/maps?ftid=0x967e09b703269c03:0x2663ec72b466f2ad)** [🚶 39 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9043301,-68.8431616&travelmode=walking). |
+| **Day 15** · 🎄 Christmas Eve | 🥾 **Cerro Arco at dawn**, before the heat (Mendoza reaches 34 °C). Leave ≈ 06:00: bus 302 or 313 towards El Challao → walk up to **[Puerta de la Quebrada](https://www.google.com/maps?ftid=0x967de2cdda1b4507:0x23d05bbb0e4f87ec)** [🚌 1 h 23](https://www.google.com/maps/dir/?api=1&origin=-32.8835459,-68.8419271&destination=-32.8608208,-68.9398514&travelmode=transit). Up the dirt track to the **[summit](https://www.google.com/maps?ftid=0x967dfdd8bd1a5065:0xc67ed5c56b90c608)** (1,668 m): 9 km return, +543 m, 3–5 h; the whole city one side, the Andes the other, paragliders launching below. Back by 11:00. 🛒 **Shop before 14:00** for two days (shops then close until Day 17): Vea or the Mercado Central. 🎄 **Nochebuena:** buses stop ≈ 21:30. Cook or share a dinner at the hostel; Argentines eat around 22:00, toast at midnight and fill the sky with fireworks. |
+| **Day 16** · 🎄 Christmas Day | 🎄 **The quiet day.** No shops; buses on holiday timetables. Free and outdoors: walk west through the **[Parque General San Martín](https://www.google.com/maps?ftid=0x95a326187519947f:0x6d81606321bb0289)** [🚶 48 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8898095,-68.8700868&travelmode=walking) to the lake and, if you didn't last time, up **[Cerro de la Gloria](https://www.google.com/maps?ftid=0x967e0834da3d73f5:0x27da1f4be0cdbb4f)** [🚶 1 h 32](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8887289,-68.8911835&travelmode=walking) for the Andes view. Picnic from Day 15's shopping. Most restaurants close for lunch and many all day; check Google Maps' holiday hours on Day 15. Pack. |
+| **Day 17** | 🚌/✈ **Leave** (options in *Leaving*: north to Salta, back to Santiago or fly to Puerto Iguazú). |
 
 ## 🔖 Book (one click)
 
 <details><summary>How to read these tables</summary>
 
-⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed on 6 Dec for 1 adult. Argentine prices are converted at ARS 1,650 = US$1, close to the MEP rate (1,642–1,659 on 4 Dec) that a foreign Visa or Mastercard now gets.
+⚠️ = book ahead, it can sell out or the price climbs. ⭐ = the pick. Prices are what the seller showed for 1 adult. Argentine prices are converted at ARS 1,650 = US$1, close to the MEP rate (1,642–1,659) that a foreign Visa or Mastercard now gets.
 </details>
 
-| When | What | Time | Price (checked 6 Dec) | Link |
+| When | What | Time | Price | Link |
 |---|---|---|---|---|
 | ⚠️ now | 🛏️ ⭐ **Manso Hostel**, mixed dorm | Day 13 → 17 | **≈ $39.72** ($9.93 a night); Hostelworld takes a deposit when you book, the rest is paid at the hostel | [Hostelworld](https://www.hostelworld.com/hostels/p/315230/manso-hostel/?from=2026-12-22&to=2026-12-26&guests=1) (not on Booking or Agoda) |
 | ⚠️ now | 🛏️ Backup with free cancellation: **Pulkay Hostel Folk**, 6-bed mixed dorm | Day 13 → 17 | **$58** | [Booking](https://www.booking.com/hotel/ar/pulkay-hostel-folk.html?checkin=2026-12-22&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=87539752&checkin=2026-12-22&checkout=2026-12-26&NumberofAdults=1&Rooms=1) $69.61 · [Hostelworld](https://www.hostelworld.com/hostels/p/338569/pulkay-hostel-folk/?from=2026-12-22&to=2026-12-26&guests=1) $60.40 |
@@ -50,12 +54,12 @@ You have been to Mendoza before, so the city sights are left out and the days go
 
 ## 🚌 Getting here
 
-- **From Uspallata (Day 13):** Andesmar **10:45 → 13:08** (also 06:00, 08:00, 13:12, 13:40, 15:40, 18:12, 18:30, 21:22), ARS 19,400 ($12), 2 h 10–2 h 23 ([Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Uspallata/Mendoza/598/315/22-12-2026/_/1/0/0), ✅ 6 Dec). See [Uspallata](uspallata-aconcagua.md).
+- **From Uspallata (Day 13):** Andesmar **10:45 → 13:08** (also 06:00, 08:00, 13:12, 13:40, 15:40, 18:12, 18:30, 21:22), ARS 19,400 ($12), 2 h 10–2 h 23 ([Plataforma10](https://www.plataforma10.com.ar/servicios/buscar-pasajes/Uspallata/Mendoza/598/315/22-12-2026/_/1/0/0), ✅). See [Uspallata](uspallata-aconcagua.md).
 - **Terminal → bed:** bus 532 or 910 [🚌 15 min](https://www.google.com/maps/dir/?api=1&origin=-32.894897799,-68.8290725&destination=-32.88355,-68.84193&travelmode=transit); city buses take the SUBE card (sold and topped up at kiosks), not cash. Or walk [🚶 33 min](https://www.google.com/maps/dir/?api=1&origin=-32.8948978,-68.8290725&destination=-32.8835459,-68.8419271&travelmode=walking).
 
 ## 🛏️ Where to sleep
 
-Live-checked on 6 Dec for Day 13 → 17, 1 adult, with the Google Hotels list as the index, then Booking, Hostelworld and Agoda. The holiday rule decides here: the bed must be central, because buses stop at 21:30 on Christmas Eve and run a holiday service on Christmas Day, and the shops you need are only open until 14:00 on the 24th. Manso is the closest of the good hostels to the Mercado Central, a supermarket and the plaza, and the cheapest.
+Live-checked for Day 13 → 17, 1 adult, with the Google Hotels list as the index, then Booking, Hostelworld and Agoda. The holiday rule decides here: the bed must be central, because buses stop at 21:30 on Christmas Eve and run a holiday service on Christmas Day, and the shops you need are only open until 14:00 on Christmas Eve. Manso is the closest of the good hostels to the Mercado Central, a supermarket and the plaza, and the cheapest.
 
 <table>
 <tr>
@@ -80,10 +84,10 @@ Live-checked on 6 Dec for Day 13 → 17, 1 adult, with the Google Hotels list as
 
 **[NOMADE Mdz Hostel](https://www.google.com/maps?ftid=0x967e092472af0e59:0xa2a71316bf04ba72)** · **$46** for a 4-bed dorm bed · Booking **9.2 from 134**, location 9.0 · [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8825521,-68.8360884&travelmode=walking) from Manso. Some reviews mention rooms not being cleaned and weak Wi-Fi (6.8). [Booking](https://www.booking.com/hotel/ar/nomade-hostel-mdz.html?checkin=2026-12-22&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD).
 
-<details><summary>Ruled out (6 Dec)</summary>
+<details><summary>Ruled out</summary>
 
 - **Party hostels:** Hostel Dale ($48, Hostelworld 9.8 from 1,150) and Gorilla ($59, Booking 9.3 from 715) both have curtains, but reviewers describe loud music until midnight or 2 am and pool parties.
-- **Recent problems:** Hostel Plaza ($41; a theft from the luggage store on 27 Nov and "very dirty" on 6 Dec), Windmill ($46; bed bugs reported 5 Dec), Mora ($61; bed bugs 17 Nov).
+- **Recent problems:** Hostel Plaza ($41; a theft from the luggage store and "very dirty"), Windmill ($46; bed bugs reported), Mora ($61; bed bugs).
 - Hostel de los Artistas ($43, 9.1): fine, but [🚶 32 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9007135,-68.8436414&travelmode=walking) from the centre and 8% of reviews below 7.
 </details>
 
@@ -102,10 +106,10 @@ Live-checked on 6 Dec for Day 13 → 17, 1 adult, with the Google Hotels list as
 
 - **🥾 [Cerro Arco](https://www.google.com/maps?ftid=0x967dfdd8bd1a5065:0xc67ed5c56b90c608)** (free): the city's own mountain, from [Puerta de la Quebrada](https://www.google.com/maps?ftid=0x967de2cdda1b4507:0x23d05bbb0e4f87ec) at the top of El Challao. **9 km return, +543 m, 3–5 h** to 1,668 m ([AllTrails](https://www.alltrails.com/trail/argentina/mendoza/cerro-arco), ★ 4.5 from 116). A wide dirt track, no shade: start at first light, carry 2 L. The café at the trailhead opens at noon (09:00 at weekends) and is a fine lunch stop.
 - **🏞️ Potrerillos** (free): the reservoir 70 km up the Río Mendoza, turquoise water under the Cordón del Plata. The [Sendero Cerro Cocodrilo](https://www.google.com/maps?ftid=0x967ded0520073dd9:0xb09f193da888608) and the neighbouring [Tosca Colorada](https://www.google.com/maps?ftid=0x967dec2179db0c75:0x2d8f846b16a8e769) trail start in the village; the [Mirador 1](https://www.google.com/maps?ftid=0x967de967b1cfb27f:0xd7d614db0172dfcf) over the dam is [🚶 1 h 20](https://www.google.com/maps/dir/?api=1&origin=-32.9607061,-69.1975602&destination=-32.9919982,-69.1571425&travelmode=walking) away on foot, so see it from the bus. AllTrails blocked my browser, so I couldn't read these trails' lengths; its [Potrerillos trail list](https://www.alltrails.com/argentina/mendoza/potrerillos) has them, and the long option is the [Circuito Trail Running Potrerillos](https://www.alltrails.com/trail/argentina/mendoza/circuito-trail-running-potrerillos) (19.6 km, +632 m).
-- **♨️ [Termas Cacheuta, Parque de Agua](https://www.google.com/maps?ftid=0x967de88a51a94af9:0x1b2e91c9a6af0a0)** (ARS 17,000 on weekdays, $10.30): stone pools at different temperatures beside the Río Mendoza and a steam room; 10:00–18:00; shelters with barbecues are included and food is sold inside. Buy online. ✅ [official prices](https://termascacheuta.com/parque-de-agua-termal/#preciosparque), from 1 Oct 2026.
+- **♨️ [Termas Cacheuta, Parque de Agua](https://www.google.com/maps?ftid=0x967de88a51a94af9:0x1b2e91c9a6af0a0)** (ARS 17,000 on weekdays, $10.30): stone pools at different temperatures beside the Río Mendoza and a steam room; 10:00–18:00; shelters with barbecues are included and food is sold inside. Buy online. ✅ [official prices](https://termascacheuta.com/parque-de-agua-termal/#preciosparque), from Oct 2026.
 - **🌳 [Parque General San Martín](https://www.google.com/maps?ftid=0x95a326187519947f:0x6d81606321bb0289)** and **[Cerro de la Gloria](https://www.google.com/maps?ftid=0x967e0834da3d73f5:0x27da1f4be0cdbb4f)** (free; [AllTrails](https://www.alltrails.com/trail/argentina/mendoza/cerro-de-la-gloria)): the Christmas Day walk; skip it if you did it last time.
 
-## 🥾 Hiking alone (checked 6 Dec)
+## 🥾 Hiking alone
 
 | Hike | Official hours | Robbery record 2025–26 | Alone? |
 |---|---|---|---|
@@ -115,7 +119,7 @@ Live-checked on 6 Dec for Day 13 → 17, 1 adult, with the Google Hotels list as
 
 ## 🍽️ Eat and drink
 
-Google Maps ratings and price bands per person (6 Dec). The cheapest meals are at the Mercado Central's food stalls and the *bodegones*; Arístides Villanueva is the bar street, pricier.
+Google Maps ratings and price bands per person. The cheapest meals are at the Mercado Central's food stalls and the *bodegones*; Arístides Villanueva is the bar street, pricier.
 
 - **🍺 Craft beer** (15 searches; chains like Antares, Patagonia and Berlina left out):
   - **[Brader Hops](https://www.google.com/maps?ftid=0x967e0973eacddd8f:0x579f660f1abeb68)**, Godoy Cruz [🚌 20 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9088686,-68.8511129&travelmode=transit): its own brewery's beer on a long tap list, **4.6 from 5,093**, ARS 10,000–20,000, daily from 18:30.
@@ -123,7 +127,7 @@ Google Maps ratings and price bands per person (6 Dec). The cheapest meals are a
   - **[Tridenta Cervecería Independiente](https://www.google.com/maps?ftid=0x967e09cc9ea0e623:0x92caeaff6f69e976)** [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8804327,-68.8516019&travelmode=walking): 4.5 from 666, ARS 10,000–20,000; Maps shows no hours, so check before going.
   - **[Hopfen Beer Market](https://www.google.com/maps?ftid=0x967e09045380f95d:0xbf74c5c21d4019e8)** [🚶 22 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910566,-68.8500228&travelmode=walking): taps and bottles from local brewers, 4.6 from 323, Mon–Fri 19:00–24:00.
   - **[Tap de Factory](https://www.google.com/maps?ftid=0x967e0900111eea8d:0x554b180a90715b75)** [🚶 36 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8910612,-68.8592058&travelmode=walking) (4.9 from 90, Tue–Sun) and **[Pirca Bombal](https://www.google.com/maps?ftid=0x967e09b703269c03:0x2663ec72b466f2ad)** [🚶 39 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.9043301,-68.8431616&travelmode=walking) (4.6 from 932, Wed–Sat).
-  - Expect nothing open on the nights of the 24th and 25th.
+  - Expect nothing open on the nights of Christmas Eve and Christmas Day.
 - **Cheap and local:**
   - the **[Mercado Central](https://www.google.com/maps?ftid=0x967e091c2e6eb2bb:0x8262939a5f6948b0)** [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8850931,-68.8416354&travelmode=walking) for empanadas, pizza by the slice and fruit, from 08:30;
   - **[La Cocina de Nelson](https://www.google.com/maps?ftid=0x967e09646f66b2ef:0x4e8fe2613cd913a1)** [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8820334,-68.8409217&travelmode=walking), Venezuelan arepas and empanadas, **4.7 from 1,511**, ARS 10,000–20,000;
@@ -139,10 +143,10 @@ Google Maps ratings and price bands per person (6 Dec). The cheapest meals are a
 
 What applied in 2024 and 2025 (the Mendoza government and the shopkeepers' chamber, CEC, via local news); 2026's rules are usually announced about a week before:
 
-- **Shops and supermarkets:** close at **14:00 on 24 Dec**; **no trade at all on 25 Dec**. Duty pharmacies (*farmacias de turno*) and petrol-station shops stay open.
-- **City and long-distance buses:** a normal weekday service on 24 Dec **until ≈ 21:30**, then nothing; a **holiday service** (longer waits) on 25 Dec; normal again on 26 Dec.
-- **Restaurants:** expect most to close on the evening of the 24th unless they sell a set Nochebuena dinner (booked ahead, pricey), and many stay shut on the 25th. Google Maps shows holiday hours a few days before; check them on Day 15 morning.
-- **The night:** families eat late (≈ 22:00), toast at midnight with cider or sparkling wine and set off fireworks; the city is quiet on the 25th until evening.
+- **Shops and supermarkets:** close at **14:00 on Day 15**; **no trade at all on Day 16**. Duty pharmacies (*farmacias de turno*) and petrol-station shops stay open.
+- **City and long-distance buses:** a normal weekday service on Day 15 **until ≈ 21:30**, then nothing; a **holiday service** (longer waits) on Day 16; normal again on Day 17.
+- **Restaurants:** expect most to close on the evening of Christmas Eve unless they sell a set Nochebuena dinner (booked ahead, pricey), and many stay shut on Christmas Day. Google Maps shows holiday hours a few days before; check them on Day 15 morning.
+- **The night:** families eat late (≈ 22:00), toast at midnight with cider or sparkling wine and set off fireworks; the city is quiet on Christmas Day until evening.
 - **Why Mendoza for this:** it is a big city with many hostels and a central market, so the holiday is easy without a car. The backup is booked with free cancellation (above).
 
 ## ℹ️ Good to know
@@ -151,9 +155,9 @@ What applied in 2024 and 2025 (the Mendoza government and the shopkeepers' chamb
 - **Money:** foreign Visa and Mastercard now get about the MEP rate (≈ ARS 1,650 per $), so pay by card; carry some pesos for markets and the SUBE card. See [Argentina](argentina.md).
 - **Water:** tap water is drinkable.
 
-## 🚌 Leaving (Day 17, Sat; not chosen yet)
+## 🚌 Leaving (Day 17; not chosen yet)
 
-All checked on 6 Dec for Day 17; nothing is booked.
+All checked for Day 17; nothing is booked.
 
 **1. Bus north to Salta or Jujuy** (for [Salta](salta.md) and the [Quebrada de Humahuaca](quebrada-de-humahuaca.md)):
 
@@ -177,7 +181,7 @@ All checked on 6 Dec for Day 17; nothing is booked.
 **3. Fly to Puerto Iguazú** (for [Foz do Iguaçu](foz-do-iguacu.md); the bus takes 33–40 h):
 
 - **Day 17:** Aerolíneas Argentinas via Aeroparque, **$528**, leaving 08:55, 13:50, 15:20 or 21:10 (5–10 h) ([Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDTURacgUSA0lHUkABSAGYAQI&curr=USD)). Or JetSMART to Foz's own airport (IGU) via Santiago, 21:50, **$379**, 11 h ([Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMjZqBRIDTURacgUSA0lHVUABSAGYAQI&curr=USD)).
-- **Cheaper days** (Google's price calendar, 6 Dec): Day 15 $159, Day 16 $214, Day 18 $384, Day 20 $213, **Day 21 $144**, Day 22 $136. The day after Christmas is the dearest of the month.
+- **Cheaper days** (Google's price calendar): Day 15 $159, Day 16 $214, Day 18 $384, Day 20 $213, **Day 21 $144**, Day 22 $136. The day after Christmas is the dearest of the month.
 - **Getting there:** the [airport](https://www.google.com/maps?ftid=0x967e0f58dbc24485:0x7b937e57ec3d9d36) is [🚌 37 min](https://www.google.com/maps/dir/?api=1&origin=-32.88355,-68.84193&destination=-32.8277363,-68.798438&travelmode=transit) by city bus (611 or 675).
 
 <sub>Photos: Google Maps contributors, via each place's Maps page.</sub>

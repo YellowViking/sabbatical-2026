@@ -1,113 +1,73 @@
-# Latin America v7: alternatives to decide on the road
+# Latin America: alternatives and fallbacks
 
-Part of the [LatAm itinerary](itinerary.md). The **route order is fixed** (decided 26 Nov). This page holds the choices that can wait. Each one says when to decide, what to book for each option, and the signs that should tip it.
+<sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
 
-[![Map of the alternatives: the main route faded; the dropped coast route and option C via Nazca in colour; numbered add-on pins; inset of the Christmas-week corner](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-tdp/trips/latam/latam-alternatives-map.svg)
+Part of the [LatAm itinerary](itinerary.md). The route is decided: the [mountain route](route-v7-options.md), Day 1 → 88. This page holds the fallbacks and options that can still be chosen on the road, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 1 is the landing day in Santiago.
 
-<sub>🖱️ Click the map to open the interactive version: every stop, line and pin there opens its guide.</sub>
+[![Map of the alternatives: the main route faded; the dropped stops, option C via Huacachina and the Honduras option in colour](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg)
 
-The main route on its own: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-tdp/trips/latam/latam-route-draft.svg).
+<sub>🖱️ Click the map to open the interactive version: every stop, line and pin there opens its guide. Some pins still carry the day numbers of earlier routes.</sub>
 
-## Decided (26 Nov 2026)
-- **Route order:** keep the current one (Brazil → Paraguay/Uruguay → Argentina → Atacama → Bolivia → southern Peru → Panama → Costa Rica → Nicaragua). The Andes-first and reversed orders were re-scored in [route-v5-brainstorm §1](route-v5-brainstorm.md) and not taken.
-- **Potosí gets a 2nd night** (LP's top Bolivia pick: the mine and the mint), taken from the Copacabana-town night: Potosí 20 → 22, Sucre 22 → 25, La Paz 25 → 28 (BoA Day 47, $49), Isla del Sol 28 → 29, then the 18:00 bus to Puno. Nothing after Day 51 moves.
-- **Northern Brazil entry** (an award into Belém, Fortaleza or Manaus; the best was economy into Belém on Day 0, ≈ 26,700 points + $60): **dropped**. The trip starts with the Alaska business award into Rio on Day 10.
+## Fallbacks and options on the route
 
-## Decided (27 Nov 2026)
-- **More days at the adventure hubs** (user's choice, over the 7 Mar spring-break cap). Every stop from 10 Jan moved 2–6 days later. `schedule.json` + `reschedule.py` re-dated the guides, links and maps, and every bed was re-priced for the new dates.
-  - **Córdoba +2: [Cerro Champaquí](guides/cordoba.md)**, Day 25 → 27. Villa Alpina → refuge → summit → back. A free declaration is compulsory; a guide is optional.
-  - **San Pedro +1:** a buffer and acclimatisation day before **Cerro Toco** (Day 42, Vulcano CLP 85,000).
-  - **San Gerardo +1** (Day 65 → 69). ⚠️ SINAC showed **0 Chirripó permits** for every night from now to mid-May (27 Nov): watch for cancellations, which return to sale when someone cancels at least 15 days ahead.
-  - **Estelí +2:** the [Somoto Canyon](guides/somoto.md) day trip (Day 90, $30 tour), plus one more night for a better Alaska award day. On Day 91 the only routing at that price had a 34-minute change at JFK.
-  - **San Blas (Guna Yala)**, a 2-day / 1-night island tour from Panama City on Day 60 → 61, with a 2nd Panama City night after it (added later on 27 Nov at the user's request). It replaced a 2-night Bocas del Toro detour the same day: San Blas is the more distinctive island stay and avoids Bocas's long trip back to San Gerardo. See the [San Blas guide](guides/san-blas.md).
-  - **Bocas del Toro is the Chirripó fallback** (user, 27 Nov): if no Chirripó permit appears, Boquete → Bocas on Day 65 (a Friday, so Filthy Friday) replaces the San Gerardo nights, Bocas Day 65 → 68, then one long bus day to Uvita (Uvita +1 night), so nothing later moves. **Decide by Day 52** (the last day a cancelled permit is likely to reappear); meanwhile hold Spanish by the Sea ($53.46, free cancellation). Plan B costs ≈ $235 against ≈ $310 for Chirripó (the extra Uvita night is now a $12 Karandi dorm bed). [Bocas guide](guides/bocas-del-toro.md).
-  - **Home: Day 92, Thu 11 March** (93 nights): Alaska award MGA 07:00 → Miami → AS38 → Portland → Seattle 22:39, 25k + $94.42.
-- **Quebrada de las Conchas, Day 29:** the 10.9 km loop hike (AllTrails 4.7, 94 reviews) instead of the bike ride. The 08:30 Flecha Bus drops you at the trailhead.
+| When | Option | What changes | Decide by | Guide |
+|---|---|---|---|---|
+| Day 10 | **Paso Cristo Redentor shut by snow** | Option 1's Chilean route takes over from Santiago: [Altos de Lircay](guides/altos-de-lircay.md) (Hotel Picamaderos, $244 for 3 nights; the reserve is closed on Mondays) and [La Serena + Elqui](guides/la-serena-elqui.md) (El Arbol $13, Scorpius $26), then north to San Pedro. Only the Uspallata booking is lost | The evening of Day 9: check [the pass status](https://www.argentina.gob.ar/seguridad/pasosinternacionales/detalle/ruta/29/Sistema-Cristo-Redentor) | [route-v7-options.md](route-v7-options.md) (option 1) |
+| Day 13 → 17 | 🎄 **Christmas in Mendoza instead of the Las Vegas cabin** | **Manso Hostel**, a curtained mixed dorm with a full kitchen by the Mercado Central, ≈ $40 for 4 nights (Hostelworld; $39.72 when checked). Backups: Pulkay Hostel Folk $58, Nómade $46. A big city with easy beds, but ≈ 31 °C, and shops shut at 14:00 on Christmas Eve and all day on Christmas Day. Day trips: Cacheuta's hot pools, the Potrerillos reservoir, Cerro Arco at dawn | If La Normita and both backup cabins are gone | [Mendoza](guides/mendoza.md) · [Potrerillos](guides/potrerillos.md) |
+| Day 27 → 29 | **The Iruya road washed out** | More nights in Tilcara, then straight to Purmamarca on Day 29 (25–35 min). Cancel Hospedaje Ale | At the Humahuaca terminal, the day before | [Quebrada de Humahuaca](guides/quebrada-de-humahuaca.md) |
+| Day 34 → 47 | **Bolivian road blockades** | The buffers are a 4th night in Sucre and a 5th in La Paz. Storms can also shut the Hito Cajón border on the jeep tour for 1–3 days | Re-check the week before Day 34, then before each bus | [Uyuni](guides/uyuni-jeep-tour.md) · [Sucre](guides/sucre.md) · [La Paz](guides/la-paz.md) |
+| Day 52 → 56 | **Option C: Huacachina + Paracas**, overland from Arequipa to Lima | Night bus Arequipa → Ica on Day 52, the desert oasis (Shambala, dorm $8), the Ballestas islands and the Paracas reserve (SG Paracas, $9), a Lima airport night (Chakana, $21), then Copa Lima → Panama City on United miles (17,500 + $31.49). ≈ $185 with beds and tours; **+3 days**. ⚠️ It clashes with San Blas (Day 54 → 55) and lands in Panama on Carnaval's last day, so Panama and everything after it would need re-planning, including the award home. The Nazca Lines overflight is an add-on (≈ $90 + S/30, LP) | Before booking the Day 53 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) · [Panama City](guides/panama-city.md) |
+| Day 53 | **Arequipa → Panama on points** (option B) | LATAM Arequipa → Lima on Day 52, a night at the Lima airport hostel, then Copa on United miles, 17,500 + $31.49. ≈ $90 cash, one Arequipa night instead of two | Before booking the Day 53 flights | [Panama City](guides/panama-city.md) |
+| Day 60 → 64 | **Plan B for Chirripó: [Bocas del Toro](guides/bocas-del-toro.md)** | If no Chirripó permit can be had: Hello Travel shuttle Boquete 08:00 → Bocas Town on Day 60 ($30); Bambuda Bocas Town, curtained dorm, $134 + 10% tax for 3 nights. You lose Costa Rica's highest peak; you gain the trip's only Caribbean stop. ⚠️ The guide's onward leg goes to Uvita, which is no longer on the route: the long day from Bocas to San Gerardo de Dota (Day 63 → 64) still needs planning | By Day 47 (the guide's [decision rule](guides/bocas-del-toro.md#-decision-rule-and-hedge)) | [Bocas del Toro](guides/bocas-del-toro.md) · [San Gerardo de Rivas](guides/san-gerardo-de-rivas.md) |
+| Day 60 → 64 | **No permit, but stay in San Gerardo** | Cloudbridge ($12), Sendero Los Gigantes (₡2,000) and the hot springs; or the one-day "Diario" summit permit if SINAC sells one | As above | [San Gerardo de Rivas](guides/san-gerardo-de-rivas.md) |
+| Day 76 | **Somoto Canyon**, a day trip from Estelí (optional) | 05:30 *ruteado* from COTRAN Norte (C$46), hike in, float, swim and jump, back to Estelí in the afternoon; tour $30 (WhatsApp +505 5791 9556). The tour company also rents $8 cabin beds by the canyon. The guide's day numbers are from an earlier plan; the buses run daily | The day before | [Somoto](guides/somoto.md) · [Estelí](guides/esteli.md) |
+| Day 80 | **Fuego closes Acatenango** | There's no spare day to wait: the trek briefing in Xela on Day 82 fixes the plan. Take the 14:00 shuttle to Xela on Day 80 instead, and use the extra Xela day for the Fuentes Georginas hot springs | On the day | [Acatenango](guides/acatenango.md) · [Xela trek](guides/xela-atitlan-trek.md) |
+| Day 83 → 85 | **The trek's homestay in Santa Catarina Ixtahuacán** | A land dispute with Nahualá turned deadly in December 2025. Ask Quetzaltrekkers before paying; if they're unsure, skip the trek and take a shuttle from Xela to the lake | Before paying, and the embassy alerts a week before Day 83 | [Xela trek](guides/xela-atitlan-trek.md) |
 
-## Decided (4 Dec 2026)
-- **Christmas week redrawn** (details in [section 1](#1-christmas-week-decided-4-dec-paraguay-then-montevideo)): Teresópolis first, ✈ São Paulo → Foz, Asunción, ✈ Asunción → Montevideo for Christmas, a Colonia day stop, New Year in Córdoba, and more nights in NW Argentina. Curitiba, Florianópolis, Porto Alegre, Punta del Diablo and Cabo Polonio are dropped.
-- **Rule (user):** holiday nights go where lodging is easy: big cities, not small beach or village stops.
+## Honduras (optional, not in the plan)
 
-## Decided (6 Dec 2026): route v7, fly into Santiago
-- **The trip now starts in Santiago** (user, 6 Dec): Alaska award SEA → SCL on Wednesday, landing Thursday 09:15, so **Day 1 = Thu 10 Dec**. Why, and the scored options: [route-v7.md](route-v7.md).
-- **Chile fills Day 1 → 10:** Santiago (1 night) → ✈ Puerto Natales → **Torres del Paine W trek** with your own tent (3 nights) → ✈ Santiago (3 nights: Cajón del Maipo, Valparaíso) → ✈ JetSMART nonstop to Iguaçu on Day 10. See the [Santiago](guides/santiago.md) and [Torres del Paine](guides/torres-del-paine.md) guides.
-- **Everything from Foz do Iguaçu on is v5 unchanged**: the same calendar dates, so the Christmas, New Year and Carnaval bookings still hold. Day numbers dropped by 2 (Foz was Day 12, now Day 10).
-- **The Rio–São Paulo corridor is now an alternative** ([Teresópolis](guides/teresopolis.md), [Rio](guides/rio-de-janeiro.md), [Ilha Grande](guides/ilha-grande.md), [Paraty](guides/paraty.md), [São Paulo](guides/sao-paulo.md)). The guides are kept; their day numbers are the old ones and overlap Chile. It could come back as an end-of-trip add-on only by cutting Central America days: March is Rio's off-peak, but it's still its rainiest stretch (57–67 % wet days).
-- **If the W trek falls through** (sold-out pitches, a storm closure): stay in Santiago and add Chile's lakes (Pucón for Villarrica, Puerto Varas) by bus, or move to Foz two days earlier (JetSMART also flies on Day 8 at 05:29, $173). Decide before booking the Natales flights.
+Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be long buses on Level 3 roads ("Reconsider travel"). The guides were written for the old route, starting from Estelí and ending with an award home from Roatán (25,000 miles + $92.63), so their days don't match this plan:
+- [Copán Ruinas](guides/copan-ruinas.md): the Maya site, the Sculpture Museum and the macaws; Iguana Azul, ≈ $23.60 for 2 nights with tax. The El Florido border to Guatemala is 12 km away, so Copán could sit between León and Antigua instead of the 18-hour shuttle, at the cost of more days.
+- [Lago de Yojoa](guides/lago-de-yojoa.md): Pulhapanzak waterfall, the PANACAM trails, beer brewed where you sleep; D&D, $19.98 for 2 nights.
+- [Utila](guides/utila.md): the Bay Islands; MAZAPAN, $51 for 3 nights.
 
-## 1. Christmas week: decided 4 Dec, Paraguay, then Montevideo
-On 4 Dec the user asked whether Curitiba was worth a stop once we fly, whether the coast stops were look-alikes, and then set a rule: **"make sure holidays are in places that i dont have to worry about lodging"**. The route between Rio and Córdoba was redrawn:
+## Dropped stops (their guides are kept)
 
-| | Now (4 Dec) | Dropped (the 27 Nov coast route) |
+**Dropped when the mountain route was chosen:**
+- **Patagonia:** [Torres del Paine](guides/torres-del-paine.md) (the W trek; three flights, and it repeats the Patagonia already seen).
+- **The east:** [Foz do Iguaçu](guides/foz-do-iguacu.md), [Asunción](guides/asuncion.md), [Montevideo](guides/montevideo.md), [Colonia](guides/colonia.md) and [Córdoba + Los Gigantes](guides/cordoba.md): hot and humid, with El Niño floods forecast and the Iguaçu walkway shut by high water.
+- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md), [La Fortuna](guides/la-fortuna.md), [Rincón de la Vieja](guides/rincon-de-la-vieja.md) and [San Juan del Sur](guides/san-juan-del-sur.md), cut for the cooler highlands (San Gerardo de Dota, Miraflor) and Guatemala.
+- **The old ending:** the [flight home from Managua](guides/flight-home.md) (25,000 + $94); the route now flies home from Guatemala City.
+
+**Considered for the decision but not used:** [Altos de Lircay](guides/altos-de-lircay.md) and [La Serena + Elqui](guides/la-serena-elqui.md) (option 1; now the Day 10 snow fallback above), [Olmué / La Campana](guides/olmue-la-campana.md) (the Darwin summit needs 2 people with passes) and [Pucón](guides/pucon.md) (wet: 38 % rainy days).
+
+**Dropped earlier:**
+- The Rio–São Paulo corridor: [Teresópolis](guides/teresopolis.md), [Rio de Janeiro](guides/rio-de-janeiro.md), [Ilha Grande](guides/ilha-grande.md), [Paraty](guides/paraty.md), [São Paulo](guides/sao-paulo.md) (when the trip switched to a Santiago entry).
+- The south Brazil and Uruguay coast: [Curitiba](guides/curitiba.md), [Florianópolis](guides/florianopolis.md), [Porto Alegre](guides/porto-alegre.md), [Punta del Diablo](guides/punta-del-diablo.md), [Cabo Polonio](guides/cabo-polonio.md) (the holiday-lodging rule: holidays go where beds are easy).
+- [Encarnación](guides/encarnacion.md).
+
+The dropped stops' day numbers are from the routes they were written for. How each route was chosen and dropped: [route-v7-options.md](route-v7-options.md), [route-v7.md](route-v7.md), [route-v7-chile-first.md](route-v7-chile-first.md), [route-v5-brainstorm.md](route-v5-brainstorm.md); the older versions of this page are in git history.
+
+## Re-check before each stop
+
+| Before | Re-check | Guide |
 |---|---|---|
-| Start | [Teresópolis](guides/teresopolis.md) Day 10 → 10 (was optional), then Rio Day 10 → 10 | Rio from Day 10 |
-| São Paulo → Foz | ✈ on Day 10 | [Curitiba](guides/curitiba.md) + the Serra Verde train, night bus to Foz |
-| After Foz | 🚌 bus to [Asunción](guides/asuncion.md), Day 12 → 14 (new country) | night bus to [Florianópolis](guides/florianopolis.md) |
-| 🎄 Christmas | ✈ Asunción → [Montevideo](guides/montevideo.md), Day 14 → 17: a capital with dozens of hostels | [Porto Alegre](guides/porto-alegre.md), then [Punta del Diablo](guides/punta-del-diablo.md) and [Cabo Polonio](guides/cabo-polonio.md) in peak week |
-| Day 17 | [Colonia](guides/colonia.md) stopover, ferry to Buenos Aires, night bus | (was New Year's Day, with no city buses) |
-| 🎆 New Year | [Córdoba](guides/cordoba.md) city, Day 21 → 25 (Argentina's second city) | Montevideo |
-| NW Argentina | Cafayate 3, Salta 2, Tilcara 3, Iruya 2, Purmamarca 1 | Cafayate 2, Salta 2, Tilcara 1, Iruya 1, Purmamarca 1 |
-
-- **Why:**
-  - Once São Paulo → Foz is a flight, Curitiba's only unique piece is the Serra Verde train.
-  - Florianópolis, Punta del Diablo and Cabo Polonio would be more beach right after Ilha Grande and Paraty, and the plan alternates scenery. Cabo Polonio's big draw, the sea-lion colony, is an everyday sight in the Pacific Northwest.
-  - The coast villages were peak-week sell-outs (Cabo Polonio's Albatros had one room type left on 2 Dec). Montevideo and Córdoba have plenty of beds.
-  - Paraguay is a country the user hasn't visited, and Asunción is a day bus from Foz. Asunción → Salta has no nonstop flight, and overland through the Chaco takes ≈ 2 days, so the route flies to Montevideo instead.
-- **The days this freed** went to NW Argentina, where Tilcara and Iruya had one night each. They double as January rain buffers (Cafayate: 55% wet days in late December, 71% in early January). The other choice was to give them to Central America; say so if you'd rather.
-- **Nothing from San Pedro de Atacama (Day 39) onward moved**, so the Carnaval and Alasitas plans are unchanged.
-- **The dropped guides** (Curitiba, Florianópolis, Porto Alegre, Punta del Diablo, Cabo Polonio) stay in the repo with a banner. Their days and prices are from the old plan. [Encarnación](guides/encarnacion.md) stays dropped (since 27 Nov).
-- **Earlier (27 Nov):** the coast route had beaten Paraguay, after the Broke Backpacker's Uruguay guide (Florianópolis → Chuy → Punta del Diablo).
-
-## 2. Arequipa → Panama City, leaving Days 58–59 · decide by ≈ mid-January
-Three options, already in the [itinerary](itinerary.md) and the [Panama City guide](guides/panama-city.md):
-- **A:** Sky 06:50 Arequipa → Lima + Copa CM760 13:20 → Panama, **$326 cash** (two tickets, 4 h 45 connection).
-- **B:** a Lima night, then Copa 10:30 on **17,500 United miles**.
-- **C:** overland via [Huacachina + Paracas](guides/huacachina-paracas.md) (+3 days), award from Lima on Day 59.
-  - **New from LP (26 Nov): add the Nazca Lines to C** (+0–1 day). Either the bus Arequipa → Nazca (10–12 h), an early overflight, then ≈ 2½ h on to Huacachina; or an overflight from Pisco or Ica (≈ US$90 + S/30 airport tax, LP). The coast is in season in February.
-
-## Islands: which ones (evaluated 27 Nov)
-The route already has four island stops: Ilha Grande, Isla del Sol, Ometepe and Granada's Isletas. So this is about **one Caribbean island stay**. **San Blas is in the plan; the others stay open.** Prices come from operators' sites and Google results on 27 Nov; weather is Open-Meteo 10-year normals for Days 58–68.
-
-| Rank | Islands | Why | Cost | Fit with the route | Verdict |
-|---|---|---|---|---|---|
-| 1 | **San Blas (Guna Yala), Panama**: Chichime or Perro Chico on a 2-day / 1-night tour; Cayos Holandeses on a longer trip | Roadless white-sand islets run by the Guna; the traveller consensus pick (r/Panama, r/centralamerica: "pristine… culturally sound"; "Holandes Keys is the prettiest part, by far"). Snorkelling, including the Isla Perro wreck, is free | **$192.85** (Perro Chico private room, meals and boat, ✅ 27 Nov) + ≈ $25 fees in cash; day trip $148 | **In the plan**: Day 60 → 61 from Panama City, no backtracking | ⭐ Keep. Pick a tour that sleeps on **Chichime or Perro Chico**, not the busy hub islands. Upgrade to 3 days / 2 nights for the Holandeses only if a spare day is wanted: Sea San Blas, both nights on Pelícano, **$319.93** for Day 60 → 62 (+ ≈ $127 and +1 day; Boquete moves a day later). Sleeping in the Cayos themselves needs 2 people |
-| 2 | **Little Corn Island, Nicaragua** | Car-free, with coral snorkelling, jungle paths, Creole culture and cheap cabins; "100% worth it" in most write-ups | La Costeña Managua ↔ Big Corn ≈ $170–240 return + panga ≈ $10 each way (leads) | +3 days at the end (Managua → Corn → Managua before the flight home); March is drier there | Open option if a 2nd island is wanted: a different sea and feel from San Blas |
-| 3 | **Bocas del Toro, Panama** | Starfish Beach (calm water, bus from town), the **Zapatilla Cays** (the clearest water; tour), Bastimentos's walk to Wizard / Red Frog (fee) | ≈ $30 shuttle from Boquete + hostels ≈ $15–20 | +2 after Boquete; the way back to San Gerardo may need a night on the road | **The Chirripó fallback** (user, 27 Nov): replaces San Gerardo if no permit appears ([guide](guides/bocas-del-toro.md)). Also the fallback if San Blas is full at Carnaval. Busier and party-ish; ≈ 71% wet days |
-| 4 | Isla Taboga (Panama City) | A quick beach-and-hill day out | Ferry ≈ $24 return, 30 min | Only with a spare Panama City day | Skip unless stuck in the city; mixed reviews |
-| 5 | Contadora / Pearl Islands | Pacific islands, resort-style | Ferry $118–133 return; day pass ≈ $150 | +1 from Panama City | Skip: dear for what it is |
-
-## 3. Optional add-ons (4 spare days before 15 Mar)
-**Spring breaks:** the busiest 2027 US college weeks are 8–12 and 15–19 Mar, Ontario's March break is 15–19 Mar, and Semana Santa is 21–28 Mar (checked 27 Nov). The plan now ends **Wed 10 Mar** by choice (more hub days), with the last nights in Estelí, which spring-breakers rarely visit. Each add-on day below pushes everything after it later. Costa Rica's and Panama's 2027 school years start on 1 Mar, so local families travel through February.
-
-**Transport and beds were verified on 27 Nov** (✅ works car-free · ⚠️ works with a catch · ❌ doesn't). Dates before Cafayate didn't move. Rows marked "old dates" were checked for the pre-shift dates, so re-check them if you pick one.
-
-⭐ = my pick. Costs marked "not priced" haven't been checked yet. "New" = first raised by the Lonely Planet *South America on a Shoestring* review on 26 Nov; the rest came from the earlier article sweep or already have guides.
-
-| Option | Where it fits | Days | ≈ Cost | Verified 27 Nov: transport + bed | Note |
-|---|---|---:|---:|---|---|
-| ⭐ **Nazca Lines** | with option C above | +0–1 | ≈ $100–120 flight | — | Only if C is chosen. The coast is dry in February |
-| **Cachi + Calchaquí valleys** | from Salta (now Day 31 → 33) | +2 | bus ARS 27,907 + bed | ⚠️ The official fare is set, but no timetable is online. Paving works on the Cuesta del Obispo road run through 2027. Viracocha Art Hostel $25 for 2 nights (old dates) | Salta's fare table also lists a Cachi → Molinos → Angastaco line, so LP's "42 km with no bus" may be out of date; days unknown. January storms |
-| **Coroico / Yungas, +1 night** | La Paz, after the Death Road (now Day 50 → 53) | +1 | minivan ≈ Bs 45–50 + bed | ⚠️ No Death Road operator advertises leaving you in Coroico (Gravity's ride ends at Senda Verde). Minivan back to La Paz ≈ Bs 45–50 (Facebook posts only). El Cafetal $13 (old dates) | Senda Verde refuge Bs 220, reserve by WhatsApp. Wet in January |
-| **Valle del Lunarejo, Uruguay** | after Christmas in Montevideo (Day 17) | +2 | bus UYU 2,039 + ≈ $43 bed | ⚠️ The noon CUT bus is listed daily (to Artigas). Checked for 1 Jan (old dates) only. Walks are guided only (private land). El Gavilán hostel UYU 890 a night, own site; availability not checked | Would push everything after Montevideo back two days |
-| **Ilha do Mel** | only with the dropped Curitiba stop | +1 | ≈ $45 bed + R$80 boat | ⚠️ Graciosa Morretes 13:30 → Paranaguá, then the Abaline boat 15:30 (**Mon/Wed/Fri only**, sold at the window). The island's only hostel (Encantadas Ecologic) is **full**; Recanto da Kaká private $45, location 9.6. Out via Pontal → Paranaguá → Curitiba, then the 21:00 to Foz (old dates) | A second island beach right after Ilha Grande (look-alike) |
-| **Encarnación + the Jesuit ruins** ([guide](guides/encarnacion.md)) | after Asunción (dropped 27 Nov) | +2–3 | ≈ $76 flat (old dates) | ⚠️ La Encarnacena Asunción → Encarnación 08:30; its hostels were full for Christmas on 25 Nov | Adding days after Asunción would put Christmas in Encarnación, against the 4 Dec holiday rule |
-| **Esteros del Iberá** | only with Encarnación (dropped), 26 Dec in the old plan | +2–3 | ≈ $84 bed + 4×4 | ⚠️ The Mercedes → Colonia Pellegrini shared minibus runs **Mon/Wed/Fri only**, so a Saturday arrival needs a private 4×4 (≈ ARS 350k return per vehicle). Hospedaje Iberá $84 for 2 nights; 11 places left for Christmas week | Doesn't fit the 4 Dec route (Christmas in Montevideo, New Year in Córdoba) |
-| **Salto del Monday + Itaipú** | on the Foz → Asunción road: a night in Ciudad del Este, Day 12 → 13 | +1 | ≈ $13 bed + $21–26 bus | ⚠️ Itaipú visits are free, daily 08:00–16:00, passport needed. NSA buses Ciudad del Este → Asunción at 07:30, 09:40 and 14:00 (Gs 135–165k, old dates). Hummingbird Hostel $13; the area's safety at night isn't checked | LP calls Ciudad del Este the one unsafe city at night |
-| **Aparados da Serra canyons** | only with the dropped Porto Alegre stop | +2 | park R$112 + guide | ⚠️ Porto Alegre → Caxias → São Marcos 17:00 → Cambará (Citral direct runs Mon/Fri only); Hostel Cape Town $36 for 3 nights, location 9.9. Christmas falls in the middle, so it would replace the Porto Alegre nights rather than add to them | Fog risk |
-| **Bocas del Toro (Isla Colón)** | after Boquete | +2 | ≈ $30 shuttle + ≈ $15–20 a night | ⚠️ leads only (27 Nov): shared van + water taxi from Boquete ≈ $30; quiet hostels exist (Spanish by the Sea, HW 9.4). The way back to San Gerardo (Almirante → David → Paso Canoas → Tracopa) may need a night on the way | Swapped out for San Blas on 27 Nov; ≈ 71% wet days in early February, mostly light |
-| **El Valle de Antón** (new, from G Adventures' routes) | between Panama City and Boquete | +1 | ≈ $16–23 bed | ⚠️ Bodhi dorm $16 on 4 Feb but $23 on Carnaval Friday, with several places sold out; buses west on that day are unreliable (old dates) | Crater town with free hikes (La India Dormida). With the shift it falls on Carnaval weekend: skip unless the dates move |
-| **Manuel Antonio** (new, from G Adventures' routes) | between Uvita and Monteverde (now Day 71) | +1 | park ≈ $18 + ≈ $14 bed | ✅ Tracopa Uvita → Quepos 07:21 and 14:05; the park calendar showed 2,500 places free; Senda Adults Only Hostel $14 (old dates: Day 67) | The classic wildlife park (sloths, monkeys); SINAC online tickets, so check its closed day when booking |
-| **Caño Negro wetlands** (new) | from La Fortuna (now Day 73 → 76) | +1, or +0 as a tour | $96 tour, or bus + $126 boat | ⚠️ By bus ≈ 5–6 h each way via Ciudad Quesada and Los Chiles, then a $126 solo boat; Poponjoche Lodge $41. The $96 Río Frío tour from La Fortuna is the +0 version | Birds, caimans |
-| Granada extras (new) | Granada, Day 83 → 84 | +0 | ≈ C$1,400 per boat | ⚠️ Las Isletas boats from Puerto Asese ≈ C$1,400 per boat (up to 8), so share one. Mombacho publishes no entry or truck fares | |
-| ~~Monteverde → La Fortuna on foot~~ | instead of the jeep-boat-jeep | — | — | ❌ Nothing bookable: the only 2-day trek (Red Lava, $160) runs La Fortuna → Monteverde and shows "unavailable" | Closest: a night at the San Gerardo Station in the Children's Eternal Rainforest ($94.80 with meals, prepaid 15 days ahead) |
-
-Now in the plan: **[San Blas](guides/san-blas.md)**, **[Cerro Champaquí](guides/cordoba.md)**, **[Somoto Canyon](guides/somoto.md)** and the Quebrada de las Conchas hike (27 Nov); **[Teresópolis](guides/teresopolis.md)** as Stop 1 (4 Dec). Santa Teresa park left the plan with Punta del Diablo on 4 Dec.
-
-**Not this season** (LP picks that are wet or out of season in our dates): the Pantanal and Bonito, the Amazon, Lençóis Maranhenses (lagoons mostly dry until ≈ May), Kuélap/Chachapoyas, the Cotahuasi canyon, Samaipata, and trekking in the Cordillera Real (best May–September).
-
-## 4. Things to recheck before each stop
-- **Iguazú, by Day 10:** the Argentine **Garganta del Diablo walkway has been closed since 3 Aug 2026** (park's own news page, no reopening as of 25 Nov). The rest of both sides is open; the fallback order is in the [Foz guide](guides/foz-do-iguacu.md).
-- **Iruya road, Day 36:** January rain can close the gravel road; ask at the Humahuaca terminal the day before ([Quebrada guide](guides/quebrada-de-humahuaca.md)).
-- **Bolivian road blockades, the week before Day 40:** the Oruro–Potosí–Sucre road was blocked on 24 Nov.
-- **Isla del Sol north, late January:** LP says closed; 2026 sources say probably open ([Copacabana guide](guides/copacabana-isla-del-sol.md)).
-- **Volcán Barú road (Boquete) and Telica (León):** both closed in Nov 2026.
+| Day 1 | Re-price Hostal Forestal (the dates moved) | [Santiago](guides/santiago.md) |
+| Day 7 | El Morado has reopened past the footbridge sinkhole before buying the pass; confirm the Chacaya booking on WhatsApp | [Cajón del Maipo](guides/cajon-del-maipo.md) |
+| Day 9 | The pass status for Day 10; the Aconcagua ticket accepts your card | [Uspallata](guides/uspallata-aconcagua.md) |
+| Day 13 | The cabin's kitchen; the Christmas Day buses (one down at 10:50, two up at 09:47 and 14:12) | [Potrerillos](guides/potrerillos.md) |
+| Day 17 | Argentina's January bus timetables (not on sale when checked): re-check 2–3 weeks out | [Potrerillos](guides/potrerillos.md) · [Cafayate](guides/cafayate.md) |
+| Day 18 → 30 | Re-price the beds (checked for an earlier route); the Iruya road; the Andesmar 03:40 boarding point at Purmamarca | [Cafayate](guides/cafayate.md) · [Salta](guides/salta.md) · [Quebrada](guides/quebrada-de-humahuaca.md) |
+| Day 30 | San Pedro: book whichever of the two picks is cheaper; Cerro Toco runs on the day's forecast | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Day 34 | Blockades; the yellow-fever certificate (≥ 10 days before); reserve the jeep tour 1–2 weeks ahead by WhatsApp | [Uyuni](guides/uyuni-jeep-tour.md) |
+| Day 36 → 47 | The bus terminal on your Potosí ticket; re-price Sucre (4 nights) and La Paz (5 nights); BoA's Day 42 flight | [Potosí](guides/potosi.md) · [Sucre](guides/sucre.md) · [La Paz](guides/la-paz.md) |
+| Day 48 | Candelaria beds in Puno; the 4M Express pickup point (bookings close 3 days before) | [Puno](guides/puno.md) · [Colca](guides/colca-canyon.md) |
+| Day 53 | Re-price the Sky + Copa tickets, or take the points option | [Panama City](guides/panama-city.md) |
+| Day 56 | Air Panama runs Mon–Sat; the Boquete bed over Carnaval; Volcán Barú's summit road (closed by a landslide) | [Boquete](guides/boquete.md) |
+| Day 60 | The Chirripó permit, and the Costa Rica onward ticket; Hernández Solís's 14:30 runs Mon–Sat only (13:30 on Sundays and holidays) | [San Gerardo de Rivas](guides/san-gerardo-de-rivas.md) |
+| Day 64 | The km 80 pickup with the cabin's owner | [San Gerardo de Dota](guides/san-gerardo-de-dota.md) |
+| Day 69 | **Plan the Monteverde → Ometepe leg** (not in the guides); Nicaragua's advance registration (≥ 7 days before) | [Ometepe](guides/ometepe.md) |
+| Day 73 | WhatsApp the finca the day before, to be met at the stop and to book the Day 74 guide | [Miraflor](guides/miraflor.md) |
+| Day 75 → 78 | Re-price Estelí (2 nights) and León (1 night); the newest reviews | [Estelí](guides/esteli.md) · [León](guides/leon.md) |
+| Day 78 | Send Roneey a passport copy; the OX operator is on INGUAT's register | [Acatenango](guides/acatenango.md) |
+| Day 83 | The embassy alerts; the Santa Catarina Ixtahuacán homestay | [Xela trek](guides/xela-atitlan-trek.md) |

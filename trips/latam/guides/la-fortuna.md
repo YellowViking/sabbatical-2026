@@ -1,11 +1,15 @@
 # 🇨🇷 La Fortuna / Arenal
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Monteverde](monteverde.md) · [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) →
 
 > **Stop 25 · Day 73 → 76 · 3 nights**<br>
 > 🏞️ Town under the [Arenal volcano](https://www.google.com/maps?ftid=0x8fa00ee98d6d7bd1:0x14dee7247a268963): a [free hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42), lava-flow trails and a day trip to [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53)<br>
-> 🛏️ **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)**, a bed in an 8-bed mixed dorm with privacy curtains, $27 for 3 nights (✅ 2 Dec, location 9.4)<br>
+> 🛏️ **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)**, a bed in an 8-bed mixed dorm with privacy curtains, $27 for 3 nights (✅ location 9.4)<br>
 > 🚐 **In:** jeep-boat-jeep from Monteverde, Day 73 08:00 · **Out:** buses via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) and [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) to Liberia, Day 76 morning
+
+<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TY7qRYx6i950OsuLY_5vqQrY86KFk5a2Yh3GIitPkFHO-lT3CHcDCXR2gab2an_oPH7Ht2KhgK2aupiGvkRmSuJePbGm7ZrMYXqMvRtt_BHrsiYuYKxGr_vGGP1AQIG7GRMp9JBg=w1200-h360-p-k-no" alt="The cone of Volcán Arenal above the forest" width="100%">
 
@@ -21,7 +25,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 **Around:** ★ La Fortuna · **4** [Casa Paraíso](https://www.google.com/maps?ftid=0x8fa00cfa57547e51:0x9b468350f631006d) (private alt, 2.5 km south, [book](https://www.booking.com/hotel/cr/alinnas-house.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **5** [El Chollín, the free hot river](https://www.google.com/maps?ftid=0x8fa0092d019e3609:0xd6f77ac9a8779e42) [🚕 ≈ 16 min](https://www.google.com/maps/dir/?api=1&origin=10.4721914,-84.6485847&destination=10.4885115,-84.7235614&travelmode=driving) (by Tabacón) · **6** [Parque Nacional Volcán Arenal](https://www.google.com/maps?ftid=0x8fa00e962bb51111:0x1062d8c68ecdfecf) [🚕 ≈ 27 min](https://www.google.com/maps/dir/?api=1&origin=10.4721914,-84.6485847&destination=10.4612136,-84.7281487&travelmode=driving) · **7** [Mirador El Silencio](https://www.google.com/maps?ftid=0x8fa00ed53ed247b3:0x15ff71f715caa8e6) [🚕 ≈ 19 min](https://www.google.com/maps/dir/?api=1&origin=10.4721914,-84.6485847&destination=10.4847789,-84.7298402&travelmode=driving) · **8** [Arenal 1968](https://www.google.com/maps?ftid=0x8fa00f2181292643:0xa51a38e41efd244c) [🚕 ≈ 21 min](https://www.google.com/maps/dir/?api=1&origin=10.4721914,-84.6485847&destination=10.4662751,-84.7365904&travelmode=driving) · **9** [La Fortuna Waterfall](https://www.google.com/maps?ftid=0x8fa00db4da5826ab:0x3c6ad4ac1b7a026) [🚕 ≈ 11 min](https://www.google.com/maps/dir/?api=1&origin=10.4721914,-84.6485847&destination=10.441772,-84.6673775&travelmode=driving) · off the map to the north-west: [Río Celeste](https://www.google.com/maps?ftid=0x8f7553fb2547cc07:0xb4a92195a676dd53) (Volcán Tenorio NP)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 2 Dec): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
 **Open the live map:** [town](https://www.google.com/maps/@10.4715,-84.6450,16z) · [area](https://www.google.com/maps/@10.47,-84.69,12z)
 
@@ -35,16 +39,16 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 24 Nov. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
 **Beds** (Day 73 → 76, 3 nights)
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** (2 Dec) | **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)** · bed in an 8-bed mixed dorm; beds with privacy curtains and a fan | **$27** ✅ 2 Dec | 9.4 | 🚶 15 min (1.0 km) (taxi ≈ 4 min); centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4721914,-84.6485847&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/alpha-arenal-la-fortuna.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/317195/alpha-arenal/?from=2027-02-20&to=2027-02-23&guests=1) |
-| Backup | **[Ceiba Hostel](https://www.google.com/maps?ftid=0x8fa00d211f0120dd:0x6d32c1fc206e9ace)** · capsule in an 8-bed dorm, curtains (the pick until 2 Dec) | $43 ✅ 2 Dec | 9.0 | 🚶 2 min (140 m); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4712581,-84.640129&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/ceiba-hostel.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/330861/ceiba-hostel/?from=2027-02-20&to=2027-02-23&guests=1) |
-| Backup 2 | **[Pura Vibra Hostel](https://www.google.com/maps?ftid=0x8fa00d180af88a69:0xd73aa4286225341d)** · bed in a 10-bed mixed dorm, bed curtains | $36 ✅ 2 Dec | 9.1 | 🚶 16 min (1.1 km) (taxi ≈ 5 min); centre 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4720402,-84.648976&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/pura-vibra-hostel.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/321675/pura-vibra-hostel/?from=2027-02-20&to=2027-02-23&guests=1) |
-| Private alt | **[Casa Paraíso – La Fortuna](https://www.google.com/maps?ftid=0x8fa00cfa57547e51:0x9b468350f631006d)** · double room | $182 ✅ 2 Dec | 9.7 | ⚠️ 🚕 ≈ 7 min (walk 51 min, 3.5 km); **45 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.448872536342,-84.640383350087&travelmode=driving) | [Booking](https://www.booking.com/hotel/cr/alinnas-house.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6)** · bed in an 8-bed mixed dorm; beds with privacy curtains and a fan | **$27** ✅ | 9.4 | 🚶 15 min (1.0 km) (taxi ≈ 4 min); centre 6 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4721914,-84.6485847&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/alpha-arenal-la-fortuna.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/317195/alpha-arenal/?from=2027-02-20&to=2027-02-23&guests=1) |
+| Backup | **[Ceiba Hostel](https://www.google.com/maps?ftid=0x8fa00d211f0120dd:0x6d32c1fc206e9ace)** · capsule in an 8-bed dorm, curtains (the earlier pick) | $43 ✅ | 9.0 | 🚶 2 min (140 m); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4712581,-84.640129&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/ceiba-hostel.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/330861/ceiba-hostel/?from=2027-02-20&to=2027-02-23&guests=1) |
+| Backup 2 | **[Pura Vibra Hostel](https://www.google.com/maps?ftid=0x8fa00d180af88a69:0xd73aa4286225341d)** · bed in a 10-bed mixed dorm, bed curtains | $36 ✅ | 9.1 | 🚶 16 min (1.1 km) (taxi ≈ 5 min); centre 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.4720402,-84.648976&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/pura-vibra-hostel.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/321675/pura-vibra-hostel/?from=2027-02-20&to=2027-02-23&guests=1) |
+| Private alt | **[Casa Paraíso – La Fortuna](https://www.google.com/maps?ftid=0x8fa00cfa57547e51:0x9b468350f631006d)** · double room | $182 ✅ | 9.7 | ⚠️ 🚕 ≈ 7 min (walk 51 min, 3.5 km); **45 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=10.4710996,-84.6408778&destination=10.448872536342,-84.640383350087&travelmode=driving) | [Booking](https://www.booking.com/hotel/cr/alinnas-house.html?checkin=2027-02-20&checkout=2027-02-23&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
@@ -57,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
-- **From the bus terminal** comes from Google Maps on 24 Nov: the property found on Maps and routed from where you arrive at midday on the check-in date.
+- **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
 </details>
@@ -72,11 +76,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked on 24 Nov and 27 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) (9.4) beats [Ceiba](https://www.google.com/maps?ftid=0x8fa00d211f0120dd:0x6d32c1fc206e9ace) (9.0) on location, has curtains, and is cheaper.
+Live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) (9.4) beats [Ceiba](https://www.google.com/maps?ftid=0x8fa00d211f0120dd:0x6d32c1fc206e9ace) (9.0) on location, has curtains, and is cheaper.
 
-### ⭐ Pick (since 2 Dec): Alpha Arenal
+### ⭐ Pick: Alpha Arenal
 - **Room:** bed in an 8-bed mixed dorm (6-bed $48).
-- **Price:** **$27 for 3 nights on Booking** (✅ 2 Dec; a flexible rate is $65); Hostelworld $10/night. It's bookable again (it wasn't on 27 Nov).
+- **Price:** **$27 for 3 nights on Booking** (✅ a flexible rate is $65); Hostelworld $10/night. It's bookable again (it wasn't).
 - **Reviews:** Booking 8.5 (284; 10.6% below 7), location **9.4** ("short walk to the town centre, yet on a quiet street", 55 mentions); Hostelworld 91% (486).
 - **Where:** on the west edge of town, next door to [Pura Vibra](https://www.google.com/maps?ftid=0x8fa00d180af88a69:0xd73aa4286225341d): 15 min (1.0 km) on foot from the bus terminal, 6 min to the centre.
 - **Checks:**
@@ -85,26 +89,26 @@ Live-checked on 24 Nov and 27 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec)
   - **Not a party hostel:** "social without being party-ish" (Jul 2026), "the perfect social setting without being a party hostel" (Feb 2026). One Aug 2026 complaint was about loud music on an owner-led outing, not at the hostel.
   - Thin walls (11 mentions); older bunk frames.
 
-### Backup: Ceiba Hostel (the pick until 2 Dec)
+### Backup: Ceiba Hostel (the earlier pick)
 - **Room:** capsule in an 8-bed dorm.
-- **Price:** **$43 on Booking** ✅ 2 Dec vs $56.00 on Hostelworld ($49.56 + 13 % IVA).
+- **Price:** **$43 on Booking** ✅ vs $56.00 on Hostelworld ($49.56 + 13 % IVA).
 - **Reviews:** Booking 8.7 (232; 9% below 7), location **9.0** (Hostelworld 9.1); HW **9.0 (426; 7.3 % < 7)**.
 - **Where:** ~0.6 km from the centre, 2 min from the bus terminal.
 - **Checks:** **bunks with curtains, lights and outlets** (property text + reviews, Jul 2026); big, fully equipped kitchen (Hostelworld 2026); "social without being party-focused" (Apr 2026); **small new pool** (quiet).
 
 ### Backup 2: Pura Vibra Hostel
 - **Room:** bed in a 10-bed mixed dorm (6-bed $41).
-- **Price:** **$36 on Booking** ✅ 2 Dec vs $36 + IVA on Hostelworld (3 × $12). Reviews say it takes **cash only** at the desk.
+- **Price:** **$36 on Booking** ✅ vs $36 + IVA on Hostelworld (3 × $12). Reviews say it takes **cash only** at the desk.
 - **Reviews:** Booking 8.3 (580; 12 % below 7), location **9.1**; HW 8.9 (251).
 - **Where:** on the west edge of town, next door to [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6): 16 min (1.1 km) on foot from the bus terminal.
 - **Checks:** "Cocina 100% equipada" / "große Küche" (full kitchen); **curtains on the beds** (Booking summary: "comfortable mattresses equipped with privacy curtains, individual fans and reading lights", 17 mentions); quiet ("super calmo", "ruhiges Hostel", "quiet at night"); free yoga twice a day. A/C runs only at night, and the lockers are outside the dorms.
-- **Also checked:** [Argdivan Hostel](https://www.google.com/maps?ftid=0x8fa00d08419d9021:0x632322951831054e) (location 9.3, 817 reviews, $43 ✅ 2 Dec): the best-documented curtains in town ("beds have curtains, outlets and a personal fan", 21 Booking mentions), but a bar upstairs, group activities, daytime music and a Booking happy-hour flag, so it's livelier, and the kitchen is small. A good second choice if [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) fills.
+- **Also checked:** [Argdivan Hostel](https://www.google.com/maps?ftid=0x8fa00d08419d9021:0x632322951831054e) (location 9.3, 817 reviews, $43 ✅): the best-documented curtains in town ("beds have curtains, outlets and a personal fan", 21 Booking mentions), but a bar upstairs, group activities, daytime music and a Booking happy-hour flag, so it's livelier, and the kitchen is small. A good second choice if [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) fills.
 - **Avoid:** [Arenal Backpackers Resort](https://www.google.com/maps?ftid=0x8fa00c604c3ba983:0x2ef6f496b0428c94) (pool resort; 29 % of recent reviews < 7), [Poshtel](https://www.google.com/maps?ftid=0x8fa00d749bc53539:0x20e5aa76270d00eb) (pool, many noise mentions), [Blackout Party Hostel](https://www.google.com/maps?ftid=0x8fa00d003736382f:0x966c9681304d92c6).
 
 ### Private alt (location first): Casa Paraíso – La Fortuna
-- Double room · Booking location **9.7** (score 9.8, 32 reviews, 0 % bad) · **$182 for 3 nights** (room table, ✅ 2 Dec) · Booking.com · ⚠️ 2.5 km from the centre (walk/taxi).
+- Double room · Booking location **9.7** (score 9.8, 32 reviews, 0 % bad) · **$182 for 3 nights** (room table, ✅) · Booking.com · ⚠️ 2.5 km from the centre (walk/taxi).
 - [Flora Glamping de Abuela](https://www.google.com/maps?ftid=0x8fa00d46a70d23bb:0x7258f0ebf71b506b) (location 9.5, 170 reviews) chalet $202, 3.1 km out.
-- **Central and cheaper (Hostelworld):** [Fortuna Pink Hostel](https://www.google.com/maps?ftid=0x8fa00d4745ffb4fb:0xa0a04d2741c6a44e) twin, shared bath, HW 9.3/217 (0.8 % < 7), **$66 for 3 nights**, ~1 km from the centre; [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) twin ensuite $135.60 incl. IVA (27 Nov price).
+- **Central and cheaper (Hostelworld):** [Fortuna Pink Hostel](https://www.google.com/maps?ftid=0x8fa00d4745ffb4fb:0xa0a04d2741c6a44e) twin, shared bath, HW 9.3/217 (0.8 % < 7), **$66 for 3 nights**, ~1 km from the centre; [Alpha Arenal](https://www.google.com/maps?ftid=0x8fa00d99bd1fb577:0x74d506821600fcc6) twin ensuite $135.60 incl. IVA (earlier price).
 
 ## 🌳 Things to do (free and outdoors first)
 
@@ -148,7 +152,7 @@ Live-checked on 24 Nov and 27 Nov; the beds again on 2 Dec. **Rule (user, 2 Dec)
 - **Craft beer:** **[La Fortuna Pub](https://www.google.com/maps?ftid=0x8fa00c8bc2a0449d:0xcb3b226a5317fa3e)** (Tico craft beers incl. their own brews; LP).
 
 ## ℹ️ Good to know
-- **Day 76 (a Tuesday) leaves early** for Liberia.
+- **Day 76 leaves early** for Liberia.
 - **Most volcano viewpoints are clearest at dawn.**
 
 ## 🚌 Leaving: La Fortuna → Tilarán → Cañas → Liberia, Day 76

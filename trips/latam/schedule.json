@@ -1,82 +1,40 @@
 {
- "_doc": "Single source of truth for the v7 dates (v5 + Santiago entry since 6 Dec 2026). Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; calendar dates, booking-link dates and holiday tags are regenerated. Optional/Plan B guides move with their anchor stay.",
+ "_doc": "Single source of truth for the v7 trip days (mountain route). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2026-12-10",
  "trip_day_1": "2026-12-10",
  "stays": [
   {
    "id": "santiago",
    "guide": "santiago",
-   "nights": 1
-  },
-  {
-   "id": "natales",
-   "guide": "torres-del-paine",
-   "nights": 1
-  },
-  {
-   "id": "w-trek",
-   "guide": "torres-del-paine",
-   "nights": 3,
-   "kind": "W trek, own tent"
-  },
-  {
-   "id": "natales-2",
-   "guide": "torres-del-paine",
-   "nights": 1
-  },
-  {
-   "id": "santiago-2",
-   "guide": "santiago",
    "nights": 3
   },
   {
-   "id": "foz",
-   "guide": "foz-do-iguacu",
-   "nights": 2
+   "id": "valparaiso",
+   "guide": "valparaiso",
+   "nights": 3
   },
   {
-   "id": "asuncion",
-   "guide": "asuncion",
-   "nights": 2
+   "id": "cajon",
+   "guide": "cajon-del-maipo",
+   "nights": 3
   },
   {
-   "id": "montevideo",
-   "guide": "montevideo",
+   "id": "uspallata",
+   "guide": "uspallata-aconcagua",
    "nights": 3,
+   "kind": "bus over Paso Cristo Redentor on arrival"
+  },
+  {
+   "id": "potrerillos",
+   "guide": "potrerillos",
+   "nights": 4,
    "label": "Christmas"
   },
   {
-   "id": "colonia-bus",
-   "guide": "colonia",
+   "id": "bus-mendoza-tucuman",
+   "guide": "potrerillos",
    "nights": 1,
-   "kind": "Colonia stopover + ferry + night bus"
-  },
-  {
-   "id": "cordoba-1",
-   "guide": "cordoba",
-   "nights": 1
-  },
-  {
-   "id": "los-gigantes",
-   "guide": "cordoba",
-   "nights": 2
-  },
-  {
-   "id": "cordoba-2",
-   "guide": "cordoba",
-   "nights": 4,
-   "label": "New Year"
-  },
-  {
-   "id": "champaqui",
-   "guide": "cordoba",
-   "nights": 2
-  },
-  {
-   "id": "bus-cordoba-tucuman",
-   "guide": "cordoba",
-   "nights": 1,
-   "kind": "night bus"
+   "kind": "night bus Mendoza → Tucumán, then on to Cafayate"
   },
   {
    "id": "cafayate",
@@ -86,7 +44,8 @@
   {
    "id": "salta",
    "guide": "salta",
-   "nights": 2
+   "nights": 3,
+   "label": "New Year"
   },
   {
    "id": "tilcara",
@@ -121,12 +80,14 @@
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 3
+   "nights": 4,
+   "kind": "+1 night: blockade buffer"
   },
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 3
+   "nights": 5,
+   "kind": "+1 blockade buffer, +1 for the Alasitas opening"
   },
   {
    "id": "isla-del-sol",
@@ -171,7 +132,7 @@
   {
    "id": "boquete",
    "guide": "boquete",
-   "nights": 3
+   "nights": 4
   },
   {
    "id": "san-gerardo",
@@ -179,29 +140,14 @@
    "nights": 4
   },
   {
-   "id": "uvita",
-   "guide": "uvita",
+   "id": "dota",
+   "guide": "san-gerardo-de-dota",
    "nights": 2
   },
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 2
-  },
-  {
-   "id": "la-fortuna",
-   "guide": "la-fortuna",
    "nights": 3
-  },
-  {
-   "id": "rincon",
-   "guide": "rincon-de-la-vieja",
-   "nights": 2
-  },
-  {
-   "id": "san-juan-del-sur",
-   "guide": "san-juan-del-sur",
-   "nights": 2
   },
   {
    "id": "ometepe",
@@ -214,30 +160,59 @@
    "nights": 1
   },
   {
-   "id": "apoyo",
-   "guide": "granada",
-   "nights": 1
-  },
-  {
-   "id": "leon",
-   "guide": "leon",
-   "nights": 3
+   "id": "miraflor",
+   "guide": "miraflor",
+   "nights": 2
   },
   {
    "id": "esteli",
    "guide": "esteli",
-   "nights": 3
+   "nights": 2
   },
   {
-   "id": "airport",
-   "guide": "flight-home",
-   "nights": 1
+   "id": "leon",
+   "guide": "leon",
+   "nights": 1,
+   "kind": "one night for the 03:30 shuttle to Antigua"
+  },
+  {
+   "id": "antigua",
+   "guide": "acatenango",
+   "nights": 2
+  },
+  {
+   "id": "acatenango",
+   "guide": "acatenango",
+   "nights": 1,
+   "kind": "volcano overnight"
+  },
+  {
+   "id": "xela",
+   "guide": "xela-atitlan-trek",
+   "nights": 2
+  },
+  {
+   "id": "xela-trek",
+   "guide": "xela-atitlan-trek",
+   "nights": 2,
+   "kind": "trek homestays"
+  },
+  {
+   "id": "atitlan",
+   "guide": "lake-atitlan",
+   "nights": 2
+  },
+  {
+   "id": "red-eye",
+   "guide": "lake-atitlan",
+   "nights": 1,
+   "kind": "shuttle to Guatemala City airport, 02:26 flight home"
   }
  ],
  "optional": [
   {
    "guide": "encarnacion",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Plan A (Paraguay), dropped 27 Nov; Asunción is back in the plan since 4 Dec"
   },
   {
@@ -257,53 +232,148 @@
   },
   {
    "guide": "curitiba",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
   },
   {
    "guide": "florianopolis",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
   },
   {
    "guide": "porto-alegre",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
   },
   {
    "guide": "punta-del-diablo",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
   },
   {
    "guide": "cabo-polonio",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 4 Dec 2026 (Asunción route): kept as an alternative with its old-plan days"
   },
   {
    "guide": "teresopolis",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   },
   {
    "guide": "rio-de-janeiro",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   },
   {
    "guide": "ilha-grande",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   },
   {
    "guide": "paraty",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   },
   {
    "guide": "sao-paulo",
-   "anchor": "foz",
+   "anchor": null,
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "torres-del-paine",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "foz-do-iguacu",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "asuncion",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "montevideo",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "colonia",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "cordoba",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "uvita",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "la-fortuna",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "rincon-de-la-vieja",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "san-juan-del-sur",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "flight-home",
+   "anchor": null,
+   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "olmue-la-campana",
+   "anchor": null,
+   "note": "v7 candidate, not on the route"
+  },
+  {
+   "guide": "altos-de-lircay",
+   "anchor": null,
+   "note": "v7 option 1 only"
+  },
+  {
+   "guide": "la-serena-elqui",
+   "anchor": null,
+   "note": "v7 option 1 only"
+  },
+  {
+   "guide": "mendoza",
+   "anchor": "potrerillos",
+   "note": "Christmas fallback: Manso Hostel if the Las Vegas cabin fails"
+  },
+  {
+   "guide": "pucon",
+   "anchor": null,
+   "note": "v7 candidate, rejected (wet)"
+  },
+  {
+   "guide": "copan-ruinas",
+   "anchor": null,
+   "note": "Honduras, strictly optional"
+  },
+  {
+   "guide": "lago-de-yojoa",
+   "anchor": null,
+   "note": "Honduras, strictly optional"
+  },
+  {
+   "guide": "utila",
+   "anchor": null,
+   "note": "Honduras, strictly optional"
   }
  ],
  "fixed_events": [

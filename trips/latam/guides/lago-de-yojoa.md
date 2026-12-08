@@ -1,11 +1,15 @@
 # 🇭🇳 Lago de Yojoa (Los Naranjos)
 
+> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md)
 
-> **Optional extension, Honduras (only if time allows; the default route flies home from Managua) · tentative Day 86 → 88 · 2 nights · Fri → Sun**<br>
+> **Optional extension, Honduras (only if time allows; the default route flies home from Managua) · tentative Day 86 → 88 · 2 nights**<br>
 > 🏞️ Honduras' biggest lake, between two cloud-forest mountains: the 43-m [Pulhapanzak](https://www.google.com/maps?ftid=0x8f6676f12434e3a9:0x3a906f91ef399161) waterfall, the [Cerro Azul Meámbar (PANACAM)](https://www.google.com/maps?ftid=0x8f65dd778355fe11:0x108f3a2a3eb3000b) trails and bird towers, a kayak down the canal to the lake, dawn birding by rowboat, and beer brewed where you sleep<br>
-> 🛏️ **[D&D Brewery, Lodge & Restaurant](https://www.google.com/maps?ftid=0x8f65d73bbdeea4ad:0x7e50145c988c25a9)**, a bed in an 8-bed mixed dorm, **$19.98 for 2 nights direct** (its own booking page), on the El Mochito bus route, [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9479515,-88.0332872&travelmode=walking) from the canal (✅ 6 Dec)<br>
+> 🛏️ **[D&D Brewery, Lodge & Restaurant](https://www.google.com/maps?ftid=0x8f65d73bbdeea4ad:0x7e50145c988c25a9)**, a bed in an 8-bed mixed dorm, **$19.98 for 2 nights direct** (its own booking page), on the El Mochito bus route, [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9479515,-88.0332872&travelmode=walking) from the canal<br>
 > 🚌 **In:** Day 86 from [Copán Ruinas](copan-ruinas.md): Casasola 06:00 → San Pedro Sula → El Mochito bus to D&D's gate ≈ 12:30 · **Out:** Day 88 El Mochito bus ≈ 06:00 → San Pedro Sula → Cristina 09:45 → La Ceiba ≈ 14:30 → [Utila](utila.md) ferry 16:30
+
+<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RwJ9HI08YXOYYwfWBDNf6BuaXBsNXz6mRMg9gty9dgAyrP47XkcR010XO2Nzg_3szJ8TljWYeao8doKWCzIIBUqz5r22LH7zg4YpWvXXeDwL7v31ZLWGd44OPMISL3XjwtQ6GrKoBXrUKT=w1200-h360-p-k-no" alt="The Pulhapanzak waterfall pouring in several white curtains into a green gorge" width="100%">
 
@@ -23,7 +27,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 **Los Naranjos:** ★ D&D · **B1** [Cabaña de campo en el lago de Yojoa](https://www.google.com/maps/search/?api=1&query=14.9423,-88.0386) (backup) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9423000,-88.0386000&travelmode=walking) · **1** [Parque Eco-Arqueológico Los Naranjos](https://www.google.com/maps?ftid=0x8f65d74ec6528547:0x72107f936553eda1) (closed, see below) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9437045,-88.0335244&travelmode=walking) · **2** [kayak put-in on the canal](https://www.google.com/maps/search/?api=1&query=14.9479515,-88.0332872) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9479515,-88.0332872&travelmode=walking) · **5** [Bioparque Paradise](https://www.google.com/maps?ftid=0x8f65d7210e243255:0xf6c0e3107af0d89a) [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.9477319,-88.0452728&travelmode=walking)
 
-🧭 The time after each place is from the ★ bed (Google Maps, 6 Dec): 🚶 walk · 🚗 by road (bus, mototaxi or transfer). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚗 by road (bus, mototaxi or transfer). Click it for the route.
 
 **Open the live map:** [Los Naranjos](https://www.google.com/maps/@14.946,-88.037,15z) · [the lake and both parks](https://www.google.com/maps/@14.93,-87.98,11z)
 
@@ -31,22 +35,22 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 86** (Fri) | 🚌 **Casasola 06:00** from Copán → San Pedro Sula ≈ 10:00 → **El Mochito bus** (every 30 min, L70) → **D&D's gate ≈ 12:30**; drop the bag. 💦 **Pulhapanzak** on a weekday (LP: weekends are crowded): the same bus back north to the falls' turnoff [🚗 25 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=15.0239820,-87.9940834&travelmode=driving), lunch at [Pollo Rico's](https://www.google.com/maps?ftid=0x8f6677be6619ed51:0x9f8338232466fe85), the falls until ≈ 16:30 (open to 18:00). 🍺 Happy hour 17:00–19:00 at the D&D taps. On the 07:00 Casasola you reach D&D ≈ 13:30–14:00: paddle the canal instead and move Pulhapanzak to Day 87. |
-| **Day 87** (Sat) | 🥾 **PANACAM cloud forest** (recommended): D&D transfer or bus + mototaxi from La Guama, at the visitor centre by ≈ 08:30; the **Sendero Sinaí** loop (6.9 km to 1,200 m, ≈ 4 h), or El Venado + Los Vencejos (≈ 2 h); back by ≈ 15:00. 🚣 Kayak the canal into the lake before sunset (≈ 17:55). **Or a lake day:** 05:30 birding by rowboat ($22), then the kayak. |
-| **Day 88** (Sun) | 🚌 ≈ 06:00 **El Mochito bus** toward San Pedro Sula from D&D's gate → ≈ 08:30 → 🚌 **Cristina 09:45** direct → La Ceiba ≈ 14:30 → 🚕 [🚕 16 min](https://www.google.com/maps/dir/?api=1&origin=15.7794722,-86.8006048&destination=15.7922172,-86.7633199&travelmode=driving) to the [ferry dock](https://www.google.com/maps?ftid=0x8f69a86803b62635:0x77625792d32fb585) → ⛴️ **Utila Dream 16:30** (check in from 15:30) → [Utila](utila.md) 17:30. |
+| **Day 86** | 🚌 **Casasola 06:00** from Copán → San Pedro Sula ≈ 10:00 → **El Mochito bus** (every 30 min, L70) → **D&D's gate ≈ 12:30**; drop the bag. 💦 **Pulhapanzak** on a weekday (LP: weekends are crowded): the same bus back north to the falls' turnoff [🚗 25 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=15.0239820,-87.9940834&travelmode=driving), lunch at [Pollo Rico's](https://www.google.com/maps?ftid=0x8f6677be6619ed51:0x9f8338232466fe85), the falls until ≈ 16:30 (open to 18:00). 🍺 Happy hour 17:00–19:00 at the D&D taps. On the 07:00 Casasola you reach D&D ≈ 13:30–14:00: paddle the canal instead and move Pulhapanzak to Day 87. |
+| **Day 87** | 🥾 **PANACAM cloud forest** (recommended): D&D transfer or bus + mototaxi from La Guama, at the visitor centre by ≈ 08:30; the **Sendero Sinaí** loop (6.9 km to 1,200 m, ≈ 4 h), or El Venado + Los Vencejos (≈ 2 h); back by ≈ 15:00. 🚣 Kayak the canal into the lake before sunset (≈ 17:55). **Or a lake day:** 05:30 birding by rowboat ($22), then the kayak. |
+| **Day 88** | 🚌 ≈ 06:00 **El Mochito bus** toward San Pedro Sula from D&D's gate → ≈ 08:30 → 🚌 **Cristina 09:45** direct → La Ceiba ≈ 14:30 → 🚕 [🚕 16 min](https://www.google.com/maps/dir/?api=1&origin=15.7794722,-86.8006048&destination=15.7922172,-86.7633199&travelmode=driving) to the [ferry dock](https://www.google.com/maps?ftid=0x8f69a86803b62635:0x77625792d32fb585) → ⛴️ **Utila Dream 16:30** (check in from 15:30) → [Utila](utila.md) 17:30. |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked on 6 Dec (D&D's own Recama booking engine, Booking room tables, Hostelworld API). ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked (D&D's own Recama booking engine, Booking room tables, Hostelworld API). ⚠️ = time-sensitive.
 
 **Beds** (Day 86 → 88, 2 nights)
 
 | | Where | Total | Location | From the bus | Book |
 |---|---|---:|:---:|---|---|
-| ⚠️ ⭐ **Pick** | **[D&D Brewery, Lodge & Restaurant](https://www.google.com/maps?ftid=0x8f65d73bbdeea4ad:0x7e50145c988c25a9)** · bed in an 8-bed mixed dorm (rebuilt 2022; a socket and a lockable drawer per bed, fans); all 16 dorm beds free on 6 Dec | **$19.98** ($9.99 a night) ✅ 6 Dec | not on Booking | the El Mochito bus stops at the gate | [D&D direct (Recama)](https://recama.com/book/dd?checkin=2027-03-05&checkout=2027-03-07&guests=1&currency=USD) |
-| Private option | **D&D** · private room, shared bathroom (with bathroom: $29 a night) | from $19.62 a night ✅ 6 Dec | | same | [D&D direct](https://recama.com/book/dd?checkin=2027-03-05&checkout=2027-03-07&guests=1&currency=USD) |
-| Backup | **[Cabaña de campo en el lago de Yojoa](https://www.google.com/maps/search/?api=1&query=14.9423,-88.0386)** · double with bathroom | $113.75 with 15 % VAT + 10 % tax (non-refundable; $126.25 flexible) ✅ 6 Dec for Day 84 → 86 | 9.2 | 🚶 8 min from D&D; road noise in reviews | [Booking](https://www.booking.com/hotel/hn/cabana-de-campo-en-el-lago-de-yojoa.html?checkin=2027-03-05&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Villa Sofia](https://www.google.com/maps?ftid=0x8f65d9000e22d025:0x295b84d65fe93ace)**, San Buenaventura · double with bathroom | $72.50 with tax (non-refundable; $80 flexible) ✅ 6 Dec for Day 84 → 86 | 9.5 | [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=15.0193000,-87.9932000&destination=15.0243335,-88.0015414&travelmode=walking) to Pulhapanzak; [🚗 23 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=15.0193000,-87.9932000&travelmode=driving) from Los Naranjos | [Booking](https://www.booking.com/hotel/hn/villa-sofia-san-buenaventura-cortes-ruta-54.html?checkin=2027-03-05&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⚠️ ⭐ **Pick** | **[D&D Brewery, Lodge & Restaurant](https://www.google.com/maps?ftid=0x8f65d73bbdeea4ad:0x7e50145c988c25a9)** · bed in an 8-bed mixed dorm (rebuilt 2022; a socket and a lockable drawer per bed, fans); all 16 dorm beds free | **$19.98** ($9.99 a night) ✅ | not on Booking | the El Mochito bus stops at the gate | [D&D direct (Recama)](https://recama.com/book/dd?checkin=2027-03-05&checkout=2027-03-07&guests=1&currency=USD) |
+| Private option | **D&D** · private room, shared bathroom (with bathroom: $29 a night) | from $19.62 a night ✅ | | same | [D&D direct](https://recama.com/book/dd?checkin=2027-03-05&checkout=2027-03-07&guests=1&currency=USD) |
+| Backup | **[Cabaña de campo en el lago de Yojoa](https://www.google.com/maps/search/?api=1&query=14.9423,-88.0386)** · double with bathroom | $113.75 with 15 % VAT + 10 % tax (non-refundable; $126.25 flexible) ✅ for Day 84 → 86 | 9.2 | 🚶 8 min from D&D; road noise in reviews | [Booking](https://www.booking.com/hotel/hn/cabana-de-campo-en-el-lago-de-yojoa.html?checkin=2027-03-05&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[Villa Sofia](https://www.google.com/maps?ftid=0x8f65d9000e22d025:0x295b84d65fe93ace)**, San Buenaventura · double with bathroom | $72.50 with tax (non-refundable; $80 flexible) ✅ for Day 84 → 86 | 9.5 | [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=15.0193000,-87.9932000&destination=15.0243335,-88.0015414&travelmode=walking) to Pulhapanzak; [🚗 23 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=15.0193000,-87.9932000&travelmode=driving) from Los Naranjos | [Booking](https://www.booking.com/hotel/hn/villa-sofia-san-buenaventura-cortes-ruta-54.html?checkin=2027-03-05&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and activities**
 
@@ -78,14 +82,14 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 ### ⭐ Pick: D&D Brewery, Lodge & Restaurant, dorm bed
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SOTPiZO20Y_W7TT0qgFVea5MoaJoie6qcSfbsfHEAitA1rr_bgFYcJE3mE1dssKeyjhet_quEG9gENRCbOlJ8k9ygFrJlps6QNuCIbMtSChhc7xqkdXlFx_O6prra_uTlW3ziq-w=w640-h400-p-k-no" width="320" alt="A wooden cabin porch among tropical plants at D&D">
 
-- **$19.98 for 2 nights** ($9.99 a night) on D&D's own booking engine (✅ 6 Dec). Check-in from 14:00 (ask to drop the bag earlier), check-out by 11:00.
+- **$19.98 for 2 nights** ($9.99 a night) on D&D's own booking engine. Check-in from 14:00 (ask to drop the bag earlier), check-out by 11:00.
 - The 8-bed mixed dorm was rebuilt in 2022: a power socket and a lockable drawer at each bed, fans. No bed curtains or guest kitchen are mentioned; the restaurant is open 07:00–21:00.
 - It is the lake's backpacker base and Honduras' first microbrewery (2011, LP). It sells all the activities (kayaks, birding, guided hikes) and transfers. The bus stops at the gate.
 - **No location score:** D&D isn't on Booking or Hostelworld, and Hostelworld has nothing at the lake. On the map test it wins outright: the canal, the park and the bus are all within 10 min on foot.
 - Also: private rooms from $19.62 a night (shared bathroom) or $29 (with bathroom), tent pitches $3.99, cabins $62.
 
 ### Backups
-- **Cabaña de campo en el lago de Yojoa:** a double with a bathroom, 8 min on foot from D&D. $91 non-refundable + 15 % VAT + 10 % tax = $113.75 (✅ 6 Dec, for Day 84 → 86). Booking 8.9 (59 reviews), location 9.2; several reviews mention road noise.
+- **Cabaña de campo en el lago de Yojoa:** a double with a bathroom, 8 min on foot from D&D. $91 non-refundable + 15 % VAT + 10 % tax = $113.75 (✅ for Day 84 → 86). Booking 8.9 (59 reviews), location 9.2; several reviews mention road noise.
 - **[Villa Sofia](https://www.google.com/maps?ftid=0x8f65d9000e22d025:0x295b84d65fe93ace):** a double near Pulhapanzak, $72.50 with tax (non-refundable), 9.8 from 21 reviews, location 9.5. Good for the falls, but 23 min by road from the canal and the D&D bus stop.
 - Casa Pandya ($58 + tax, location 10) is on the far east shore, away from the buses: not recommended.
 
@@ -105,7 +109,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 1. **💦 [Pulhapanzak](https://www.google.com/maps?ftid=0x8f6676f12434e3a9:0x3a906f91ef399161), Day 86 afternoon.**
    - From D&D, take the El Mochito bus back toward San Pedro Sula and get off at the falls' turnoff (LP), by [Pollo Rico's](https://www.google.com/maps?ftid=0x8f6677be6619ed51:0x9f8338232466fe85); the gate is ≈ 800 m on. A taxi from Peña Blanca is the fallback.
    - Entry L120 (LP; L150 in newer reports), 07:00–18:00. [AllTrails](https://www.alltrails.com/trail/honduras/cortes/cataratas-pulahpanzak) path to the falls: 4.8★, 12 reviews, 1.9 km.
-   - Go on the Friday: LP warns that weekends fill up with Honduran families. Bring a swimsuit and cover the camera; the spray is heavy.
+   - Go on a weekday: LP warns that weekends fill up with Honduran families. Bring a swimsuit and cover the camera; the spray is heavy.
 2. **🥾 [PANACAM](https://www.google.com/maps?ftid=0x8f65dd778355fe11:0x108f3a2a3eb3000b), Day 87.**
    - **Getting there:** the entrance road leaves the CA-5 at [La Guama](https://www.google.com/maps?ftid=0x8f65db9ac52cf2c9:0x108176c564c3d395); frequent mototaxis go the 8 km up to [PANACAM Lodge](https://www.google.com/maps?ftid=0x8f65dae555555555:0xcd841f8d8279fa96) for L200 (LP). La Guama is [🚗 27 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.8887910,-87.9383822&travelmode=driving) from D&D: ask D&D for the bus or colectivo, or take its $50 transfer (worth sharing).
    - **Trails:** the [Sendero Sinaí loop](https://www.alltrails.com/trail/honduras/cortes/parque-nacional-cerro-azul-meambar) (AllTrails 4.8★, 94 reviews, 6.6 km, 516 m of climb; LP: 6.9 km, ≈ 4 h) is the main hike. [El Venado](https://www.alltrails.com/trail/honduras/cortes/sendero-el-venado) (4.9★, 19 reviews, 2.1 km, 136 m) links its two ends past the bird towers; Los Vencejos is a 0.7-km walk to a waterfall (no AllTrails page).
@@ -114,19 +118,19 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 4. **🐦 Dawn birding by rowboat ($22):** 05:30 coffee at guide Matías Leiva's house, then down the canal into the lake. LP's group saw about 50 species, from herons and kingfishers to limpkins, jacanas and collared aracaris. A full day to other spots is $65 (LP).
 5. **🏛️ [Parque Eco-Arqueológico Los Naranjos](https://www.google.com/maps?ftid=0x8f65d74ec6528547:0x72107f936553eda1): closed.**
    - Normally L60, 08:00–16:00 daily (IHAH, Mar 2026), with ≈ 6 km of trails, boardwalks and bridges through the forest and wetland around a Lenca site from ≈ 1300 BCE (LP). The ruins are clay mounds; the birds are the draw. [AllTrails](https://www.alltrails.com/trail/honduras/santa-barbara/sendero-del-parque-eco-archeological-de-los-naranjos): 4.6★, 3.7-km loop.
-   - **It closed "temporarily" on 22 Oct 2026 because the lake flooded it** ([Tiempo](https://tiempo.hn/honduras/2026/10/22/inundaciones-cierre-parque-ecoarqueologico-naranjos/)). No reopening date was found. Ask D&D before Day 86.
+   - **It closed "temporarily" in Oct 2026 because the lake flooded it** ([Tiempo](https://tiempo.hn/honduras/2026/10/22/inundaciones-cierre-parque-ecoarqueologico-naranjos/)). No reopening date was found. Ask D&D before Day 86.
 6. **Guided, from D&D:** the overlook hike (08:00, $16), a three-waterfall hike through coffee country to the "Giants' Stairs" falls (LP), a night hike (19:00, $25), and the Montaña de Santa Bárbara summit (2,744 m, from $75, minimum 2 people; LP: a steep limestone slog in a park with no tourist facilities).
 7. **❌ Not this time:** the [Cuevas de Taulabé](https://www.google.com/maps?ftid=0x8f65c728ac41b805:0xd367ab2b43f77ac6) (L100 with a guide, LP), [🚗 1 h 23 min](https://www.google.com/maps/dir/?api=1&origin=14.9465371,-88.0378880&destination=14.6907946,-87.9428959&travelmode=driving) south on the CA-5: a lit show cave, fine for a rainy day only. [Bioparque Paradise](https://www.google.com/maps?ftid=0x8f65d7210e243255:0xf6c0e3107af0d89a) is a private garden and pool.
 
-**🥾 Hiking alone (checked 6 Dec)**
+**🥾 Hiking alone**
 
 | Trail or area | Alone? | Why |
 |---|---|---|
 | PANACAM: El Venado and Los Vencejos | ✅ | Staffed park, 06:00–17:00, with a visitor centre and lodge; sign in at the gate. No 2025–26 robbery reports found. |
 | PANACAM: Sendero Sinaí loop | ✅ with sign-in, start by 10:00 | Well walked (94 AllTrails reviews) but steep and muddy in cloud. Tell the visitor centre your plan and turn back by 13:00. |
 | Pulhapanzak: the path to the falls | ✅ | Paid, staffed site, 07:00–18:00. **❌ alone:** behind the falls, only with the site's guides. A visitor nearly died at the falls in July 2026 ([Televicentro](https://www.televicentro.com/turista-mexicana-relata-como-casi-pierde-la-vida-pulhapanzak-2026-07-15)). |
-| Kayak on the canal | ✅ on the canal | Stay off the open lake in wind or storms: four tourists went missing after a boat outing in a storm on 7 Oct 2026 ([La Tribuna](https://www.latribuna.hn/2026/10/07/bomberos-y-copeco-intensifican-busqueda-de-cuatro-turistas-desaparecidos-en-el-lago-de-yojoa/)). |
-| Los Naranjos park trails | ❌ for now | Closed by flooding since 22 Oct 2026. |
+| Kayak on the canal | ✅ on the canal | Stay off the open lake in wind or storms: four tourists went missing after a boat outing in a storm in Oct 2026 ([La Tribuna](https://www.latribuna.hn/2026/10/07/bomberos-y-copeco-intensifican-busqueda-de-cuatro-turistas-desaparecidos-en-el-lago-de-yojoa/)). |
+| Los Naranjos park trails | ❌ for now | Closed by flooding since Oct 2026. |
 | D&D overlook, three-waterfall and Santa Bárbara hikes | group or guide | Through farms and an unstaffed park; D&D sells them guided. |
 
 ## 🍽️ Eat and drink
@@ -138,18 +142,18 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛡️ Safety
 
-- **US State Department: Level 3, "Reconsider travel"** (24 Aug 2026; [advisory](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html)). Its staff may not travel between cities after dark ([OSAC](https://www.osac.gov/Content/Report/fa3ab174-d459-4d99-8eb9-1c8e3d4c0ff8), Jul 2026), which is why each bus day here ends by ≈ 16:00.
-- **Buses:** OSAC warns that buses are robbed at stops and roadblocks; a bus driver was hurt in a robbery in Puerto Cortés, in the same department as San Pedro Sula, on 4 Dec 2026 ([La Tribuna](https://www.latribuna.hn/2026/12/04/conductor-de-bus-resulta-herido-durante-asalto-en-puerto-cortes-video/)). Change buses inside San Pedro Sula's terminal and keep valuables on you. The full route list (CA-5 crash, Tegucigalpa robberies) is under *Safety* in [Copán Ruinas](copan-ruinas.md).
+- **US State Department: Level 3, "Reconsider travel"** (Aug 2026; [advisory](https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html)). Its staff may not travel between cities after dark ([OSAC](https://www.osac.gov/Content/Report/fa3ab174-d459-4d99-8eb9-1c8e3d4c0ff8), Jul 2026), which is why each bus day here ends by ≈ 16:00.
+- **Buses:** OSAC warns that buses are robbed at stops and roadblocks; a bus driver was hurt in a robbery in Puerto Cortés, in the same department as San Pedro Sula, in Dec 2026 ([La Tribuna](https://www.latribuna.hn/2026/12/04/conductor-de-bus-resulta-herido-durante-asalto-en-puerto-cortes-video/)). Change buses inside San Pedro Sula's terminal and keep valuables on you. The full route list (CA-5 crash, Tegucigalpa robberies) is under *Safety* in [Copán Ruinas](copan-ruinas.md).
 - **At the lake:** the 2026 news is about water, not crime: four tourists missing after a storm boat trip (7 Oct, [Tu Nota](https://www.tunota.com/honduras-hoy/turistas-hondurenos-y-nicaraguense-desaparecidos-lago-de-yojoa-2026-10-07)) and the near-drowning at Pulhapanzak (Jul). No 2025–26 robbery reports were found for PANACAM, Pulhapanzak or Los Naranjos.
 
 ## ℹ️ Good to know
 
 - **Weather, early March (10-year normals):** at the lake 27.4 °C highs, 18.4 °C lows, 2.7 mm of rain a day and 37 % of days with some rain; PANACAM is cooler and wetter (24.7 / 15.7 °C, 42 %). Bring a rain shell for the cloud forest. Sunrise ≈ 06:05, sunset ≈ 17:55.
-- **Money:** ≈ L26.9 per US$ (6 Dec). Peña Blanca has the shops; carry lempiras for buses, entry fees and mototaxis.
+- **Money:** ≈ L26.9 per US$. Peña Blanca has the shops; carry lempiras for buses, entry fees and mototaxis.
 - **Look-alikes:** PANACAM's cloud forest and waterfalls resemble Estelí's Miraflor and the Costa Rican cloud forests earlier in the trip. The lake itself, the canal birding and the brewery are what's new.
 - **The lake is cleaner now:** the government revoked a large tilapia farm's licence in 2023, the water cleared, and the watershed was nominated as a UNESCO biosphere reserve in 2024 (LP).
 
-## 🚌 Leaving: the lake → La Ceiba → Utila, Day 88 (Sunday)
+## 🚌 Leaving: the lake → La Ceiba → Utila, Day 88
 
 | Time | Leg |
 |---|---|
