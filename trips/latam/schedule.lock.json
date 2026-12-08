@@ -13,58 +13,16 @@
    "nights": 3
   },
   {
-   "id": "cajon",
-   "guide": "cajon-del-maipo",
-   "nights": 3
-  },
-  {
-   "id": "uspallata",
-   "guide": "uspallata-aconcagua",
+   "id": "santiago-2",
+   "guide": "santiago",
    "nights": 3,
-   "kind": "bus over Paso Cristo Redentor on arrival"
-  },
-  {
-   "id": "potrerillos",
-   "guide": "potrerillos",
-   "nights": 4,
-   "label": "Christmas"
-  },
-  {
-   "id": "bus-mendoza-tucuman",
-   "guide": "potrerillos",
-   "nights": 1,
-   "kind": "night bus Mendoza → Tucumán, then on to Cafayate"
-  },
-  {
-   "id": "cafayate",
-   "guide": "cafayate",
-   "nights": 3
-  },
-  {
-   "id": "salta",
-   "guide": "salta",
-   "nights": 3,
-   "label": "New Year"
-  },
-  {
-   "id": "tilcara",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 3
-  },
-  {
-   "id": "iruya",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 2
-  },
-  {
-   "id": "purmamarca",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 1
+   "kind": "back in Santiago; the Cajón del Maipo as a day tour"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
-   "nights": 4
+   "nights": 3,
+   "kind": "✈ JetSMART Santiago → Calama on arrival, then the shuttle"
   },
   {
    "id": "uyuni-tour",
@@ -74,22 +32,28 @@
   {
    "id": "potosi",
    "guide": "potosi",
-   "nights": 2
+   "nights": 2,
+   "label": "Christmas"
   },
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 4,
-   "kind": "+1 night: blockade buffer"
+   "nights": 4
   },
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 5,
-   "kind": "+1 blockade buffer, +1 for the Alasitas opening"
+   "nights": 4,
+   "label": "New Year",
+   "kind": "✈ BoA Sucre → La Paz on arrival"
   },
   {
    "id": "isla-del-sol",
+   "guide": "copacabana-isla-del-sol",
+   "nights": 1
+  },
+  {
+   "id": "copacabana",
    "guide": "copacabana-isla-del-sol",
    "nights": 1
   },
@@ -99,24 +63,33 @@
    "nights": 1
   },
   {
-   "id": "chivay",
-   "guide": "colca-canyon",
-   "nights": 1
-  },
-  {
-   "id": "sangalle",
-   "guide": "colca-canyon",
-   "nights": 1
-  },
-  {
    "id": "arequipa",
    "guide": "arequipa",
    "nights": 2
   },
   {
+   "id": "chivay",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek from Arequipa, night 1"
+  },
+  {
+   "id": "sangalle",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek, night 2: the Sangalle oasis"
+  },
+  {
+   "id": "arequipa-2",
+   "guide": "arequipa",
+   "nights": 3,
+   "kind": "spare days: blockade buffer"
+  },
+  {
    "id": "panama-city",
    "guide": "panama-city",
-   "nights": 1
+   "nights": 1,
+   "kind": "✈ Arequipa → Lima → Panama City on arrival"
   },
   {
    "id": "san-blas",
@@ -131,22 +104,25 @@
   {
    "id": "boquete",
    "guide": "boquete",
-   "nights": 4
+   "nights": 4,
+   "kind": "✈ Air Panama → David on arrival"
   },
   {
-   "id": "san-gerardo",
-   "guide": "san-gerardo-de-rivas",
-   "nights": 4
+   "id": "san-jose",
+   "guide": "la-fortuna",
+   "nights": 1,
+   "kind": "Tracopa David → San José on arrival"
   },
   {
-   "id": "dota",
-   "guide": "san-gerardo-de-dota",
-   "nights": 2
+   "id": "la-fortuna",
+   "guide": "la-fortuna",
+   "nights": 3
   },
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 3
+   "nights": 3,
+   "kind": "jeep-boat-jeep from La Fortuna on arrival"
   },
   {
    "id": "ometepe",
@@ -156,28 +132,18 @@
   {
    "id": "granada",
    "guide": "granada",
-   "nights": 1
-  },
-  {
-   "id": "miraflor",
-   "guide": "miraflor",
-   "nights": 2
-  },
-  {
-   "id": "esteli",
-   "guide": "esteli",
-   "nights": 2
+   "nights": 3
   },
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 1,
-   "kind": "one night for the 03:30 shuttle to Antigua"
+   "nights": 2,
+   "kind": "the 03:30 shuttle to Antigua on the last morning"
   },
   {
    "id": "antigua",
    "guide": "acatenango",
-   "nights": 2
+   "nights": 3
   },
   {
    "id": "acatenango",
@@ -186,20 +152,9 @@
    "kind": "volcano overnight"
   },
   {
-   "id": "xela",
-   "guide": "xela-atitlan-trek",
-   "nights": 2
-  },
-  {
-   "id": "xela-trek",
-   "guide": "xela-atitlan-trek",
-   "nights": 2,
-   "kind": "trek homestays"
-  },
-  {
    "id": "atitlan",
    "guide": "lake-atitlan",
-   "nights": 2
+   "nights": 4
   },
   {
    "id": "red-eye",

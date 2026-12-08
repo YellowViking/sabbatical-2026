@@ -2,10 +2,10 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · [San Blas](san-blas.md) →
 
-> **Stop 18 · Day 53 → 56 · 2 nights (Day 53 → 54 and Day 55 → 56), with San Blas in between · before Carnaval (🎭 exodus day Day 58)**<br>
+> **Stop 18 · Day 35 → 38 · 2 nights (Day 35 → 36 and Day 37 → 38), with San Blas in between · before Carnaval (🎭 exodus day Day 40)**<br>
 > 🏞️ The canal, Casco Viejo and a bayside skyline, with rainforest a short ride out<br>
 > 🛏️ **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)**, a bed in a mixed dorm with privacy curtains, $19 a night × 2 (✅ location 9.2); it keeps your big pack during San Blas<br>
-> ✈️ **In:** Sky + Copa from Arequipa via Lima, Day 53 (lands 17:08) · **Out:** Air Panama [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), Day 56 07:15
+> ✈️ **In:** Sky + Copa from Arequipa via Lima, Day 35 (lands 17:08) · **Out:** Air Panama [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), Day 38 07:15
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
@@ -17,7 +17,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ![Map of Panama City: the beds, Albrook terminal and airport, the Cinta Costera, Casco Viejo, Cerro Ancón and the food and beer stops](img/panama-city-map-f6e00a9a.jpg)
 
-**In town:** ★ **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** (the pick, book [Day 53 → 54](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 55 → 56](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Bodhi Panama City](https://www.google.com/maps?ftid=0x8faca916526c0533:0x563c8700c4f4203b) (backup, book [Day 53 → 54](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 55 → 56](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Greg's Place](https://www.google.com/maps?ftid=0x8faca94045920d97:0x3ba8f71db100ad63) in Albrook (private alt, book [Day 53 → 54](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 55 → 56](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Albrook bus terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) · **A** [Albrook airport (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) · **3** [Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) [🚌 24 min (bus C640)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9692523,-79.5303661&travelmode=transit) · **4** [Paseo Esteban Huertas](https://www.google.com/maps?ftid=0x8facaf33672b4595:0x58b0279729701266) [🚌 48 min (bus I182 + bus C982)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9507893,-79.5318691&travelmode=transit) and [Plaza de Francia](https://www.google.com/maps?ftid=0x8facaf3482c1021d:0x2ebf4e48351e5242) (Casco Viejo) · **5** [Cerro Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e) [🚌 36 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9595967,-79.5476994&travelmode=transit) · **6** [Parque Natural Metropolitano](https://www.google.com/maps?ftid=0x8faca88917f4d563:0x13615a6fe608ac41) [🚌 1 h 5 min (bus C941)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9935942,-79.5462943&travelmode=transit) · **7** [Mercado de Mariscos](https://www.google.com/maps?ftid=0x8faca8e771a6d8b1:0xd4efef42b96f67c3) [🚌 23 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9589594,-79.5375159&travelmode=transit) · **8** [Casa Bruja Casco](https://www.google.com/maps?ftid=0x8faca8cabb6eaaab:0x7626bf627060fe3f) [🚌 27 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9533861,-79.5371415&travelmode=transit) and [La Rana Dorada](https://www.google.com/maps?ftid=0x8faca8ca948d61d9:0x591d7b43d8f306bd) (craft beer, a block apart)
+**In town:** ★ **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** (the pick, book [Day 35 → 36](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 37 → 38](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Bodhi Panama City](https://www.google.com/maps?ftid=0x8faca916526c0533:0x563c8700c4f4203b) (backup, book [Day 35 → 36](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 37 → 38](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Greg's Place](https://www.google.com/maps?ftid=0x8faca94045920d97:0x3ba8f71db100ad63) in Albrook (private alt, book [Day 35 → 36](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Day 37 → 38](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Albrook bus terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) · **A** [Albrook airport (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) · **3** [Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) [🚌 24 min (bus C640)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9692523,-79.5303661&travelmode=transit) · **4** [Paseo Esteban Huertas](https://www.google.com/maps?ftid=0x8facaf33672b4595:0x58b0279729701266) [🚌 48 min (bus I182 + bus C982)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9507893,-79.5318691&travelmode=transit) and [Plaza de Francia](https://www.google.com/maps?ftid=0x8facaf3482c1021d:0x2ebf4e48351e5242) (Casco Viejo) · **5** [Cerro Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e) [🚌 36 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9595967,-79.5476994&travelmode=transit) · **6** [Parque Natural Metropolitano](https://www.google.com/maps?ftid=0x8faca88917f4d563:0x13615a6fe608ac41) [🚌 1 h 5 min (bus C941)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9935942,-79.5462943&travelmode=transit) · **7** [Mercado de Mariscos](https://www.google.com/maps?ftid=0x8faca8e771a6d8b1:0xd4efef42b96f67c3) [🚌 23 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9589594,-79.5375159&travelmode=transit) · **8** [Casa Bruja Casco](https://www.google.com/maps?ftid=0x8faca8cabb6eaaab:0x7626bf627060fe3f) [🚌 27 min (bus S420)](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9533861,-79.5371415&travelmode=transit) and [La Rana Dorada](https://www.google.com/maps?ftid=0x8faca8ca948d61d9:0x591d7b43d8f306bd) (craft beer, a block apart)
 
 ![Map of the area: Tocumen airport to the east, the canal locks and Pipeline Road to the north-west](img/panama-city-area-map-c01ddea6.jpg)
 
@@ -31,32 +31,32 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 | Day | Plan |
 |---|---|
-| **Day 53** | ✈️ Sky **06:50** Arequipa → Lima 08:35, then **Copa CM760 13:20 → [Tocumen](https://www.google.com/maps?ftid=0x8fab553175c2905f:0x97c42a4d90dbc27a) 17:08**. Metro (≈ 60–75 min) or Uber to [Bella Vista](https://www.google.com/maps?ftid=0x8faca8faf47a2e87:0x4ba888713d40dc28). Sunset walk on the **[Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) → [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0)** (the city's Carnaval site later on; see Good to know). |
-| **Day 54** | 🚙 **05:20** hostel pickup for the **[San Blas](san-blas.md)** 2-day tour (4×4 to [Cartí](https://www.google.com/maps?ftid=0x8e54ea2b92487dd5:0x305657f4e9bc62be), boat to the islands). Leave the big pack at [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b) and take a small bag. Night on the islands. |
-| **Day 55** | Back from San Blas **≈ 12:00** (≈ 19:00 with the late check-out); check back in at [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b). Evening: [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) and the [Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) (free). |
-| **Day 56** | ✈️ **Air Panama 07:15** [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), then the bus up to Boquete. **Or** take the 16:15 flight and do the morning here: 🥾 **07:00 [Cerro Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e)** ([AllTrails](https://www.alltrails.com/trail/panama/panama-city/cerro-ancon): 3.7 km return, +141 m) for sloths, toucans and the view. 🚢 **The canal:** [Miraflores](https://www.google.com/maps?ftid=0x8faca64d2e394c67:0xee8df7af5f1d4546) inside a transit window (morning until ≈ 08:45, afternoon from ≈ 13:35), or the free **[Pedro Miguel](https://www.google.com/maps?ftid=0x8faca70c59a5311b:0x1e3bce20d6276b19)** view (ships mostly after 14:00). Or **[Pipeline Road](https://www.google.com/maps?ftid=0x8fab5df47d335c3b:0x220356f7f89bf9a2)** ([AllTrails](https://www.alltrails.com/trail/panama/colon/camino-del-oleoducto-pipeline-road): 8.9 km return, +166 m) instead of the canal. Evening: [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) (if not done earlier) and a craft beer. |
+| **Day 35** | ✈️ Sky **06:50** Arequipa → Lima 08:35, then **Copa CM760 13:20 → [Tocumen](https://www.google.com/maps?ftid=0x8fab553175c2905f:0x97c42a4d90dbc27a) 17:08**. Metro (≈ 60–75 min) or Uber to [Bella Vista](https://www.google.com/maps?ftid=0x8faca8faf47a2e87:0x4ba888713d40dc28). Sunset walk on the **[Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) → [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0)** (the city's Carnaval site later on; see Good to know). |
+| **Day 36** | 🚙 **05:20** hostel pickup for the **[San Blas](san-blas.md)** 2-day tour (4×4 to [Cartí](https://www.google.com/maps?ftid=0x8e54ea2b92487dd5:0x305657f4e9bc62be), boat to the islands). Leave the big pack at [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b) and take a small bag. Night on the islands. |
+| **Day 37** | Back from San Blas **≈ 12:00** (≈ 19:00 with the late check-out); check back in at [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b). Evening: [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) and the [Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) (free). |
+| **Day 38** | ✈️ **Air Panama 07:15** [Albrook](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2), then the bus up to Boquete. **Or** take the 16:15 flight and do the morning here: 🥾 **07:00 [Cerro Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e)** ([AllTrails](https://www.alltrails.com/trail/panama/panama-city/cerro-ancon): 3.7 km return, +141 m) for sloths, toucans and the view. 🚢 **The canal:** [Miraflores](https://www.google.com/maps?ftid=0x8faca64d2e394c67:0xee8df7af5f1d4546) inside a transit window (morning until ≈ 08:45, afternoon from ≈ 13:35), or the free **[Pedro Miguel](https://www.google.com/maps?ftid=0x8faca70c59a5311b:0x1e3bce20d6276b19)** view (ships mostly after 14:00). Or **[Pipeline Road](https://www.google.com/maps?ftid=0x8fab5df47d335c3b:0x220356f7f89bf9a2)** ([AllTrails](https://www.alltrails.com/trail/panama/colon/camino-del-oleoducto-pipeline-road): 8.9 km return, +166 m) instead of the canal. Evening: [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) (if not done earlier) and a craft beer. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
-**Beds** (Day 53 → 54 and Day 55 → 56; the night between is on San Blas)
+**Beds** (Day 35 → 36 and Day 37 → 38; the night between is on San Blas)
 
 | | Where | Total | Location | From Tocumen airport | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick**, Day 53 → 54 | **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** · bed in a mixed dorm; bunks with privacy curtains | **$19** ✅ | 9.2 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 to Iglesia del Carmen ($0.85, see below), then 🚶 16 min (1.2 km) · ℹ️ outside the centre (56 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.9780616,-79.5207519&travelmode=driving) | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Pick**, Day 55 → 56 | **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** · the same dorm, after San Blas | **$19** ✅ | 9.2 | back from San Blas by the tour van | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Bodhi Panama City](https://www.google.com/maps?ftid=0x8faca916526c0533:0x563c8700c4f4203b)** · 16-bed mixed ensuite dorm; curtains on the bottom bunks only | $34 ✅ ($16 + $18, Booking) | 9.0 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 ($0.85) · ℹ️ outside the centre (1 hr on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.980063699999999,-79.5208425&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/313726/bodhi-panama-city/?from=2027-01-31&to=2027-02-03&guests=1) · [Booking Day 53 → 54](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 55 → 56](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=5867381&checkin=2027-01-31&checkout=2027-02-03&NumberofAdults=1&Rooms=1) |
-| Private alt | **[Greg's Place in Albrook](https://www.google.com/maps?ftid=0x8faca94045920d97:0x3ba8f71db100ad63)** · queen room, shared bath (Day 53 → 54, $53) + queen room with garden view (Day 55 → 56, $61) | $114 ✅ | 9.4 | Not routed. 1.3 km from the Albrook bus terminal and Albrook airport (PAC) | [Booking Day 53 → 54](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-31&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 55 → 56](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-02-02&checkout=2027-02-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick**, Day 35 → 36 | **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** · bed in a mixed dorm; bunks with privacy curtains | **$19** ✅ | 9.2 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 to Iglesia del Carmen ($0.85, see below), then 🚶 16 min (1.2 km) · ℹ️ outside the centre (56 min on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.9780616,-79.5207519&travelmode=driving) | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick**, Day 37 → 38 | **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)** · the same dorm, after San Blas | **$19** ✅ | 9.2 | back from San Blas by the tour van | [Booking](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[Bodhi Panama City](https://www.google.com/maps?ftid=0x8faca916526c0533:0x563c8700c4f4203b)** · 16-bed mixed ensuite dorm; curtains on the bottom bunks only | $34 ✅ ($16 + $18, Booking) | 9.0 | 🚕 ≈ 33 min; or Metro Line 2 → Line 1 ($0.85) · ℹ️ outside the centre (1 hr on foot, buses run) · [route](https://www.google.com/maps/dir/?api=1&origin=9.0690876,-79.3830103&destination=8.980063699999999,-79.5208425&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/313726/bodhi-panama-city/?from=2027-01-13&to=2027-01-16&guests=1) · [Booking Day 35 → 36](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 37 → 38](https://www.booking.com/hotel/pa/bodhi-panama-city.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=5867381&checkin=2027-01-13&checkout=2027-01-16&NumberofAdults=1&Rooms=1) |
+| Private alt | **[Greg's Place in Albrook](https://www.google.com/maps?ftid=0x8faca94045920d97:0x3ba8f71db100ad63)** · queen room, shared bath (Day 35 → 36, $53) + queen room with garden view (Day 37 → 38, $61) | $114 ✅ | 9.4 | Not routed. 1.3 km from the Albrook bus terminal and Albrook airport (PAC) | [Booking Day 35 → 36](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-13&checkout=2027-01-14&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Booking Day 37 → 38](https://www.booking.com/hotel/pa/gregs-place-in-albrook-gardens.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Sky H2 5102** · Arequipa → Lima | **Day 53 06:50 → 08:35** | **$38** ✅ | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMzFqBRIDQVFQcgUSA0xJTUABSAGYAQI&curr=USD&hl=en) |
-| ⚠️ In | **Copa CM760** · Lima → Panama City (separate ticket) | **Day 53 13:20 → 17:08** | **$274** ✅ | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMzFqBRIDTElNcgUSA1BUWUABSAGYAQI&curr=USD&hl=en) |
-| Points | Copa [LIM](https://www.google.com/maps?ftid=0x9105cc3d52f51e01:0x1f75ae97fb12652c) → [PTY](https://www.google.com/maps?ftid=0x8fab553175c2905f:0x97c42a4d90dbc27a) on United miles | Day 53: CM400 10:30, or the 02:15 / 02:35 red-eyes | 17,500 + $31.49 saver | [United award search](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-01-31&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A) |
-| Out | **Air Panama 7P670** · [Albrook (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2) | **Day 56 07:15 → 08:00** (✅ Air Panama timetable: Mon–Sat) | $67 | [Air Panama](https://www.airpanama.com/) (details in the [Boquete guide](boquete.md)) |
+| In | **Sky H2 5102** · Arequipa → Lima | **Day 35 06:50 → 08:35** | **$38** ✅ | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDQVFQcgUSA0xJTUABSAGYAQI&curr=USD&hl=en) |
+| ⚠️ In | **Copa CM760** · Lima → Panama City (separate ticket) | **Day 35 13:20 → 17:08** | **$274** ✅ | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTNqBRIDTElNcgUSA1BUWUABSAGYAQI&curr=USD&hl=en) |
+| Points | Copa [LIM](https://www.google.com/maps?ftid=0x9105cc3d52f51e01:0x1f75ae97fb12652c) → [PTY](https://www.google.com/maps?ftid=0x8fab553175c2905f:0x97c42a4d90dbc27a) on United miles | Day 35: CM400 10:30, or the 02:15 / 02:35 red-eyes | 17,500 + $31.49 saver | [United award search](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-01-13&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A) |
+| Out | **Air Panama 7P670** · [Albrook (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) → [David](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2) | **Day 38 07:15 → 08:00** (✅ Air Panama timetable: Mon–Sat) | $67 | [Air Panama](https://www.airpanama.com/) (details in the [Boquete guide](boquete.md)) |
 
 <details><summary>How to read these tables</summary>
 
@@ -66,7 +66,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## ✈️ Getting here: Arequipa → Lima → Panama City, Day 53 (two separate tickets)
+## ✈️ Getting here: Arequipa → Lima → Panama City, Day 35 (two separate tickets)
 
 **Live Google Flights search, Nov 2026** (USD, 1 adult, taxes included, cheapest fare brand, bags extra):
 
@@ -81,24 +81,24 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | LIM → PTY | Avianca AV102 + AV56, via Bogotá | 07:25 → 15:15 | $254 |
 | LIM → PTY | Avianca AV52 + AV40, via Bogotá | 17:55 → 01:20 (+1) | $254 |
 
-- **Rechecked for Day 53 (Google Flights):** Sky H2 5102 06:50 → 08:35 **$38** (H2 5104 11:55 $38, H2 5118 16:45 $36; LATAM from $47); Copa CM760 13:20 → 17:08 **$274** (CM400, CM132 and the red-eyes also $274; Avianca via Bogotá from $231). The table above is the earlier search for the old date.
+- **Rechecked for Day 35 (Google Flights):** Sky H2 5102 06:50 → 08:35 **$38** (H2 5104 11:55 $38, H2 5118 16:45 $36; LATAM from $47); Copa CM760 13:20 → 17:08 **$274** (CM400, CM132 and the red-eyes also $274; Avianca via Bogotá from $231). The table above is the earlier search for the old date.
 - **Recommended pair: Sky 06:50 → 08:35 + Copa CM760 13:20 → 17:08**, about **$312 total** ($326 earlier).
   - It leaves a **4 h 45 min self-transfer** at Lima.
   - If the Sky flight is late or cancelled, the later LATAM and Sky flights still reach Lima in time for **Copa CM132 at 16:40** (arriving 20:27), so there's a fallback without a Lima night.
 - **Option for a later start:** JetSMART 08:17 → 09:55 + CM760 gives a 3 h 25 min gap ($338).
 - **Lima night: not worth it.** The same-day pair has a 4.75 h buffer, and staying over would cost a Panama night.
-- **The Copa red-eyes** (CM338 02:15 → 05:53 on Day 53, after an evening AQP → LIM on Day 52): you'd save a bed but lose sleep and a Panama evening. Not recommended.
-- **Single ticket AQP → PTY:** Google only sells **LATAM + Aeroméxico via Lima and Mexico City at $1,414** (leaves 19:35, arrives Day 53 13:31), which isn't reasonable.
+- **The Copa red-eyes** (CM338 02:15 → 05:53 on Day 35, after an evening AQP → LIM on Day 29): you'd save a bed but lose sleep and a Panama evening. Not recommended.
+- **Single ticket AQP → PTY:** Google only sells **LATAM + Aeroméxico via Lima and Mexico City at $1,414** (leaves 19:35, arrives Day 35 13:31), which isn't reasonable.
   - Copa and Avianca don't fly from Arequipa.
   - From Lima, Avianca via Bogotá ($254) saves only $20 over Copa's nonstop ($274) and takes 7–8 h instead of 3 h 48 min.
   - So: two tickets, with Copa nonstop LIM → PTY.
-- **Calendar check (Google Flights GetCalendarPicker, live):** LIM → PTY is a flat $254 on every day checked (up to Day 61), so moving the date saves nothing. AQP → LIM was $47 on most days checked versus $52–62 on one. Earlier: $36–38 on Day 53, from $39 on Day 52.
+- **Calendar check (Google Flights GetCalendarPicker, live):** LIM → PTY is a flat $254 on every day checked (up to Day 46), so moving the date saves nothing. AQP → LIM was $47 on most days checked versus $52–62 on one. Earlier: $36–38 on Day 35, from $39 on Day 29.
 - **Bags:** Sky and JetSMART's cheapest fares are a personal item only; a cabin bag is ≈ $15–30 extra. The Copa economy-basic bag allowance isn't checked yet; read it before buying.
 - **Lima self-transfer (new [Jorge Chávez](https://www.google.com/maps?ftid=0x9105cc3d52f51e01:0x1f75ae97fb12652c) terminal):** you arrive domestic, exit landside, check in at Copa (the counter usually closes 60 min before departure), then exit immigration (no exit tax; it's in the fare).
 
 **Panama entry** (the Tica Bus migration page; the CDC page for yellow fever):
 - passport valid ≥3 months;
-- **proof of onward travel** (carry the GUA → SEA Day 88 itinerary; a refundable onward bus ticket is the safest add-on);
+- **proof of onward travel** (carry the GUA → SEA Day 66 itinerary; a refundable onward bus ticket is the safest add-on);
 - **solvency ≥ $500–1,000** (a card or bank statement);
 - **yellow-fever card, required because you arrive from Peru.** Copa may check all of this at check-in in Lima.
 
@@ -113,11 +113,11 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Route | Arrive Panama | Cash | Points | Catch |
 |---|---|---|---|---|---|
-| **A. Cash, same day** (current plan) | Sky 06:50 → Lima 08:35, then Copa CM760 13:20 → PTY 17:08 | Day 53 17:08 | ≈ $312 | — | **Two separate tickets** (no single-ticket option exists; the only one is via Mexico City, $1,402). The 4 h 45 gap protects you; Copa won't rebook you if Sky is late |
-| **B. Points, Lima night** | LATAM Arequipa → Lima Day 52 afternoon (✅ LA2108 12:40 $47 earlier), Tupac airport hostel ($9.90), then Copa CM400 10:30 → 14:18 on United miles. Or the 02:15 red-eye and no bed | Day 53 14:18 (red-eye ≈ 06:00) | ≈ $90 | 17,500 + $31.49 | One Arequipa night instead of two |
-| **C. Overland + points** | Night bus Arequipa → Ica, **Huacachina** + **Paracas** (Ballestas), bus to Lima, then Copa CM400 Day 56 on miles | Day 56 14:18 | ≈ $185 incl. beds and tours | 17,500 + $31.49 | +3 days (home ≈ Day 91), and the Panama and Costa Rica stops move 3 days later against Carnaval (Days 59–62), so Panama needs re-planning. Details: [Huacachina + Paracas guide](huacachina-paracas.md) |
+| **A. Cash, same day** (current plan) | Sky 06:50 → Lima 08:35, then Copa CM760 13:20 → PTY 17:08 | Day 35 17:08 | ≈ $312 | — | **Two separate tickets** (no single-ticket option exists; the only one is via Mexico City, $1,402). The 4 h 45 gap protects you; Copa won't rebook you if Sky is late |
+| **B. Points, Lima night** | LATAM Arequipa → Lima Day 29 afternoon (✅ LA2108 12:40 $47 earlier), Tupac airport hostel ($9.90), then Copa CM400 10:30 → 14:18 on United miles. Or the 02:15 red-eye and no bed | Day 35 14:18 (red-eye ≈ 06:00) | ≈ $90 | 17,500 + $31.49 | One Arequipa night instead of two |
+| **C. Overland + points** | Night bus Arequipa → Ica, **Huacachina** + **Paracas** (Ballestas), bus to Lima, then Copa CM400 Day 38 on miles | Day 38 14:18 | ≈ $185 incl. beds and tours | 17,500 + $31.49 | +3 days (home ≈ Day 91), and the Panama and Costa Rica stops move 3 days later against Carnaval (Days 41–46), so Panama needs re-planning. Details: [Huacachina + Paracas guide](huacachina-paracas.md) |
 
-Aeroplan (checked in the signed-in aircanada.com tab) prices the same Copa seats at **20,000 + CA$85 (≈ US$61)** in economy and 40,000 in business, so it's dearer than United (17,500 + $31.49). The Aeroplan balance is 600, so it would also need a transfer. **LifeMiles:** Avianca via Bogotá at 12,730 + $36.49, confirmed for **Day 49 only**; the pages saved for the other dates turned out to hold Day 49 data. Its Copa ("Star Alliance") tab is unchecked; see the points table below. LifeMiles points come from Amex MR, Capital One or Citi, not Chase.
+Aeroplan (checked in the signed-in aircanada.com tab) prices the same Copa seats at **20,000 + CA$85 (≈ US$61)** in economy and 40,000 in business, so it's dearer than United (17,500 + $31.49). The Aeroplan balance is 600, so it would also need a transfer. **LifeMiles:** Avianca via Bogotá at 12,730 + $36.49, confirmed for **Day 30 only**; the pages saved for the other dates turned out to hold Day 30 data. Its Copa ("Star Alliance") tab is unchecked; see the points table below. LifeMiles points come from Amex MR, Capital One or Citi, not Chase.
 
 </details>
 
@@ -125,19 +125,19 @@ Aeroplan (checked in the signed-in aircanada.com tab) prices the same Copa seats
 
 | Program (transfer from) | Departs Lima → arrives Panama | Flights | Miles + tax | Dates seen |
 |---|---|---|---|---|
-| **LifeMiles** (Amex MR, Capital One), default Avianca view | **01:50** → 09:10 (7 h 20) | AV48 LIM–BOG 01:50 → 05:05, AV58 BOG–PTY 07:15 → 09:10 | **12,730 + $36.49** (business 29,710) | Day 49 |
-| LifeMiles | **02:55** → 09:10 (6 h 15) | AV96 LIM–BOG 02:55 → 06:05, AV58 07:15 → 09:10 | 12,730 + $36.49 | Day 49 |
-| LifeMiles | **17:55** → 01:20 next day (7 h 25) | AV140 LIM–BOG 17:55 → 21:10, AV40 BOG–PTY 23:35 → 01:20 | 12,730 + $36.49 | Day 49 |
-| **United** (Chase UR) | **02:15** → 05:53 nonstop | Copa CM338 | 17,500 + $31.49 | Days 49–53 |
-| United | **02:35** → 06:13 nonstop | Copa CM264 | 17,500 + $31.49 | Days 49–53 |
-| United | **10:30** → 14:18 nonstop | Copa CM400 | 17,500 + $31.49 | Days 49–53 |
-| United | **16:40** → 20:27 nonstop | Copa CM132 | 17,500 + $31.49 | Day 52 only (40,000 on the other days) |
-| United | 13:20 → 17:08 nonstop (the cash pick) | Copa CM760 | 40,000 (no saver) | Days 49–53 |
-| **Aeroplan** (Chase UR, Amex MR) | 02:15 → 05:53 nonstop | Copa CM338 | 20,000 + CA$85 (≈ US$61) | Day 49 (calendar: 20k lowest Days 47–51) |
+| **LifeMiles** (Amex MR, Capital One), default Avianca view | **01:50** → 09:10 (7 h 20) | AV48 LIM–BOG 01:50 → 05:05, AV58 BOG–PTY 07:15 → 09:10 | **12,730 + $36.49** (business 29,710) | Day 30 |
+| LifeMiles | **02:55** → 09:10 (6 h 15) | AV96 LIM–BOG 02:55 → 06:05, AV58 07:15 → 09:10 | 12,730 + $36.49 | Day 30 |
+| LifeMiles | **17:55** → 01:20 next day (7 h 25) | AV140 LIM–BOG 17:55 → 21:10, AV40 BOG–PTY 23:35 → 01:20 | 12,730 + $36.49 | Day 30 |
+| **United** (Chase UR) | **02:15** → 05:53 nonstop | Copa CM338 | 17,500 + $31.49 | Days 30–35 |
+| United | **02:35** → 06:13 nonstop | Copa CM264 | 17,500 + $31.49 | Days 30–35 |
+| United | **10:30** → 14:18 nonstop | Copa CM400 | 17,500 + $31.49 | Days 30–35 |
+| United | **16:40** → 20:27 nonstop | Copa CM132 | 17,500 + $31.49 | Day 29 only (40,000 on the other days) |
+| United | 13:20 → 17:08 nonstop (the cash pick) | Copa CM760 | 40,000 (no saver) | Days 30–35 |
+| **Aeroplan** (Chase UR, Amex MR) | 02:15 → 05:53 nonstop | Copa CM338 | 20,000 + CA$85 (≈ US$61) | Day 30 (calendar: 20k lowest Days 25–28) |
 | LifeMiles, Star Alliance tab (Copa nonstops) | — | — | not checked yet | — |
 
-- **Cheapest in miles:** LifeMiles on Avianca via Bogotá, 12,730 + $36.49. It's slower (6–7½ h) and only seen for Day 49 so far.
-- **A same-day points route for option B:** Sky 06:50 Arequipa → Lima 08:35, then the **LifeMiles AV140 17:55** via Bogotá, arriving 01:20. That's a 9 h 20 gap, so it's safe on separate tickets with no Lima night, but it lands after midnight. It needs re-checking for Day 53.
+- **Cheapest in miles:** LifeMiles on Avianca via Bogotá, 12,730 + $36.49. It's slower (6–7½ h) and only seen for Day 30 so far.
+- **A same-day points route for option B:** Sky 06:50 Arequipa → Lima 08:35, then the **LifeMiles AV140 17:55** via Bogotá, arriving 01:20. That's a 9 h 20 gap, so it's safe on separate tickets with no Lima night, but it lands after midnight. It needs re-checking for Day 35.
 - **Fastest on points:** the Copa nonstops on United (17,500).
 - **Transfer bonuses (Frequent Miler tracker):**
   - Nothing running to LifeMiles, United, Aeroplan or Alaska.
@@ -146,17 +146,17 @@ Aeroplan (checked in the signed-in aircanada.com tab) prices the same Copa seats
   - Transfers to LifeMiles (Amex, Capital One, Citi) and United/Aeroplan (Chase) post instantly, so wait for a bonus and transfer when booking.
 - **Your balances are low**, so a transfer is needed either way: LifeMiles 0, Aeroplan 600.
 - **Searches:**
-  - [LifeMiles (signed in; opens the search form, then click the Recently searched card)](https://www.lifemiles.com/fly/find?from=LIM&to=PTY&date=2027-01-31&cabin=1&adults=1&children=0&infants=0&oneWay=true)
-  - [United](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-01-31&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A)
-  - [Aeroplan](https://www.aircanada.com/aeroplan/redeem/availability/outbound?org0=LIM&dest0=PTY&departureDate0=2027-01-31&ADT=1&YTH=0&CHD=0&INF=0&INS=0&lang=en-CA&tripType=O&marketCode=INT)
+  - [LifeMiles (signed in; opens the search form, then click the Recently searched card)](https://www.lifemiles.com/fly/find?from=LIM&to=PTY&date=2027-01-13&cabin=1&adults=1&children=0&infants=0&oneWay=true)
+  - [United](https://www.united.com/en/us/fsr/choose-flights?f=LIM&t=PTY&d=2027-01-13&tt=1&at=1&sc=7&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=A)
+  - [Aeroplan](https://www.aircanada.com/aeroplan/redeem/availability/outbound?org0=LIM&dest0=PTY&departureDate0=2027-01-13&ADT=1&YTH=0&CHD=0&INF=0&INS=0&lang=en-CA&tripType=O&marketCode=INT)
 
-No award exists from Arequipa itself. Checked: United/Star (0 results; Copa and Avianca don't serve AQP), Alaska (0), Delta ("no results"); LATAM doesn't fly to Panama. United shows the Copa 17,500 saver on CM400, CM338, CM264 and (on Day 52) CM132; CM760 13:20 is 40,000.
+No award exists from Arequipa itself. Checked: United/Star (0 results; Copa and Avianca don't serve AQP), Alaska (0), Delta ("no results"); LATAM doesn't fly to Panama. United shows the Copa 17,500 saver on CM400, CM338, CM264 and (on Day 29) CM132; CM760 13:20 is 40,000.
 
 **Points option (checked on united.com).** Copa LIM → PTY is bookable with **United MileagePlus (Chase UR 1:1): 17,500 miles + $31.49** at saver.
-- Saver space on Day 50 is on **CM400 10:30 → 14:18** and on the red-eyes **CM338 02:15 → 05:53** and **CM264 02:35 → 06:13**. The same pattern held on Day 51, and United showed these savers across Days 49–53, so Day 53 was covered (not rechecked).
+- Saver space on Day 31 is on **CM400 10:30 → 14:18** and on the red-eyes **CM338 02:15 → 05:53** and **CM264 02:35 → 06:13**. The same pattern held on Day 28, and United showed these savers across Days 30–35, so Day 35 was covered (not rechecked).
 - The cash pick, **CM760 13:20**, is only at Standard (40,000), and business saver is 45,000 (737 recliners).
 - Arequipa → Lima has no partner award, so it stays cash ($37–52).
-- **The catch:** CM400 leaves **1 h 55 after Sky lands** on a separate ticket. Copa check-in closes 60 min before, so a late Sky flight costs the award. The safe ways are an afternoon AQP → LIM on Day 52 (LATAM ≈ $47) with either a Lima night before CM400 or the 02:15 red-eye. Both cost an Arequipa night.
+- **The catch:** CM400 leaves **1 h 55 after Sky lands** on a separate ticket. Copa check-in closes 60 min before, so a late Sky flight costs the award. The safe ways are an afternoon AQP → LIM on Day 29 (LATAM ≈ $47) with either a Lima night before CM400 or the 02:15 red-eye. Both cost an Arequipa night.
 - **Value:** it saves ≈ $243 for 17,500 miles (≈ 1.4¢ a mile), which is fair but not a sweet spot. LifeMiles and Aeroplan are compared in the points table above.
 
 </details>
@@ -185,14 +185,14 @@ Live-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed
 - **Avoid: [Viajero Casco Viejo](https://www.google.com/maps?ftid=0x8faca930dfb3a3b1:0x3df0efcdc40bff1f).** It has the best location, but it's a party hostel (rooftop bar and pool; "party from 5 PM until late", Nov 2026 reviews; $63.80 for 2 nights).
 
 ### Private alt (location first): Greg's Place in Albrook
-- **Best fit:** queen room, shared bath on Day 53 → 54 ($53); only the queen room with garden view is left for Day 55 → 56 ($61) · **US$114 for 2 nights** · Booking (✅ checked for the earlier plan's Carnaval-weekend nights, so re-price; $92 and $76 before that). Location 9.4, score 9.2, 54 reviews, **1 review below 7 (2%)**.
+- **Best fit:** queen room, shared bath on Day 35 → 36 ($53); only the queen room with garden view is left for Day 37 → 38 ($61) · **US$114 for 2 nights** · Booking (✅ checked for the earlier plan's Carnaval-weekend nights, so re-price; $92 and $76 before that). Location 9.4, score 9.2, 54 reviews, **1 review below 7 (2%)**.
 - It's **1.3 km from the [Albrook bus terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) and [Albrook airport (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388)**, ideal for the 07:15 flight to David.
 - [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) itself is $145+/night: [Las Clementinas](https://www.google.com/maps?ftid=0x8faca8cac2472479:0x280a02ad822f814e) suite $310 for 2 nights (location 9.5, 594 reviews, 5% below 7); [Hotel San Felipe](https://www.google.com/maps?ftid=0x8faca924143fdbf9:0x5d7f57be021a47a0) $350 (location 9.7, 1,187 reviews, 6% below 7).
 - Self-catering studios in the "zona turística" ([El Cangrejo](https://www.google.com/maps?ftid=0x8faca8fac2c0d2ed:0xd6056b5afc110f6b)) cost ≈ $150 for 2 nights, but the one that met the location score has 14% bad reviews, so I'm not recommending it.
 
 ## 🌳 Things to do (free and outdoors first)
 
-The Day 53 evening, the Day 55 afternoon after San Blas, and the Day 56 morning if you take the later flight.
+The Day 35 evening, the Day 37 afternoon after San Blas, and the Day 38 morning if you take the later flight.
 
 <table>
 <tr>
@@ -209,7 +209,7 @@ The Day 53 evening, the Day 55 afternoon after San Blas, and the Day 56 morning 
 </tr>
 </table>
 
-- **[Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) → [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) walk/bike** (free, ≈ 4–5 km along the bay): the [Paseo Esteban Huertas](https://www.google.com/maps?ftid=0x8facaf33672b4595:0x58b0279729701266) sea wall, [Plaza de Francia](https://www.google.com/maps?ftid=0x8facaf3482c1021d:0x2ebf4e48351e5242), [Plaza Herrera](https://www.google.com/maps?ftid=0x8facaf354918a8a5:0x8cc2d6c759f85647), [Plaza de la Independencia](https://www.google.com/maps?ftid=0x8faca8cb2be7a6e3:0x7fc9849fd1f32c26). Go at sunset on Day 53 or Day 55 (the Carnaval site from Day 59; see Good to know). Skip the church interiors.
+- **[Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) → [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) walk/bike** (free, ≈ 4–5 km along the bay): the [Paseo Esteban Huertas](https://www.google.com/maps?ftid=0x8facaf33672b4595:0x58b0279729701266) sea wall, [Plaza de Francia](https://www.google.com/maps?ftid=0x8facaf3482c1021d:0x2ebf4e48351e5242), [Plaza Herrera](https://www.google.com/maps?ftid=0x8facaf354918a8a5:0x8cc2d6c759f85647), [Plaza de la Independencia](https://www.google.com/maps?ftid=0x8faca8cb2be7a6e3:0x7fc9849fd1f32c26). Go at sunset on Day 35 or Day 37 (the Carnaval site from Day 41; see Good to know). Skip the church interiors.
 - **[Cerro Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e)** (free; [AllTrails](https://www.alltrails.com/trail/panama/panama-city/cerro-ancon)): a paved path from [Quarry Heights](https://www.google.com/maps?ftid=0x8faca8ad018a0333:0xaf901ea1d3cf190f) to the 199 m summit with the giant flag, ≈ 45 min up. Go at 07:00 for sloths, toucans and the city/canal view.
 - **Canal, free version:** the **[Pedro Miguel Locks](https://www.google.com/maps?ftid=0x8faca70c59a5311b:0x1e3bce20d6276b19) viewpoint** on the Gamboa road (LP), with ships mostly after 14:00.
 - **Canal, paid: [Miraflores Visitor Center](https://www.google.com/maps?ftid=0x8faca64d2e394c67:0xee8df7af5f1d4546), ✅ visitcanaldepanama.com.**
@@ -241,15 +241,15 @@ Panama is pricey, so use the hostel kitchen for breakfast and dinner. Prices are
 - **Supermarkets** near the hostels: Super 99, Riba Smith.
 
 ## ℹ️ Good to know
-- **🎭 Carnaval is Days 59–62** (Ash Wednesday is Day 63), after this stay: you've left the city before the exodus day (Day 58).
+- **🎭 Carnaval is Days 41–46** (Ash Wednesday is Day 46), after this stay: you've left the city before the exodus day (Day 40).
   - In 2026 the city festival ("Volumen Caribe") took over the **[Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) I and Av. Balboa**: a main stage and stalls from 10:00 every day, culecos (water-truck soakings), and drinks sold until 03:00 (La Prensa, Feb 2026). The 2027 layout isn't published yet (≈).
   - So during Carnaval the bayside walk runs through a street party (the stage may already be going up on your days, ≈): carry little, expect to get wet by day, and use the [Cinta Costera](https://www.google.com/maps?ftid=0x8faca8c4b805dbe7:0xa9483c1626ca4251) III / [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0) end if it's packed.
   - During Carnaval, government offices close and some shops and fondas shut on its Monday and Tuesday (≈); that doesn't touch this stay.
-  - The exodus out of the city starts on Day 58; you fly west on Day 56, two days before it (see [Boquete](boquete.md)).
+  - The exodus out of the city starts on Day 40; you fly west on Day 38, two days before it (see [Boquete](boquete.md)).
 - ⚠️ Don't walk alone at night in **[El Chorrillo](https://www.google.com/maps?ftid=0x8facaf4c47e7b8e5:0xbfdcc2b28d140d63) or [Curundú](https://www.google.com/maps?ftid=0x8faca894847dde9d:0x1a16a661bd11491)** (beside [Casco Viejo](https://www.google.com/maps?ftid=0x8facaf34d057db0d:0xc8f8020e0c973cd0)).
 - **USD** is the currency.
 
-## ✈️ Leaving: Albrook → David, Day 56
+## ✈️ Leaving: Albrook → David, Day 38
 
 - **Air Panama 7P670, [Albrook (PAC)](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) 07:15 → [David (DAV)](https://www.google.com/maps?ftid=0x8fa577cace9b2da9:0xc39bd718b7c1ddb2) 08:00** (✅ Air Panama's own timetable: Mon–Sat; also 7P970 16:15 → 17:00), **$67** (Google Flights), then the Boquete bus. Full details, the bus alternative and the 🎭 Carnaval backups are in the [Boquete guide](boquete.md).
 - [PAC](https://www.google.com/maps?ftid=0x8faca8a1cbb2f85b:0x111d1d322af8388) is 1.3 km from [Greg's Place](https://www.google.com/maps?ftid=0x8faca94045920d97:0x3ba8f71db100ad63); from [Bella Vista](https://www.google.com/maps?ftid=0x8faca8faf47a2e87:0x4ba888713d40dc28) it's ≈ $6–10 by Uber.

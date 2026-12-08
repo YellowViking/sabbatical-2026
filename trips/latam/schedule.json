@@ -1,5 +1,5 @@
 {
- "_doc": "Single source of truth for the v7 trip days (mountain route). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Single source of truth for the v7 trip days (mainstream route M, decided 8 Dec 2026). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2026-12-10",
  "trip_day_1": "2026-12-10",
  "stays": [
@@ -14,58 +14,16 @@
    "nights": 3
   },
   {
-   "id": "cajon",
-   "guide": "cajon-del-maipo",
-   "nights": 3
-  },
-  {
-   "id": "uspallata",
-   "guide": "uspallata-aconcagua",
+   "id": "santiago-2",
+   "guide": "santiago",
    "nights": 3,
-   "kind": "bus over Paso Cristo Redentor on arrival"
-  },
-  {
-   "id": "potrerillos",
-   "guide": "potrerillos",
-   "nights": 4,
-   "label": "Christmas"
-  },
-  {
-   "id": "bus-mendoza-tucuman",
-   "guide": "potrerillos",
-   "nights": 1,
-   "kind": "night bus Mendoza → Tucumán, then on to Cafayate"
-  },
-  {
-   "id": "cafayate",
-   "guide": "cafayate",
-   "nights": 3
-  },
-  {
-   "id": "salta",
-   "guide": "salta",
-   "nights": 3,
-   "label": "New Year"
-  },
-  {
-   "id": "tilcara",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 3
-  },
-  {
-   "id": "iruya",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 2
-  },
-  {
-   "id": "purmamarca",
-   "guide": "quebrada-de-humahuaca",
-   "nights": 1
+   "kind": "back in Santiago; the Cajón del Maipo as a day tour"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
-   "nights": 4
+   "nights": 3,
+   "kind": "✈ JetSMART Santiago → Calama on arrival, then the shuttle"
   },
   {
    "id": "uyuni-tour",
@@ -75,22 +33,28 @@
   {
    "id": "potosi",
    "guide": "potosi",
-   "nights": 2
+   "nights": 2,
+   "label": "Christmas"
   },
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 4,
-   "kind": "+1 night: blockade buffer"
+   "nights": 4
   },
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 5,
-   "kind": "+1 blockade buffer, +1 for the Alasitas opening"
+   "nights": 4,
+   "label": "New Year",
+   "kind": "✈ BoA Sucre → La Paz on arrival"
   },
   {
    "id": "isla-del-sol",
+   "guide": "copacabana-isla-del-sol",
+   "nights": 1
+  },
+  {
+   "id": "copacabana",
    "guide": "copacabana-isla-del-sol",
    "nights": 1
   },
@@ -100,24 +64,33 @@
    "nights": 1
   },
   {
-   "id": "chivay",
-   "guide": "colca-canyon",
-   "nights": 1
-  },
-  {
-   "id": "sangalle",
-   "guide": "colca-canyon",
-   "nights": 1
-  },
-  {
    "id": "arequipa",
    "guide": "arequipa",
    "nights": 2
   },
   {
+   "id": "chivay",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek from Arequipa, night 1"
+  },
+  {
+   "id": "sangalle",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek, night 2: the Sangalle oasis"
+  },
+  {
+   "id": "arequipa-2",
+   "guide": "arequipa",
+   "nights": 3,
+   "kind": "spare days: blockade buffer"
+  },
+  {
    "id": "panama-city",
    "guide": "panama-city",
-   "nights": 1
+   "nights": 1,
+   "kind": "✈ Arequipa → Lima → Panama City on arrival"
   },
   {
    "id": "san-blas",
@@ -132,22 +105,25 @@
   {
    "id": "boquete",
    "guide": "boquete",
-   "nights": 4
+   "nights": 4,
+   "kind": "✈ Air Panama → David on arrival"
   },
   {
-   "id": "san-gerardo",
-   "guide": "san-gerardo-de-rivas",
-   "nights": 4
+   "id": "san-jose",
+   "guide": "la-fortuna",
+   "nights": 1,
+   "kind": "Tracopa David → San José on arrival"
   },
   {
-   "id": "dota",
-   "guide": "san-gerardo-de-dota",
-   "nights": 2
+   "id": "la-fortuna",
+   "guide": "la-fortuna",
+   "nights": 3
   },
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 3
+   "nights": 3,
+   "kind": "jeep-boat-jeep from La Fortuna on arrival"
   },
   {
    "id": "ometepe",
@@ -157,28 +133,18 @@
   {
    "id": "granada",
    "guide": "granada",
-   "nights": 1
-  },
-  {
-   "id": "miraflor",
-   "guide": "miraflor",
-   "nights": 2
-  },
-  {
-   "id": "esteli",
-   "guide": "esteli",
-   "nights": 2
+   "nights": 3
   },
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 1,
-   "kind": "one night for the 03:30 shuttle to Antigua"
+   "nights": 2,
+   "kind": "the 03:30 shuttle to Antigua on the last morning"
   },
   {
    "id": "antigua",
    "guide": "acatenango",
-   "nights": 2
+   "nights": 3
   },
   {
    "id": "acatenango",
@@ -187,20 +153,9 @@
    "kind": "volcano overnight"
   },
   {
-   "id": "xela",
-   "guide": "xela-atitlan-trek",
-   "nights": 2
-  },
-  {
-   "id": "xela-trek",
-   "guide": "xela-atitlan-trek",
-   "nights": 2,
-   "kind": "trek homestays"
-  },
-  {
    "id": "atitlan",
    "guide": "lake-atitlan",
-   "nights": 2
+   "nights": 4
   },
   {
    "id": "red-eye",
@@ -222,13 +177,13 @@
   },
   {
    "guide": "somoto",
-   "anchor": "esteli",
-   "note": "Day 2 of the Estelí stay (in the plan since 27 Nov)"
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
   },
   {
    "guide": "bocas-del-toro",
-   "anchor": "san-gerardo",
-   "note": "Chirripó fallback (user, 27 Nov): replaces San Gerardo if no permit"
+   "anchor": null,
+   "note": "M extra (not checked): the Caribbean crossing Boquete → Bocas → Sixaola → Puerto Viejo"
   },
   {
    "guide": "curitiba",
@@ -316,11 +271,6 @@
    "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
   },
   {
-   "guide": "la-fortuna",
-   "anchor": null,
-   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
-  },
-  {
    "guide": "rincon-de-la-vieja",
    "anchor": null,
    "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
@@ -352,8 +302,8 @@
   },
   {
    "guide": "mendoza",
-   "anchor": "potrerillos",
-   "note": "Christmas fallback: Manso Hostel if the Las Vegas cabin fails"
+   "anchor": null,
+   "note": "Overland alternative OM (Christmas base); Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
   },
   {
    "guide": "pucon",
@@ -374,6 +324,61 @@
    "guide": "utila",
    "anchor": null,
    "note": "Honduras, strictly optional"
+  },
+  {
+   "guide": "cajon-del-maipo",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "uspallata-aconcagua",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "potrerillos",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "cafayate",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "salta",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "quebrada-de-humahuaca",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "san-gerardo-de-rivas",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "san-gerardo-de-dota",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "miraflor",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "esteli",
+   "anchor": null,
+   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "xela-atitlan-trek",
+   "anchor": null,
+   "note": "M extra: Xela + the 3-day trek to Atitlán (+≈ 4 days); Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
   }
  ],
  "fixed_events": [
@@ -396,10 +401,6 @@
   {
    "date": "2027-01-22",
    "label": "🇧🇴 Día del Estado Plurinacional (holiday)"
-  },
-  {
-   "date": "2027-01-24",
-   "label": "Alasitas fair opens (La Paz)"
   },
   {
    "date": "2027-02-05",
