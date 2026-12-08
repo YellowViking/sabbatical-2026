@@ -57,10 +57,11 @@ Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabb
 Every stop has its own guide in [`guides/`](guides/) (→ column), with a **Book** table at the top: dates and 1 adult are pre-filled in every link. Where a guide's header disagrees with this table on nights or days, this table and schedule.json win.
 
 ## On Google Maps
-The saved lists were tagged in early December for **the previous (mountain) route**, so some of its beds are still ⭐ Starred and M's new picks aren't saved yet. Google is currently blocking automated calls from home, so the lists will be re-tagged for M later. The conventions stay the same:
+The saved lists were tagged in early December for **the previous (mountain) route**, so some of its beds are still ⭐ Starred and M's new picks aren't saved yet. Re-tagged for M so far: the 🚉 transit stops and the beds of Santiago, Valparaíso, San José and Ometepe; the other stops' beds still need it. The conventions stay the same:
 - **Beds:** each night's pick is ⭐ **Starred**. Backups and private alternatives are in **🛏️ Beds – LatAm backups**.
 - **Sights:** in **Want to go**. **Food:** in **Restaurants**. **Drinking places:** in **Craft beer 🍺**.
 - **Hikes, walks and bike routes:** in **🥾 Hikes – LatAm**, **🚶 Walks – LatAm** and **🚲 Bike – LatAm**.
+- **Getting around:** the airports, bus terminals, metro and Merval stations, piers and border posts the plan uses are in **🚉 Transit – LatAm**, each with a note giving the trip day and what to catch there (route M).
 - **Dropped stops:** their places stay in the lists, with notes starting "Not on the v7 route ·".
 
 ## Getting to the beds
