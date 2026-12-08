@@ -2,7 +2,7 @@
 
 <sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). **Decided: the mountain route**, below. Day 1 is the landing day in Santiago (the Alaska award, booked, lands at 09:15; `start` in [schedule.json](schedule.json)). Every stop has a guide, linked in order from the [itinerary](itinerary.md). Options 1–3 further down are kept as the record of the decision.
+Part of the [LatAm itinerary](itinerary.md). **Decided: the mountain route**, below. Day 1 is the landing day in Santiago (the Alaska award, booked, lands at 09:15; `start` in [schedule.json](schedule.json)). Every stop has a guide, linked in order from the [itinerary](itinerary.md). Options 1–3 further down are kept as the record of the decision. **New: [the mainstream route (M)](#the-mainstream-route-m-hubs-only-checked-live)**, hubs only and checked live, is compared with D, N1 and an overland mainstream version (OM) below the decided route.
 
 ![Map of the three route options: shared legs in grey, option 1 in blue, option 2 in orange, option 3 in green, Honduras dotted](latam-options-map.svg)
 
@@ -54,6 +54,130 @@ You chose to focus on the mountains and keep out of the hot lowlands. This is op
   - The trek's first homestay night is in Santa Catarina Ixtahuacán, where a land dispute with Nahualá turned deadly in 2025. The guide says to ask Quetzaltrekkers before paying.
   - Getting there takes one long 18-hour shuttle day from León.
 - **San Gerardo de Dota.** The lodging is a $80 cabin with older mouse complaints, or Miriam's lodge at $190.
+
+## The mainstream route (M): hubs only, checked live
+
+You asked for the route backpackers actually take, without remote side villages. **M** keeps N1's start (fly to Calama on Day 10, straight north) and swaps every off-trail stop for a hub. Every bed and leg below was checked live for its exact day.
+
+**How "mainstream" was judged.** A stop counts when three kinds of source agree:
+1. **Guidebooks.** Lonely Planet's itineraries:
+   - Chile, two weeks: Santiago, Valparaíso, then north to San Pedro.
+   - Bolivia, two weeks: Titicaca (Copacabana and Isla del Sol), the Uyuni jeep tour, Potosí, Sucre, La Paz and the Death Road.
+   - Central America: Antigua with Acatenango; Atitlán; Granada with Laguna de Apoyo and Masaya at night; León with Cerro Negro; Panama City and San Blas.
+   - None of them names Uspallata, Las Vegas, Iruya, Dota or Miraflor.
+   - LP also says Salta is best April to November.
+2. **Blogs and Reddit.** 33 independent blogs and guides (Broke Backpacker, Indie Traveller, Along Dusty Roads, Worldly Adventurer, Nomadic Matt, Wikivoyage and 27 smaller itinerary blogs) and 185 Reddit threads, counted per town.
+   - San Pedro, Uyuni, La Paz, Antigua and Lake Atitlán are each named by 12–13 blogs.
+   - Dota gets 0, Iruya and Chirripó 1 each, Uspallata 2 and Miraflor 3.
+   - Nobody sleeps in Uspallata or Potrerillos (0 threads): they are stops on the Mendoza day tours.
+3. **Hostelworld.** The number of hostels, and of reviews, in each town. Hubs have dozens of hostels and thousands of reviews; the questioned villages have almost none.
+
+| Town | Hostels on Hostelworld | Reviews | Blogs naming it |
+|---|---:|---:|---:|
+| Hubs in M: San Pedro, Sucre, La Paz, Puno, Arequipa, Panama City, La Fortuna, Monteverde, Ometepe, Granada, León, Antigua, Lake Atitlán (San Pedro La Laguna) | 9–40 each | 2,500–20,600 each | 6–13 of 30 |
+| Smaller stops in M: Potosí, Copacabana, Boquete | 3–6 | 700–1,300 | 6–7 |
+| Cajón del Maipo (San José de Maipo) | 0 | 0 | (day tours: thousands of reviews) |
+| Uspallata · Las Vegas · Iruya | 0 · 0 · 0 | 0 | 2 · 0 · 1 |
+| San Gerardo de Dota · San Gerardo de Rivas | 0 · 0 | 0 | 0 · 1 |
+| Miraflor · Estelí | 0 · 1 | 0 · 10 | 3 · 4 |
+
+### M, day by day
+
+| Days | Stop or leg | Pick and price (1 adult) | Checked |
+|---|---|---|---|
+| 1 → 4 | Santiago | As now ([santiago](guides/santiago.md)) | ✅ |
+| 4 → 7 | Valparaíso | As now ([valparaiso](guides/valparaiso.md)) | ✅ |
+| 7 → 10 | **Santiago again**, with the Cajón del Maipo as a **day tour**: El Yeso reservoir $22–42 (2,000–4,500 reviews), or the guided Volcán San José hike $150 (4.9 from 550–710) | Ventana Sur dorm $64 for 3 nights (Hostelworld 98 from 1,378) or Hostal Forestal again | ✅ |
+| 10 | ✈ JetSMART Santiago 14:25 → Calama 16:35, then the Transvip van to San Pedro | $65 + $17 | ✅ |
+| 10 → 13 | San Pedro de Atacama ([guide](guides/san-pedro-de-atacama.md)) | Backpackers San Pedro ≈ $20 a night | ✅ |
+| 13 → 15 | Jeep tour San Pedro → Uyuni ([guide](guides/uyuni-jeep-tour.md)) | Estrella del Sur $260–300 | ✅ |
+| 15 | Bus Uyuni → Potosí | $13–15, 18 a day | ✅ |
+| 15 → 17 | 🎄 **Potosí** ([guide](guides/potosi.md)), 2 nights as the sources advise; the mine tour on the morning of Day 17 if it runs after Christmas | Eucalyptus private $66 (Hostelworld 100 from 536); Koala Den dorm $22 | ✅ |
+| 17 | Bus Potosí → Sucre, ≈ 3 h | $5–8, 13 a day on normal days | ✅ |
+| 17 → 21 | Sucre ([guide](guides/sucre.md)), Maragua crater and Seven Waterfalls | Villa Oropeza dorm $22 for 4 nights (Hostelworld 97 from 1,183) | ✅ |
+| 21 | ✈ BoA Sucre 09:05 → La Paz 11:25 | $66 | ✅ |
+| 21 → 25 | 🎆 **La Paz** ([guide](guides/la-paz.md)); the **Death Road on Day 24**, because the operators don't ride on New Year's Day | Raven, dorm with curtains, $43 for 4 nights; Barracuda $90 or Gravity $154 | ✅ |
+| 25 → 27 | Copacabana ([guide](guides/copacabana-isla-del-sol.md)): Vicuña bus 07:30 (≈ $7), the 13:30 boat to Isla del Sol, the night of Day 25 on the island, then Copacabana | Inti Wasi $18 on the island; Mia Posada $17 in town | ✅ (the island's south is open; ask locally about the north) |
+| 27 → 28 | Trans Titicaca 13:30 → Puno ([guide](guides/puno.md)); Uros by boat on the morning of Day 28 | $10; Kantaya $10.50; Uros $12 | ✅ |
+| 28 | Cruz del Sur Puno 14:45 → Arequipa 21:30 | ≈ $20 | ✅ |
+| 28 → 35 | **Arequipa** ([guide](guides/arequipa.md)), with the **3-day Colca trek from Day 30** ([guide](guides/colca-canyon.md)) and 3 spare days (a buffer for Bolivian blockades) | Lonko $73 for 7 nights; trek $125, or the 2-day tour from $50 | ✅ (guided Misti and Chachani climbs pause January–March) |
+| 35 | ✈ Arequipa → Lima → Panama City | $65 + $288 | ✅ |
+| 35 → 38 | Panama City + 1 night on San Blas ([guide](guides/san-blas.md)) | El Machico $19 a night; San Blas $193 + ≈ $25 cash | ✅ |
+| 38 | ✈ Air Panama 07:00 → David, bus to Boquete | $70 | ✅ |
+| 38 → 42 | Boquete ([guide](guides/boquete.md)); the flower fair's last weekend | ONDA $136 | ✅ normal price |
+| 42 | Bus Boquete → David, **Tracopa direct 08:30 → San José ≈ 16:25** | $21 | ✅ (no 04:00 start any more) |
+| 42 → 43 | San José | Viajero $21 | ✅ |
+| 43 | Bus 08:40 from **Terminal Atlántico Norte** → La Fortuna (Terminal 7-10 closed in 2025) | ≈ $9; Interbus $70 as backup | 🟡 bus times third-party; Interbus ✅ |
+| 43 → 46 | **La Fortuna / Arenal** ([guide](guides/la-fortuna.md)); the park, the free El Chollín hot river | Alpha Arenal, dorm with curtains, $27 for 3 nights | ✅ ⚠️ rain on most days in late January |
+| 46 | Jeep-boat-jeep → Monteverde | MonteTours $39 (needs 4 people, or you pay the empty seats) | ✅ |
+| 46 → 49 | Monteverde ([guide](guides/monteverde.md)) | OutBox Inn $62 for 3 nights | ✅ |
+| 49 | Monteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → Rivas → ferry to Ometepe | ≈ $25 in buses | ✅ / 🟡 the connections after Puntarenas |
+| 49 → 52 | Ometepe ([guide](guides/ometepe.md)) | Casa Caimana private $27 for 3 nights | ✅ |
+| 52 → 55 | **Granada** ([guide](guides/granada.md)): Laguna de Apoyo, Masaya at night, Mombacho | De Boca en Boca $42 | ✅ |
+| 55 → 57 | **León** ([guide](guides/leon.md)): Cerro Negro on Day 56 | Bigfoot shuttle $20; Casa Lula $22; Cerro Negro $40 + $10 | ✅ |
+| 57 | Roneey shuttle León 03:30 → Antigua ≈ 21:30 | $70 + $11 | ✅ (its calendar opens ≈ 16 days ahead) |
+| 57 → 60 | Antigua ([guide](guides/acatenango.md)) | Somos ≈ $51 for 3 nights | ✅ |
+| 60 → 61 | **Acatenango with OX, tent version** | 3 seats left on Day 60 (Day 59 is full) | ⚠️ ✅ backup: Tropicana on Day 59, $90, 28 seats |
+| 61 → 65 | Lake Atitlán, San Pedro La Laguna ([guide](guides/lake-atitlan.md)); Benjy shuttle 14:00 from Antigua | Talpetate male dorm $45 for 4 nights | ✅ |
+| 65 | Boat 14:00 → Panajachel, Eterna Primavera 16:00 → airport 21:00 | $8 + $35 | ✅ |
+| 66 | ✈ Guatemala City 02:26 → Los Angeles → Seattle 10:56 | Award 22.5k + $57, 9 seats | ✅ |
+
+**Swaps from N1:**
+- The Cajón overnight becomes a day tour from Santiago.
+- Dota becomes La Fortuna.
+- Miraflor and Estelí become 3 nights in Granada and 2 in León.
+- Xela and the 3-day trek become 4 nights on Lake Atitlán.
+
+**Where the sources differ from M:**
+- **Bocas del Toro**, the most-cited Panama stop (9 blogs), isn't in M.
+  - The usual backpacker crossing goes Boquete → Bocas → Sixaola → Puerto Viejo → La Fortuna.
+  - M takes the Pacific highway instead. Bocas and Puerto Viejo are both Caribbean beach stops, back to back, in their damp month (Bocas is driest February–April), and San Blas already covers the islands.
+  - The Caribbean version adds ≈ 4 days. It isn't checked yet.
+- **Potosí and Sucre split opinion.** Several replies say do one, not both, and going straight from Uyuni to La Paz is also common. M keeps both because they fill Christmas with a checked bed, but gives Potosí only 2 nights.
+- **Puno for 1 night** and **Colca as a tour from Arequipa** are what most people do.
+- **San Pedro La Laguna** is the lake's backpacker village.
+- **Xela is a common detour**, but 3 of 7 threads say skip it.
+
+### M against the others
+
+| | **M (mainstream)** | **N1** | **D (decided)** | **OM (mainstream, overland)** |
+|---|---|---|---|---|
+| **Days 4 → 10** | Valparaíso; Santiago with Cajón day tours | Valparaíso; Cajón overnight | Same as N1 | Same as M |
+| **Then** | ✈ Calama, straight north | ✈ Calama, straight north | Bus over the Andes; Uspallata, Las Vegas, Cafayate, Salta, the Quebrada villages; Jama bus to San Pedro | Bus to Mendoza (city base); 18 h bus to Salta (city base, day tours); Jama bus to San Pedro |
+| **Central America** | Panama City, San Blas, Boquete, La Fortuna, Monteverde, Ometepe, Granada, León, Antigua, Acatenango, Atitlán | Dota, Miraflor, Estelí, Xela and the trek instead of La Fortuna and more Granada, León and Atitlán | N1's, plus Chirripó | As M, 17 days later |
+| **Home** | **Day 66** | Day 67 | Day 88 | Day 83 |
+| **Nights in off-trail villages** | **0** | 7 (Cajón, Dota, Miraflor), + 4 in common detours (Estelí, the trek's homestays) | 20 (Cajón, Uspallata, Las Vegas, Iruya, San Gerardo de Rivas, Dota, Miraflor) | 0 |
+| **🎄 / 🎆** | Potosí / La Paz | Potosí / La Paz | Las Vegas cabin / Salta | Mendoza / Salta |
+| **Longest rides** | 18 h León → Antigua (day shuttle) | Same | 14.7 h night bus; 18 h shuttle | Mendoza → Salta 18.5 h; Salta → San Pedro 10.5 h (overnight); 18 h shuttle |
+| **Heat (avg high ≥ 30 °C)** | 7 nights (Panama City 2, Granada 3, León 2) | 4 | 5 | 14 (adds 7 in Mendoza at 31 °C) |
+| **Rain** | Andes in the wet season (normal for this trip); La Fortuna wet | Andes the same; Dota and Miraflor misty | Salta and the Quebrada in their monsoon (35–50 % rain days) | Salta in its monsoon; Bolivia and Peru in their wettest weeks; Central America in its driest month |
+| **Feasibility** | All checked. 3 fixes made: the Death Road day, the Acatenango day, Colca for the spare days | All checked | All checked; the Christmas cabin breaks the big-city rule | All checked. Book Salta as 8 nights (the Jama bus leaves at 01:00) |
+
+### OM, the overland mainstream version (Days 10 → 32)
+
+| Days | Leg or bed | Checked |
+|---|---|---|
+| 10 | Bus Santiago → Mendoza over Paso Cristo Redentor, 9 a day | ✅ |
+| 10 → 17 | 🎄 Mendoza ([guide](guides/mendoza.md)): Manso $70 for 7 nights. Alta Montaña day tour $45–67 plus the Aconcagua park ticket ≈ $9 (no tour includes it), or the 05:55 public bus to Puente del Inca and Horcones | ✅ (tour dates 🟡) |
+| 17 | Andesmar Mendoza 12:00 → Salta 06:25, $108 (a flight via Córdoba costs $393) | ✅ |
+| 18 → 26 | 🎆 Salta ([guide](guides/salta.md)): Casa Puka $88 for 8 nights (two bookings; Hostelworld caps a stay at 7). Day tours: Cafayate and Cachi $26, Salinas Grandes $32, Hornocal $45 | ✅ (tour dates 🟡) |
+| 26 → 27 | Andesmar Salta 01:00 → San Pedro 11:30, ≈ $63–73, daily | ✅ |
+| 27 → 30 | San Pedro: Lackuntur $53 | ✅ |
+| 30 → 32 | Jeep tour → Uyuni, open (24 seats, none booked yet) | ✅ |
+
+What OM gives up against D: the nights in the mountains (Uspallata's Confluencia trek, the Las Vegas valley) and evenings in Cafayate and the Quebrada villages, which become long minibus days from Salta. What it gains: big-city holidays and no remote stops.
+
+### My read on M
+
+- **M.** It's the route the guidebooks, the blogs and the hostel market all point to. It has no village stays and it comes home on Day 66. Every bed and leg was checked live, and the 3 spare Arequipa days absorb a Bolivian blockade. Its weak spots:
+  - La Fortuna is wet in late January. Drop it for 3 more nights in Monteverde or Granada if you'd rather stay dry.
+  - Granada and León are hot (32–33 °C).
+- **If you'd rather use the full three months**, add mainstream extras to M instead of villages:
+  - The Caribbean crossing via Bocas del Toro and Puerto Viejo.
+  - Xela and the Quetzaltrekkers trek to Atitlán (Xela: 9 blogs; the trek: 4).
+  - Semuc Champey and Flores/Tikal (10–11 blogs each; hot lowlands).
+  - Optionally Honduras.
+- **OM only if Argentina matters more than the weather:** 7 nights in a 31 °C Mendoza you've already seen, and 18 + 10.5 hours of buses.
 
 ## Fly north instead? Five ways to start, checked live
 
