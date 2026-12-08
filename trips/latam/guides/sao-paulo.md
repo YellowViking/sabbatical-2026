@@ -63,7 +63,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date (Tietê). The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -76,7 +76,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked; re-checked for Day 8 → 10. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Lamparina](https://www.google.com/maps?ftid=0x94ce5783fa866b7f:0x548c44590aac730a) passes both; [Ô de Casa](https://www.google.com/maps?ftid=0x94ce57a27c618cf9:0xc6e6302994c4db64) (no curtains) is replaced as the backup.
+All live-checked; re-checked for Day 8 → 10. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** [Lamparina](https://www.google.com/maps?ftid=0x94ce5783fa866b7f:0x548c44590aac730a) passes both; [Ô de Casa](https://www.google.com/maps?ftid=0x94ce57a27c618cf9:0xc6e6302994c4db64) (no curtains) is replaced as the backup.
 
 ### ⭐ Pick: Lamparina Hostel
 > **Judgement (user asked for a call):** [Lamparina](https://www.google.com/maps?ftid=0x94ce5783fa866b7f:0x548c44590aac730a) stays the pick at $35, with [Hostel Pinheiros SP](https://www.google.com/maps?ftid=0x94ce577ab6504c1b:0x87f3ea8adbbed1ff) ($23 earlier) as the budget backup. Both pass location and curtains. At an earlier check, the gap grew to $6 a night ($3.50 earlier). It buys clearly better reviews (9.4 vs 9.0; 3.6% vs 6.3% below 7), a full gas-stove kitchen and staff-run group activities: the small atmosphere premium the ranking allows.

@@ -48,7 +48,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | ⭐ **Pick** | **[Pousada do Gil](https://www.google.com/maps?ftid=0x99b355766c0917:0xafc9f3c09ebc71ac)** · double room with its own bathroom; shared kitchen and a coffee shop | **$57** ✅ | 9.8 | 🚌 26 min by public transport from the bus station (bus 1400); park gate 🚶 35 min (2.4 km) or bus 1400 · [route](https://www.google.com/maps/dir/?api=1&origin=-22.4165872,-42.970342599999995&destination=-22.4328876,-42.9724569&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/pousada-do-gil-teresopolis.html?checkin=2026-12-08&checkout=2026-12-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=11009608&checkin=2026-12-08&checkout=2026-12-10&NumberofAdults=1&Rooms=1) |
 | Backup (closest to the gate) | **[Estúdio 325 Teresópolis](https://www.google.com/maps?ftid=0x99b31fbdba9e21:0x846c08c3c91a68d7)** · studio flat with its own kitchen (the earlier pick; $25 dearer) | $82 ✅ | 10.0 | 🚌 19 min by public transport from the bus station (bus 1400); park gate 🚶 19 min · [route](https://www.google.com/maps/dir/?api=1&origin=-22.4165872,-42.970342599999995&destination=-22.4385109,-42.978981&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/estudio-325-teresopolis.html?checkin=2026-12-08&checkout=2026-12-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=35418791&checkin=2026-12-08&checkout=2026-12-10&NumberofAdults=1&Rooms=1) |
 
-**Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed curtains, then good reviews; then the cheapest bed that passes.** No dorm in Teresópolis passes, so a private room is the pick.
+**Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed curtains, then good reviews; then the cheapest bed that passes.** No dorm in Teresópolis passes, so a private room is the pick.
 
 **Transport**
 
@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -78,7 +78,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-**Why a private:** Teresópolis has no hostel dorm that passes. Hostelworld lists nothing; Booking's only "hostel" ([Pousada Marduk](https://www.google.com/maps?ftid=0x984cecc98a92fd:0xa0729dcef0d66ec9)) has private rooms only and scores 6.6 (location 8.3). The nearest dorms are in [Petrópolis](https://www.google.com/maps?ftid=0x99007e82d9236f:0xa9241871d369007a), 13–17 km away. Re-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then curtains (a private room counts), then good reviews; then the cheapest that passes.**
+**Why a private:** Teresópolis has no hostel dorm that passes. Hostelworld lists nothing; Booking's only "hostel" ([Pousada Marduk](https://www.google.com/maps?ftid=0x984cecc98a92fd:0xa0729dcef0d66ec9)) has private rooms only and scores 6.6 (location 8.3). The nearest dorms are in [Petrópolis](https://www.google.com/maps?ftid=0x99007e82d9236f:0xa9241871d369007a), 13–17 km away. Re-checked. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then curtains (a private room counts), then good reviews; then the cheapest that passes.**
 
 ### ⭐ Pick (re-priced): Pousada do Gil
 - **Unit:** a double room with its own bathroom, in Alto.

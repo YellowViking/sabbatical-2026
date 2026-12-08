@@ -34,7 +34,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Where | Total | Location | From Mercado Mayoreo | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** | **[Casa Robles MGA Airport Homestay](https://www.google.com/maps?ftid=0x8f73fc1a0819b303:0x71dfb65313a6a384)** · apartment (private) | **$17** ✅ | 9.5 | 🚕 ≈ 2 km from Mercado Mayoreo (Estelí buses) · [route](https://www.google.com/maps/dir/?api=1&origin=12.1351145,-86.1948813&destination=12.1485596,-86.1897278&travelmode=driving) · to the terminal: [route](https://www.google.com/maps/dir/?api=1&origin=12.1485596,-86.1897278&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/apartment-3-minutes-from-airport.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Casa MONTOCO 114](https://www.google.com/maps?ftid=0x8f73fc08070df05b:0x10075cfeb86a9dc2)** · twin (the singles are partitioned by curtains only) | $18 ✅ | 9.1 | 🚕 ≈ 12 min (4.6 km) from Mercado Mayoreo · [route](https://www.google.com/maps/dir/?api=1&origin=12.1351145,-86.1948813&destination=12.148511,-86.175615&travelmode=driving) · to the terminal 🚕 ≈ 5 min (1.9 km; walk 24 min): [route](https://www.google.com/maps/dir/?api=1&origin=12.148511,-86.175615&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-114.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[Casa MONTOCO 114](https://www.google.com/maps?ftid=0x8f73fc08070df05b:0x10075cfeb86a9dc2)** · twin (the singles are partitioned by curtains only) | $18 ✅ | ⚠️ 9.1 | 🚕 ≈ 12 min (4.6 km) from Mercado Mayoreo · [route](https://www.google.com/maps/dir/?api=1&origin=12.1351145,-86.1948813&destination=12.148511,-86.175615&travelmode=driving) · to the terminal 🚕 ≈ 5 min (1.9 km; walk 24 min): [route](https://www.google.com/maps/dir/?api=1&origin=12.148511,-86.175615&destination=12.1444609,-86.1710823&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/casa-114.html?checkin=2027-03-10&checkout=2027-03-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Rule (user):** for the airport night, closeness to the terminal counts more than the location score; both beds are private rooms and a 5-min taxi from MGA.
 
@@ -48,7 +48,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From Mercado Mayoreo** comes from Google Maps: the property found on Maps and routed from where the Estelí bus arrives. The **route** links open the same routes.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 

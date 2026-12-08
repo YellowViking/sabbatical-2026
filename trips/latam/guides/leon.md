@@ -50,9 +50,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | ~~Pick~~ | ~~**[Poco a Poco Hostel](https://www.google.com/maps?ftid=0x8f711f94a0ad6c91:0xfd37348865aed286)**~~ · 6-bed mixed dorm, curtains, **bed bugs reported Aug and Oct 2026** (dropped, v3) | — | 9.5 | across from Junior | [Booking](https://www.booking.com/hotel/ni/poco-a-poco-hostel.html?checkin=2027-02-02&checkout=2027-02-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup (party hostel) | **[Bigfoot Hostel](https://www.google.com/maps?ftid=0x8f711f9135f4c829:0x6fdb4e06eed4ec8e)** · bed in an 8-bed mixed dorm; beer pong and a party bus, so only if Casa Lula is full | $27.78 ✅ (Hostelworld) | — (HW 97 overall) | 🚶 9 min from Casa Lula; the volcano tours leave from here | [Hostelworld](https://www.hostelworld.com/hostels/p/321138/bigfoot-hostel-and-volcano-boarding/?from=2027-02-02&to=2027-02-04&guests=1) |
 | Private alt | **[Hostal el Sol](https://www.google.com/maps?ftid=0x8f711f25d97530a5:0x44489995e3f15430)** · double room | $29 ✅ | 9.6 | 🚕 ≈ 12 min from the bus terminal (walk 35 min, 2.6 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4327159,-86.8817871&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/el-sol-hostel.html?checkin=2027-02-02&checkout=2027-02-04&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Other | **[Hostal La Tortuga Booluda](https://www.google.com/maps?ftid=0x8f711fed1007e841:0x83d17344a5ade4fa)** · 4-bed mixed dorm (curtains reported in the 8-bed) | ≈ $26 ✅ (Hostelworld) | 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-02-02&checkout=2027-02-04&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-02-02&to=2027-02-04&guests=1) |
+| Other | **[Hostal La Tortuga Booluda](https://www.google.com/maps?ftid=0x8f711fed1007e841:0x83d17344a5ade4fa)** · 4-bed mixed dorm (curtains reported in the 8-bed) | ≈ $26 ✅ (Hostelworld) | ⚠️ 9.1 | 🚕 ≈ 12 min from the bus terminal (walk 36 min, 2.6 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4340789,-86.88410689999999&travelmode=driving) | [Booking (search)](https://www.booking.com/searchresults.html?ss=Hostal+La+Tortuga+Booluda+Le%C3%B3n+Nicaragua&checkin=2027-02-02&checkout=2027-02-04&group_adults=1&no_rooms=1&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/277471/hostal-la-tortuga-booluda/?from=2027-02-02&to=2027-02-04&guests=1) |
 
-**Rule (user, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Poco a Poco fails on reviews (bed bugs reported on Hostelworld in Aug and Oct 2026), so the pick is Casa Lula again, the cheapest dorm that passes (−$4).
+**Rule (user, v3):** must pass Booking location ≥ 9.2 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Poco a Poco fails on reviews (bed bugs reported on Hostelworld in Aug and Oct 2026), so the pick is Casa Lula again, the cheapest dorm that passes (−$4).
 
 **Transport and tours**
 
@@ -67,7 +67,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -81,7 +81,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked; Casa Lula, Poco a Poco, Poco a Poco Junior and Hostal el Sol re-checked. **Rule (user, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
+Live-checked; Casa Lula, Poco a Poco, Poco a Poco Junior and Hostal el Sol re-checked. **Rule (user, v3): location ≥ 9.2 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
 
 ### ⭐ Pick (v3 re-rank): Casa Lula León Hostal
 - **Unit:** a bed in the mixed dorm (bunk beds, garden view).

@@ -42,10 +42,10 @@ Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabb
 | Day 38 | ✈ | — | — | **Air Panama Albrook 07:00 → David 08:00**, $70; then the Boquete bus, $1.75–2 | [→](guides/boquete.md) |
 | Day 38 → 42 | **Boquete** (4): the flower and coffee fair's last weekend (Days 38–39) | ONDA Boquete ("Socialtel" on Booking), curtained dorm (location 9.7), $136, Agoda ✅ ($143 Booking) | Bambuda Castle (curtains), $196 · private: Buena Vista, $261 · overflow: Penny House, David, $60 | Volcán Barú sunrise climb, Day 39 → 40 | [→](guides/boquete.md) |
 | Day 42 | 🚌 into Costa Rica | — | — | Bus to David ≈ 06:30, then **Tracopa direct 08:30 → San José ≈ 16:25**, $21 (buy it at the David terminal on Day 38) | [→](guides/boquete.md) |
-| Day 42 → 43 | **San José** (1) | Viajero San José, 8-bed mixed dorm, kitchen, $21, Booking ✅ | Stray Cat, $27.10, Hostelworld | 🚶 16 min to Terminal Atlántico Norte for the morning bus | [→](guides/la-fortuna.md) |
+| Day 42 → 43 | **San José** (1) | Posada Trianon, private single with bathroom (location 9.3), $33.90 with VAT, Booking ✅ | Chillout Escalante, dorm, $22.60 · Casa Mayela, private, $45 | 🚕 10 min to Terminal Atlántico Norte for the morning bus | [→](guides/la-fortuna.md) |
 | Day 43 → 46 | **La Fortuna** (3) | Alpha Arenal, curtained 8-bed dorm (location 9.4), $27, Booking ✅ | Pura Vibra, $36 · Ceiba, $43 · private: Casa Paraíso, ≈ $182 (re-price) | **Bus 08:40 from Atlántico Norte → La Fortuna ≈ 12:10**, ≈ $9.45 🟡; Interbus door to door, $70.40, as the backup. ⚠️ Rain on most days in late January | [→](guides/la-fortuna.md) |
 | Day 46 → 49 | **Monteverde** (3) | OutBox Inn, curtained 8-bed dorm (location 9.7), $62, Booking ✅ | Monteverde Backpackers, ≈ $41, Hostelworld · private: Cowboy Hostel, triple, $105 | **Jeep-boat-jeep 08:00 → Santa Elena ≈ 12:00**, MonteTours $39 (it runs with 4; with fewer you pay the empty seats) | [→](guides/monteverde.md) |
-| Day 49 → 52 | **Ometepe** (3) | Casa Caimana, private double with bathroom (location 9.0), $27, Booking ✅ | Hospedaje Central: single with A/C $45, or a dorm bed $30 · Nómadas, dorm, $31 | ⚠️ **Transmonteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → Rivas → the San Jorge ferry**, ≈ 12 h, ≈ $25 (times after Puntarenas 🟡); Costa Rica exit $8 + Nicaragua entry ≈ $12–14, cash | [→](guides/ometepe.md) |
+| Day 49 → 52 | **Ometepe** (3) | Hospedaje Soma, 5-bed mixed dorm, pool (location 9.2), $34.50 with VAT, Booking ✅ | Hospedaje Central: single with A/C $45, or a dorm bed $30 · Nómadas, dorm, $31 | ⚠️ **Transmonteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → Rivas → the San Jorge ferry**, ≈ 12 h, ≈ $25 (times after Puntarenas 🟡); Costa Rica exit $8 + Nicaragua entry ≈ $12–14, cash | [→](guides/ometepe.md) |
 | Day 52 → 55 | **Granada** (3) | De Boca en Boca, curtained dorm with breakfast (location 9.8), $42, Booking ✅ | Hostal Azul (curtains, A/C), $42 | Morning ferry, then the Rivas → Granada bus (≈ $4), or Bigfoot's shuttle from the San Jorge pier at 10:00, $24.90. Mombacho and Masaya at night on Day 53; Laguna de Apoyo on Day 54 | [→](guides/granada.md) |
 | Day 55 → 57 | **León** (2) | Casa Lula, mixed dorm (location 9.7), $22, Booking ✅ | Bigfoot, $27.78, Hostelworld (a party hostel) | Bigfoot shuttle from Granada 06:00 → ≈ 09:00, $19.90. Cerro Negro on Day 56, $39.90 + $10 | [→](guides/leon.md) |
 | Day 57 | 🚐 three borders | — | — | ⚠️ **Roneey Shuttle León 03:30 → Antigua ≈ 21:30**, through Honduras and El Salvador, $70 + $11 border fees in cash; backup: Tropicana's shuttle, $83 + $20 | [→](guides/acatenango.md) |
@@ -79,9 +79,9 @@ Most picks are a short walk from the bus. These need a ride or a climb (from the
 | [Arequipa](guides/arequipa.md) | Lonko | From the bus terminal at ≈ 21:30: 🚕 ≈ 14 min, S/10–15 (tell the hostel you check in at ≈ 22:00) |
 | [Colca](guides/colca-canyon.md) | The Sangalle oasis | On foot only, ≈ 2–3 h down into the canyon, with the trek |
 | [Panama City](guides/panama-city.md) | El Machico | From Tocumen: Metro Line 2 → Line 1 to Iglesia del Carmen ($0.85), then 🚶 16 min; or 🚕 ≈ 33 min |
-| [San José](guides/la-fortuna.md) | Viajero | From the Tracopa terminal: ≈ 1.4 km (🚕 after dark) |
+| [San José](guides/la-fortuna.md) | Posada Trianon | From the Tracopa terminal: 🚶 17 min (1.2 km), or 🚕 5 min after dark |
 | [La Fortuna](guides/la-fortuna.md) | Alpha Arenal | From the bus terminal: 🚶 15 min (taxi ≈ 4 min) |
-| [Ometepe](guides/ometepe.md) | Casa Caimana | From Moyogalpa port: 🚶 14 min |
+| [Ometepe](guides/ometepe.md) | Hospedaje Soma | From Moyogalpa port: 🚶 14 min |
 
 ## Book these first (they sell out or need you)
 Every guide also has a **Book (one click)** table at the top, with dates and 1 adult pre-filled.

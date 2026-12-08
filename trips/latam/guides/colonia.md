@@ -61,11 +61,11 @@ Prices move, so compare the channels shown (first = cheapest when checked). ⚠�
 
 | | Where | Total | Location | From the airport | Book |
 |---|---|---:|:---:|---|---|
-| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 17 → 18 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ | 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2026-12-26&to=2026-12-27&guests=1) ($16.80) |
+| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 17 → 18 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ | ⚠️ 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2026-12-26&to=2026-12-27&guests=1) ($16.80) |
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From the airport** comes from Google Maps. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · ⛴️ ferry.
 - ARS prices use ARS 1,576 per USD; UYU prices use UYU 40.6 per USD.

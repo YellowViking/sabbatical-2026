@@ -59,13 +59,13 @@ You asked for the route backpackers actually take, without remote side villages.
 | 38 | ✈ Air Panama 07:00 → David, bus to Boquete | $70 | ✅ |
 | 38 → 42 | Boquete ([guide](guides/boquete.md)); the flower fair's last weekend | ONDA $136 | ✅ normal price |
 | 42 | Bus Boquete → David, **Tracopa direct 08:30 → San José ≈ 16:25** | $21 | ✅ (no 04:00 start any more) |
-| 42 → 43 | San José | Viajero $21 | ✅ |
+| 42 → 43 | San José | Posada Trianon $33.90 (location 9.3; Viajero is 9.0) | ✅ |
 | 43 | Bus 08:40 from **Terminal Atlántico Norte** → La Fortuna (Terminal 7-10 closed in 2025) | ≈ $9; Interbus $70 as backup | 🟡 bus times third-party; Interbus ✅ |
 | 43 → 46 | **La Fortuna / Arenal** ([guide](guides/la-fortuna.md)); the park, the free El Chollín hot river | Alpha Arenal, dorm with curtains, $27 for 3 nights | ✅ ⚠️ rain on most days in late January |
 | 46 | Jeep-boat-jeep → Monteverde | MonteTours $39 (needs 4 people, or you pay the empty seats) | ✅ |
 | 46 → 49 | Monteverde ([guide](guides/monteverde.md)) | OutBox Inn $62 for 3 nights | ✅ |
 | 49 | Monteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → Rivas → ferry to Ometepe | ≈ $25 in buses | ✅ / 🟡 the connections after Puntarenas |
-| 49 → 52 | Ometepe ([guide](guides/ometepe.md)) | Casa Caimana private $27 for 3 nights | ✅ |
+| 49 → 52 | Ometepe ([guide](guides/ometepe.md)) | Hospedaje Soma dorm $34.50 for 3 nights (location 9.2; Casa Caimana is 9.0) | ✅ |
 | 52 → 55 | **Granada** ([guide](guides/granada.md)): Laguna de Apoyo, Masaya at night, Mombacho | De Boca en Boca $42 | ✅ |
 | 55 → 57 | **León** ([guide](guides/leon.md)): Cerro Negro on Day 56 | Bigfoot shuttle $20; Casa Lula $22; Cerro Negro $40 + $10 | ✅ |
 | 57 | Roneey shuttle León 03:30 → Antigua ≈ 21:30 | $70 + $11 | ✅ (its calendar opens ≈ 16 days ahead) |

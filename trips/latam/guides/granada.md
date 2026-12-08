@@ -53,7 +53,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | Private (lake) | **[Coco Bay](https://www.google.com/maps?ftid=0x8f740fda22242a65:0x2101824bf295ea8)** · double room with shared bathroom, breakfast (the pick until the v3 re-rank; private, so no dorm noise) | $40 (+$26) ✅ (Hostelworld) | 9.6 | same place | [Booking](https://www.booking.com/hotel/ni/coco-bay.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Private backup (lake) | **[Laguna Beach Club](https://www.google.com/maps?ftid=0x8f740f1f824610e1:0x29a10f7ed75cbc56)** · private double with shared bathroom, on the shore | $35 (Nov price, not re-checked) | 9.5 | 🚕 ≈ 29 min from Granada; 300 m south of Coco Bay · [route](https://www.google.com/maps/dir/?api=1&origin=11.9298,-85.9539&destination=11.9301697,-86.0552325&travelmode=driving) | [Booking](https://www.booking.com/hotel/ni/laguna-beach-club.html?checkin=2027-02-01&checkout=2027-02-02&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable by bus, boat or shuttle with luggage, and good reviews; then the cheapest bed wins. Bed curtains are only a tie-breaker worth ≈ $2–3 a night. Granada: De Boca en Boca stays (the $11 dorms at [Deakachimba](https://www.google.com/maps?ftid=0x8f740d6b982a47a1:0xa9712f8572785f32) and Casa Gallo Pinto save ≈ $8 over 3 nights but have weaker reviews, no curtains and hot-room complaints). A newer lead not vetted on Booking: **White Rabbit Hostel** (Hostelworld 99 from 353, kitchen, ≈ $37 for 3 nights). Laguna de Apoyo: Coco Bay's dorm; it has no bed curtains, but that doesn't justify a private.
+**Rule (user, v3):** must pass Booking location ≥ 9.2 (ideally ≥ 9.4), reachable by bus, boat or shuttle with luggage, and good reviews; then the cheapest bed wins. Bed curtains are only a tie-breaker worth ≈ $2–3 a night. Granada: De Boca en Boca stays (the $11 dorms at [Deakachimba](https://www.google.com/maps?ftid=0x8f740d6b982a47a1:0xa9712f8572785f32) and Casa Gallo Pinto save ≈ $8 over 3 nights but have weaker reviews, no curtains and hot-room complaints). A newer lead not vetted on Booking: **White Rabbit Hostel** (Hostelworld 99 from 353, kitchen, ≈ $37 for 3 nights). Laguna de Apoyo: Coco Bay's dorm; it has no bed curtains, but that doesn't justify a private.
 
 **Transport**
 
@@ -70,7 +70,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From Parque Central** comes from Google Maps: the property found on Maps and routed from Parque Central at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -86,7 +86,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All beds live-checked. **Rule (user, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker (≈ $2–3 a night).**
+All beds live-checked. **Rule (user, v3): location ≥ 9.2 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker (≈ $2–3 a night).**
 
 ### ⭐ Pick (Granada, Day 52 → 55): De Boca en Boca
 - **Unit:** a bed in the 4- or 10-bed mixed dorm (the 6-bed costs a little more).

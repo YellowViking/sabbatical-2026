@@ -48,7 +48,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 | Private alt | **[Hostal Colonial](https://www.google.com/maps?ftid=0x93f94f0066cbdc3f:0x955b0bb446cc40d8)** · small single, breakfast | US$104 ✅ (2 nights) | 9.8 | 🚕 ≈ 21 min (walk 1 h 15 min, 4.5 km); centre 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.557541099999998,-65.7613217&destination=-19.588839999999998,-65.7521033&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/hostal-colonial-potosi.html?checkin=2026-12-24&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | ~~Old pick~~ | ~~**[Los Faroles Hostal](https://www.google.com/maps?ftid=0x93f94f251bd89b39:0xf0959b0a4d0ce012)**~~ · **no availability on Booking** for these nights, nor at New Year: closed over the holidays ✅ | — | 9.6 | — | [Booking](https://www.booking.com/hotel/bo/los-faroles-hostal.html?checkin=2026-12-24&checkout=2026-12-26&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user):** Booking location ≥ 9.0 (≥ 9.4 preferred), then bed privacy curtains for dorms. Potosí still has no dorm that passes (Booking lists none rated 8+; the Koala Den's dorms have no curtains), so the pick is a private (location 9.4). The Koala Den's dorm is the budget option at a third of the price.
+**Rule (user):** Booking location ≥ 9.2 (≥ 9.4 preferred), then bed privacy curtains for dorms. Potosí still has no dorm that passes (Booking lists none rated 8+; the Koala Den's dorms have no curtains), so the pick is a private (location 9.4). The Koala Den's dorm is the budget option at a third of the price.
 
 **Transport**
 
@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Google has no bus data here, so the 🚕 time is Google's driving estimate; local minibuses/colectivos run (ask locally).
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.

@@ -46,7 +46,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** | **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** · bed in a mixed dorm; bunks with privacy curtains | **$28** ✅ | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ | 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
+| Backup | **[Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ | ⚠️ 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
 | Private alt | **[Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6)** · single room | $152 ✅ | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
@@ -60,7 +60,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -81,7 +81,7 @@ No direct bus.
 
 **Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 78) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
 
-All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does.
+All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does.
 
 ### ⭐ Pick: Hostel Pura Vida en Liberia
 - **Room:** bed in a mixed dorm ("Mixed Dormitory Room").

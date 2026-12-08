@@ -120,6 +120,7 @@ For every train leg, compare **each operator's own shop** (e.g. České dráhy `
 
 - **The user is male.** Never suggest, price or list **female-only** dorms, rooms or hostels (e.g. "Female Dormitory", GIRLSTEL, Women's Only Hostel). Filter them out of every sweep, and when a hostel's only free beds are female-only, treat it as **sold out**.
 - Travels solo: always search for **1 adult**.
+- **Location floor: Booking location score ≥ 9.2** (user, 8 Dec 2026; 9.4+ preferred). A bed below 9.2 is not a pick, even when it's cheaper; list it only as a ⚠️ fallback. Where a property isn't on Booking, use Hostelworld's location rating (it runs high) and say so. The one exception is an airport night, where closeness to the terminal counts more.
 
 ## Private-room sweeps: read the room list, not the card
 

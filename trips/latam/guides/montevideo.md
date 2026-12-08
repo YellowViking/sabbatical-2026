@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From Carrasco airport** comes from Google Maps: the property found on Maps and routed from the airport at 14:00 on the arrival day. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -81,7 +81,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-**Live-checked for Day 14 → 17 (3 nights, 1 adult): Hostelworld's city list, then Booking for the location score and reviews.** **Rule v3 (user): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).**
+**Live-checked for Day 14 → 17 (3 nights, 1 adult): Hostelworld's city list, then Booking for the location score and reviews.** **Rule v3 (user): the must-haves are Booking location ≥ 9.2 (≥ 9.4 preferred), a bed you reach by bus or a short walk, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).**
 
 The cheaper hostels all fail a must-have:
 - [Casa Copada](https://www.google.com/maps?ftid=0x959f81cc10a076dd:0xb9139807b121c7f8), **$42**: location 9.0, but only 7.8 overall on Booking (553 reviews).

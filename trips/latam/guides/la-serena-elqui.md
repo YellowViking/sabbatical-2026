@@ -82,7 +82,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From the bus** is the walk from the bus terminal you arrive at (Google Maps).
 - Booking quotes Chilean hostels **before 19% VAT**. Foreign tourists who pay in USD (or by foreign card, showing the passport and the PDI entry slip) are exempt, so the "before VAT" price is what you should pay. If the hostel insists on CLP, add 19%. Agoda's price already includes it.
 - CLP → USD at 1,031. ≈ = not confirmed on an official page.

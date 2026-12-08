@@ -43,7 +43,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Paraguay + Urug
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive: it is peak week, so book the bed now.
 
-**Rule v3 (user): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus, truck or a short walk from where you arrive, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints). Then the cheapest bed wins. Bed curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night), and a stop never moves to another village for them.** ✅ **Decided (user): sleep in the village.** **[Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680)** is the cheapest dorm in the village that passes: [Lobo Hostel Bar](https://www.google.com/maps?ftid=0x95736a61f3e66a1d:0xc867747854cb187) ($61) is a party hostel, [Bunker](https://www.google.com/maps?ftid=0x95736a61f5ad0b2f:0xcb1f8ff321f5d18) ($63) has 14% of reviews below 7, and [Green House](https://www.google.com/maps?ftid=0x95736a7cca82105d:0x1c1327cc912ba3f0) ($50) has location 8.7. Its bunks are open, as in every dorm photographed here. [Lo de Milton](https://www.google.com/maps?ftid=0x9573413e2f884037:0xee114ff7794176e) in [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97) (location 9.4, curtains on the bunks, $66) stays as the holiday backup: it's a 2–3 h dune walk from the cape.
+**Rule v3 (user): the must-haves are Booking location ≥ 9.2 (≥ 9.4 preferred), a bed you reach by bus, truck or a short walk from where you arrive, and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints). Then the cheapest bed wins. Bed curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night), and a stop never moves to another village for them.** ✅ **Decided (user): sleep in the village.** **[Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680)** is the cheapest dorm in the village that passes: [Lobo Hostel Bar](https://www.google.com/maps?ftid=0x95736a61f3e66a1d:0xc867747854cb187) ($61) is a party hostel, [Bunker](https://www.google.com/maps?ftid=0x95736a61f5ad0b2f:0xcb1f8ff321f5d18) ($63) has 14% of reviews below 7, and [Green House](https://www.google.com/maps?ftid=0x95736a7cca82105d:0x1c1327cc912ba3f0) ($50) has location 8.7. Its bunks are open, as in every dorm photographed here. [Lo de Milton](https://www.google.com/maps?ftid=0x9573413e2f884037:0xee114ff7794176e) in [Barra de Valizas](https://www.google.com/maps?ftid=0x95734119ea6b2563:0x1f77682c8595aa97) (location 9.4, curtains on the bunks, $66) stays as the holiday backup: it's a 2–3 h dune walk from the cape.
 
 **Beds** (Day 19 → 21, 2 nights)
 
@@ -67,7 +67,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the truck stop** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 - The holiday-backup totals were live-checked (Lo de Milton $66, Valizas 1900 $38).
@@ -85,7 +85,7 @@ There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x95
 
 ## 🛏️ Where to sleep
 
-**Live-checked; the pick moved up for location; beds re-checked.** It is peak week, so book the bed now. **Rule v3 (user): location ≥ 9.0 (≥ 9.4 preferred), reachable from where you arrive, and good reviews; then the cheapest bed. Curtains are only a tie-breaker.** [Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680) is the cheapest dorm in the village that passes.
+**Live-checked; the pick moved up for location; beds re-checked.** It is peak week, so book the bed now. **Rule v3 (user): location ≥ 9.2 (≥ 9.4 preferred), reachable from where you arrive, and good reviews; then the cheapest bed. Curtains are only a tie-breaker.** [Albatros](https://www.google.com/maps?ftid=0x95736a6249ff1fa7:0x9e75c34b196c5680) is the cheapest dorm in the village that passes.
 
 ### ⭐ Pick: Hostel Albatros
 - **Unit:** a bed in a 6-bed mixed dorm.

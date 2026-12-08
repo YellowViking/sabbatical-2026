@@ -41,7 +41,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
-**Rule v3 (user): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** Cafayate has only two hostels on Booking. Re-priced for 3 nights: [Cielito Lindo](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)'s dorm passes (location 9.8, 4% below 7) at $40.80 on Hostelworld ($41 on Booking), only $2.20 less than Alelí's private room ($43). That is inside the tie-breaker margin, so **[Alelí](https://www.google.com/maps?ftid=0x941f310006432e2b:0x82b535a53badcb60) stays the pick**: a room to yourself for $0.73 a night more, and the host gives lifts to the bus terminal (11 review mentions). Its economy quadruple is the cheapest room type (family room $45; the double wasn't offered for these nights).
+**Rule v3 (user): the must-haves are Booking location ≥ 9.2 (≥ 9.4 preferred), a bed you reach by bus or a short walk (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** Cafayate has only two hostels on Booking. Re-priced for 3 nights: [Cielito Lindo](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)'s dorm passes (location 9.8, 4% below 7) at $40.80 on Hostelworld ($41 on Booking), only $2.20 less than Alelí's private room ($43). That is inside the tie-breaker margin, so **[Alelí](https://www.google.com/maps?ftid=0x941f310006432e2b:0x82b535a53badcb60) stays the pick**: a room to yourself for $0.73 a night more, and the host gives lifts to the bus terminal (11 review mentions). Its economy quadruple is the cheapest room type (family room $45; the double wasn't offered for these nights).
 
 **Beds** (Day 18 → 21, 3 nights)
 
@@ -62,7 +62,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus stop** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -83,7 +83,7 @@ The night bus from Mendoza to Tucumán, then Aconquija over the Infiernillo pass
 
 ## 🛏️ Where to sleep
 
-**Live-checked; re-priced for 3 nights.** **Rule v3 (user): location ≥ 9.0 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains are only a tie-breaker.** [Cielito Lindo](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)'s dorm passes, but [Alelí](https://www.google.com/maps?ftid=0x941f310006432e2b:0x82b535a53badcb60)'s private room costs only $2.20 more for 3 nights, so the private stays the pick.
+**Live-checked; re-priced for 3 nights.** **Rule v3 (user): location ≥ 9.2 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains are only a tie-breaker.** [Cielito Lindo](https://www.google.com/maps?ftid=0x941f3111a940cac9:0xda2abf085e5c5a2c)'s dorm passes, but [Alelí](https://www.google.com/maps?ftid=0x941f310006432e2b:0x82b535a53badcb60)'s private room costs only $2.20 more for 3 nights, so the private stays the pick.
 
 ### ⭐ Pick: Hostel Alelí
 - **Unit:** the **Economy Quadruple Room** with shared bathroom, a private room for 1 adult: **$43 for 3 nights on Booking**, the cheapest room type (family room $45; no double offered). Rule v3: the cheapest room that passes.

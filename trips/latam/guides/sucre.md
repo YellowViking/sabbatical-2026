@@ -52,7 +52,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 | ~~Backup~~ | ~~**[Holis](https://www.google.com/maps?ftid=0x93fbcf15d2e851bd:0x8997dd622a82b885)**~~ · 12-bed ensuite dorm, **no bed curtains** (dropped) | — | 9.7 | 🚕 ≈ 13 min (walk 34 min, 2.5 km); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.048383899999997,-65.264147&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/330736/holis/?from=2026-12-26&to=2026-12-30&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=69299472&checkin=2026-12-26&checkout=2026-12-30&NumberofAdults=1&Rooms=1) |
 | ~~Private alt~~ | ~~**[Los Balcones](https://www.google.com/maps?ftid=0x93fbcff17e3c212f:0x2f84f68e0188d1c0)**~~ · **no rooms on Booking** for these nights ✅; private instead: Santa Teresa's single (backup row) or Villa Oropeza's double, shared bathroom, US$58 (Hostelworld) | — | 9.9 | 🚕 ≈ 13 min (walk 36 min, 2.6 km); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.039653899999998,-65.2466877&destination=-19.0524884,-65.2626841&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2026-12-26&checkout=2026-12-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/338257/los-balcones-de-moral-y-santa-catalina/?from=2026-12-26&to=2026-12-30&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78760415&checkin=2026-12-26&checkout=2026-12-30&NumberofAdults=1&Rooms=1) |
 
-**Rule (user):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains. Villa Oropeza passes both (9.8, curtains in Booking's review summary).
+**Rule (user):** Booking location ≥ 9.2 (≥ 9.4 preferred), then verified bed privacy curtains. Villa Oropeza passes both (9.8, curtains in Booking's review summary).
 
 **Transport**
 
@@ -67,7 +67,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Google has no bus data here, so the 🚕 time is Google's driving estimate; local minibuses/colectivos run (ask locally).
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
@@ -86,7 +86,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-Live-checked for Day 17 → 21 (Hostelworld API). **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
+Live-checked for Day 17 → 21 (Hostelworld API). **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.**
 
 ### ⭐ Pick: Villa Oropeza Hostel (passes)
 - **Unit:** a bed in an 8-bed or 6-bed mixed dorm (skip the 4-bed female dorm).

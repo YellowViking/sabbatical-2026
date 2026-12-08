@@ -40,7 +40,7 @@ Prices are in USD at R$ 5.958 = $1 (open.er-api.com, Nov 2026). Beds were live-c
    - Foz's pick, El Shaddai, is Hostelworld-only, so its location score is Hostelworld's (which runs high). Village Iguassu, the old private alt, is sold out.
    - Rio: Discovery ($77) stays the pick over Copacabana Central ($53); São Paulo: Lamparina ($35) over Hostel Pinheiros SP ($23). Both gaps grew since.
    - Hostelworld adds a booking fee at checkout that its API doesn't show.
-6. **Curtains (re-checked under the user's rule: location ≥ 9.0, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Lamparina (São Paulo). Paraty's pick (Girassol) and Foz's (El Shaddai) have none; Morada do Sol and The Lodge's pods are their curtain options. Teresópolis is a private room.
+6. **Curtains (re-checked under the user's rule: location ≥ 9.2, ideally ≥ 9.4, then verified curtains):** picks with confirmed curtains: Discovery (Rio), Balaio (Ilha Grande), Lamparina (São Paulo). Paraty's pick (Girassol) and Foz's (El Shaddai) have none; Morada do Sol and The Lodge's pods are their curtain options. Teresópolis is a private room.
 7. **Stamps:** whether the direct Foz → Asunción buses stop for both border stamps is unverified. Ask the driver, or take the do-it-yourself route over the bridge (see [Asunción](asuncion.md)).
 8. **Iguaçu high water (found):** recheck both before Day 18.
    - The **Argentine Garganta del Diablo circuit has been closed since Aug 2026**, with no reopening news by late Nov 2026 ✅ iguazuargentina.com.

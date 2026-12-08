@@ -48,7 +48,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | Backup (budget) | **[Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda)** · 6-bed mixed ensuite dorm, **no bed curtains** (dropped as the pick) | ≈ $41 ✅ ($12 a night + 13% IVA) | 9.4 | 🚶 6 min (450 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3170834,-84.8254517&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-01-24&to=2027-01-27&guests=1) |
 | Backup 2 | **[Hostel Cattleya](https://www.google.com/maps?ftid=0x8fa01bdbd65b1177:0xaa41898629d1c128)** · dorm bed | $32 ✅ | ⚠️ 8.7 | 🚶 2 min (130 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.314357099999999,-84.8285722&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/285313/hostel-cattleya/?from=2027-01-24&to=2027-01-27&guests=1) |
 | Private alt | **[Mi Casa Su Casa](https://www.google.com/maps?ftid=0x8fa01b494e386f05:0xecada9d1ebcb087c)** · twin room | $203 ✅ | 9.4 | 🚶 21 min (1.2 km); taxi ≈ 4 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3224077,-84.8225832&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Value private | **[Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)** · triple room, private bathroom; big shared kitchen | $105 ✅ | 9.1 | 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3151901,-84.8274241&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cowboy-hostel-habitaciones-con-bano-privado.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Value private | **[Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)** · triple room, private bathroom; big shared kitchen | $105 ✅ | ⚠️ 9.1 | 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3151901,-84.8274241&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cowboy-hostel-habitaciones-con-bano-privado.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | ~~Private alt~~ | ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ · whole 1-bedroom apartment with kitchen | **sold out** (earlier check) | 9.6 | 🚶 5 min (350 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.315987164037,-84.825181419438&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/casa-geranios-2.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
@@ -68,7 +68,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the Santa Elena bus stop** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -85,7 +85,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked for Days 46 → 49 (Dec 2026): Booking found 160 Monteverde properties for these nights, so no squeeze. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
+Live-checked for Days 46 → 49 (Dec 2026): Booking found 160 Monteverde properties for these nights, so no squeeze. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.**
 
 ### ⭐ Pick: OutBox Inn
 - **Room:** bed in an 8-bed mixed dorm.

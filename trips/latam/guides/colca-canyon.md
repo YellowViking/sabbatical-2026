@@ -66,7 +66,7 @@ Dates and 1 adult are pre-filled. ✅ = listed for Day 30 on GetYourGuide's date
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From the trailhead** comes from Google Maps: routed from Cabanaconde's plaza. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only.
 - Prices move, so compare the channels shown.

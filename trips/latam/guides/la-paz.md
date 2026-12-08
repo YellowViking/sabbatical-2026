@@ -49,7 +49,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | Backup | **[La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)** · bed in a 4-bed mixed dorm, bunks with cloth curtains (photos) | $48 ✅ | 9.2 | 🚕 ≈ 29 min from El Alto airport; **90 m from the [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2)**; centre 18 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4869368,-68.1425539&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/310839/casa-de-huespedes-la-casa-bonita/?from=2026-12-30&to=2027-01-03&guests=1) · [Booking](https://www.booking.com/hotel/bo/casa-bonita-y-moderna-en-el-centro-de-la-ciudad-la-paz.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2026-12-30&checkout=2027-01-03&NumberofAdults=1&Rooms=1) |
 | Private alt | **[Hotel Sagarnaga](https://www.google.com/maps?ftid=0x915f2076a0a3b7c5:0x785aadc277d74822)** · deluxe twin, the cheapest room left | $159 ✅ | 9.6 | 🚕 ≈ 32 min (8.7 km) from El Alto airport; Plaza San Francisco 3 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-16.510379,-68.1882265&destination=-16.4976,-68.13871&travelmode=driving) | [Booking](https://www.booking.com/hotel/bo/sagarnaga.html?checkin=2026-12-30&checkout=2027-01-03&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user):** Booking location ≥ 9.0 (≥ 9.4 preferred), then verified bed privacy curtains, then kitchen, party check and price. Raven is the only La Paz hostel at 9.4+ with curtains confirmed by reviews.
+**Rule (user):** Booking location ≥ 9.2 (≥ 9.4 preferred), then verified bed privacy curtains, then kitchen, party check and price. Raven is the only La Paz hostel at 9.4+ with curtains confirmed by reviews.
 
 **Transport**
 
@@ -62,7 +62,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From El Alto airport** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 - Prices move, so compare the channels shown.
@@ -87,7 +87,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked; re-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
+Live-checked; re-checked. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.**
 
 ### ⭐ Pick: Raven La Paz, Sopocachi
 - **Unit:** a bed in an 8-bed mixed dorm (6-bed also free).

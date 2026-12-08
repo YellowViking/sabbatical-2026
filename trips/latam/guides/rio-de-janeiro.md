@@ -69,7 +69,7 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest. Beds
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com; the floor is 9.0.
+- **Location** is the guests' location score on Booking.com; the floor is 9.2.
 - **From the metro** is the Google Maps walk from the nearest metro station; the **route** link opens it.
 
 </details>
@@ -84,7 +84,7 @@ Dates and 1 adult are pre-filled; the first channel listed is the cheapest. Beds
 
 **How the beds were picked:**
 - **Source:** every hostel Google Hotels lists for the dates and 1 guest.
-- **Must pass:** Booking location ≥ 9.0, good reviews, and an easy metro ride with the bag.
+- **Must pass:** Booking location ≥ 9.2, good reviews, and an easy metro ride with the bag.
 - **Then:** the cheapest bed, weighed against the hours of travel this plan takes from it.
 
 ![The four options on Google Maps, each labelled with its 4-night price and the hours of travel the Rio plan takes from it; orange diamonds are the plan's stops](img/rio-de-janeiro-beds-b19e91d0.jpg)

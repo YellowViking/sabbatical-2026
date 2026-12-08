@@ -40,7 +40,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Argentina](arge
 
 Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (first = cheapest when checked). ⚠️ = time-sensitive.
 
-**Rule v3 (user): the must-haves are Booking location ≥ 9.0 (≥ 9.4 preferred), a bed you reach by bus or a short walk (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** **[Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f)** is the pick: it passes the must-haves (Hostelworld 99 from 60 reviews, none of the newest 24 below 70; location 99 *(HW)*, 10 min on foot from [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139); bus 2E or an 8-min taxi from the terminal), it was the cheapest bed at the earlier 2-night check ($22.88 + Hostelworld's fee against Marilian's $24), and it's the most social (Hostelworld atmosphere 100). [Hostel Marilian](https://www.google.com/maps?ftid=0x941bc3b326452a85:0xc5a91add7f50a8fb) stays as the Booking option for $1 more (location 9.4, curtained bunks, but quiet, with no social reviews). [Clivias](https://www.google.com/maps?ftid=0x941bc3e06129a1ad:0x66d2460e9631db06) is the better-rated upgrade (+$7).
+**Rule v3 (user): the must-haves are Booking location ≥ 9.2 (≥ 9.4 preferred), a bed you reach by bus or a short walk (a short taxi is fine as the last mile), and good reviews (≈ ≤ 10% below 7; no bed bugs, mould, dirt or party complaints); then the cheapest bed. Curtains, atmosphere and a stove kitchen are only tie-breakers (≈ $2–3 a night).** **[Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f)** is the pick: it passes the must-haves (Hostelworld 99 from 60 reviews, none of the newest 24 below 70; location 99 *(HW)*, 10 min on foot from [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139); bus 2E or an 8-min taxi from the terminal), it was the cheapest bed at the earlier 2-night check ($22.88 + Hostelworld's fee against Marilian's $24), and it's the most social (Hostelworld atmosphere 100). [Hostel Marilian](https://www.google.com/maps?ftid=0x941bc3b326452a85:0xc5a91add7f50a8fb) stays as the Booking option for $1 more (location 9.4, curtained bunks, but quiet, with no social reviews). [Clivias](https://www.google.com/maps?ftid=0x941bc3e06129a1ad:0x66d2460e9631db06) is the better-rated upgrade (+$7).
 
 **Beds** (Day 21 → 24, 3 nights; the totals below are for 2 nights from an earlier check, so re-price: Casa Puka was ≈ $33 for the 3 nights, with 9 hostels still free)
 
@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -79,7 +79,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 ## 🛏️ Where to sleep
 
-Live-checked for 2 nights of an earlier plan; re-price for Day 21 → 24 (Casa Puka ≈ $33 for the 3 nights). New Year's Eve is in this stay, so book early. **Rule v3 (user): location ≥ 9.0 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains and atmosphere are only tie-breakers.** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) is the cheapest passing dorm and the most social one.
+Live-checked for 2 nights of an earlier plan; re-price for Day 21 → 24 (Casa Puka ≈ $33 for the 3 nights). New Year's Eve is in this stay, so book early. **Rule v3 (user): location ≥ 9.2 (≥ 9.4 preferred), reachable, good reviews, then the cheapest bed; curtains and atmosphere are only tie-breakers.** [Casa Puka](https://www.google.com/maps?ftid=0x941bc398f43ca9ed:0x27f3f30fe3e8f35f) is the cheapest passing dorm and the most social one.
 
 ### ⭐ Pick: Casa Puka
 - **Where:** Alvarado 1029, 10 min on foot (700 m) west of [Plaza 9 de Julio](https://www.google.com/maps?ftid=0x941bc3bcaa4146a5:0x5858d5a81b90c139). From the [bus terminal](https://www.google.com/maps?ftid=0x941bc39c2d17a0ff:0x29485b2452663942): 🚕 ≈ 8 min (2.1 km), or 🚌 bus 2E, 17 min including a 5-min walk (SAETA card); on foot 28 min (2.0 km), too far with the pack.

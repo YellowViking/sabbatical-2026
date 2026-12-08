@@ -64,7 +64,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the Rodoferroviária** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -83,7 +83,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-All live-checked. **Rule (user, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** [Matilda](https://www.google.com/maps?ftid=0x94dce412337cc993:0x863e5e89897e6bdd) passes both, is the cheapest, and sits by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72) for the evening; the curtained [Bela Curitiba](https://www.google.com/maps?ftid=0x94dce50e3a2d4f45:0xb7c4e2c1685a3046) costs about the same on Hostelworld but is out by the [Jardim Botânico](https://www.google.com/maps?ftid=0x94dce500d5e96635:0x1a2d5ec5fddc5654).
+All live-checked. **Rule (user, ranking v3): location (Booking ≥ 9.2, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** [Matilda](https://www.google.com/maps?ftid=0x94dce412337cc993:0x863e5e89897e6bdd) passes both, is the cheapest, and sits by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72) for the evening; the curtained [Bela Curitiba](https://www.google.com/maps?ftid=0x94dce50e3a2d4f45:0xb7c4e2c1685a3046) costs about the same on Hostelworld but is out by the [Jardim Botânico](https://www.google.com/maps?ftid=0x94dce500d5e96635:0x1a2d5ec5fddc5654).
 
 ### ⭐ Pick (v3): Hostel Matilda
 - **Unit:** a bed in a 4-bed mixed dorm. R. Mateus Leme 120, by the [Largo da Ordem](https://www.google.com/maps?ftid=0x94dce412451404e7:0x1fb057edfa6cad72) (historic centre).

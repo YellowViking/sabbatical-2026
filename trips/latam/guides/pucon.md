@@ -106,7 +106,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From the bus** is the walk from the Pullman terminal on Palguín, where the Day 10 bus arrives (Google Maps).
 - Prices are totals in USD for 1 adult. CLP → USD at 1,031.
 - Bus fares are from the operators' own results pages. Flights are from Google Flights' own search pages.
@@ -136,7 +136,7 @@ Live-checked for Day 10 → 14.
 - **Booking:** only 5 hostels list Pucón, and all were free.
 - **Hostelworld:** 15 listings.
 - **Google Hotels:** its 22 hostel results missed Willhouse and Lucky's.
-- **Rule:** the location must pass (Booking ≥ 9.0) and the reviews must be good. Then the bed with the fewest walking minutes to the plan and the lowest price wins.
+- **Rule:** the location must pass (Booking ≥ 9.2) and the reviews must be good. Then the bed with the fewest walking minutes to the plan and the lowest price wins.
 - **Walking minutes:** the plan's walks (the terminals, the agency, the shop and the lake) add up to ≈ 146 min at Willhouse, against 167 at Gecko, 179 at Soley and 186 at Lucky's.
 
 ### ⭐ Pick: Willhouse Hostel

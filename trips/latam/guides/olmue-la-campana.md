@@ -75,7 +75,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - Times come from Google Maps and open the same route when clicked.
 - Prices are totals in USD for 1 adult. CLP → USD at 1,031.
 - Symbols: 🚶 walk · 🚌 bus · 🚆 train · 🚗 by road · ⚠️ time-sensitive.
@@ -93,7 +93,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked for Day 2 → 4. Olmué has no hostels: Hostelworld lists only one unrated cabin, and Limache has nothing. **Rule:** location (Booking ≥ 9.0) and good reviews must pass; then the fewest travel hours to the plan and the lowest price win. Here the plan is two park gates, so a bed by the gates beats a bed in town: the pick is 21 and 51 min on foot from the two gates, the town hotels 1 h 30 or more.
+Live-checked for Day 2 → 4. Olmué has no hostels: Hostelworld lists only one unrated cabin, and Limache has nothing. **Rule:** location (Booking ≥ 9.2) and good reviews must pass; then the fewest travel hours to the plan and the lowest price win. Here the plan is two park gates, so a bed by the gates beats a bed in town: the pick is 21 and 51 min on foot from the two gates, the town hotels 1 h 30 or more.
 
 ### ⭐ Pick: Palmera el Refugio
 - **Unit:** "Double Room with Private Bathroom", a wooden cabin in a garden of trees, by the end of the Agdabus line at Cajón Grande.

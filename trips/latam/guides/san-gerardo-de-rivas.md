@@ -65,7 +65,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the village bus stop** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -111,7 +111,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 Live-checked for an earlier plan, for 4 nights in a row ($163), and re-checked (Day 60 → 62 $87, Day 63 → 64 $40). Hostelworld lists nothing here, and Booking files the village under "Herradura" (a search for that name lands on Playa Herradura near Jacó instead).
 
-**Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** ⚠️ **Nothing here is ≥ 9.0 with curtains verified on these dates:** [Casa Colibri](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f) is the village's only bookable dorm, its location is 9.8, but none of its 64 reviews mentions curtains (or their absence) and none of its photos on Booking or Google Maps shows the dorm. Ask them when booking; bring an eye mask.
+**Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** ⚠️ **Nothing here is ≥ 9.0 with curtains verified on these dates:** [Casa Colibri](https://www.google.com/maps?ftid=0x8fa14be9e786fcf9:0xc3f5df853c3b0e9f) is the village's only bookable dorm, its location is 9.8, but none of its 64 reviews mentions curtains (or their absence) and none of its photos on Booking or Google Maps shows the dorm. Ask them when booking; bring an eye mask.
 
 ### ⭐ Pick: Casa Colibri Chirripó
 - **Room:** bunk in a mixed dorm ("Bunk Bed in Mixed Dormitory Room"; the 4-bed dorm is $133 for Day 60 → 62).

@@ -73,7 +73,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **Walk to the plan** adds up Google's walking times from each bed for this plan's legs: 3 trips to Bellavista station, 4 to and from Plaza Sotomayor for the two tours, the Espíritu Santo lift, the murals, the supermarket twice and the micro to the Rodoviario.
 - Prices are totals in USD for 1 adult. CLP → USD at 1,031 (Dec 2026).
 - Symbols: 🚶 walk · 🚌 bus or micro · 🚆 Merval train · ⚠️ time-sensitive.
@@ -93,7 +93,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked for Day 4 → 7. **Rule:** location (Booking ≥ 9.0) and good reviews must pass; then the bed with the fewest travel hours to the plan and the lowest price wins. Bed curtains and atmosphere only break ties.
+Live-checked for Day 4 → 7. **Rule:** location (Booking ≥ 9.2) and good reviews must pass; then the bed with the fewest travel hours to the plan and the lowest price wins. Bed curtains and atmosphere only break ties.
 
 **Cerro Alegre and Concepción, or Cerro Bellavista?** The postcard hills (Casa Volante, Maki) are 3–5 min from the Concepción lift and Plaza Sotomayor; the Bellavista side (Licanantay, Piola) is 10 min from Bellavista station and 8–12 min from Plaza Aníbal Pinto, the Espíritu Santo lift and the murals. Over this plan, Google's walking times add up to **≈ 2 h 10 from Casa Volante, Maki or Casa Verde Limón, 2 h 30 from Licanantay, 2 h 40 from Piola and 2 h 45 from Destino Bellavista**. Twenty minutes over three days doesn't pay for Casa Volante's weaker reviews (13.7% below 7) and higher price, so the pick is on Bellavista.
 
@@ -229,7 +229,7 @@ The route spends New Year in [La Paz](la-paz.md) (🎆 New Year's Eve, Day 22). 
 
 **How many decent beds are left:**
 - Booking: **"79% of places to stay are unavailable"** in Valparaíso, with 76 properties left against 224 a week later (Day 28 → 31). For hostels the banner reads **97% unavailable: 9 left**, against 18 a week later.
-- Of those 9, **4 pass the location floor** (≥ 9.0): Licanantay, Piola, Maki and Casa Volante, and only Licanantay is under $100.
+- Of those 9, **4 pass the location floor** (≥ 9.2): Licanantay, Piola, Maki and Casa Volante, and only Licanantay is under $100.
 - Hostelworld still listed **11 of Valparaíso's 22 hostels**, with dorms from $20 a night against $8–15 in mid-December. Viña had 122 properties on Booking against 349 a week later.
 - Below the floor and not recommended: Casa Sur Océano ($20 a night, Hostelworld cleanliness 65), La Casa Azul ($83, Booking 7.8), Perro Watón ($86, 7.8), La Joya ($124, location 8.4), Nómada ($150, location 8.8).
 

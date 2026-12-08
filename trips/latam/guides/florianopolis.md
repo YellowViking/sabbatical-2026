@@ -65,7 +65,7 @@ Dates and 1 adult are pre-filled. Prices were checked. ⚠️ = time-sensitive.
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** (ranking v3) | **[Mama Africa Hostel](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3)** · bed in an 8-bed mixed dorm, breakfast; privacy curtains on the lower bunks (ask for one) | **$27** ✅ | 9.5 | 🚌 1 h 4 min: walk 12 min → bus 320 → walk 14 min (≈ 1 km; taxi ≈ 27 min, or 🚕 ≈ 3 min from the bus stop) · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.6025276,-48.4640426&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/mama-africa-hostel.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Curtains option, +$5 | **[Pequi Hostel](https://www.google.com/maps?ftid=0x95273fd9379e1ed1:0x22a20988379db3c0)** · bed in an 8-bed mixed dorm, a privacy curtain on every bed, group trips (the pick until the v3 re-rank) | $32 ✅ | 9.8 | 🚌 56 min: walk 12 min → bus 320 → walk 6 min (taxi ≈ 25 min); 9 min on foot from Mama Africa · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.605318999999998,-48.4678009&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/pequi-hostel-florianopolis1.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/303448/pequi-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($64.68) |
-| ~~Backup~~ | ~~**[Tucano House](https://www.google.com/maps?ftid=0x95273eb91d602a79:0xe6aa61ddbe54bc7b)**~~ · bunk in a mixed dorm, no bed curtains; sold out on Booking (Hostelworld $27.66 + fee) | $26 | 9.0 | 🚌 54 min: walk 15 min → bus 2120 → walk 13 min · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.600945,-48.465633499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/23936/tucano-house-summer-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($56.16) |
+| ~~Backup~~ | ~~**[Tucano House](https://www.google.com/maps?ftid=0x95273eb91d602a79:0xe6aa61ddbe54bc7b)**~~ · bunk in a mixed dorm, no bed curtains; sold out on Booking (Hostelworld $27.66 + fee) | $26 | ⚠️ 9.0 | 🚌 54 min: walk 15 min → bus 2120 → walk 13 min · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.600945,-48.465633499999996&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/tucano-house-backpackers.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/23936/tucano-house-summer-hostel/?from=2026-12-22&to=2026-12-24&guests=1) ($56.16) |
 | Private alt | **[Rosa dos Ventos Suíte 4](https://www.google.com/maps?ftid=0x95273f3a8c301e05:0xefb126e35da7320d)** · standard suite, private bathroom | $68 ✅ | 10 | 🚌 1 h 1 min: walk 12 min → bus 320 → walk 11 min (taxi ≈ 25 min); 6 min on foot from Mama Africa · [route](https://www.google.com/maps/dir/?api=1&origin=-27.5975303,-48.5581724&destination=-27.603686,-48.46612&travelmode=transit) | [Booking](https://www.booking.com/hotel/br/rosa-dos-ventos-da-lagoa.html?checkin=2026-12-22&checkout=2026-12-24&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -79,7 +79,7 @@ Dates and 1 adult are pre-filled. Prices were checked. ⚠️ = time-sensitive.
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com (aim ≥ 9.0).
+- **Location** is the guests' location score on Booking.com (floor 9.2, 9.4+ preferred).
 - **From the bus station** comes from Google Maps, routed from [Rita Maria bus station](https://www.google.com/maps?ftid=0x9527382091a283f9:0xd68eeedd6769a348) at 09:00 on Day 13. The ★ → sight times on the map are routed from [Mama Africa](https://www.google.com/maps?ftid=0x95273eb956cc4415:0x9fb508ee71129fd3).
 
 </details>
@@ -95,7 +95,7 @@ Dates and 1 adult are pre-filled. Prices were checked. ⚠️ = time-sensitive.
 
 ## 🛏️ Where to sleep
 
-Live-checked. **Rule (user, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains, atmosphere and the kitchen are only tie-breakers worth ≈ $2–3 a night.** Mama Africa and Pequi both pass; Mama Africa is $5 cheaper for 2 nights and includes breakfast, so it is the pick, and Pequi is the curtains option.
+Live-checked. **Rule (user, ranking v3): location (Booking ≥ 9.2, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains, atmosphere and the kitchen are only tie-breakers worth ≈ $2–3 a night.** Mama Africa and Pequi both pass; Mama Africa is $5 cheaper for 2 nights and includes breakfast, so it is the pick, and Pequi is the curtains option.
 
 ### ⭐ Pick (v3): Mama Africa Hostel
 - **Unit:** bed in an 8-bed mixed dorm, breakfast included. **$27 for 2 nights on Booking**. Not on Hostelworld.

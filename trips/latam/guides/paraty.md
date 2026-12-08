@@ -46,7 +46,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 |---|---|---:|:---:|---|---|
 | ⭐ **Pick** (ranking v3) | **[Girassol Hostel by Katita](https://www.google.com/maps?ftid=0x9d6d72fe746f21:0x94bffe19faff2c27)** · bunk in a mixed dorm (non-refundable; $14 flexible), no bed curtains mentioned | **$12** ✅ | 9.7 | 🚶 4 min (260 m) from the bus station; centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.220219,-44.719199&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/girassol-hostel-by-katita.html?checkin=2026-12-16&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Curtains option, +$3 | **[Hostel Morada do Sol](https://www.google.com/maps?ftid=0x9d6d1e14e50239:0xd9051a233611aee9)** · bed in an 8-bed mixed dorm, curtains around each bunk, AC (the pick until the v3 re-rank) | $15 ✅ | 9.2 | 🚶 10 min (700 m) from the bus station; centre 15 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2193991,-44.7227985&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/morada-do-sol-paraty1.html?checkin=2026-12-16&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup 2 | **[Hostel Oxê](https://www.google.com/maps?ftid=0x9d6d1932bbdb67:0x1c2d25ccbbed0f10)** · bed in a 7-bed mixed ensuite dorm, no bed curtains mentioned | $16.93 + fee ✅ | 9.0 | ⚠️ 🚕 ≈ 8 min from the bus station (walk 31 min, 2.3 km); **30 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2083075,-44.7210864&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-16&to=2026-12-17&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=83072444&checkin=2026-12-16&checkout=2026-12-17&NumberofAdults=1&Rooms=1) |
+| Backup 2 | **[Hostel Oxê](https://www.google.com/maps?ftid=0x9d6d1932bbdb67:0x1c2d25ccbbed0f10)** · bed in a 7-bed mixed ensuite dorm, no bed curtains mentioned | $16.93 + fee ✅ | ⚠️ 9.0 | ⚠️ 🚕 ≈ 8 min from the bus station (walk 31 min, 2.3 km); **30 min walk to the centre, no bus in Google Maps** · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2083075,-44.7210864&travelmode=driving) | [Hostelworld](https://www.hostelworld.com/hostels/p/337368/hostel-oxe/?from=2026-12-16&to=2026-12-17&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=83072444&checkin=2026-12-16&checkout=2026-12-17&NumberofAdults=1&Rooms=1) |
 | Private alt | **[Casa Nossa Hospedagem Centro](https://www.google.com/maps?ftid=0x9d6d21ab31dfd1:0xbba1e4bf0a72147d)** · economy double | $26 ✅ | 9.8 | 🚶 4 min (270 m) from the bus station; centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-23.2213543,-44.7191894&destination=-23.2208649,-44.7172209&travelmode=walking) | [Booking](https://www.booking.com/hotel/br/vintage-paraty.html?checkin=2026-12-16&checkout=2026-12-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport**
@@ -60,7 +60,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the bus terminal** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -77,7 +77,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked; the beds re-checked for Day 7 → 8. **Rule (user, ranking v3): location (Booking ≥ 9.0, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** Girassol passes both and is $6 cheaper than the curtained Morada do Sol, so it is the pick again.
+Live-checked; the beds re-checked for Day 7 → 8. **Rule (user, ranking v3): location (Booking ≥ 9.2, ideally ≥ 9.4, reachable by bus or on foot) and good reviews must pass; then the cheapest bed wins. Bed curtains are only a nice-to-have worth ≈ $2–3 a night.** Girassol passes both and is $6 cheaper than the curtained Morada do Sol, so it is the pick again.
 
 ### ⭐ Pick (v3): Girassol Hostel by Katita
 - **Unit:** a bunk in a mixed dorm.

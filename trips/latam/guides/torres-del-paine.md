@@ -84,7 +84,7 @@ Dates and 1 adult are pre-filled where the site allows it. Prices move, so compa
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com (target ≥ 9.0). *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com (floor 9.2, 9.4+ preferred). *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **To the bus terminal** is the walk to the Rodoviario, where every park bus leaves, from Google Maps. The **route** link opens it.
 - Campsite stock comes from the booking engines themselves (Las Torres and Vertice), read. "Left" is what the engine would still sell.
 - Symbols: 🚶 walk · 🚕 drive · 🥾 trail · ⛺ campsite · ⚠️ time-sensitive.
@@ -103,7 +103,7 @@ Dates and 1 adult are pre-filled where the site allows it. Prices move, so compa
 
 ## 🛏️ Where to sleep (Puerto Natales)
 
-**Location rule:** the park buses leave from the [Terminal Rodoviario](https://www.google.com/maps?ftid=0xbdafe8006c2e3475:0x9893010f835d796c) (Av. España 1455), 1.2 km east of the centre, at 06:30–07:15, so the beds were ranked on the walk to it, then the Booking location score (≥ 9.0), the reviews, a full kitchen, and the price. Indexed with Google Hotels and Google Maps' sellers, then each property's own site, Booking and Hostelworld.
+**Location rule:** the park buses leave from the [Terminal Rodoviario](https://www.google.com/maps?ftid=0xbdafe8006c2e3475:0x9893010f835d796c) (Av. España 1455), 1.2 km east of the centre, at 06:30–07:15, so the beds were ranked on the walk to it, then the Booking location score (≥ 9.2), the reviews, a full kitchen, and the price. Indexed with Google Hotels and Google Maps' sellers, then each property's own site, Booking and Hostelworld.
 
 ### ⭐ Pick for both nights: Puma House
 - **Unit:** a bed in the 6-bed mixed dorm, shared bathroom. At an earlier check, there were 2 beds left on each night (and 1 in the 4-bed dorm on Day 6).

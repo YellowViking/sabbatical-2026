@@ -46,9 +46,9 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | ⭐ **Pick** (v3) | **[Melody 78 Hostel & Suites](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)** · bed in the Deluxe 6-bed mixed dorm with its own bathroom | **$42** ✅ | 9.5 | 🚕 ≈ 8 min from the COTRAN Sur bus terminal (walk 24 min, 1.7 km); centre 7 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0889274,-86.3568541&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/311020/melody-78-hostel-suites/?from=2027-02-22&to=2027-03-07&guests=1) (Booking sells only the doubles) |
 | Private option | **[Melody 78](https://www.google.com/maps?ftid=0x8f718d06008e4df3:0x37d078c1332a31b2)** · private double (the pick until the v3 re-rank) | $81 (+$39) ✅ | 9.5 | same building | [Booking](https://www.booking.com/hotel/ni/melody-78-hostel-amp-suites-esteli1.html?checkin=2027-02-22&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup | **[Hotel Casa Vínculos](https://www.google.com/maps?ftid=0x8f718c426f762687:0x3c3c11f436d3018)** · double or twin | $108 ✅ | 9.2 | 🚶 24 min (1.7 km) from the COTRAN Sur bus terminal (taxi ≈ 8 min); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0871299,-86.358624&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/casa-vinculos.html?checkin=2027-02-22&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **[Hotel NO STRESS TRAVELLERS](https://www.google.com/maps?ftid=0x8f718de690753a4b:0xc0e570801aa636a4)** · double with bathroom | $102 ✅ | 9.0 | 🚶 19 min (1.5 km) (taxi ≈ 5 min); centre 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0885276,-86.3508616&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/no-stress-travelleres.html?checkin=2027-02-22&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **[Hotel NO STRESS TRAVELLERS](https://www.google.com/maps?ftid=0x8f718de690753a4b:0xc0e570801aa636a4)** · double with bathroom | $102 ✅ | ⚠️ 9.0 | 🚶 19 min (1.5 km) (taxi ≈ 5 min); centre 16 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=13.0762386,-86.3524291&destination=13.0885276,-86.3508616&travelmode=walking) | [Booking](https://www.booking.com/hotel/ni/no-stress-travelleres.html?checkin=2027-02-22&checkout=2027-03-07&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, v3):** must pass Booking location ≥ 9.0 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Melody 78's dorm passes, so the pick moved back from its private double to the dorm (−$39); the dorm bunks have no curtains.
+**Rule (user, v3):** must pass Booking location ≥ 9.2 (ideally ≥ 9.4), reachable with luggage and good reviews; then the cheapest bed wins, and bed curtains are only a tie-breaker (≈ $2–3 a night). Melody 78's dorm passes, so the pick moved back from its private double to the dorm (−$39); the dorm bunks have no curtains.
 
 **Transport and day trips**
 
@@ -63,7 +63,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2.
 - **From COTRAN Sur** comes from Google Maps: a walking route from the terminal, with Google's driving time for the taxi. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -76,7 +76,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🛏️ Where to sleep
 
-Live-checked (Booking + Hostelworld APIs), and re-checked. **Rule (user, v3): location ≥ 9.0 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
+Live-checked (Booking + Hostelworld APIs), and re-checked. **Rule (user, v3): location ≥ 9.2 (ideally ≥ 9.4) + reachable with luggage + good reviews, then the cheapest bed; curtains are a tie-breaker.**
 
 ### ⭐ Pick (v3 re-rank): Melody 78 Hostel & Suites, dorm bed
 - **Unit:** a bed in the **Deluxe 6-bed mixed dorm with its own bathroom**. **$42 for 3 nights on Hostelworld** ($14 a night, ✅; HW may add tax at checkout). Booking sells only the doubles. The other dorm is female-only.

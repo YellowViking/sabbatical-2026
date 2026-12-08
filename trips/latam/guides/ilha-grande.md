@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ marks one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
+- **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
 - **From the ferry pier** comes from Google Maps: the property found on Maps and routed from where you arrive at midday on the check-in date. The **route** link opens the same route.
 - Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
 
@@ -86,7 +86,7 @@ Web sweep and operator pages. The cheap state ferry from [Mangaratiba](https://w
 
 ## 🛏️ Where to sleep
 
-Live-checked; the beds re-checked for Day 5 → 7. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.** Lila Limão failed the curtain check, so Balaio is the pick.
+Live-checked; the beds re-checked for Day 5 → 7. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** Lila Limão failed the curtain check, so Balaio is the pick.
 
 ### ⭐ Pick: Balaio Hostel
 - **Unit:** a bunk in a mixed dorm (8-bed $46). [Abraão village](https://www.google.com/maps?ftid=0x9c5c748cf34de9:0x72d7e07a90009cff), 435 m (6 min on foot) from the pier.
