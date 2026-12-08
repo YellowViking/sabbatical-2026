@@ -12,7 +12,7 @@
 - **Ometepe** → **Granada** → **Miraflor** → **Estelí** → **León** (Day 69 → 78).
 - 🚐 One long shuttle day to **Antigua** and the **Acatenango** overnight (Day 78 → 81) → **Xela** and the 3-day trek to **Lake Atitlán** (Day 81 → 87) → ✈ home from Guatemala City on Day 88.
 
-**[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](route-v7-options.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/).
+**[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](route-v7-options.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [weather study](weather.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/).
 
 This page will become the trip's single source of truth, like [Europe 2026](../europe-2026/README.md): a route table, links to one guide per place in `guides/`, how the trip was planned, and the lessons.
 

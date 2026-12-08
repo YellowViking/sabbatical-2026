@@ -4,6 +4,7 @@
 
 **Status:** route decided: the **[mountain route](route-v7-options.md)**. **The award flight in is booked; nothing else is.**
 - **Trip days, never dates.** Day 1 is the day the Alaska award lands in Santiago at 09:15 (`start` in [schedule.json](schedule.json)); Day 0 is the flight there. Every table, guide and map counts trip days ("Day 39 → 43" = arrive → leave), so the plan can be shared and shifted without rewriting it. Real dates live only in schedule.json and inside the booking links.
+- **Weather:** the [weather study](weather.md) scored this order against 10 alternatives on 10 summers of satellite and station data, plus this summer's El Niño outlooks. None was clearly better: keep the order, and use the buffer days for the hikes it flags.
 - **To move things:** change `start` (the whole trip) or a stay's `nights` in schedule.json and run `python tools/latam/reschedule.py --apply`. It renumbers the later trip days, moves every booking-link date and redraws both maps; then re-check the weekday-only services it lists.
 - Beds, buses and flights were read live for 1 adult, in **USD**. **Re-price** marks a bed checked for other nights. The beds and buses from Cafayate to Arequipa (Day 18 → 53, except Salta and the Paso de Jama bus) were checked for an earlier version of the route, 9–18 days later, so re-price them too.
 - ✅ = read on the operator's or property's own site. ≈ = an estimate, or from an aggregator or AI summary.
