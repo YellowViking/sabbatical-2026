@@ -40,7 +40,7 @@ You asked for the route backpackers actually take, without remote side villages.
 |---|---|---|---|
 | 1 → 4 | Santiago | As now ([santiago](guides/santiago.md)) | ✅ |
 | 4 → 7 | Valparaíso | As now ([valparaiso](guides/valparaiso.md)) | ✅ |
-| 7 → 10 | **Santiago again**, with the Cajón del Maipo as a **day tour**: El Yeso reservoir $22–42 (2,000–4,500 reviews), or the guided Volcán San José hike $150 (4.9 from 550–710) | Ventana Sur dorm $64 for 3 nights (Hostelworld 98 from 1,378) or Hostal Forestal again | ✅ |
+| 7 → 10 | **Santiago again**, with the Cajón del Maipo as a **day tour**: El Yeso reservoir $22–42 (2,000–4,500 reviews), or the guided Volcán San José hike $150 (4.9 from 550–710) | Ventana Sur dorm $64.08 for 3 nights, as on Day 1 → 4 (Hostelworld 98 from 1,378) | ✅ |
 | 10 | ✈ JetSMART Santiago 14:25 → Calama 16:35, then the Transvip van to San Pedro | $65 + $17 | ✅ |
 | 10 → 13 | San Pedro de Atacama ([guide](guides/san-pedro-de-atacama.md)) | Backpackers San Pedro ≈ $20 a night | ✅ |
 | 13 → 15 | Jeep tour San Pedro → Uyuni ([guide](guides/uyuni-jeep-tour.md)) | Estrella del Sur $260–300 | ✅ |
@@ -138,7 +138,7 @@ Kept as the record. Its village stops (Uspallata, Las Vegas, Iruya, Dota, Mirafl
 
 | Days | Stop | Nights | Avg high | Guide | Checked |
 |---|---|---:|---:|---|---|
-| 1 → 4 | Santiago | 3 | 29 °C | [santiago](guides/santiago.md) | beds to re-price |
+| 1 → 4 | Santiago | 3 | 29 °C | [santiago](guides/santiago.md) | Ventana Sur, $64.08 |
 | 4 → 7 | Valparaíso | 3 | 20 °C | [valparaiso](guides/valparaiso.md) | ✅ |
 | 7 → 10 | Cajón del Maipo (Baños Morales) | 3 | 18 °C | [cajon-del-maipo](guides/cajon-del-maipo.md) | ✅ |
 | 10 → 13 | Uspallata, Aconcagua trek | 3 | 27 °C | [uspallata-aconcagua](guides/uspallata-aconcagua.md) | ✅ |
@@ -302,7 +302,7 @@ Options combine: 2 + the Guatemala ending gets home ≈ Day 92.
 
 | | Pick | Total | Stock left (when checked) |
 |---|---|---:|---|
-| Christmas, Santiago (options 1, 3) | [Hostal Forestal](guides/santiago.md) | to re-price for the new dates | easy, big city |
+| Christmas, Santiago (options 1, 3) | [Ventana Sur Hostal](guides/santiago.md) | not priced for Christmas (route M is in Santiago on Day 1 → 4 and 7 → 10) | easy, big city |
 | Christmas, Mendoza (option 2) | [Manso Hostel](guides/mendoza.md), backup Pulkay | $40 for 4 nights | easy; shops shut at 14:00 on Christmas Eve and all day on Christmas Day |
 | New Year, San Pedro (options 1, 3) | [Lackuntur](guides/san-pedro-de-atacama.md) | $53 for 3 nights | ⚠️ 95 % of hostels on Booking gone; 18 still listed on Hostelworld |
 | New Year, Salta (option 2) | [Salta guide](guides/salta.md) (v5 beds) | to re-check | big city, but Argentina's January holidays start |
@@ -378,4 +378,4 @@ From an internet sweep while planning (≈ 20 Reddit threads, 10 guidebook publi
 
 ## After the decision
 
-[schedule.json](schedule.json) holds the mountain route, and the [itinerary](itinerary.md), [budget](budget-forecast.md), [alternatives](alternatives.md) and book-first list are rebuilt for it. Still to re-price: the beds whose days moved (Santiago, and Cafayate → Arequipa, checked for v5's days).
+[schedule.json](schedule.json) holds the mountain route, and the [itinerary](itinerary.md), [budget](budget-forecast.md), [alternatives](alternatives.md) and book-first list are rebuilt for it. Still to re-price: the beds whose days moved (Cafayate → Arequipa, checked for v5's days). Santiago and Valparaíso were re-checked live for route M's Day 1 → 10.

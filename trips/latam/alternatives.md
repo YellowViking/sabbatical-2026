@@ -65,7 +65,7 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 
 | Before | Re-check | Guide |
 |---|---|---|
-| Day 1 | Re-price Hostal Forestal; book the Day 8–9 Cajón day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
+| Day 1 | Message Ventana Sur with your landing time to drop the bag at ≈ 11:15 (check-in 14:00–20:00); book the Day 8–9 Cajón day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
 | Day 10 | The JetSMART flight; reserve the jeep tour 1–2 weeks ahead by WhatsApp (nobody else had booked Day 13 yet) | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) · [Uyuni](guides/uyuni-jeep-tour.md) |
 | Day 13 | Blockades; the yellow-fever certificate (≥ 10 days before) | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Day 15 → 25 | Whether the Potosí mine tours run the day after Christmas; BoA's Day 21 flight; the Death Road on Day 24 (no rides on New Year's Day) | [Potosí](guides/potosi.md) · [Sucre](guides/sucre.md) · [La Paz](guides/la-paz.md) |

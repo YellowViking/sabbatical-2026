@@ -15,7 +15,7 @@ All prices are in **USD**. Earlier forecasts (the mountain route, 87 nights home
 
 | Item | Amount | Notes |
 |---|---:|---|
-| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.44k** (≈ $38/night) | table (b) |
+| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.48k** (≈ $38/night) | table (b) |
 | 10% cushion on living | ≈ $0.25k | |
 | **Intercity transport** (buses, boats, shuttles, five short flights, border fees, the award taxes home) | ≈ $1.0–1.1k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the Uyuni jeep tour ($280 + ≈ $20 fees), San Blas ($192.85 + ≈ $25), the 3-day Colca trek (≈ $125), Acatenango with OX, tent version (≈ $109 + Q100 ≈ $13) | ≈ $0.77k | [Uyuni](guides/uyuni-jeep-tour.md) · [San Blas](guides/san-blas.md) · [Colca](guides/colca-canyon.md) · [Acatenango](guides/acatenango.md) |
@@ -35,14 +35,14 @@ All prices are in **USD**. Earlier forecasts (the mountain route, 87 nights home
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Chile | Day 1 → 13 | 12 | ≈ $179 | $24 | $9.5 | $7.5 | **≈ $671** | Hostal Forestal $47 (Day 1 → 4) and $46 (Day 7 → 10), Licanantay $29, Backpackers San Pedro $57. San Pedro is a desert town with a markup |
+| Chile | Day 1 → 13 | 12 | ≈ $214 | $24 | $9.5 | $7.5 | **≈ $706** | Ventana Sur $64.08 (Day 1 → 4) and $64.08 (Day 7 → 10), breakfast included, Licanantay $29, Backpackers San Pedro $57. San Pedro is a desert town with a markup |
 | Bolivia | Day 13 → 27 | 14 | ≈ $163 | $9 | $3.7 | $3 | **≈ $361** | 2 nights on the Uyuni tour (beds and meals in the tour; ≈ $5/day for drinks), 🎄 Eucalyptus private $63 (or the Koala Den dorm $22), Villa Oropeza $22 for 4, 🎆 Raven $43 for 4, Inti Wasi $18, Mia Posada $17 |
 | Peru | Day 27 → 35 | 8 | ≈ $84 | $10.5 | $5.2 | $4 | **≈ $212** | Kantaya $10.50, Lonko $73 for 7 nights (the bed is kept through the Colca trek, whose 2 nights are in the trek price) |
 | Panama | Day 35 → 42 | 7 | $174 | $17 | $5.0 | $5.5 | **≈ $339** | El Machico $19 × 2, ONDA $136; the San Blas night and its meals are in the tour, so food counts 6 days |
 | Costa Rica | Day 42 → 49 | 7 | $110 | $22 | $7.5 | $7 | **≈ $366** | Viajero $21 (San José), Alpha Arenal $27, OutBox Inn $62 |
 | Nicaragua | Day 49 → 57 | 8 | $91 | $10 | $3.1 | $3 | **≈ $220** | Casa Caimana $27 (a private double), De Boca en Boca $42, Casa Lula $22 |
 | Guatemala | Day 57 → 66 | 9 | $96 | ≈ $14 | ≈ $5 | ≈ $5 | **≈ $274** | Somos ≈ $51, Talpetate $45; the Acatenango night is in its tour and the last night is the red-eye, so daily costs count 7 full days + ≈ $5 on the other 2 |
-| **Total** | | **65** | **≈ $897** (≈ $14/night) | | | | **≈ $2,443** (≈ $38/night) | |
+| **Total** | | **65** | **≈ $932** (≈ $14/night) | | | | **≈ $2,478** (≈ $38/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all live-checked for these nights. Hostelworld adds a small booking fee, and Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking; leads, not quotes). They're consistent with the dish prices in the guides. Two bar beers a day; add one more and it's about +$0.2k.
