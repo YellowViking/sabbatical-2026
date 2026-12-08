@@ -1,13 +1,13 @@
 # 🇨🇱 San Pedro de Atacama
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Quebrada de Humahuaca (Tilcara + Iruya + Purmamarca)](quebrada-de-humahuaca.md) · [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Santiago](santiago.md) · [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) →
 
-> **Stop 9 · Day 10 → 13 · 4 nights** (one is a buffer day before Cerro Toco)<br>
+> **Stop 3 · Day 10 → 13 · 3 nights** (Cerro Toco would need a 4th; it's optional)<br>
 > 🏞️ Adobe oasis town in the Atacama desert: moon-like valleys by bike, salt lagoons, a 5,604 m volcano and dark skies<br>
-> 🛏️ Two picks, book whichever is cheaper nearer the date: **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (quiet), a bed in a 4-bed mixed dorm, US$73 for 4 nights (location 9.4) · or **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** (the social one, Hostelworld atmosphere 97), ≈ US$84<br>
-> 🚌 **In:** Andesmar from Purmamarca over [Paso de Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5), Day 10 03:40 → ≈ 11:30 · **Out:** the 3-day jeep tour to Uyuni, Day 13 morning
+> 🛏️ **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)**, a bed in a 4-bed mixed dorm, **$57 for 3 nights on Hostelworld** ✅ (Hostelworld 97 from 2,792, atmosphere 97, 0.5 km from the plaza). [Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)'s dorm is sold out for these nights; backup **[Hostal Copart](https://www.google.com/maps/search/?api=1&query=Hostal%20Copart%2C%20San%20Pedro%20de%20Atacama)** $67 on Booking (location 9.9)<br>
+> ✈️ **In:** JetSMART from Santiago, Day 10 14:25 → [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) 16:35, then the Transvip shared van to the hostel door, CLP 17,900 ≈ $17, at the hostel ≈ 18:40–19:00 · **Out:** the 3-day jeep tour to Uyuni, Day 13, pickup 06:30
 
-<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
+<sub>Prices last checked: Dec 2026 (the tickets and tours Nov 2026), USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QdJ6HUgSMZ0XbK2M2n3-IBs9h9qD1hJx1PAgwnJfgZzsYDffnekbk96N1Vw0Dzz0zvTcyCjTklJREJ5WRcTKxrUFJK_8bAygvx4nVTDfVRq8jhspotUY02x98ETe4CIOY-77vz-uXTeGMc=w1200-h360-p-k-no" alt="A sand dune ridge in the Valle de la Luna" width="100%">
 
@@ -17,9 +17,9 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ![Map of San Pedro de Atacama: the beds, the bus terminal, the border post, the plaza and Caracoles](img/san-pedro-de-atacama-map-2439aa99.jpg)
 
-**In town:** ★ **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (pick A, quiet, [book](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **1** [Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3) (pick B, social) (backup, [book](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2026-12-19&to=2026-12-22&guests=1)) · **2** [Casa Voyage Hostel](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf) (the curtains option, location 8.8, [book](https://www.agoda.com/partners/partnersearch.aspx?hid=21962859&checkin=2026-12-19&checkout=2026-12-22&NumberofAdults=1&Rooms=1)) · **3** [Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4) (cheapest decent, [book](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2026-12-19&to=2026-12-22&guests=1)) · **4** [Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) (private alt, [book](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal de Buses](https://www.google.com/maps?ftid=0x96a974ff051501b3:0x872ecffad0ba7dfc) · **C** [border and customs post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42) (immigration and the SAG check on arrival) · **5** [Plaza](https://www.google.com/maps?ftid=0x96a97457b18828f3:0x7bf1d074228e27c9) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9108494,-68.2001541&travelmode=walking) · **6** [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9116345,-68.2025483&travelmode=walking) (bike hire, casas de cambio) · **7** [Cervecería St. Peter](https://www.google.com/maps?ftid=0x95a02b40eae5f02b:0x8197efe8cd91c5e1) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.912814,-68.199487&travelmode=walking). [La Picada del Indio](https://www.google.com/maps?ftid=0x96a97457bd5b4b85:0x27092be076626eb8) is labelled on the map, by the plaza.
+**In town:** ★ **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (the old pick; its dorm is sold out for these nights) · **1** **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** (the pick, 100 m from the ★, so the times below hold; [book](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2026-12-19&to=2026-12-22&guests=1)) · **2** [Casa Voyage Hostel](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf) (curtains, location 8.8; only female beds left, so not for you on these nights) · **3** [Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4) (cheapest decent, [book](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2026-12-19&to=2026-12-22&guests=1)) · **4** [Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) (private rooms, [book](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [Terminal de Buses](https://www.google.com/maps?ftid=0x96a974ff051501b3:0x872ecffad0ba7dfc) · **C** [border and customs post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42) (the Chilean exit stamp on Day 13) · **5** [Plaza](https://www.google.com/maps?ftid=0x96a97457b18828f3:0x7bf1d074228e27c9) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9108494,-68.2001541&travelmode=walking) · **6** [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9116345,-68.2025483&travelmode=walking) (bike hire, casas de cambio) · **7** [Cervecería St. Peter](https://www.google.com/maps?ftid=0x95a02b40eae5f02b:0x8197efe8cd91c5e1) [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.912814,-68.199487&travelmode=walking). [La Picada del Indio](https://www.google.com/maps?ftid=0x96a97457bd5b4b85:0x27092be076626eb8) is labelled on the map, by the plaza.
 
-Note: the walking routes in the beds table start from a different Google "bus terminal" point, ≈ 500 m north-west of **B** (next to the ★).
+Note: the walking routes in the beds table start from a different Google "bus terminal" point, ≈ 500 m north-west of **B** (next to the ★). The Transvip van drops you at the hostel door, so they matter only if you come by bus.
 
 ![Map of the area: Valle de la Luna, Catarpe, Valle de Marte, Laguna Cejar, Ojos del Salar, Baltinache and Cerro Toco](img/san-pedro-de-atacama-area-map-50692c80.jpg)
 
@@ -33,36 +33,38 @@ Note: the walking routes in the beds table start from a different Google "bus te
 
 | Day | Plan |
 |---|---|
-| **Day 10** | 🚌 Andesmar from Purmamarca arrives ≈ 11:30; immigration and the SAG food check on arrival. A rest day after 4,200 m on [Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5): walk [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) and the river edge. ✨ **Free stargazing** out of town: it's new moon, so the whole night is dark (≈). |
-| **Day 11** | 🚲 **[Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43) by rented bike** (bikes may enter only 09:00–11:00). Afternoon (or Day 12): the short bike loop north to the **[Pukará de Quitor](https://www.google.com/maps?ftid=0x96a974155f1940dd:0x62bfa2c3ec962f36)** ruins, the **[Garganta del Diablo](https://www.google.com/maps?ftid=0x96a9769f5503f07d:0x5438fa2d5ebae766)** ([AllTrails](https://www.alltrails.com/trail/chile/antofagasta/pukara-de-quitor-quebrada-del-diablo): 22.9 km return from Pukará de Quitor, +405 m) and the **[Valle de Marte](https://www.google.com/maps?ftid=0x96a9746dd28b6975:0x5cd239e0b1f62c22)** dunes. Optional: **[Laguna Cejar](https://www.google.com/maps?ftid=0x96a90974c9e42811:0x3e2a69f6c145d5f7)**. |
-| **Day 12** | 🌊 Easy acclimatisation day and weather buffer for Toco: float in **[Laguna Cejar](https://www.google.com/maps?ftid=0x96a90974c9e42811:0x3e2a69f6c145d5f7)** (optional, ≈ $49 all-in by tour), or the [Valle de Marte](https://www.google.com/maps?ftid=0x96a9746dd28b6975:0x5cd239e0b1f62c22) dunes ([AllTrails](https://www.alltrails.com/trail/chile/antofagasta/valle-de-marte-valle-de-la-muerte): 5.6 km loop, +194 m) at sunset. Early night. 💱 Change ≈ Bs 250 in small notes for the jeep tour. |
-| **Day 12** | 🏔️ **[Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2)** 5,604 m (guided walk-up, 06:00 → ≈ 13:30; [AllTrails](https://www.alltrails.com/trail/chile/antofagasta/cerro-toco): 4.7 km return, +449 m). If the forecast is bad, swap it with Day 12. |
-| **Day 13** | 🚙 Jeep tour pickup at the hostel ≈ 06:00–06:30 → Uyuni ([tour guide](uyuni-jeep-tour.md)). |
+| **Day 10** | ✈️ From [Santiago](santiago.md): JetSMART 14:25 → [Calama airport](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) 16:35 (a domestic flight: no immigration or SAG check). 🚐 **Transvip shared van** from the arrivals hall, CLP 17,900 ≈ $17, at the hostel door ≈ 18:40–19:00. Walk to [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) for dinner and cash; 🛒 food for 3 days. Take it easy: you've come from 570 m to 2,400 m in a day. ✨ The moon is ≈ 75% full and up until ≈ 03:00, so the stars wait for the small hours (see *Things to do*). |
+| **Day 11** | 🚲 **[Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43) by rented bike** (bikes may enter only 09:00–11:00). Afternoon: the short bike loop north to the **[Pukará de Quitor](https://www.google.com/maps?ftid=0x96a974155f1940dd:0x62bfa2c3ec962f36)** ruins, the **[Garganta del Diablo](https://www.google.com/maps?ftid=0x96a9769f5503f07d:0x5438fa2d5ebae766)** ([AllTrails](https://www.alltrails.com/trail/chile/antofagasta/pukara-de-quitor-quebrada-del-diablo): 22.9 km return from Pukará de Quitor, +405 m) and the **[Valle de Marte](https://www.google.com/maps?ftid=0x96a9746dd28b6975:0x5cd239e0b1f62c22)** dunes, or keep that for Day 12. |
+| **Day 12** | 🌊 Easy day before the altitude of the jeep tour: float in **[Laguna Cejar](https://www.google.com/maps?ftid=0x96a90974c9e42811:0x3e2a69f6c145d5f7)** (optional, ≈ $49 all-in by tour), or the [Valle de Marte](https://www.google.com/maps?ftid=0x96a9746dd28b6975:0x5cd239e0b1f62c22) dunes ([AllTrails](https://www.alltrails.com/trail/chile/antofagasta/valle-de-marte-valle-de-la-muerte): 5.6 km loop, +194 m) at sunset. 💱 Change ≈ Bs 250 in small notes for the tour on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4). Pack the warm layers and an early night. |
+| **Day 13** | 🚙 Jeep tour pickup at the hostel ≈ 06:30 ([Estrella del Sur](https://www.google.com/maps?ftid=0x96a97457bfe8f46f:0x6ce6d78a715b8178)) → Uyuni ([tour guide](uyuni-jeep-tour.md)). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (first = cheapest when checked). ⚠️ = time-sensitive.
 
-**Beds** (Day 10 → 13, 4 nights)
+**Beds** (Day 10 → 13, 3 nights) ✅
 
 | | Where | Total | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick A** (quiet) | **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** · bed in a 4-bed mixed dorm; kitchen, pool; no bed curtains | **US$73** (4 nights, ✅) | 9.4 | 🚶 12 min (850 m); centre 9 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.908264,-68.197843&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Pick B** (social) | **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** · 4-bed mixed dorm; Hostelworld 98 (2,789), atmosphere 97, outdoor space, kitchens; no bed curtains | ≈ US$83.76 ✅ | 9.6 *(HW)* | 🚶 12 min (800 m); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.907743,-68.1969659&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2026-12-19&to=2026-12-22&guests=1) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78398178&checkin=2026-12-19&checkout=2026-12-22&NumberofAdults=1&Rooms=1) |
-| Option (curtains, user) | **[Casa Voyage Hostel](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf)** · bed in a 10-bed mixed dorm **with curtains**, but location 8.8 | US$63.60 | ⚠️ 8.8 | 🚶 11 min (850 m); centre 11 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.916985099999998,-68.19840649999999&travelmode=walking) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=21962859&checkin=2026-12-19&checkout=2026-12-22&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/hostels/p/304202/casa-voyage-hostel/?from=2026-12-19&to=2026-12-22&guests=1) |
-| Private alt | **[Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877)** · single room | US$180 ✅ | 9.7 | 🚶 4 min (250 m); centre 10 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.913666499999998,-68.1955863&travelmode=walking) | [Booking](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** · bed in a 4-bed mixed dorm; Hostelworld 97 (2,792), atmosphere 97, outdoor space, kitchens; no bed curtains | **$57.09** ✅ (3 × $19.03) | 9.6 *(HW)* | 🚶 12 min (800 m); centre 13 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-22.9134859,-68.1947174&destination=-22.907743,-68.1969659&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2026-12-19&to=2026-12-22&guests=1) |
+| Backup 1 | **[Hostal Copart](https://www.google.com/maps/search/?api=1&query=Hostal%20Copart%2C%20San%20Pedro%20de%20Atacama)** · bed in a 4-bed mixed dorm (a 4-bed **male** dorm is $69); breakfast + $5; free cancellation until Day 7, pay before arrival | **$67** ✅ | **9.9** | 🚶 11 min (800 m) | [Booking](https://www.booking.com/hotel/cl/hostal-copart.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup 2 | **[Hostal Campo Base](https://www.google.com/maps?ftid=0x96a974f88f6a4fe3:0xbfc288c394224a78)** · bed in a 6-bed mixed dorm, **breakfast included**; free cancellation until Day 9, pay at the hostel | $61 ✅ | 9.1 | 🚶 6 min (400 m) | [Booking](https://www.booking.com/hotel/cl/hostal-talar.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ❌ Sold out | **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** · the old pick: Booking shows **no availability** for these nights | — | 9.4 | 🚶 12 min (850 m) | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (in case a bed frees up) |
+| Cheapest | **[Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4)** · 10-bed dorm, under the location floor | $46.59 ✅ | ⚠️ 8.5 | — | [Hostelworld](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2026-12-19&to=2026-12-22&guests=1) |
+| Private alt | **[Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877)** · no single room left when checked; twin or double only | $252 for 4 nights (earlier check) | 9.7 | 🚶 4 min (250 m) | [Booking](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Rule (user, refined):** Booking location ≥ 9.0 (≥ 9.4 preferred), reachable with the bag, good reviews, then the cheapest bed; curtains and atmosphere only break ties. **Both picks pass** (no hostel here has bed curtains): Lackuntur is $11 cheaper and quiet; Backpackers San Pedro is the social one (Hostelworld atmosphere 97 against no score for Lackuntur). **User: keep both and book on price nearer the date.**
+**Rule (user, refined):** Booking location ≥ 9.0 (≥ 9.4 preferred), reachable with the bag, good reviews, then the cheapest bed; curtains and atmosphere only break ties. **Lackuntur, the quiet pick, is full for these nights**, so Backpackers San Pedro (the guide's social pick B, Hostelworld location 96) moves up: it's also the cheapest that passes, $10 under Copart. No hostel at location 9.0+ has bed curtains here.
 
 **Transport and tickets**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **Andesmar** · Purmamarca → San Pedro, over [Paso de Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5) | **Day 10 03:40 → ≈ 11:30** | ARS 120,000 ≈ $75 | see the [Quebrada guide](quebrada-de-humahuaca.md) |
+| ⚠️ In | ✈️ **JetSMART** · [Santiago airport](https://www.google.com/maps?ftid=0x9662c1c15c445fb9:0x720dc40d7a234d26) → [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama), nonstop | **Day 10 14:25 → 16:35** | **$65** ✅ basic fare | [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTItMTlqBRIDU0NMcgUSA0NKQ0ABSAGYAQI&curr=USD&hl=en) · see the [Santiago guide](santiago.md) |
+| ⚠️ In | 🚐 **Transvip shared van** · [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) → the hostel door | Day 10, the 17:00 run: pickup 16:45–17:15, at the hostel 18:41–19:01 | **CLP 17,900 ≈ $17** ✅ | [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air) ("Desde Aeropuerto", Calama – El Loa; type the hostel's address; no date in the link) |
 | Ticket | **[Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43)** entry (bikes 09:00–11:00) | Day 11 | ✅ CLP 10,800 ≈ US$10.50 | [valledelaluna.com/shop](https://valledelaluna.com/shop) (card at the gate; no cash) |
 | Ticket | **[Laguna Cejar](https://www.google.com/maps?ftid=0x96a90974c9e42811:0x3e2a69f6c145d5f7)** (optional, timed slots, online only) | Day 11 or Day 12 | ✅ CLP 15,000 ≈ US$14.65 | [lagunacejar.com](https://lagunacejar.com/) |
-| Tour | **[Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2)** (optional, guided) | Day 12 (or Day 12) 06:00 → ≈ 13:30 | ✅ Vulcano CLP 85,000 ≈ US$83 · Nomades CLP 75,000 ≈ US$73 | from the operators |
-| ⚠️ Out | **Jeep tour → Uyuni** ([Estrella del Sur](https://www.google.com/maps?ftid=0x96a974578a8705c7:0xf0d3d1613700994d), pick) | Day 13, pickup ≈ 06:00–06:30 | US$260–280 + park fees | [jeep tour guide](uyuni-jeep-tour.md) |
+| Tour | **[Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2)** (optional, guided; needs a 4th night, see *Things to do*) | not in the plan; 06:00 → ≈ 13:30 | ✅ Vulcano CLP 85,000 ≈ US$83 · Nomades CLP 75,000 ≈ US$73 | from the operators |
+| ⚠️ Out | **Jeep tour → Uyuni** ([Estrella del Sur](https://www.google.com/maps?ftid=0x96a974578a8705c7:0xf0d3d1613700994d), pick) | Day 13, pickup ≈ 06:30 | US$260–300 + park fees; departure open ✅ | [Estrella del Sur](https://estrelladelsuruyuni.com/tours/tours-desde-san-pedro-de-atacama-salar-de-uyuni-3-dias-2-noches/) · [jeep tour guide](uyuni-jeep-tour.md) |
 
 <details><summary>How to read these tables</summary>
 
@@ -73,63 +75,46 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 </details>
 
-## 🚌 Getting here: Purmamarca → San Pedro de Atacama, Day 10
+## ✈️ Getting here: Santiago → Calama → San Pedro de Atacama, Day 10
 
-- **Andesmar Purmamarca 03:40 → [San Pedro bus terminal](https://www.google.com/maps?ftid=0x96a974ff051501b3:0x872ecffad0ba7dfc) ≈ 11:30**, over [Paso de Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5) (4,200 m). Times and price are in the [Quebrada guide](quebrada-de-humahuaca.md).
-- **Chilean immigration and the SAG food check** happen at the [San Pedro customs post](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42) on arrival: declare or eat all fruit, meat and cheese beforehand.
+- **✈️ JetSMART Santiago 14:25 → [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) 16:35, $65** ✅, nonstop. The basic fare carries a small personal item only 🟡: add the bag when you book. Booking links and the bus to Santiago's airport are in the [Santiago guide](santiago.md). It's a domestic flight, so there's no immigration or SAG food check.
+- **🚐 Calama airport → San Pedro: Transvip shared van, CLP 17,900 ≈ $17** ✅ (Transvip's own booking engine), door to door. The 17:00 run picks up 16:45–17:15 and reaches the hostel at 18:41–19:01 (≈ 100 km; ≈ 1 h 45 with the drop-offs). A private van is CLP 120,000.
+  - Book on [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air): "Desde Aeropuerto" → "Calama – Aeropuerto El Loa", type the hostel's address, the date, 1 passenger. Or at its counter in arrivals. Shared vans run until 22:00, so a late flight is still covered 🟡.
+  - Other shuttles sell seats for CLP 15,000–20,000 🟡. The cheapest way, a taxi into Calama and a Tur Bus or Frontera bus (≈ CLP 7,000, 1 h 30), isn't worth it after a flight.
+- **Altitude:** San Pedro is at ≈ 2,400 m and Santiago at ≈ 570 m, and the jeep tour climbs to ≈ 4,900 m on Days 13–14. Keep Days 10–12 easy, drink plenty, and go light on alcohol.
 
 ## 🛏️ Where to sleep
 
-### ⭐ Pick: Hostal Lackuntur (⚠️ no bed curtains: nothing ≥ 9.0 has them)
-> **Judgement (user asked for a call):** [Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc) stays. It wins on location (9.4) and reviews (9.3, 1.8% below 7, chilled). The curtains option, [Casa Voyage](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf), is below the location floor (8.8) and had **bed-bug reports in March and September 2026**. The private single at [Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) would cost $107 more for the one missing feature. Bring an eye mask for the early starts.
-Live-checked, chosen for location; re-checked. Two picks (user): book whichever is cheaper nearer the date.
+Live-checked for Day 10 → 13 (Booking room tables and the Hostelworld API). **[Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc), the quiet pick, has no dorm bed left** for these nights, and [Casa Voyage](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf) (the curtains option) has only female dorm beds, so it's sold out for you. San Pedro isn't short of beds otherwise.
 
-### Pick A (quiet): Hostal Lackuntur
+### ⭐ Pick: Backpackers San Pedro
 - **Unit:** a bed in a 4-bed mixed dorm.
-- **Price:** **US$73 for 4 nights on Booking** ✅ (pay the property before arrival). Not on Hostelworld.
-- **Reviews:** Booking **9.3 (1,220 reviews; 1.8% below 7)**, location **9.4**.
-- **Where:** 12 min (850 m) on foot from the bus terminal, 0.65 km from the plaza.
-- **Checks:** ✅ shared kitchen ("well-equipped … a beautiful view of the volcano", 74 mentions). "Perfectly chilled vibes, far from a party environment"; beds and rooms cleaned daily. Outdoor pool (no pool-party reports). No AC; the private rooms are thin-walled (Nov 2026).
-- **No bunk curtains** (a nice-to-have): Booking reviews in Jan, Sep and Dec 2025 all ask for them.
-- **Curtains, for reference:** no hostel at location 9.0+ has them on these dates (a sweep of every Booking hostel, review score 8+): **[Anka](https://www.google.com/maps?ftid=0x96a975a980fac731:0xce8950c4090d039d)** (9.9, $136) and **[Mamatierra](https://www.google.com/maps?ftid=0x96a974f9a6d08c67:0x182cfbcf0701b2a)** (9.3, $122) show open bunks in their photos, and Mamatierra's reviews ask for curtains (Oct 2025); **[Campo Base](https://www.google.com/maps?ftid=0x96a974f88f6a4fe3:0xbfc288c394224a78)** (9.1, $102): "Lack of curtains on beds" (Nov 2026). Of those, Lackuntur is the cheapest by far. If curtains matter more than location, take **[Casa Voyage](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf)** (backup 2: curtains on every bunk, but location 8.8).
+- **Price:** **$57.09 for 3 nights on [Hostelworld](https://www.hostelworld.com/hostels/p/47324/backpackers-san-pedro/?from=2026-12-19&to=2026-12-22&guests=1)** ✅ ($19.03 a night). Its separate Booking listing has only 8 reviews; Agoda was dearer when checked earlier.
+- **Reviews:** Hostelworld 97 (2,792; 5% below 7 in the last 12 months); **atmosphere 97**; location 96. Recent reviews: "small but social", "lovely shared outdoor space", "relaxing vibe"; staff help sort tours.
+- **Where:** 0.5 km to the plaza, the most central of the picks; 100 m from Lackuntur.
+- **Checks:** several kitchens with stoves ("great cooking facilities"). ✗ No bunk curtains (window curtains only). Not a party hostel, but garden music sometimes past 23:00. No pool.
 
-### Pick B (social): Backpackers San Pedro
-- **Unit:** 4-bed mixed dorm.
-- **Price:** **≈ US$83.76 for 4 nights** on Hostelworld ✅. Booking's separate listing US$84, only 8 reviews; Agoda US$99.88.
-- **Reviews:** Hostelworld 9.7 (2,789; 5% below 7 in the last 12 months); **atmosphere 97**. Recent reviews: "small but social", "lovely shared outdoor space", "relaxing vibe"; staff help sort tours.
-- **Where:** 0.5 km to the plaza, the most central.
-- **Checks:** several kitchens with stoves ("great cooking facilities"). ✗ no bunk curtains (window curtains only). Not a party hostel, but garden music sometimes past 23:00. No pool.
+### Backup 1: Hostal Copart (location 9.9)
+- **Unit:** a bed in a 4-bed mixed dorm, **$67 on Booking** ✅ (a 4-bed **male** dorm is $69); breakfast $5 a day; free cancellation until Day 7, paid before arrival. Hostelworld lists it too, dearer and with 4 reviews.
+- **Reviews:** Booking 9.3 (1,143; 2.5% below 7), **location 9.9**; 🚶 11 min (800 m) from the terminal.
+- **Checks:** shared kitchen (Booking facility list); bar, restaurant and breakfast. One review (score 4) of "loud music til late"; not a party hostel on balance. No bed curtains (a Dec 2026 review wishes it had them).
 
-### Backup 2: Casa Voyage Hostel (curtains, but location 8.8)
-The earlier pick. ⚠️ Location 8.8.
-- **Unit:** bed in a 10-bed mixed dorm (8-bed also free).
-- **Price:** **≈ US$73.56 for 4 nights on Hostelworld** ✅. Earlier: US$48 for 3 nights on Booking. Older 4-night prices: **US$64.68 on Agoda** (signed-in price; Agoda 8.9 on 2,488 reviews) ≈ **Booking US$65** (non-refundable, pay before arrival; US$80 with free cancellation); Hostelworld US$74.48 + its booking fee.
-- **Reviews:** Hostelworld 9.6 (799); Booking 1,225 reviews, **6.0% below 7**.
-- **Where:** 0.7 km to the plaza, 11 min (850 m) on foot from the bus terminal (quiet side, 10 min from [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4)).
-- **Checks:**
-  - ✅ **privacy curtains**, reading light and socket per bunk (Hostelworld reviews Jan–Nov 2026).
-  - ✅ **full kitchen with stove** ("plentiful appliances", busy at dinner time).
-  - Social, not a party hostel ("social but not too much party"; one complaint about late noise in 165 recent Hostelworld reviews).
-  - ⚠ **small pool + gym** (pool described as "colder than the Antarctic", no pool-party reports).
-  - ⚠ **bed bugs in March 2026** (three reviews, one private room) and one itchy-bites report in Sep 2026; reviews since then are clean, but read the newest ones before booking.
+### Backup 2: Hostal Campo Base (breakfast included)
+- **Unit:** a bed in a 6-bed mixed dorm, **$61 on Booking** ✅ with breakfast; free cancellation until Day 9, pay at the hostel. The 4-bed dorm is $67.
+- **Reviews:** Booking 9.1 (814), location 9.1; 🚶 6 min (400 m) from the terminal. "Lack of curtains on beds" (Nov 2026).
 
-### Cheapest decent: Aji Verde
-- 10-bed dorm. **US$62.80** on [Hostelworld](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2026-12-19&to=2026-12-22&guests=1) (Booking US$78, Agoda US$77.80).
-- Hostelworld 9.1 (1,293); Booking 694 reviews, 9.7% below 7.
-- Kitchen with stove (small, queues). No curtains. Pool + bar whose music sometimes runs past midnight.
-
-### Private alt (location first): Hostal Ayni
-- **Single Room** (shared kitchen; family-run, Claudio and Rossana). **US$180 for 4 nights** ✅ (room table) on Booking.
-- Booking location **9.7**, 295 reviews, 4.1% below 7.
-- 0.5 km to the plaza, ≈ 0.2 km to the terminal.
-- **Next:** [Hostal Casa Flores](https://www.google.com/maps?ftid=0x96a974ff2f000009:0x6ea4c32d7e92e68b), twin, location 9.3, 524 reviews, US$189.
-- **Other ≥ 9.0 dorms on Booking:** [Hostal Campo Base](https://www.google.com/maps?ftid=0x96a974f88f6a4fe3:0xbfc288c394224a78) 9.1, $102; [Mamatierra](https://www.google.com/maps?ftid=0x96a974f9a6d08c67:0x182cfbcf0701b2a) 9.3, $122; [Anka](https://www.google.com/maps?ftid=0x96a975a980fac731:0xce8950c4090d039d) 9.9, $136 (all 1–2% below 7); [La Casa EcoExplor](https://www.google.com/maps?ftid=0x96a974ff18cd937d:0x88358d581daff0b3) 9.4, $54 (52 reviews, 6% below 7, Wi-Fi 5.0).
+### Sold out or below the floor
+- **[Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** (Booking 9.3 from 1,219, location 9.4, kitchen, pool, "perfectly chilled"): no availability for Days 10 → 13. It was the pick for its quiet and its location; watch the [Booking page](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2026-12-19&checkout=2026-12-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) in case a bed frees up.
+- **[Casa Voyage](https://www.google.com/maps?ftid=0x96a975c6d9857cd1:0x309a71d0d1793dbf)** (curtains on every bunk, but location 8.8): only female dorm beds left when checked. ⚠️ It also had bed-bug reports in March and September 2026.
+- **[Aji Verde](https://www.google.com/maps?ftid=0x96a974fbffb1127b:0x820c0aee378607e4)**, the cheapest decent dorm: $46.59 on [Hostelworld](https://www.hostelworld.com/hostels/p/82991/aji-verde-hostel-san-pedro-de-atacama/?from=2026-12-19&to=2026-12-22&guests=1) ✅, Hostelworld 91 (1,298), but location 8.5. Kitchen with a stove (small, queues); a pool bar whose music sometimes runs past midnight.
+- **Private room:** [Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877) (location 9.7, 295 reviews, 4.1% below 7, family-run) had no single left; a twin or double was $252 for 4 nights in an earlier check. [Hostal Casa Flores](https://www.google.com/maps?ftid=0x96a974ff2f000009:0x6ea4c32d7e92e68b) (location 9.3) had twins from ≈ $189 for 4 nights earlier.
+- **Curtains, for reference:** no hostel at location 9.0+ has them (a sweep of every Booking hostel, review score 8+): **[Anka](https://www.google.com/maps?ftid=0x96a975a980fac731:0xce8950c4090d039d)** (location 9.9) and **[Mamatierra](https://www.google.com/maps?ftid=0x96a974f9a6d08c67:0x182cfbcf0701b2a)** (9.3) show open bunks in their photos, and Mamatierra's reviews ask for curtains (Oct 2025); **[Campo Base](https://www.google.com/maps?ftid=0x96a974f88f6a4fe3:0xbfc288c394224a78)** (9.1): "Lack of curtains on beds" (Nov 2026). 
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atacama_Milky_Way_panorama_%28uhd_img_3803p-cc%29.jpg/500px-Atacama_Milky_Way_panorama_%28uhd_img_3803p-cc%29.jpg" width="100%" alt="The Milky Way over the Atacama desert"><br><b>Free stargazing</b> · free<br>Walk 1.5–2 km out of town with a red light. Darkest 00:00–04:00.</td>
+<td width="50%" valign="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atacama_Milky_Way_panorama_%28uhd_img_3803p-cc%29.jpg/500px-Atacama_Milky_Way_panorama_%28uhd_img_3803p-cc%29.jpg" width="100%" alt="The Milky Way over the Atacama desert"><br><b>Free stargazing</b> · free<br>Walk 1.5–2 km out of town with a red light. On these nights it's dark only between moonset (≈ 03:00–05:00) and dawn (≈ 05:20), so this is one for a later trip.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQwPMKXl0Zvb561S0SdGwpkimADa-oJTFHIrajAOZhVaHvKinA5RpjQciU9kTrwEMWO3OUP8sempXSsk9XV5C5Hifh-DLgssoBaE5Uzv39VwWLngJeWbmMac4yA4bE2fyjHTBX6VieNlvG=w640-h400-p-k-no" width="100%" alt="Rock formations in the Valle de la Luna"><br><b><a href="https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43">Valle de la Luna</a></b> by bike · CLP 10,800 ≈ US$10.50 + bike · <a href="https://www.google.com/maps/dir/?api=1&origin=-22.9082638,-68.1978427&destination=-22.9257639,-68.2879926&travelmode=driving">🚕 ≈ 19 min</a><br>Bikes enter only 09:00–11:00. ≈ 30–35 km round trip on sand and washboard. <a href="https://www.alltrails.com/trail/chile/antofagasta/valle-de-la-luna--2">AllTrails</a> ★ 4.6: 48.8 km return, +642 m.</td>
 </tr>
 <tr>
@@ -146,10 +131,10 @@ The earlier pick. ⚠️ Location 8.8.
 </tr>
 </table>
 
-**Day 10, arrival, rest day.** Take it easy after 4,200 m on [Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5). Walk [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) and the river edge, then stars.
+**Day 10, arrival.** You reach the hostel ≈ 19:00. Walk [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) and the river edge before dark (sunset ≈ 20:15 ≈), then look up.
 - **Free stargazing:** walk 1.5–2 km out of town (the Ayllu roads east or the Toconao road) with a red light.
-- This stay falls at **new moon** (≈ 0% on Day 10, a thin crescent ≈ 16% by Day 13 that sets in the evening), so every night is dark after dusk (≈, computed; check a moon app). Day 10 and Day 11 are the darkest.
-- Paid astronomy tours are cancelled often in January cloud and aren't needed.
+- ⚠️ **Not a dark-sky stay:** the moon is ≈ 75% full on Day 10 and ≈ 90% by Day 12, and it stays up until ≈ 03:00–05:00, almost until dawn (≈, computed; check a moon app). The moonlit desert is worth a walk, but the Milky Way won't show until the moon sets.
+- So skip the paid astronomy tours this time: they're no better under a bright moon, and the evening cloud of the rainy season (December to March) cancels them often.
 
 **Day 11: [Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43) by rented bike** (the cheap version of the most-sold tour).
 - ✅ Bikes may enter only **09:00–11:00** (valledelaluna.com, Sep–Mar).
@@ -171,11 +156,11 @@ The earlier pick. ⚠️ Location 8.8.
 - **Alternatives:** [Lagunas Escondidas de **Baltinache**](https://www.google.com/maps?ftid=0x96a91800fd163967:0x9ad84752bb8237ee) (≈ CLP 10,000 at the gate, seven floatable turquoise pools, ≈ 1 h south on a rough road, so a tour or a shared car) or **[Ojos del Salar](https://www.google.com/maps?ftid=0x96a908ac64837e35:0xee6838bb6d8f8395) + [Laguna Tebinquiche](https://www.google.com/maps?ftid=0x96a90f434a387447:0x7eacb3ae92a7fa47)** (≈ CLP 5,000–6,000; swim in the Ojos, sunset reflections at Tebinquiche; on the Cejar road).
 - Or simply skip it: the jeep tour has the [Polques](https://www.google.com/maps?ftid=0x96a9f6138d7c7eb5:0xd6789a2483091e12) hot pool, flamingo lagoons and the salt flat.
 
-**Day 12: [Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2) 5,604 m** (guided walk-up; [AllTrails](https://www.alltrails.com/trail/chile/antofagasta/cerro-toco): 4.7 km return, +449 m; Iruya, [Hornocal](https://www.google.com/maps?ftid=0x9404df144da3dd73:0x46b25aac4e8bd4cf) and [Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5) make good acclimatisation for it). Guide mandatory (it's inside a park).
+**Optional, with a 4th night: [Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2) 5,604 m** (guided walk-up; [AllTrails](https://www.alltrails.com/trail/chile/antofagasta/cerro-toco): 4.7 km return, +449 m). Guide mandatory (it's inside a park). **Not in the plan.**
 - ✅ **[Vulcano Expediciones](https://www.google.com/maps?ftid=0x96a97457c971819d:0x91b67b68787046ed) CLP 85,000 ≈ US$83** group (06:00 → ≈ 13:30; 4x4 to ≈ 5,200 m, then ≈ 400 m of ascent on scree in 2–3 h; WFR guide, poles, warm layers, oxygen; full refund or reschedule if weather stops it; private CLP 290,000).
 - ✅ **Nomades CLP 75,000 ≈ US$73** (7 h, free reschedule ≥ 48 h). Atacama Chile Tours from US$110.
-- **Acclimatisation:** operators want 2–3 days in San Pedro plus something above 3,500 m first. You arrive from Purmamarca (2,300 m) over [Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5) (4,200 m), so Day 12 is your 4th day in San Pedro (6th above 2,300 m counting the Quebrada), which meets that. Day 12 is a buffer: if the forecast is better on Day 12, climb then and rest on Day 12. It also pre-acclimatises you for the tour's 4,300–4,900 m. Skip it if you have a headache or poor sleep.
-- **January:** Vulcano warns of afternoon storms and sudden snow Jan–Mar and confirms each departure on the day's forecast; the snow track can stop short of 5,000 m.
+- **Why it needs a 4th night:** operators want 2–3 days in San Pedro plus an outing above 3,500 m before it. Flying in from Santiago, you have neither by Day 12. With a 4th night (Day 10 → 14) you'd climb on Day 13 and take the jeep on Day 14 instead (Estrella del Sur's next departure was also open). That puts Christmas Eve in the tour's salt hotel and the bus to Potosí on Christmas Day, and leaves Potosí one night (see the [jeep tour guide](uyuni-jeep-tour.md)). Skip it if you have a headache or poor sleep.
+- **Weather:** Vulcano warns of afternoon storms and sudden snow from January to March and confirms each departure on the day's forecast; the snow track can stop short of 5,000 m.
 
 **Skip (paid, done better on the tour):** [El Tatio](https://www.google.com/maps?ftid=0x96aa319c27b9c0df:0xd628ff71ef07a8dc) geysers, [Piedras Rojas](https://www.google.com/maps?ftid=0x96a80bb34e78af23:0xbcc27bc16d39c5a7) / [Miscanti](https://www.google.com/maps?ftid=0x96a86cb42db87b2f:0xe077689a17ec8b7a)–[Miñiques](https://www.google.com/maps?ftid=0x96a86d19f183ad5d:0xe1ad2756b13f440b) altiplanic lagoons, and [Valle del Arcoíris](https://www.google.com/maps?ftid=0x96a97dd67a8a3bc9:0x8be5c315a1b95035) tours. [Sol de Mañana](https://www.google.com/maps?ftid=0x96aa18a8d7c636ef:0xc9faf37134e28531), Lagunas [Verde](https://www.google.com/maps?ftid=0x96a993ea5661f3cf:0x5fc118136c386a24), [Blanca](https://www.google.com/maps?ftid=0x96a99363c22b3a2f:0xa5809636233ac3b4) and [Colorada](https://www.google.com/maps?ftid=0x96aa3fc6825f40a1:0xddd3172cd23ada87) and the [Polques](https://www.google.com/maps?ftid=0x96a9f6138d7c7eb5:0xd6789a2483091e12) pool come on days 1–2 of the jeep tour.
 - Also skippable: **[Laguna Chaxa](https://www.google.com/maps?ftid=0x96a8ffc29a259c39:0xfc7f8a27ad6ec724)** flamingos on the Salar de Atacama (67 km south; the tour has more flamingos) and the **[Termas de Puritama](https://www.google.com/maps?ftid=0x96a98483396e9473:0x2f4b6470944601ad)** hot springs (30 km north-east, ≈ CLP 19,500 in LP; the tour has Polques).
@@ -184,7 +169,7 @@ The earlier pick. ⚠️ Location 8.8.
 
 ## 🍽️ Eat and drink
 
-You have the shared kitchen at Lackuntur, so cook most nights; Chile is the expensive end of this section.
+You have the hostel kitchens, so cook most nights; Chile is the expensive end of this section.
 
 <table>
 <tr>
@@ -200,20 +185,20 @@ You have the shared kitchen at Lackuntur, so cook most nights; Chile is the expe
 - Prices are AI-summary leads, Nov 2026, ≈.
 
 ## ℹ️ Good to know
-- **Book ahead:** January is Chile's summer high season, so book the bed and the jeep tour a week or more ahead.
-- **Invierno altiplánico:** the town itself stays dry (4 mm in January), but storms close **[Hito Cajón](https://www.google.com/maps?ftid=0x96a99571812e1b1f:0x7aaaf3ff597dbcc6)** and [Jama](https://www.google.com/maps?ftid=0x94028bf1554b1d0d:0xf565c089bf0406d5) for 1–3 days at a time. The El Loa delegation usually announces it the evening before. Tours then wait or reroute via Ollagüe (≈ AI-summary leads, 2026 examples). Keep Day 11 → 12 flexible by a day; Potosí and Sucre can absorb it.
+- **Book ahead:** late December is Chile's summer high season, and the quiet pick ([Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)) was already full when checked, so book the bed, the Transvip van and the jeep tour now.
+- **Invierno altiplánico:** the town itself stays dry, but the altiplano's rainy season (December to March) brings storms that close **[Hito Cajón](https://www.google.com/maps?ftid=0x96a99571812e1b1f:0x7aaaf3ff597dbcc6)** for 1–3 days at a time, more often from January. The El Loa delegation usually announces it the evening before; tours then wait or reroute via Ollagüe (≈ AI-summary leads, 2026 examples). There's no spare day before Christmas: a day's delay costs one of Potosí's two nights. The trip's spare days are in Arequipa.
 - **Cash for Bolivia:** change CLP/USD into **≈ Bs 250 in small notes** for the tour before leaving (casas de cambio on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4)).
 - **Money:** CLP 1,024 = US$1.
   - LP warns that San Pedro's few ATMs (on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) and opposite the museum) **often run out**, so arrive with some cash. Choose *tarjeta extranjera* at Chilean ATMs; fees can reach ≈ US$10 a withdrawal (LP).
   - Some businesses add up to 6% for cards (LP). Big notes are hard to break in small places, so keep CLP 1,000–5,000 notes.
 - **Water:** the tap water is scarce and **not drinkable** (LP). Buy or refill drinking water and keep showers short.
 - **Choosing the tour:** the [tourist office](https://www.google.com/maps?ftid=0x96a97457acfd70ef:0xb04e41433274005a) (Toconao and Le Paige, 09:00–21:00) keeps a book of travellers' comments on the agencies (LP).
-- **Clocks:** in January Chile is on summer time (UTC−3, as LP notes), the same as Argentina, so nothing changes at the border. Bolivia is UTC−4: set your watch back 1 h on the jeep tour.
+- **Clocks:** in December Chile is on summer time (UTC−3, the same as Santiago). Bolivia is UTC−4: set your watch back 1 h on the jeep tour.
 
 ## 🚙 Leaving: jeep tour to Uyuni, Day 13
 
 - The agency's minibus collects you from the hostel at ≈ 06:00–06:30, then the Chilean exit stamp and [Hito Cajón](https://www.google.com/maps?ftid=0x96a99571812e1b1f:0x7aaaf3ff597dbcc6).
-- Operators, prices, park fees and January conditions are in the [jeep tour guide](uyuni-jeep-tour.md).
+- Operators, prices, park fees and the late-December conditions are in the [jeep tour guide](uyuni-jeep-tour.md).
 
 ---
 <sub>Photos: Google Maps contributors (Valle de la Luna, Garganta del Diablo, Valle de Marte, Laguna Cejar, Baltinache, Ojos del Salar, Cerro Toco, Cervecería St. Peter). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Atacama_Milky_Way_panorama_(uhd_img_3803p-cc).jpg">Atacama Milky Way panorama</a> (ESO/B. Tafreshi, CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Empanada_de_pino.jpg">Empanada de pino</a> (J B from Champaign, IL, USA, CC BY 2.0).</sub>

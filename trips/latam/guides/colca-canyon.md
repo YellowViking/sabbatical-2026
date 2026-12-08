@@ -1,11 +1,11 @@
 # 🇵🇪 Colca Canyon
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Puno](puno.md) · [Arequipa](arequipa.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then [Panama City](panama-city.md) →
 
-> **Stop 16 · Day 30 → 28 · 2 nights (Chivay, then the Sangalle oasis) · canyon trek**<br>
-> 🏞️ Chivay → [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) → Cabanaconde → [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222): condors at dawn, the bus on to Cabanaconde, ≈ 1,100 m down to an oasis with a daypack (the big bag waits in Cabanaconde) and a 05:00 climb out<br>
-> 🛏️ **[Samay Lodge](https://www.google.com/maps?ftid=0x9169e7de2e97968f:0x1eadf4920eec25e8)**, Chivay, $12 · then **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)**, Sangalle oasis, $32<br>
-> 🚌 **In:** 4M Express from Puno, Day 30 06:15 · **Out:** bus Cabanaconde → Arequipa, Day 28 09:30
+> **Stop 11 · Day 30 → 32 · 2 nights in the canyon · a guided trek from Arequipa**<br>
+> 🏞️ [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) at dawn, then down into one of the world's deepest canyons, a night in a canyon village, a night at the [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) oasis and a 05:00 climb out<br>
+> 🛏️ Beds and most meals come with the trek: night 1 in a village lodge on the canyon floor, night 2 at the oasis. Your Arequipa bed ([Lonko](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf)) stays booked with the big bag in it<br>
+> 🚌 **In:** 03:00 hostel pickup in Arequipa, Day 30 ([3-day trek](https://www.getyourguide.com/en-gb/chivay-l129313/from-arequipa-colca-canyon-trekking-3-days-t635570/?date_from=2027-01-08&date_to=2027-01-08&currency=USD), from $125 ✅) · **Out:** back at the hostel on Day 32, late afternoon
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
@@ -17,11 +17,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ![Terrain map of the Colca Canyon: Chivay and La Calera in the east, Patapampa to the south, Cruz del Cóndor, Cabanaconde and the Sangalle oasis in the west](img/colca-canyon-area-map-bbf1639b.jpg)
 
-**The canyon:** ★ **[Samay Lodge](https://www.google.com/maps?ftid=0x9169e7de2e97968f:0x1eadf4920eec25e8)** ([book](https://www.booking.com/hotel/pe/samay-lodge.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)), Chivay (night-1 pick, 170 m from the [Plaza de Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef), the 4M stop; the backup, [Pascana Hotel](https://www.google.com/maps?ftid=0x9169e73160b934c9:0xcfc6862a4cf2cfa6), is on the plaza too) · ★ **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)**, Sangalle (night-2 pick) · **1** [La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b) [🚕 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.614706,-71.5868605&travelmode=driving) · **2** [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) [🚕 ≈ 1 h 30 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6112885,-71.9060969&travelmode=driving) · **B** [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f70e87e669:0x5433a5a2ddcfeb60) plaza (buses, trailhead) · **3** [Mirador de Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) [🚕 ≈ 36 min](https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.7526468,-71.5821779&travelmode=driving), 4,910 m (on the way in)
+**The canyon:** ★ in Chivay = [Samay Lodge](https://www.google.com/maps?ftid=0x9169e7de2e97968f:0x1eadf4920eec25e8), the old night-1 pick, 170 m from the [Plaza de Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) (tours stop in Chivay for breakfast, and the 2-day tour sleeps there) · ★ **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)**, Sangalle (the oasis; the do-it-yourself bed) · **1** [La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b) [🚕 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.614706,-71.5868605&travelmode=driving) · **2** [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) [🚕 ≈ 1 h 30 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6112885,-71.9060969&travelmode=driving) · **B** [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f70e87e669:0x5433a5a2ddcfeb60) plaza (buses, trailhead) · **3** [Mirador de Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) [🚕 ≈ 36 min](https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.7526468,-71.5821779&travelmode=driving), 4,910 m (on the road from Arequipa)
 
 ![Terrain map of the trail from Cabanaconde down to the Sangalle oasis, with the two viewpoints above town](img/colca-canyon-trail-map-5ad3856d.jpg)
 
-**The descent:** **B** [Cabanaconde plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) ([Cabanaconde Backpackers](https://www.google.com/maps?ftid=0x916a03005886e27f:0xa762737a0ec027b0) is on it) · **5** [Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304) (Plan B night) · the dotted line is the trail down · ★ **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)** · **4** [Oasis Paraíso Ecolodge](https://www.google.com/maps?ftid=0x916a02c7e672b023:0xbf76a14832db3119) (backup) · **6** [Mirador San Miguel](https://www.google.com/maps?ftid=0x916a0296b00c91bd:0xbda725f241355652) [🚕 ≈ 1 h 23 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6095826,-71.963693&travelmode=driving) · **7** [Mirador Achachiwa](https://www.google.com/maps?ftid=0x916a02ef946f852d:0x25c8d5cc56916e6f) [🚕 ≈ 1 h 27 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6164359,-71.9916591&travelmode=driving)
+**The descent:** **B** [Cabanaconde plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) ([Cabanaconde Backpackers](https://www.google.com/maps?ftid=0x916a03005886e27f:0xa762737a0ec027b0) is on it) · **5** [Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304) (a Cabanaconde night, do-it-yourself) · the dotted line is the trail down · ★ **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)** · **4** [Oasis Paraíso Ecolodge](https://www.google.com/maps?ftid=0x916a02c7e672b023:0xbf76a14832db3119) (next door) · **6** [Mirador San Miguel](https://www.google.com/maps?ftid=0x916a0296b00c91bd:0xbda725f241355652) [🚕 ≈ 1 h 23 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6095826,-71.963693&travelmode=driving) · **7** [Mirador Achachiwa](https://www.google.com/maps?ftid=0x916a02ef946f852d:0x25c8d5cc56916e6f) [🚕 ≈ 1 h 27 min](https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6164359,-71.9916591&travelmode=driving)
 
 🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
 
@@ -29,117 +29,64 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 ## 📅 Day by day
 
-The recommended plan: one night in Chivay, then one in Sangalle (Plan B is under Things to do).
+The plan: the mainstream way, a **3-day guided trek from Arequipa** (transport, guide, both nights and most meals included). The 2-day options and the do-it-yourself version are under Book, below.
 
 | Day | Plan |
 |---|---|
-| **Day 30** | 🚌 **4M Express** pickup in Puno 05:50–06:10, via [Lagunillas](https://www.google.com/maps?ftid=0x9142a141ea82bc97:0x1a5a4fe0d928f97a) and **[Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) (4,910 m)**, to the [Plaza de Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) ≈ 12:30. Buy the boleto if it wasn't checked on the bus. 🥾 Over the [Inca bridge](https://www.google.com/maps?ftid=0x9169e7313903736b:0x66c59824f5092731) to **[Corporaque](https://www.google.com/maps?ftid=0x9169e6bf3c3429e5:0xa19f117015fd8d88)** (free, LP; [AllTrails](https://www.alltrails.com/trail/peru/arequipa/chivay-coporaque): 6.9 km one way, +103 m) and/or ♨️ **[La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b)** (3 km, S/15; LP says it closes at 18:00). Sleep in Chivay. |
-| **Day 31** | 🚌 ≈ 06:00 bus to **[Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de)** (≈ 07:30; LP: a 07:30 Milagros bus from [Chivay's bus station](https://www.google.com/maps?ftid=0x9169e791842fdb67:0xe22e288919505fc1), S/8); condors fly ≈ 08:00–10:00, but LP says they rarely appear in Jan–Feb. 🚌 **On to Cabanaconde by bus** (≈ 1 h, with the big bag): stay on the same bus, or get off for the condors and flag the next one (LP: the craft sellers' minivan ≈ 11:00, S/5). 🎒 **Leave the big bag** at a hostel or agency on the [plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) (e.g. [Cabanaconde Backpackers](https://www.google.com/maps?ftid=0x916a03005886e27f:0xa762737a0ec027b0); ask) and repack a daypack. Early lunch; buy Day 28's bus ticket on the plaza. 🥾 **Descend to [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222)** with the daypack by noon (≈ 1,100 m down, 2–3 h; [AllTrails](https://www.alltrails.com/trail/peru/arequipa/cabanaconde-sangalle): 12.6 km return, +1,050 m). Sleep at the oasis. (The ≈ 12 km rim walk only if the big bag can ride ahead on the bus; don't count on it.) |
-| **Day 28** | 🥾 **05:00 climb out** (≈ 3–3.5 h), in Cabanaconde by ≈ 08:30. 🎒 Collect the big bag, breakfast, then the 🚌 **09:30 Transandino** (or the next Andalucía) to Arequipa, arriving ≈ 15:15 (5 h 45 min). |
+| **Day 30** | 🚐 **03:00 pickup** at [Lonko](https://www.google.com/maps?ftid=0x91424bb4979e3829:0xbc0abf53b5120bbf) with a daypack (the big bag stays in your Arequipa bed). Over [Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) (4,910 m) to [Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) for breakfast, then **[Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de)** ≈ 08:00–08:30 (condors are unlikely in January, LP). On to [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) and 🥾 **down into the canyon**, then along the far side to a village lodge for night 1 ([San Juan de Chuccho](https://www.google.com/maps?ftid=0x9169f80626ab4a41:0x8e7fe359a36e69ae), [Tapay](https://www.google.com/maps?ftid=0x9169f7f8b5b33b77:0xe66e71c212ac0453) or [Llahuar](https://www.google.com/maps?ftid=0x916a1cd227b2e98f:0xe6244e10817e1cad), by operator). |
+| **Day 31** | 🥾 Through the canyon villages and down to the **[Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) oasis** by ≈ 11:30. Afternoon by the spring-fed pool. Night 2 at the oasis. |
+| **Day 32** | 🥾 **05:00 climb out** to Cabanaconde (≈ 1,100 m up, 3–3.5 h), breakfast, then the drive back via [Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) ([La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b), S/15, on most itineraries) and the viewpoints. Back at the hostel in Arequipa in the late afternoon (≈ 17:00–18:00). |
 
 ## 🔖 Book (one click)
 
-Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
+Dates and 1 adult are pre-filled. ✅ = listed for Day 30 on GetYourGuide's date filter (it doesn't confirm seats). ⚠️ = time-sensitive.
 
-**Beds** (night 1: Day 30 → 31 in Chivay · night 2: Day 31 → 28 at the Sangalle oasis)
+**Trek or tour** (all from Arequipa, with hotel pickup)
 
-| | Where | Total | Location | From the plaza / trailhead | Book |
+| | What | Days | Price | Reviews | Book |
+|---|---|---|---:|---|---|
+| ⭐ **Pick** | **3-Day Colca Canyon Trek** (Baby Lama): 03:00 pickup, Cruz del Cóndor, night 1 in the canyon, night 2 at Sangalle, the climb out on day 3 | **Days 30 → 32** | from **$125** ✅ | 4.9 (10, a thin record) | [GetYourGuide](https://www.getyourguide.com/en-gb/chivay-l129313/from-arequipa-colca-canyon-trekking-3-days-t635570/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+| 2-day trek | **2-Day Colca Canyon Trekking Tour** (The Best Trips Peru): small group; the boleto and the hot springs are **included** | Days 30 → 31 | $129 ✅ | **4.9 (383)** | [GetYourGuide](https://www.getyourguide.com/en-gb/arequipa-l2859/from-arequipa-2-day-colca-canyon-trekking-tour-t674298/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+| 2-day trek | **2-day Colca Canyon Trekking Tour** (Tangol): small group (≤ 11), back in Arequipa ≈ 17:30 on day 2 | Days 30 → 31 | **$60** ✅ | 4.5 (257) | [GetYourGuide](https://www.getyourguide.com/en-gb/arequipa-l2859/from-arequipa-2-day-colca-canyon-trekking-tour-t479643/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+| 2-day trek | Two more: a 2-Day Colca Canyon Trekking Tour, $84 (4.7, 90); and Two-day trek through the Colca Canyon, $95 (5.0, 25; pickup 03:00–03:30) | Days 30 → 31 | $84–95 ✅ | | [$84](https://www.getyourguide.com/en-gb/chivay-l129313/arequipa-2-day-colca-canyon-trekking-tour-t635486/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) · [$95](https://www.getyourguide.com/en-gb/arequipa-l2859/from-arequipa-two-day-hike-through-the-colca-canyon-t1090058/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+| 2-day tour | **2-Day Colca Canyon Classic Tour with Return to Arequipa** (Arequipa Explorer): by bus, a night in Chivay with the hot springs, Cruz del Cóndor on day 2, back ≈ 17:00; no canyon descent | Days 30 → 31 | from **$50** ✅ | 4.6 (56) | [GetYourGuide](https://www.getyourguide.com/en-gb/chivay-l129313/from-arequipa-2-day-colca-canyon-tour-to-puno-t873882/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+| 2-day tour | **Colca Canyon 2-Day Adventure, Return to Arequipa**: pickup 07:30 | Days 30 → 31 | $89 ✅ | 4.5 (57) | [GetYourGuide](https://www.getyourguide.com/en-gb/chivay-l129313/arequipa-colca-canyon-2-day-adventure-return-to-arequipa-t783757/?date_from=2027-01-08&date_to=2027-01-08&currency=USD) |
+
+- **Extras, usually not included:** the **boleto turístico (AUTOCOLCA) S/70 (≈ $19)**, cash, checked on the road into Chivay, at Cruz del Cóndor and at the Cabanaconde trailhead; the hot springs, S/15; drinks and snacks at the oasis.
+- **Which one?** The 3-day trek fits Days 30 → 32 exactly and is the gentlest way down and up; its record is thin (10 reviews), so read the newest before you pay. The best-reviewed option is The Best Trips Peru's 2-day trek ($129, extras included), which gives you an extra spare day in Arequipa. A 2-day tour means Arequipa from Day 31: the split-bed links are in the [Arequipa guide](arequipa.md).
+- **Book a day or two ahead**, and pick one that lets you change the date (the Arequipa days are the blockade buffer). Agencies in Arequipa sell the same trips (LP: book only at a recognised agency, pay cash, never through street touts).
+
+**Beds:** included in the trek (simple lodges, private or shared rooms by operator). For the do-it-yourself version:
+
+| | Where | Total | Location | From the trailhead | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick, night 1** | **[Hospedaje Samay Lodge](https://www.google.com/maps?ftid=0x9169e7de2e97968f:0x1eadf4920eec25e8)**, Chivay · double, private bath | **$12** ✅ | 9.8 | 🚶 walk 2 min (170 m) from the Chivay plaza (4M Express stop) · [route](https://www.google.com/maps/dir/?api=1&origin=-15.636617099999999,-71.6021988&destination=-15.6360017805529,-71.6007135777927&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/samay-lodge.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup + private alt, night 1 | **[Pascana Hotel](https://www.google.com/maps?ftid=0x9169e73160b934c9:0xcfc6862a4cf2cfa6)**, Chivay · single | $55 ✅ | 9.8 | 🚶 walk 1 min (61 m) from the Chivay plaza (4M Express stop) · [route](https://www.google.com/maps/dir/?api=1&origin=-15.636617099999999,-71.6021988&destination=-15.6364202,-71.60289829999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/pascana-chivay1.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Pick, night 2** | **[Paraíso Las Palmeras – Sangalle](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)** · double, private bathroom | **$32** ✅ | 9.2 | 🥾 **hike only**: trail down from Cabanaconde (guide: ≈ 2–3 h down, 3–4 h back up at dawn); Google Maps walk 1 hr 34 min (5.1 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-15.6225478,-71.98014429999999&destination=-15.596280499999999,-71.9769824&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/paraiso-las-palmeras-lodge.html?checkin=2027-01-09&checkout=2027-01-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup, night 2 | **[Oasis Paraíso Ecolodge](https://www.google.com/maps?ftid=0x916a02c7e672b023:0xbf76a14832db3119)**, Sangalle · twin, shared bathroom | **no rooms on Booking** ✅ (was $27): pay on arrival / ask | 9.5 | 🥾 **hike only**: trail down from Cabanaconde; Google Maps walk 1 hr 38 min (5.4 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-15.6225478,-71.98014429999999&destination=-15.596563699999999,-71.9752786&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/oasis-paraiso-ecolodge.html?checkin=2027-01-09&checkout=2027-01-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-
-**Rule (user):** Booking location ≥ 9.0 (≥ 9.4 preferred), then bed privacy curtains for dorms. Chivay and the oasis have no dorms on Booking or Hostelworld, so both picks are privates; both pass on location (9.8 and 9.2, ✅).
-
-**Transport**
-
-| | Leg | When | Price | Book |
-|---|---|---|---:|---|
-| ⚠️ In | 🚌 **4M Express** · Puno → Chivay | **Day 30**, pickup 05:50–06:10, dep ≈ 06:15 → Plaza de Chivay 12:15–12:45 | **$54** | [4M Express](https://www.4m-express.com/) (confirm by WhatsApp; closes 3 days before) |
-| Local | 🚌 Arequipa → Cabanaconde bus · Chivay → [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) → Cabanaconde | **Day 31**, passes Chivay ≈ 06:00–06:30, Cruz del Cóndor ≈ 07:30–08:00 | ≈ S/5–10 | on board |
-| Out | 🚌 **Turismo Transandino** (or Andalucía) · Cabanaconde → Arequipa | **Day 28 09:30** (5 h 45 min) | **S/35** (≈ $9.50) | counters on [Cabanaconde's plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d), the day before · [Reyna](https://polarisweb.reyna.com.pe/) (lists Cabanaconde but returns no trips) |
-| Fee | Boleto turístico (AUTOCOLCA) | checked on the road into Chivay, at [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) and at the Cabanaconde trailhead | **S/70** (≈ $19), cash | colcaperu.gob.pe |
+| ⭐ DIY, the oasis | **[Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5) – Sangalle** · double, private bathroom | **$32** a night (Day 31 → 32) ✅ · $63 for Days 30 → 32 ✅ | 9.2 | 🥾 **hike only**: trail down from Cabanaconde (≈ 2–3 h down, 3–3.5 h back up at dawn); Google Maps walk 1 hr 34 min (5.1 km) · [route](https://www.google.com/maps/dir/?api=1&origin=-15.6225478,-71.98014429999999&destination=-15.596280499999999,-71.9769824&travelmode=walking) | [Booking, 1 night](https://www.booking.com/hotel/pe/paraiso-las-palmeras-lodge.html?checkin=2027-01-09&checkout=2027-01-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [2 nights](https://www.booking.com/hotel/pe/paraiso-las-palmeras-lodge.html?checkin=2027-01-08&checkout=2027-01-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| DIY, next door | **[Oasis Paraíso Ecolodge](https://www.google.com/maps?ftid=0x916a02c7e672b023:0xbf76a14832db3119)**, Sangalle · twin, shared bathroom | no rooms on Booking (earlier check): ask on arrival | 9.5 | 🥾 hike only · [route](https://www.google.com/maps/dir/?api=1&origin=-15.6225478,-71.98014429999999&destination=-15.596563699999999,-71.9752786&travelmode=walking) | [Booking](https://www.booking.com/hotel/pe/oasis-paraiso-ecolodge.html?checkin=2027-01-09&checkout=2027-01-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| DIY, Cabanaconde | **[Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304)** · twin, shared toilet | ≈ $38 (earlier check) | 9.8 | 🚶 0.26 km from the plaza | [Booking](https://www.booking.com/searchresults.html?ss=Homestay+Pachamama+Cabanaconde&checkin=2027-01-08&checkout=2027-01-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 <details><summary>How to read these tables</summary>
 
-- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher, and ⚠️ would mark one below 9.0. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking.
-- **From the plaza / trailhead** comes from Google Maps: the property found on Maps and routed from where you arrive on the check-in date (the Chivay plaza for night 1, Cabanaconde's plaza for night 2). The **route** link opens the same route.
-- Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only · ⚠️ far from the centre with no bus · ℹ️ outside the centre but on a bus line.
+- **Location** is the guests' location score on Booking.com. The target is 9.0 or higher.
+- **From the trailhead** comes from Google Maps: routed from Cabanaconde's plaza. The **route** link opens the same route.
+- Symbols: 🚶 walk · 🚌 public transport · 🚕 taxi/rideshare · 🥾 hike only.
 - Prices move, so compare the channels shown.
 
 </details>
 
-## 🚌 Getting here: 4M Express, Puno → Chivay, Day 30
+## 🧭 Do it yourself (the alternative)
 
-✅ All of this is on 4m-express.com (ES and EN route pages, plus the booking policy):
-- **Schedule:** daily. Pickup from central Puno hotels 05:50–06:10, departure about 06:15, arrival at the **[Plaza de Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef) 12:15–12:45**. About 6 h.
-- **Price: US$54.** Includes the bus, a bilingual guide on board, snacks, water and the photo stops.
-- **Stops en route:** [Lagunillas](https://www.google.com/maps?ftid=0x9142a141ea82bc97:0x1a5a4fe0d928f97a) (lakes, Andean flamingos) → [Patahuasi](https://www.google.com/maps?ftid=0x91426868ed9d172d:0xaf369234f1b64569) / [Pampa Cañahuas](https://www.google.com/maps?ftid=0x9142691c702686b9:0x124adf79b45c93a9) (toilets, crafts) → **[Mirador de Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d), 4,910 m** (views of [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), [Chachani](https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4), [Sabancaya](https://www.google.com/maps?ftid=0x91420731416ad47f:0x32ef6fa7e04c8ad8) and [Ampato](https://www.google.com/maps?ftid=0x9142013fca14c3d7:0x608596d1020e9a42); apachetas).
-- **Not included:** the Colca boleto turístico.
-- 🎭 **Candelaria:** Puno's festival peaks ≈ Day 37, and the 4M leaves on Day 30, before its main days, so seats should be normal; book at least 4 days ahead anyway (details under Leaving in the [Puno guide](puno.md)).
-- **Booking:** "shared service: contact us first by WhatsApp to confirm availability" (+51 953 713 226). Online bookings are processed only **≥3 days before** travel, and payment is taken once they confirm.
-- **Cancellation:** ≥60 days out costs $50 + $15; 59–5 days out costs 50% + $15; ≤4 days out is non-refundable (date change only).
-- **Can you stop over and continue later?** No. The Puno → Chivay ticket **ends in Chivay**. 4M has no stand-alone Chivay → Arequipa or Cabanaconde → Arequipa leg. Their only through product is the 2-day "Tour Puno / Colca / Arequipa" (US$120 + $20 single supplement, a fixed night in Chivay, [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de), arriving Arequipa about 16:00 on day 2), and that package doesn't allow a Cabanaconde/Sangalle night. So: 4M to Chivay, then local buses.
-- **Alternatives:** Rutas del Sur / other tourist buses at ≈ $35–40 (from the brainstorm doc; not verified). The cheap public route is Puno → Juliaca → Arequipa → Chivay, which doubles back through Arequipa.
-
-### Getting around Colca (local buses ≈; no operator publishes a timetable online)
-- **Why ≈:** Reyna's web shop (polarisweb.reyna.com.pe) lists Cabanaconde as a stop but returns no trips. redBus lists the routes, but its dated searches for Jan/Feb 2027 come back empty, so all times below are ≈.
-- **Chivay → [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) → Cabanaconde:** the Arequipa → Cabanaconde buses pass through Chivay.
-  - Departures from Arequipa per redBus's route page: Andalucía from 03:30 (last 23:45), Transandino from 00:00 (last 12:30), Nativa Express 03:00; 13 a day, about 5.5 h to Cabanaconde, S/35.
-  - The early ones pass **Chivay ≈ 06:00–06:30 and [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) ≈ 07:30–08:00**, about 1 h before Cabanaconde. ≈ S/5–10 from Chivay.
-  - A Cabanaconde lodge (colcahotel.com) says the last Chivay → Cabanaconde combi leaves at 14:00–15:00.
-  - **LP's version:** Milagros buses leave **[Chivay's bus station](https://www.google.com/maps?ftid=0x9169e791842fdb67:0xe22e288919505fc1)** (not the plaza) at **07:30** for [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de), S/8. After that, the only public ride on to Cabanaconde is the minivan that carries the craft sellers, at ≈ 11:00 (S/5). Otherwise wait for a later bus (walking the 12.5 km only works with a daypack, and the big bag would need to ride ahead). Ask at the station on Day 30, when you arrive, which of the two times (≈ 06:00 or 07:30) is right.
-  - **LP's older fares from Arequipa:** Chivay S/13 (3½ h), Cabanaconde S/17 (5 h). Andalucía uses the [Terrapuerto](https://www.google.com/maps?ftid=0x91424beb3c50b273:0x88eb2f761bda19fb) terminal, Reyna the [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) (they're side by side). The buses get cold as they climb, so keep a warm layer out.
-- **Boleto turístico (AUTOCOLCA): S/70 (≈ $19) for a foreign adult**, cash.
-  - Sources: 4M's route page, three 2026 tour sites, and AUTOCOLCA's own e-ticket page (colcaperu.gob.pe, "Entradas desde S/0.00 a S/70.00"; I didn't load the price table itself).
-  - It is checked on the road into Chivay, at [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) and at the Cabanaconde trailhead. Keep it.
-  - LP gives the same S/70, and says it's also sold on most public buses into or out of Chivay and in Cabanaconde.
-
-## 🛏️ Where to sleep
-
-All live-checked.
-
-### Night 1, Chivay, Day 30
-Hostelworld has no Chivay listings, so it's a private.
-
-#### ⭐ Pick (best value): Hospedaje Samay Lodge
-- Self-managed · double with private bath · **US$12** · Booking.
-- 8.6, location 9.8, **0 of 20 reviews below 7** (a thin record), 0.22 km from the plaza.
-
-#### Backup and private alt (location first): Pascana Hotel
-- Single · **US$56** · Booking.
-- Location 9.8, score 9.1, 303 reviews, **4% below 7**, newest reviews 9–10. 0.21 km.
-
-**Not recommended: [Sierra Alta Colca](https://www.google.com/maps?ftid=0x9169e733fa34241b:0x27dab2e9e3fe1f1f)** ($25 single). It looked good on the card, but **17% of its 159 reviews are below 7**, and the worst reviews complain of cold rooms with no heater at 3,630 m.
-
-### Night 2, Sangalle oasis, Day 31
-Hostelworld shows nothing at the oasis for these dates.
-
-#### ⭐ Pick: Paraíso Las Palmeras – Sangalle
-- Double with private bathroom · **US$32** · Booking.
-- Booking 8.8 (394 reviews); **22 of them (5.6%) below 7**; newest Nov 2026 reviews 7–10; location 9.2.
-- On the oasis floor, 2.8 km in a straight line below Cabanaconde (the trail is longer).
-- It has a spring-fed **pool** (flagged). Reviews read it as a place to unwind after the hike, with no party or music complaints. The one exception is a Dec 2024 review saying staff were drinking by the pool and there was no lunch.
-
-#### Backup: Oasis Paraíso Ecolodge
-- Twin with shared bathroom · was **US$27** on Booking (private bath $34–38). ⚠️ **No longer sells on Booking:** no rooms for Day 31 or for a later control date, so **pay on arrival / ask** at the lodge (it's next door to [Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5)).
-- Booking 8.4 (384 reviews); **12% below 7** (very basic rooms, the odd broken toilet); location 9.5. Pool, next door.
-- Also listed on Hostelworld (no availability shown).
-
-**Walk-in:** AI-Mode leads say walk-in bungalows run ≈ S/40–60 (≈ $11–16) in January, when it's quiet. Not verified, and with only one night I'd book.
-
-**Food at the oasis:** dinner and breakfast ≈ S/20–30 each; bottled water is pricey (mule-carried), so bring a filter.
-
-### Cabanaconde (Plan B night, or a lunch stop)
-- **[Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304)** · twin, shared toilet · **US$38** · Booking. 9.5 (1,289 reviews), **1% below 7**, location 9.8, 0.26 km from the plaza.
-- **Cheapest: [Cabanaconde Backpackers – Plaza de Armas](https://www.google.com/maps?ftid=0x916a03005886e27f:0xa762737a0ec027b0)** · small single · **US$14** · Booking. 8.3 (255 reviews), **12% below 7**. Also on Hostelworld, private $18. On the plaza, so it's the first place to ask about leaving the big bag for the night in Sangalle.
+The classic independent version, ≈ the same money as the trek once you add the buses, the boleto and food, but no guide and more logistics:
+- **Day 30:** an early bus from Arequipa to [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d), ≈ 5.5–6 h, ≈ S/35 (≈ redBus route data: Andalucía from 03:30, Transandino from 00:00, Nativa Express 03:00; 13 a day). The early buses pass [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) at ≈ 07:30–08:00, ≈ 1 h before Cabanaconde. Andalucía leaves from the [Terrapuerto](https://www.google.com/maps?ftid=0x91424beb3c50b273:0x88eb2f761bda19fb), Reyna from the [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5), side by side (LP). Keep a warm layer out: the bus gets cold as it climbs (LP).
+- **Then down to [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222)** with a daypack (the big bag stays in Arequipa), starting by ≈ 13:00 at the latest: ≈ 1,100 m down, 2–3 h ([AllTrails](https://www.alltrails.com/trail/peru/arequipa/cabanaconde-sangalle): 12.6 km return, +1,050 m). Two nights at [Paraíso Las Palmeras](https://www.google.com/maps?ftid=0x916a02c793c249db:0x86a23f52f08954c5) ($63 ✅), with Day 31 for a side trip across the river to [San Juan de Chuccho](https://www.google.com/maps?ftid=0x9169f80626ab4a41:0x8e7fe359a36e69ae) or [Tapay](https://www.google.com/maps?ftid=0x9169f7f8b5b33b77:0xe66e71c212ac0453); or sleep in Cabanaconde on Day 30 ([Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304)) and go down on the Day 31 morning ($32 ✅ at the oasis).
+- **Day 32:** **05:00 climb out**, ≈ 3–3.5 h, in Cabanaconde by ≈ 08:30; breakfast, then the **09:30 Turismo Transandino** (or Andalucía, from 06:30 on) back to Arequipa, ≈ 5 h 45 min, S/35 (≈ $9.50). Buy it at the counters on Cabanaconde's plaza (LP's older fare: S/17, 5 h). Back ≈ 15:15.
+- **Why ≈:** no operator publishes a Colca timetable online. Reyna's web shop lists Cabanaconde but returns no trips, and redBus's dated searches come back empty, so ask at the terminal the day before.
+- **Boleto:** buy the S/70 boleto on the bus or in Cabanaconde (LP); keep it for the checks.
 
 ## 🌳 Things to do (free and outdoors first)
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMsB_7q31ZT3JyRfDSpWD3MmAUZuE86MJZF2PsWpl8U1npil0tBQijLsqw0UGtq4VHrcNZjIyglRp1k0h1Q2iNzWq4iW1A7J1Wp2Jri2XvHXE-aEJERLS3sNFRqnNcxnzpTPL8Vg=w640-h400-p-k-no" width="100%" alt="The steep walls of the Colca Canyon seen from the rim near Cruz del Cóndor"><br><b>Rim walk, <a href="https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de">Cruz del Cóndor</a> → Cabanaconde</b> · free, optional<br>≈ 12 km, 2.5–3 h, mostly gentle, along the rim road and paths. Only if the big bag can ride ahead to Cabanaconde on the bus (ask; not guaranteed). Otherwise take the bus.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RMsB_7q31ZT3JyRfDSpWD3MmAUZuE86MJZF2PsWpl8U1npil0tBQijLsqw0UGtq4VHrcNZjIyglRp1k0h1Q2iNzWq4iW1A7J1Wp2Jri2XvHXE-aEJERLS3sNFRqnNcxnzpTPL8Vg=w640-h400-p-k-no" width="100%" alt="The steep walls of the Colca Canyon seen from the rim near Cruz del Cóndor"><br><b>The canyon rim, <a href="https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de">Cruz del Cóndor</a> → Cabanaconde</b> · Day 30, from the bus<br>The road follows the rim for ≈ 12 km, with the river ≈ 1,200 m below. The trek starts where it ends, in Cabanaconde.</td>
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T90kE0UKLZBcc2qvmiorO_XWRUua2tR3OkuBjJ2wCMAObG4uOPFa5GbLM0o0s1lQNSpskKc933fexnxeQVYZ6TtPo99e1myuzxGUW8FGVJZL8KAxQDMP-jRMbD5M7w4OT3JoSKOwEKRMtY=w640-h400-p-k-no" width="100%" alt="Switchbacks of the trail zigzagging down the canyon wall to Sangalle"><br><b><a href="https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222">Descent to Sangalle</a> + the 05:00 climb out</b> · free with the boleto<br>≈ 1,100 m down in 2–3 h; 3–3.5 h back up at dawn.<br><a href="https://www.alltrails.com/trail/peru/arequipa/cabanaconde-sangalle">AllTrails</a> ★ 4.7: 12.6 km return, +1,050 m.</td>
 </tr>
 <tr>
@@ -147,40 +94,35 @@ Hostelworld shows nothing at the oasis for these dates.
 <td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REbKnZInLdAA-5J_802lJ0EFFuhTx4G95rvi7uyoD2VmzkMeVfuUAjtXBCkpkWpcimX3O5PSWlEPsDKdZNbvu2cQA2MJn81CaHF2zYk7GsR3RdcQieknsQlrDUCSHbtgJqe3o0=w640-h400-p-k-no" width="100%" alt="The Colca Canyon from Mirador San Miguel above Cabanaconde"><br><b><a href="https://www.google.com/maps?ftid=0x916a0296b00c91bd:0xbda725f241355652">Mirador San Miguel</a></b> and <a href="https://www.google.com/maps?ftid=0x916a02ef946f852d:0x25c8d5cc56916e6f">Achachiwa</a> · free · <a href="https://www.google.com/maps/dir/?api=1&origin=-15.5962805,-71.9769824&destination=-15.6095826,-71.963693&travelmode=driving">🚕 ≈ 1 h 23 min</a><br>Viewpoints above Cabanaconde. Optional, only if dry.<br><a href="https://www.alltrails.com/trail/peru/arequipa/cabanaconde-mirador-san-miguel--3">AllTrails</a> ★ 4.6: San Miguel 4.7 km return, +80 m · <a href="https://www.alltrails.com/trail/peru/arequipa/mirador-achachihua">AllTrails</a> ★ 4.6: Achachiwa 2.9 km return, +44 m.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RizQ1cEOkcSSI2fDeiz3OlGRAXgqNJSR2DLWMbBU-FenO5AY5rlzWCOhYILDCvAXXgnG1_M4wujS7v5EHUaxmFqxw4oPQt8eSYjHVFJ9QuP2V0kTzm_rrpLvbAbrzG3ohfbsaFH1RzElQ=w640-h400-p-k-no" width="100%" alt="Fields of stone cairns (apachetas) under snowy volcanoes at Patapampa"><br><b><a href="https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d">Mirador de Patapampa</a></b>, 4,910 m · on the 4M ride · <a href="https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.7526468,-71.5821779&travelmode=driving">🚕 ≈ 36 min</a><br>Apachetas, with views of <a href="https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c">Misti</a>, <a href="https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4">Chachani</a>, <a href="https://www.google.com/maps?ftid=0x91420731416ad47f:0x32ef6fa7e04c8ad8">Sabancaya</a> and <a href="https://www.google.com/maps?ftid=0x9142013fca14c3d7:0x608596d1020e9a42">Ampato</a>.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RWHHVLtkrwjaO-kW-ght8-KdTpzC5QKndI-NfFcfUteMK_eVBC_mwb0g6KKF0AY7tgKehPnx8bAN8kd07IsTngDxIYm1HbKBrA7YBRkkJk67THs1nGD1fgwpWi4z0NjYc31bWYLQ=w640-h400-p-k-no" width="100%" alt="Lake Lagunillas on the altiplano under big clouds"><br><b><a href="https://www.google.com/maps?ftid=0x9142a141ea82bc97:0x1a5a4fe0d928f97a">Lagunillas</a></b> · on the 4M ride<br>Lakes with Andean flamingos, the first photo stop out of Puno.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RizQ1cEOkcSSI2fDeiz3OlGRAXgqNJSR2DLWMbBU-FenO5AY5rlzWCOhYILDCvAXXgnG1_M4wujS7v5EHUaxmFqxw4oPQt8eSYjHVFJ9QuP2V0kTzm_rrpLvbAbrzG3ohfbsaFH1RzElQ=w640-h400-p-k-no" width="100%" alt="Fields of stone cairns (apachetas) under snowy volcanoes at Patapampa"><br><b><a href="https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d">Mirador de Patapampa</a></b>, 4,910 m · Day 30, on the drive from Arequipa · <a href="https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.7526468,-71.5821779&travelmode=driving">🚕 ≈ 36 min</a><br>Apachetas, with views of <a href="https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c">Misti</a>, <a href="https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4">Chachani</a>, <a href="https://www.google.com/maps?ftid=0x91420731416ad47f:0x32ef6fa7e04c8ad8">Sabancaya</a> and <a href="https://www.google.com/maps?ftid=0x9142013fca14c3d7:0x608596d1020e9a42">Ampato</a>.</td>
+<td width="50%" valign="top"><b>The canyon villages</b> · night 1 of the trek<br><a href="https://www.google.com/maps?ftid=0x9169f80626ab4a41:0x8e7fe359a36e69ae">San Juan de Chuccho</a>, <a href="https://www.google.com/maps?ftid=0x9169f7f8b5b33b77:0xe66e71c212ac0453">Tapay</a> and <a href="https://www.google.com/maps?ftid=0x916a1cd227b2e98f:0xe6244e10817e1cad">Llahuar</a> sit on the far side of the river, with terraces, fruit trees and simple lodges. Trails from Cabanaconde: <a href="https://www.alltrails.com/trail/peru/arequipa/canon-de-colca-cabanaconde-san-juan-de-chuccho">AllTrails</a>, San Juan de Chuccho 12.1 km one way, +325 m · <a href="https://www.alltrails.com/trail/peru/arequipa/canon-del-colca-cabanaconde-llahuar">AllTrails</a>, Llahuar 12.2 km one way, +161 m.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S66l-4HPmEwr2YnMxI8EPQwB_3o_ESECqIOe1PthPkEGFkPJyZMVG_6lbSF0-nWN9mIp34CeG-TojshyKMfyKQGtWg9zGvTyqXL5GE1DKowJtPNGgTr9P7vG3dhdoA_Rgp0HxIYw=w640-h400-p-k-no" width="100%" alt="The La Calera hot-springs building at the foot of a rocky mountain"><br><b><a href="https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b">La Calera hot springs</a></b> · S/15 · <a href="https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.614706,-71.5868605&travelmode=driving">🚕 ≈ 6 min</a><br>3 km from the <a href="https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef">Chivay plaza</a>. Cheap and unique on the route.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkfA_EYDGaondp7aSihRNxfDqLqqaIBnSB3h02CbDK9jwtMDctKtyvV2g3gXzohC3aQVvgRC8qar_p5ZJFx2GVphCwlsZZQhibcuzosJFwfXM4JHADR_UdKY_mlcsM7qZ4Ojo=w640-h400-p-k-no" width="100%" alt="Palm trees and a pool at the bottom of the canyon in the Sangalle oasis"><br><b><a href="https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222">Sangalle oasis</a></b> · where you sleep on night 2<br>Palms and spring-fed pools on the canyon floor, ≈ 2,200 m.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S66l-4HPmEwr2YnMxI8EPQwB_3o_ESECqIOe1PthPkEGFkPJyZMVG_6lbSF0-nWN9mIp34CeG-TojshyKMfyKQGtWg9zGvTyqXL5GE1DKowJtPNGgTr9P7vG3dhdoA_Rgp0HxIYw=w640-h400-p-k-no" width="100%" alt="The La Calera hot-springs building at the foot of a rocky mountain"><br><b><a href="https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b">La Calera hot springs</a></b> · S/15 · <a href="https://www.google.com/maps/dir/?api=1&origin=-15.6360018,-71.6007136&destination=-15.614706,-71.5868605&travelmode=driving">🚕 ≈ 6 min</a><br>3 km from the <a href="https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef">Chivay plaza</a>. On most treks' last day (Day 32) and on the 2-day tour; cheap and unique on the route.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QkfA_EYDGaondp7aSihRNxfDqLqqaIBnSB3h02CbDK9jwtMDctKtyvV2g3gXzohC3aQVvgRC8qar_p5ZJFx2GVphCwlsZZQhibcuzosJFwfXM4JHADR_UdKY_mlcsM7qZ4Ojo=w640-h400-p-k-no" width="100%" alt="Palm trees and a pool at the bottom of the canyon in the Sangalle oasis"><br><b><a href="https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222">Sangalle oasis</a></b> · night 2 (Day 31)<br>Palms and spring-fed pools on the canyon floor, ≈ 2,200 m.</td>
 </tr>
 </table>
 
-**Day 30, Chivay:**
-- 4M arrives in Chivay at about 12:30. Buy the boleto if it wasn't checked on the bus.
+**Day 30, condors and the way down:**
+- Pickup at 03:00, breakfast in Chivay, then **[Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de)** ≈ 08:00–08:30. Condors fly ≈ 08:00–10:00 in the dry season, but LP says they're **unlikely to appear at all in January and February**, and less likely on rainy days. Treat them as a bonus; the 1,200 m drop and the canyon floor are the reason to come.
+- From Cabanaconde the trail drops ≈ 1,000 m to the river, then climbs gently to the village for night 1. Pack light: water, a filter, a warm layer, a rain shell, a headlamp, soles in small notes.
+- ⚠️ **Rainy season:** January rain mostly falls 13:00–16:00 (67% of January mornings are dry, from the brainstorm's hourly analysis), and the switchbacks get muddy and loose, with the odd rockfall. Use poles and grippy shoes, and keep the afternoon for walking on the flat.
+
+**Day 31, to the oasis:**
+- A morning through the villages and down to **[Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222)** (≈ 2,200 m), in by ≈ 11:30. The afternoon is for the spring-fed pool and rest.
+- 🌑 **New moon** around Day 29–30: on a clear night the canyon-floor sky is properly dark.
+
+**Day 32, the climb out:**
+- **05:00 start**, ≈ 1,100 m up, 3–3.5 h, in Cabanaconde by ≈ 08:30 for breakfast. Go at your own pace: it's the hardest part of the trip, at ≈ 3,300 m on top.
+- The drive back usually stops at viewpoints and the La Calera hot springs (S/15) before Arequipa (≈ 17:00–18:00).
+- No ATMs below Cabanaconde, so carry soles for the boleto (S/70), the springs and drinks at the oasis.
+
+<details><summary><b>On the 2-day tour instead: a Chivay afternoon</b></summary>
+
+The classic tour sleeps in Chivay after an afternoon at the hot springs. If there's free time:
 - 🥾 **Chivay → [Corporaque](https://www.google.com/maps?ftid=0x9169e6bf3c3429e5:0xa19f117015fd8d88) → [Yanque](https://www.google.com/maps?ftid=0x9169e153ab343455:0x540dc38e88ebaab6) loop** (free, LP; [AllTrails](https://www.alltrails.com/trail/peru/arequipa/chivay-coporaque-yanque): 11.7 km one way, +158 m). Leave from the north edge of town on the La Calera road, fork left, cross the [Puente Inca](https://www.google.com/maps?ftid=0x9169e7313903736b:0x66c59824f5092731), and follow the fields 7 km to Corporaque on the north side of the canyon. Then drop past small ruins to the orange bridge over the Río Colca to Yanque, and take a passing bus or colectivo the 7 km back (or walk the road). Bikes can be rented in Chivay for a quicker version (LP).
-- **[La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b)**, 3 km from the plaza, S/15 (price on 4M's tour page; LP: S/5–15, open 05:00–18:00). It's on the same road, so do it after the walk if there's time.
+- **[La Calera hot springs](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b)**, 3 km from the plaza, S/15 (price on 4M's tour page; LP: S/5–15, open 05:00–18:00). Most tours stop here.
 - **Zip line** over the river just past [La Calera](https://www.google.com/maps?ftid=0x9169e768e719805d:0xb0075812e178191b) (paid, optional): [Colca Zip-Lining](https://www.google.com/maps?ftid=0x9169e768e6aaaaab:0xf31a2d468773eca), 2/4/6 rides for S/50/100/150 (LP).
-
-**Day 31, condors, rim and descent:**
-- About 06:00, the bus from Chivay to **[Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de)** (arrive ≈ 07:30). Condors fly about 08:00–10:00. January is low season for condors (dry-season months are best), so sightings aren't guaranteed. Free with the boleto.
-  - LP is blunter: the condors are **unlikely to appear at all in January and February**, and less likely on rainy days. Treat them as a bonus; the 1,200 m drop and the descent to the oasis are the reason to stop.
-- **Bus on to Cabanaconde** (≈ 1 h) with the big bag: stay on the same bus, or get off for the condors and flag the next one (LP: the craft sellers' minivan ≈ 11:00, S/5). Don't walk this stretch with the big bag.
-  - The rim road and paths (≈ 12 km, 2.5–3 h, mostly gentle) are an option only if the big bag can ride ahead on the bus to Cabanaconde. Ask the driver; don't count on it.
-- 🎒 **Leave the big bag in Cabanaconde** at a hostel or agency on the [plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) (e.g. [Cabanaconde Backpackers](https://www.google.com/maps?ftid=0x916a03005886e27f:0xa762737a0ec027b0); ask, a small tip is normal) and go down with a daypack: water, filter, warm layer, headlamp, soles.
-- Early lunch in Cabanaconde, then **descend to [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222)**: about 1,100 m down, 2–3 h ([AllTrails](https://www.alltrails.com/trail/peru/arequipa/cabanaconde-sangalle): 12.6 km return, +1,050 m), **starting by noon**. January rain mostly falls 13:00–16:00 (the brainstorm's hourly analysis: 67% of January mornings are dry).
-- ⚠️ The switchbacks get muddy and loose, so use poles and grippy shoes.
-- Other trails down from Cabanaconde, about as long as the Sangalle one: to [San Juan de Chuccho](https://www.google.com/maps?ftid=0x9169f80626ab4a41:0x8e7fe359a36e69ae) ([AllTrails](https://www.alltrails.com/trail/peru/arequipa/canon-de-colca-cabanaconde-san-juan-de-chuccho): 12.1 km one way, +325 m), [Tapay](https://www.google.com/maps?ftid=0x9169f7f8b5b33b77:0xe66e71c212ac0453) or [Llahuar](https://www.google.com/maps?ftid=0x916a1cd227b2e98f:0xe6244e10817e1cad) ([AllTrails](https://www.alltrails.com/trail/peru/arequipa/canon-del-colca-cabanaconde-llahuar): 12.2 km one way, +161 m) (LP).
-
-**Day 28, climb out:**
-- **05:00 climb out**, about 3–3.5 h up, in Cabanaconde by about 08:30.
-- 🎒 Collect the big bag on the [plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d), breakfast, then the 09:30 Transandino (or the next Andalucía) to Arequipa, arriving ≈ 15:00–17:30.
-- No ATMs below Cabanaconde, so carry soles for the lodge, dinner and water.
-
-<details><summary><b>Plan B: one night in Cabanaconde, then one in Sangalle</b></summary>
-
-- **Day 30:** take the 14:00–15:00 combi Chivay → Cabanaconde (you pass Cruz del Cóndor in the afternoon, when there are few condors). Sleep at [Homestay Pachamama](https://www.google.com/maps?ftid=0x916a02f30ac28d49:0x78171eb127362304).
-- **Day 31:** descend at 07:00. Easier, but you trade the morning condors for a lazy oasis afternoon. LP says the condors rarely show in Jan–Feb anyway, so the trade costs less than it looks (you also descend before the afternoon rain).
 
 </details>
 
@@ -197,21 +139,17 @@ All ≈ (not checked).
 
 ## ℹ️ Good to know
 - **Rainy season:** afternoon storms, mud and the odd rockfall on the switchbacks.
-  - LP warns that from January to April highland bus times can double, with landslide delays. Leave slack on Day 28 before anything fixed in Arequipa.
+  - LP warns that from January to April highland bus times can double, with landslide delays. The drive back on Day 32 can run late; nothing fixed follows until the Day 35 flight, and Days 33–34 are spare.
 - **Altitude:** [Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) 4,910 m on the way in; Chivay 3,630 m; Cabanaconde 3,290 m; [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) ≈ 2,200 m.
 - **Cash:** no ATM in Cabanaconde (LP agrees; Chivay has a couple), so carry ≈ S/300 in small notes.
 - **Passport on you,** not in the bag in the hold: buses pass police checkpoints (LP).
-- ⚠️ **Book 4M at least 4 days ahead** (their 3-day rule), and only after WhatsApp confirms the seat.
+- **The big bag** stays in your Arequipa bed (or the hostel's storage); trek with a daypack only. If the climb out looks too much, mules can usually be hired at the oasis (≈; ask the guide the day before).
 
-## 🚌 Leaving: Cabanaconde → Arequipa, Day 28
+## 🚌 Leaving: back to Arequipa, Day 32
 
-Per redBus, 11 departures a day between 06:30 and 22:00 from 3 companies:
-- **Turismo Transandino at 09:30** and 12:30 (5 h 45 min).
-- Express Turismo Andalucía from 06:30 to 22:00 (5 h 30 min).
-- Cheapest fare **S/35 (≈ $9.50)**. LP's older figure for Arequipa ↔ Cabanaconde is S/17, 5 h.
-- Local sites also name Reyna and Milagros.
-- **Buy at the counters on [Cabanaconde's plaza](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) the day before** (you pass through on Day 31).
-- You arrive at Arequipa's [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) (or the [Terrapuerto](https://www.google.com/maps?ftid=0x91424beb3c50b273:0x88eb2f761bda19fb) next door), about 3 km south of the [Plaza](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270): taxi ≈ S/10–15 (LP: ≈ S/7). Take one from inside the terminal; LP warns against street-hailed taxis in Arequipa. Next: the [Arequipa guide](arequipa.md).
+- **On the trek or a tour:** the return drive is included, with a drop-off at your hostel in the late afternoon (≈ 17:00–18:00).
+- **Do-it-yourself:** the 09:30 Turismo Transandino (or Andalucía, 06:30–22:00) from Cabanaconde's plaza, ≈ 5 h 45 min, S/35 (≈ $9.50), into Arequipa's [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) or the [Terrapuerto](https://www.google.com/maps?ftid=0x91424beb3c50b273:0x88eb2f761bda19fb) next door, ≈ 3 km south of the [Plaza](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270). Taxi ≈ S/10–15 (LP: ≈ S/7) from the rank inside the terminal; LP warns against street-hailed taxis in Arequipa.
+- Next: Days 32 → 35 in the [Arequipa guide](arequipa.md), then ✈ to [Panama City](panama-city.md).
 
 ---
-<sub>Photos: Google Maps contributors (Sangalle, Cruz del Cóndor, Mirador San Miguel, Mirador de Patapampa, Lagunillas, La Calera). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colca-condor-c03.jpg">Colca condor</a> (Colegota, CC BY-SA 2.5 es), <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_traditional_alpaca_chicharr%C3%B3n_in_Santa_Luc%C3%ADa,_Puno,_Peru.jpg">Alpaca chicharrón in Santa Lucía</a> (H.dav.are, CC BY-SA 4.0).</sub>
+<sub>Photos: Google Maps contributors (Sangalle, Cruz del Cóndor, Mirador San Miguel, Mirador de Patapampa, La Calera). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colca-condor-c03.jpg">Colca condor</a> (Colegota, CC BY-SA 2.5 es), <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_traditional_alpaca_chicharr%C3%B3n_in_Santa_Luc%C3%ADa,_Puno,_Peru.jpg">Alpaca chicharrón in Santa Lucía</a> (H.dav.are, CC BY-SA 4.0).</sub>

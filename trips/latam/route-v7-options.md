@@ -1,61 +1,14 @@
-# LatAm v7: route options (decided: the mountain route)
+# LatAm v7: route options (decided: the mainstream route M)
 
 <sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). **Decided: the mountain route**, below. Day 1 is the landing day in Santiago (the Alaska award, booked, lands at 09:15; `start` in [schedule.json](schedule.json)). Every stop has a guide, linked in order from the [itinerary](itinerary.md). Options 1–3 further down are kept as the record of the decision. **New: [the mainstream route (M)](#the-mainstream-route-m-hubs-only-checked-live)**, hubs only and checked live, is compared with D, N1 and an overland mainstream version (OM) below the decided route.
+Part of the [LatAm itinerary](itinerary.md). **Decided: [the mainstream route (M)](#the-mainstream-route-m-hubs-only-checked-live)**, below: hubs only, every bed and leg checked live, home on Day 66. Day 1 is the landing day in Santiago (the Alaska award, booked, lands at 09:15; `start` in [schedule.json](schedule.json)). Every stop has a guide, linked in order from the [itinerary](itinerary.md). The mountain route and the earlier options further down are kept as the record of the decision.
 
 ![Map of the three route options: shared legs in grey, option 1 in blue, option 2 in orange, option 3 in green, Honduras dotted](latam-options-map.svg)
 
-## Decided: the mountain route
-
-You chose to focus on the mountains and keep out of the hot lowlands. This is option 2's route over the Andes, with Christmas in the hills instead of Mendoza city. In Central America it keeps to the highlands and ends in Guatemala. The comparison of options 1–3 further down is the record of how it was chosen.
-
-| Days | Stop | Nights | Avg high | Guide | Checked |
-|---|---|---:|---:|---|---|
-| 1 → 4 | Santiago | 3 | 29 °C | [santiago](guides/santiago.md) | beds to re-price |
-| 4 → 7 | Valparaíso | 3 | 20 °C | [valparaiso](guides/valparaiso.md) | ✅ |
-| 7 → 10 | Cajón del Maipo (Baños Morales) | 3 | 18 °C | [cajon-del-maipo](guides/cajon-del-maipo.md) | ✅ |
-| 10 → 13 | Uspallata, Aconcagua trek | 3 | 27 °C | [uspallata-aconcagua](guides/uspallata-aconcagua.md) | ✅ |
-| 13 → 17 | 🎄 **Las Vegas, above Potrerillos** (1,860 m) | 4 | 21 °C | [potrerillos](guides/potrerillos.md) | ✅ |
-| 17 → 18 | Night bus Mendoza 16:00 → Tucumán → Cafayate | | | [potrerillos](guides/potrerillos.md) | ✅ |
-| 18 → 21 | Cafayate | 3 | 27 °C | [cafayate](guides/cafayate.md) | 🟡 v5 dates |
-| 21 → 24 | 🎆 Salta | 3 | 27.5 °C | [salta](guides/salta.md) | ✅ Casa Puka ≈ $33, 9 hostels free |
-| 24 → 30 | Quebrada de Humahuaca (Tilcara, Iruya, Purmamarca) | 6 | 23 °C | [quebrada](guides/quebrada-de-humahuaca.md) | 🟡 v5 dates; Jama bus ✅ |
-| 30 → 53 | San Pedro, Uyuni, Potosí, Sucre, La Paz, Titicaca, Puno, Colca, Arequipa | 23 | cool | shared guides | 🟡 v5 dates |
-| 53 | ✈ Arequipa → Lima → Panama City | | | [panama-city](guides/panama-city.md) | ✅ $62 + $254 |
-| 53 → 56 | Panama City + 1 night on San Blas | 3 | 31.5 °C | [panama-city](guides/panama-city.md) · [san-blas](guides/san-blas.md) | ✅ (city bed) |
-| 56 → 60 | Boquete (Carnival weekend) | 4 | 24.5 °C | [boquete](guides/boquete.md) | ✅ $155 |
-| 60 → 64 | San Gerardo de Rivas, **Chirripó climb Day 62 → 63** | 4 | 21.6 °C | [san-gerardo-de-rivas](guides/san-gerardo-de-rivas.md) | ✅ permits: Day 62 only |
-| 64 → 66 | **San Gerardo de Dota** (quetzals) | 2 | 18 °C | [san-gerardo-de-dota](guides/san-gerardo-de-dota.md) | ✅ |
-| 66 → 69 | Monteverde | 3 | 22 °C | [monteverde](guides/monteverde.md) | ✅ $65 |
-| 69 → 72 | Ometepe | 3 | 29 °C | [ometepe](guides/ometepe.md) | ✅ $26 |
-| 72 → 73 | Granada | 1 | 31 °C | [granada](guides/granada.md) | ✅ $14 |
-| 73 → 75 | **Miraflor** cloud forest | 2 | 23.5 °C | [miraflor](guides/miraflor.md) | ✅ |
-| 75 → 77 | Estelí, Somoto Canyon day | 2 | 29 °C | [esteli](guides/esteli.md) · [somoto](guides/somoto.md) | ✅ Estelí bed |
-| 77 → 78 | León, one night for the 03:30 shuttle | 1 | 35.5 °C | [leon](guides/leon.md) | ✅ backup bed |
-| 78 → 80 | Shuttle to Antigua (≈ 18 h), then Antigua | 2 | 26 °C | [acatenango](guides/acatenango.md) | ✅ |
-| 80 → 81 | **Acatenango** overnight | 1 | cold | [acatenango](guides/acatenango.md) | ✅ $119 + Q100 |
-| 81 → 83 | **Xela** | 2 | 18.5 °C | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ |
-| 83 → 85 | **Trek from Xela to Lake Atitlán** (homestays) | 2 | | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ 17 seats |
-| 85 → 87 | **Lake Atitlán**, San Pedro La Laguna | 2 | 24 °C | [lake-atitlan](guides/lake-atitlan.md) | ✅ |
-| 88 | ✈ Guatemala City → Seattle (02:26 red-eye) | | | [lake-atitlan](guides/lake-atitlan.md) | ✅ 22.5k + $57 |
-
-**Home Day 88.** 74 of the 87 nights average under 28 °C. The 13 warmer ones are 3 in Santiago, 3 in Panama, 3 on Ometepe, 1 in Granada, 2 in Estelí and 1 in León; only León is really hot. Cut from v5: Uvita, La Fortuna, Rincón de la Vieja, San Juan del Sur and a León stay.
-
-**Book first** (the full list is in the [itinerary](itinerary.md#book-these-first-they-sell-out-or-need-you)):
-1. **Chirripó.** SINAC shows 20 places for the Day 62 entry and 0 on every other date from Day 47 to Day 81. Buying needs your SICORE account and payment, then the Crestones bed from CRC Chirripó.
-2. **The award home.** Guatemala City → Seattle on Day 88 is 22.5k + $57, with 2 seats left at that price on one of its two connections.
-3. **The Christmas cabin.** La Normita, $160, shows "1 left".
-
-**Trade-offs taken with it:**
-- **Christmas.** The Las Vegas cabin ($160, ≈ 21 °C, 2 buses on Christmas Day) breaks the "holidays in a big city" rule. Its live-checked fallback is Manso in Mendoza ($40, 31 °C).
-- **Guatemala.**
-  - It's at US Level 3, so every hike is guided and all transport is tourist shuttles. San Marcos and Huehuetenango, at Level 4, are avoided.
-  - The trek's first homestay night is in Santa Catarina Ixtahuacán, where a land dispute with Nahualá turned deadly in 2025. The guide says to ask Quetzaltrekkers before paying.
-  - Getting there takes one long 18-hour shuttle day from León.
-- **San Gerardo de Dota.** The lodging is a $80 cabin with older mouse complaints, or Miriam's lodge at $190.
-
 ## The mainstream route (M): hubs only, checked live
+
+**✅ Decided on 8 Dec 2026.** schedule.json, the itinerary, the budget and every stop guide follow it.
 
 You asked for the route backpackers actually take, without remote side villages. **M** keeps N1's start (fly to Calama on Day 10, straight north) and swaps every off-trail stop for a hub. Every bed and leg below was checked live for its exact day.
 
@@ -178,6 +131,55 @@ What OM gives up against D: the nights in the mountains (Uspallata's Confluencia
   - Semuc Champey and Flores/Tikal (10–11 blogs each; hot lowlands).
   - Optionally Honduras.
 - **OM only if Argentina matters more than the weather:** 7 nights in a 31 °C Mendoza you've already seen, and 18 + 10.5 hours of buses.
+
+## Superseded: the mountain route (decided 7 Dec, replaced by M on 8 Dec)
+
+Kept as the record. Its village stops (Uspallata, Las Vegas, Iruya, Dota, Miraflor and others) are now alternatives with their old-plan days. You chose to focus on the mountains and keep out of the hot lowlands. This is option 2's route over the Andes, with Christmas in the hills instead of Mendoza city. In Central America it keeps to the highlands and ends in Guatemala. The comparison of options 1–3 further down is the record of how it was chosen.
+
+| Days | Stop | Nights | Avg high | Guide | Checked |
+|---|---|---:|---:|---|---|
+| 1 → 4 | Santiago | 3 | 29 °C | [santiago](guides/santiago.md) | beds to re-price |
+| 4 → 7 | Valparaíso | 3 | 20 °C | [valparaiso](guides/valparaiso.md) | ✅ |
+| 7 → 10 | Cajón del Maipo (Baños Morales) | 3 | 18 °C | [cajon-del-maipo](guides/cajon-del-maipo.md) | ✅ |
+| 10 → 13 | Uspallata, Aconcagua trek | 3 | 27 °C | [uspallata-aconcagua](guides/uspallata-aconcagua.md) | ✅ |
+| 13 → 17 | 🎄 **Las Vegas, above Potrerillos** (1,860 m) | 4 | 21 °C | [potrerillos](guides/potrerillos.md) | ✅ |
+| 17 → 18 | Night bus Mendoza 16:00 → Tucumán → Cafayate | | | [potrerillos](guides/potrerillos.md) | ✅ |
+| 18 → 21 | Cafayate | 3 | 27 °C | [cafayate](guides/cafayate.md) | 🟡 v5 dates |
+| 21 → 24 | 🎆 Salta | 3 | 27.5 °C | [salta](guides/salta.md) | ✅ Casa Puka ≈ $33, 9 hostels free |
+| 24 → 30 | Quebrada de Humahuaca (Tilcara, Iruya, Purmamarca) | 6 | 23 °C | [quebrada](guides/quebrada-de-humahuaca.md) | 🟡 v5 dates; Jama bus ✅ |
+| 30 → 53 | San Pedro, Uyuni, Potosí, Sucre, La Paz, Titicaca, Puno, Colca, Arequipa | 23 | cool | shared guides | 🟡 v5 dates |
+| 53 | ✈ Arequipa → Lima → Panama City | | | [panama-city](guides/panama-city.md) | ✅ $62 + $254 |
+| 53 → 56 | Panama City + 1 night on San Blas | 3 | 31.5 °C | [panama-city](guides/panama-city.md) · [san-blas](guides/san-blas.md) | ✅ (city bed) |
+| 56 → 60 | Boquete (Carnival weekend) | 4 | 24.5 °C | [boquete](guides/boquete.md) | ✅ $155 |
+| 60 → 64 | San Gerardo de Rivas, **Chirripó climb Day 62 → 63** | 4 | 21.6 °C | [san-gerardo-de-rivas](guides/san-gerardo-de-rivas.md) | ✅ permits: Day 62 only |
+| 64 → 66 | **San Gerardo de Dota** (quetzals) | 2 | 18 °C | [san-gerardo-de-dota](guides/san-gerardo-de-dota.md) | ✅ |
+| 66 → 69 | Monteverde | 3 | 22 °C | [monteverde](guides/monteverde.md) | ✅ $65 |
+| 69 → 72 | Ometepe | 3 | 29 °C | [ometepe](guides/ometepe.md) | ✅ $26 |
+| 72 → 73 | Granada | 1 | 31 °C | [granada](guides/granada.md) | ✅ $14 |
+| 73 → 75 | **Miraflor** cloud forest | 2 | 23.5 °C | [miraflor](guides/miraflor.md) | ✅ |
+| 75 → 77 | Estelí, Somoto Canyon day | 2 | 29 °C | [esteli](guides/esteli.md) · [somoto](guides/somoto.md) | ✅ Estelí bed |
+| 77 → 78 | León, one night for the 03:30 shuttle | 1 | 35.5 °C | [leon](guides/leon.md) | ✅ backup bed |
+| 78 → 80 | Shuttle to Antigua (≈ 18 h), then Antigua | 2 | 26 °C | [acatenango](guides/acatenango.md) | ✅ |
+| 80 → 81 | **Acatenango** overnight | 1 | cold | [acatenango](guides/acatenango.md) | ✅ $119 + Q100 |
+| 81 → 83 | **Xela** | 2 | 18.5 °C | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ |
+| 83 → 85 | **Trek from Xela to Lake Atitlán** (homestays) | 2 | | [xela-atitlan-trek](guides/xela-atitlan-trek.md) | ✅ 17 seats |
+| 85 → 87 | **Lake Atitlán**, San Pedro La Laguna | 2 | 24 °C | [lake-atitlan](guides/lake-atitlan.md) | ✅ |
+| 88 | ✈ Guatemala City → Seattle (02:26 red-eye) | | | [lake-atitlan](guides/lake-atitlan.md) | ✅ 22.5k + $57 |
+
+**Home Day 88.** 74 of the 87 nights average under 28 °C. The 13 warmer ones are 3 in Santiago, 3 in Panama, 3 on Ometepe, 1 in Granada, 2 in Estelí and 1 in León; only León is really hot. Cut from v5: Uvita, La Fortuna, Rincón de la Vieja, San Juan del Sur and a León stay.
+
+**Book first** (the full list is in the [itinerary](itinerary.md#book-these-first-they-sell-out-or-need-you)):
+1. **Chirripó.** SINAC shows 20 places for the Day 62 entry and 0 on every other date from Day 47 to Day 81. Buying needs your SICORE account and payment, then the Crestones bed from CRC Chirripó.
+2. **The award home.** Guatemala City → Seattle on Day 88 is 22.5k + $57, with 2 seats left at that price on one of its two connections.
+3. **The Christmas cabin.** La Normita, $160, shows "1 left".
+
+**Trade-offs taken with it:**
+- **Christmas.** The Las Vegas cabin ($160, ≈ 21 °C, 2 buses on Christmas Day) breaks the "holidays in a big city" rule. Its live-checked fallback is Manso in Mendoza ($40, 31 °C).
+- **Guatemala.**
+  - It's at US Level 3, so every hike is guided and all transport is tourist shuttles. San Marcos and Huehuetenango, at Level 4, are avoided.
+  - The trek's first homestay night is in Santa Catarina Ixtahuacán, where a land dispute with Nahualá turned deadly in 2025. The guide says to ask Quetzaltrekkers before paying.
+  - Getting there takes one long 18-hour shuttle day from León.
+- **San Gerardo de Dota.** The lodging is a $80 cabin with older mouse complaints, or Miriam's lodge at $190.
 
 ## Fly north instead? Five ways to start, checked live
 

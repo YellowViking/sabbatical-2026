@@ -20,7 +20,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 - The desert oasis at Huacachina and the [Ballestas islands](https://www.google.com/maps?ftid=0x911079c545bac155:0xcb277dbb79b2baf3) at Paracas.
 - Then **Copa Lima → Panama City on United miles** (17,500 + $31.49 saver), avoiding the two-ticket connection risk entirely.
 - **Cost:** +2 to +3 days (spare days 12 → 9–10) and one Arequipa night. It brings back the Peru coast that the route model had dropped.
-- ⚠️ **Clash:** option C has you in Paracas on Day 31 → 32, the same nights as the current plan's San Blas tour. Taking C means re-planning Panama (not done here).
+- ⚠️ **Day numbers are from an earlier plan.** In the mainstream route (M), option C would fill the spare Arequipa days (Day 32 → 35) and fly Lima → Panama City on Day 35; re-plan the days and re-price the beds before booking (see [alternatives](../alternatives.md)).
 
 ## 🗺️ Map
 

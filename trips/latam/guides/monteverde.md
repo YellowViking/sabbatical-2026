@@ -1,11 +1,11 @@
 # 🇨🇷 Monteverde
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [San Gerardo de Dota](san-gerardo-de-dota.md) · [Ometepe](ometepe.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna](la-fortuna.md) · [Ometepe](ometepe.md) →
 
-> **Stop 23 · Day 46 → 49 · 3 nights**<br>
+> **Stop 16 · Day 46 → 49 · 3 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal<br>
-> 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in an 8-bed mixed dorm with privacy curtains, $65 for 3 nights (location 9.7, ✅)<br>
-> 🚌 **In:** from San Gerardo de Dota: lodge ride to [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a), a San José bus, then **Transmonteverde 14:30** → Santa Elena ≈ 18:30–19:00, Day 46 (≈ 11 h) · **Out:** Transmonteverde **04:20** to [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), buses to Liberia and the [Peñas Blancas border](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f), then [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) ferry to Ometepe, Day 49 (≈ 13 h)
+> 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in an 8-bed mixed dorm with privacy curtains, **$62 for 3 nights** (location 9.7, ✅)<br>
+> 🚙⛴️ **In:** jeep-boat-jeep from [La Fortuna](la-fortuna.md), Day 46 08:00 → Santa Elena ≈ 12:00 (MonteTours $39) · **Out:** Transmonteverde **05:30** to [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), buses to Liberia and the [Peñas Blancas border](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f), then [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) ferry to Ometepe, Day 49 (≈ 12 h)
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
@@ -31,37 +31,39 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 46** | 🚌 From [San Gerardo de Dota](san-gerardo-de-dota.md): lodge ride to [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) by ≈ 08:30, a San José-bound Tracopa or Musoc, a taxi to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) and the **14:30 Transmonteverde** → Santa Elena ≈ 18:30–19:00. Buy the Day 49 04:20 seat ([Transmonteverde](https://transmonteverde.com/), seats sold online). |
-| **Day 47** | 🥾 **07:00 [Reserva Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/sendero-del-bajo-sendero-encantado): 4.7 km loop, +186 m) for birds and fewer people. Then the free **Ficus tree** and **[Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66)** (a view toward Arenal on clear days; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/sendero-cerro-amigos): 5.3 km return, +417 m). |
+| **Day 46** | 🚙⛴️ From [La Fortuna](la-fortuna.md): the **08:00 jeep-boat-jeep** (jeep, boat across [Lake Arenal](https://www.google.com/maps?ftid=0x8fa00445d4aa989b:0x8a2f8115437b0e4d), jeep up the hill), in Santa Elena ≈ 12:00. Afternoon: the free **Ficus tree**, or [Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66) if it's clear. Buy the Day 49 05:30 seat ([Transmonteverde](https://transmonteverde.com/), seats sold online). |
+| **Day 47** | 🥾 **07:00 [Reserva Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/sendero-del-bajo-sendero-encantado): 4.7 km loop, +186 m) for birds and fewer people. Then the free **Ficus tree** (if not done on Day 46) and **[Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66)** (a view toward Arenal on clear days; [AllTrails](https://www.alltrails.com/trail/costa-rica/puntarenas--2/sendero-cerro-amigos): 5.3 km return, +417 m). |
 | **Day 48** | 🌿 Spare day: whatever Day 47 didn't fit (save [Cerro Amigos](https://www.google.com/maps?ftid=0x8fa01a1800ea97af:0x358e224a5dd87b66) for the clearer morning), or the [Monteverde reserve](https://www.google.com/maps?ftid=0x8fa0198755ec11cf:0xaf2fb8e79ee9ce66) (not priced). Pay the Costa Rica exit tax online if you haven't. |
-| **Day 49** | 🚌 **04:20 Transmonteverde** → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ≈ 06:20, **07:00** → Liberia ≈ 09:30, **10:15** → **[Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f)** ≈ 12:15. Cross the border (1–2 h), bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) and a ⛴️ ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) (last 17:45), ≈ 17:00–18:00. → [Ometepe](ometepe.md). |
+| **Day 49** | 🚌 **05:30 Transmonteverde** (via Guacimal) → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ≈ 07:30, **07:45** → Liberia ≈ 10:15, **10:30** → **[Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f)** ≈ 12:30. Cross the border (≈ 1 h), bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac), microbus or taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b) (≈ 15:00) and the ⛴️ **16:00 ferry** to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a) (the last at 17:45). → [Ometepe](ometepe.md). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
-**Beds** (Day 46 → 49, 3 nights; the backups' prices are 2-night totals: re-price)
+**Beds** (Day 46 → 49, 3 nights; ✅ Dec 2026 unless marked)
 
 | | Where | Total | Location | From the Santa Elena bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)** · bed in an 8-bed mixed dorm; each bed has a privacy curtain, light and socket | **$65** ✅ | 9.7 | 🚶 10 min (650 m); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/292834/outbox-inn/?from=2027-01-24&to=2027-01-27&guests=1) |
-| Backup (budget) | **[Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda)** · 6-bed mixed ensuite dorm, **no bed curtains** (dropped as the pick) | $24 | 9.4 | 🚶 6 min (450 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3170834,-84.8254517&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-01-24&to=2027-01-27&guests=1) |
-| Backup 2 | **[Hostel Cattleya](https://www.google.com/maps?ftid=0x8fa01bdbd65b1177:0xaa41898629d1c128)** · standard 4-bed mixed dorm | $22 | ⚠️ 8.7 | 🚶 2 min (130 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.314357099999999,-84.8285722&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/285313/hostel-cattleya/?from=2027-01-24&to=2027-01-27&guests=1) |
-| Private alt | **[Mi Casa Su Casa](https://www.google.com/maps?ftid=0x8fa01b494e386f05:0xecada9d1ebcb087c)** · economy double | $135 ✅ | 9.4 | 🚶 21 min (1.2 km); taxi ≈ 4 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3224077,-84.8225832&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Value private | **[Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)** · double room, private bathroom; big shared kitchen | $66 ✅ | 9.1 | 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3151901,-84.8274241&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cowboy-hostel-habitaciones-con-bano-privado.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ~~Private alt~~ | ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ · whole 1-bedroom apartment with kitchen | **sold out** ✅ | 9.6 | 🚶 5 min (350 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.315987164037,-84.825181419438&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/casa-geranios-2.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)** · bed in an 8-bed mixed dorm; each bed has a privacy curtain, light and socket | **$62** ✅ | 9.7 | 🚶 10 min (650 m); centre 8 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/outbox-inn.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/292834/outbox-inn/?from=2027-01-24&to=2027-01-27&guests=1) |
+| Backup (budget) | **[Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda)** · 6-bed mixed ensuite dorm, **no bed curtains** (dropped as the pick) | ≈ $41 ✅ ($12 a night + 13% IVA) | 9.4 | 🚶 6 min (450 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3170834,-84.8254517&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/19204/monteverde-backpackers/?from=2027-01-24&to=2027-01-27&guests=1) |
+| Backup 2 | **[Hostel Cattleya](https://www.google.com/maps?ftid=0x8fa01bdbd65b1177:0xaa41898629d1c128)** · dorm bed | $32 ✅ | ⚠️ 8.7 | 🚶 2 min (130 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.314357099999999,-84.8285722&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-cattleya.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/285313/hostel-cattleya/?from=2027-01-24&to=2027-01-27&guests=1) |
+| Private alt | **[Mi Casa Su Casa](https://www.google.com/maps?ftid=0x8fa01b494e386f05:0xecada9d1ebcb087c)** · twin room | $203 ✅ | 9.4 | 🚶 21 min (1.2 km); taxi ≈ 4 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3224077,-84.8225832&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Value private | **[Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)** · triple room, private bathroom; big shared kitchen | $105 ✅ | 9.1 | 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.3151901,-84.8274241&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/cowboy-hostel-habitaciones-con-bano-privado.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ~~Private alt~~ | ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ · whole 1-bedroom apartment with kitchen | **sold out** (earlier check) | 9.6 | 🚶 5 min (350 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.315987164037,-84.825181419438&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/casa-geranios-2.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | Lodge ride + **Tracopa / Musoc** · [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) → San José | **Day 46**, ≈ 08:30–09:35 → ≈ 10:30–11:30 | see the [Dota guide](san-gerardo-de-dota.md) | on the bus |
-| ⚠️ In | **Transmonteverde route 675** · San José ([office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) by the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27)) → Santa Elena | **14:30** → ≈ 18:30–19:00 | ≈ ₡4,170 (≈ $9) | at the San José office (the online engine shows no San José departures) |
-| ⚠️ Out | **Transmonteverde route 625** · Santa Elena → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) via Las Juntas | **Day 49 04:20** → ≈ 06:20 | ₡2,685 (≈ $6) | [Transmonteverde](https://transmonteverde.com/) (seats sold online) |
-| Out | **Reyna del Campo** route 506 · [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) → Liberia | **07:00** → ≈ 09:30 (also 07:45) | ₡3,720 (≈ $8.40) | on the bus |
-| Out | **Tranbasa** route 521 · [Liberia terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) | **10:15** → ≈ 12:15 (about every 45 min) | ₡2,140 (≈ $4.80) | on the bus |
+| ⚠️ In | **MonteTours jeep-boat-jeep** · La Fortuna → Santa Elena | **Day 46 08:00** → ≈ 12:00 | **$39** ✅ (runs with 4; with fewer you pay the empty seats) | [MonteTours](https://montetours.com/jeep-boat-jeep-tour-from-la-fortuna-to-monteverde/); alternatives in the [La Fortuna guide](la-fortuna.md) |
+| In, backup | **Interbus** road van · Alpha Arenal → OutBox Inn | Day 46 08:30 → ≈ 12:30 | $70.40 ✅ | [Interbus](https://book.interbusonline.com/apps/book/book.php?type=1) |
+| ⚠️ Out | **Transmonteverde** route 625 via Guacimal · Santa Elena → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) | **Day 49 05:30** → ≈ 07:30 | ₡2,870 (≈ $6.40) | [Transmonteverde](https://transmonteverde.com/) (seats sold online) |
+| Out | **Reyna del Campo** route 506 · [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) → Liberia | **07:45** → ≈ 10:15 (next 08:45) | ₡3,720 (≈ $8.40) | on the bus |
+| Out | **Tranbasa** route 521 · [Liberia terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) | **10:30** → ≈ 12:30 (about every 45 min) | ₡2,140 (≈ $4.80) | on the bus |
 | ⚠️ Out | **Costa Rica exit tax** | online, before the border | $8 | [bancobcr.com](https://www.bancobcr.com/) |
-| Out | Border → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) bus, taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), **ferry → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** | ferries until 17:45 (~70 min) | ≈ $4–5 + Nicaragua entry ≈ $12–14 cash | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| Out | Border → [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) bus, microbus or taxi to [San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b), **ferry → [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** | the 16:00 ferry (last 17:45; ~70 min) | ≈ $4–5 + Nicaragua entry ≈ $12–14 cash | [ferry timetable](https://www.ometepeislandinfo.com/) |
+| Out, fallback | **Easy Ride** shared shuttle · Monteverde → San Jorge port (Ometepe ferry) | 10:00 (request and confirm; the 17:45 ferry is then tight) | $129 🟡 | [Easy Ride](https://monteverdesharedshuttle.com/) |
+| Out, fallback | **Interbus** · OutBox Inn (pickup 09:10) → San Juan del Sur or Granada; ask to be let off at Rivas (🟡) | Day 49 09:00 → 15:45 / 16:30 | $121 / $132 ✅ | [Interbus](https://book.interbusonline.com/apps/book/book.php?type=1) |
 | Sight | [Reserva Bosque Nuboso Santa Elena](https://www.google.com/maps?ftid=0x8fa01a5d0fae40ff:0xd59c9f082da5c1c9) | no booking needed for self-guided walks | ₡10,000 ($22.40) | [reservasantaelena.org](https://reservasantaelena.org/) |
 
 <details><summary>How to read these tables</summary>
@@ -72,26 +74,22 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: San Gerardo de Dota → San José → Santa Elena, Day 46
+## 🚙⛴️ Getting here: jeep-boat-jeep from La Fortuna, Day 46
 
-A long day: ≈ 11 h door to door.
-
-1. **Lodge ride to [km 80](https://www.google.com/maps?ftid=0x8fa13a4728250ceb:0x3ede2878e9065f6a) by ≈ 08:30**, then flag a San José-bound Tracopa or Musoc (Tracopa's 07:30 and 08:15 from San Isidro pass ≈ 08:50 and 09:35) → San José ≈ 10:30–11:30. Details in the [San Gerardo de Dota guide](san-gerardo-de-dota.md).
-2. **Taxi across San José** to the [Transmonteverde office](https://www.google.com/maps?ftid=0x8fa0e35f825b77dd:0x3c9832eb6cf6b453) by the [Terminal Atlántico Norte](https://www.google.com/maps?ftid=0x8fa0e4a09c357e55:0x83e9b23c74dc2e27).
-3. **Transmonteverde route 675, San José 14:30 → Santa Elena ≈ 18:30–19:00**, ≈ ₡4,170 (≈ $9; Transmonteverde's own rates page still shows ₡3,885). The other departure is 06:30. ≈ Times from bus-guide sites (buscobus.co.cr); Transmonteverde's own booking engine sells only the Puntarenas routes online, so buy the ticket at the office.
-   - **Fallback:** San José → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537), then Transmonteverde route 625 from Puntarenas: 08:30 and 14:30 (via Las Juntas), 13:20 (via Guacimal), 15:45 (via Lagartos), ~3–3½ h, ₡2,870 ✅ transmonteverde.com booking engine (read for Jan 2027 dates; Feb 2027 not loaded yet).
-
-- **To the bed:** [OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c) is 🚶 10 min (650 m) from the [Santa Elena bus stop](https://www.google.com/maps?ftid=0x8fa01b80f7bc7937:0x24a35d5bdc738b2) ([route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking)).
-
-- **Alternative:** a tourist shuttle from San José to Monteverde (not priced).
+- **Route, ≈ 4 h:** pickup at the La Fortuna hostel → jeep to [Lake Arenal](https://www.google.com/maps?ftid=0x8fa00445d4aa989b:0x8a2f8115437b0e4d) → boat across → jeep up to Santa Elena, ≈ 12:00 with the 08:00 run.
+- ✅ **MonteTours, 08:00, $39** (one bag + carry-on included; 14:00 $50); its booking calendar showed both Day 46 runs bookable. ⚠️ It runs with 4 people; with fewer you pay the empty seats in cash. [MonteTours](https://montetours.com/jeep-boat-jeep-tour-from-la-fortuna-to-monteverde/)
+- 🟡 **Green Road**, 08:00 $45 (14:00 $50), all fees included. [Green Road](https://greenroadcr.com/services/jeep-boat-jeep)
+- ✅ **By road instead: Interbus**, 08:30 from Alpha Arenal → [OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c) ≈ 12:30, $70.40. [Interbus](https://book.interbusonline.com/apps/book/book.php?type=1)
+- 🟡 **Cheapest:** public buses via [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2), ≈ $10, Santa Elena ≈ 14:30 (details and caveats in the [La Fortuna guide](la-fortuna.md)).
+- **To the bed:** [OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c) is 🚶 10 min (650 m) from the [Santa Elena bus stop](https://www.google.com/maps?ftid=0x8fa01b80f7bc7937:0x24a35d5bdc738b2) ([route](https://www.google.com/maps/dir/?api=1&origin=10.3141672,-84.8275034&destination=10.317978,-84.82412&travelmode=walking)); ask the jeep driver for a drop-off at the door.
 
 ## 🛏️ Where to sleep
 
-Live-checked; OutBox Inn re-checked. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
+Live-checked for Days 46 → 49 (Dec 2026): Booking found 160 Monteverde properties for these nights, so no squeeze. **Rule (user): Booking location ≥ 9.0, ideally ≥ 9.4, then bed privacy curtains.**
 
 ### ⭐ Pick: OutBox Inn
 - **Room:** bed in an 8-bed mixed dorm.
-- **Price:** **$65 for 3 nights on Booking** ✅; Hostelworld $24/night + IVA.
+- **Price:** **$62 for 3 nights on Booking** ✅ (4-bed $64); Hostelworld $24/night + IVA.
 - **Reviews:** Booking 8.8 (653; 7% below 7), location **9.7** ("central, walking distance to shops, restaurants and supermarkets", 109 mentions); Hostelworld 96% (963).
 - **Where:** in Santa Elena, 650 m from the bus stop.
 - **Checks:**
@@ -100,22 +98,22 @@ Live-checked; OutBox Inn re-checked. **Rule (user): Booking location ≥ 9.0, id
   - Not a party hostel, but thin walls: motorbikes and a nearby club/beer garden can be heard until ≈ 22:30 (15 mentions). Bring earplugs.
 
 ### Backup (budget): Monteverde Backpackers (dropped as the pick: no bed curtains)
-- **Room:** standard 6-bed mixed dorm, ensuite · **$24 for 2 nights** (tax included) · Hostelworld only.
-- **Reviews:** HW **8.7 (2,339; 5.2 % < 7)**.
+- **Room:** standard 6-bed mixed dorm, ensuite · **≈ $41 for 3 nights** ($12 a night + 13% IVA) ✅ · Hostelworld only.
+- **Reviews:** HW **89% (2,342; 5.2 % < 7)**.
 - **Where:** central Santa Elena, next to the supermarket, ~150 m from the bus stop.
 - **Checks:** fully equipped kitchen; simple breakfast included; "chill, not a party hostel"; **no bed curtains** ("there are no curtains on the dorm beds", Hostelworld Jan and Apr 2026) and thin walls.
 
 ### Backup 2: Hostel Cattleya (⚠️ location 8.7)
-- **Room:** standard 4-bed mixed dorm.
-- **Price:** **$22 on Booking** (8.7/1,864; card $11 × 2, IVA treatment unchecked) vs $27.12 on Hostelworld ($24 + IVA).
+- **Room:** dorm bed.
+- **Price:** **$32 for 3 nights on Booking** ✅ (8.7 from 1,864; IVA treatment unchecked); Hostelworld $12 a night + IVA.
 - **Reviews:** HW **8.5 (656; 3.6 % < 7)**.
 - **Where:** ~0.6 km from the centre.
 - **Checks:** "huge, very nice kitchen" (cooker listed); "definitely not a party hostel"; building-site noise in the mornings.
 
 ### Private alt (location first): Mi Casa Su Casa
-- Economy double in a guesthouse · Booking location **9.4** (score 9.4, 243 reviews, 3 % below 7) · **$135 for 2 nights** ✅ (room table) · [Booking.com](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · 1.2 km north-east of the bus stop (🚶 21 min, taxi ≈ 4 min).
-- ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ (whole 1-bedroom apartment with kitchen, location 9.6, $125): **sold out for this stay** ✅.
-- **Value private: [Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)**, a double with private bathroom, **$66 for 2 nights** on Booking. Location **9.1**, score 8.7 (450; 8% below 7), 3 min from the bus stop. "Large, clean, modern, well-equipped shared kitchen" (48 mentions); thin walls and wind noise (26).
+- Twin room in a guesthouse · Booking location **9.4** (score 9.4, 243 reviews, 3 % below 7) · **$203 for 3 nights** ✅ · [Booking.com](https://www.booking.com/hotel/cr/mi-casa-su-casa-monteverde.html?checkin=2027-01-24&checkout=2027-01-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · 1.2 km north-east of the bus stop (🚶 21 min, taxi ≈ 4 min).
+- ~~**[Casa Geranios #2](https://www.google.com/maps?ftid=0x8fa01bd09b8790d1:0xc5a9fab35872b0c2)**~~ (whole 1-bedroom apartment with kitchen, location 9.6, $125): **sold out** at the earlier check.
+- **Value private: [Cowboy Hostel](https://www.google.com/maps?ftid=0x8fa01b75d37fd83d:0x969b691e4ed403e4)**, a triple with private bathroom, **$105 for 3 nights** on Booking ✅. Location **9.1**, score 8.7 (450; 8% below 7), 3 min from the bus stop. "Large, clean, modern, well-equipped shared kitchen" (48 mentions); thin walls and wind noise (26).
 - **Cheaper on Hostelworld:** [Pension Santa Elena](https://www.google.com/maps?ftid=0x8fa01bd05adab8a9:0x3020601e166a1f07) double, shared bath, $60.90 (centre, but 14.8 % < 7).
 
 ## 🌳 Things to do (free and outdoors first)
@@ -151,22 +149,27 @@ Live-checked; OutBox Inn re-checked. **Rule (user): Booking location ≥ 9.0, id
 - **Craft beer:** check nearer the time.
 
 ## ℹ️ Good to know
-- **Cold, windy nights** (~15 °C) in February; bring a fleece.
-- **Buy the Day 49 04:20 seat** to Puntarenas the day you arrive (Transmonteverde sells it online), and pay the Costa Rica exit tax online.
+- **Cool, windy nights** (≈ 14–15 °C); bring a fleece. Late January is in Monteverde's windiest, cloudiest weeks; it clears week by week into March (the [weather study](../weather.md)). Open-Meteo shows ≥ 5 mm of rain on ≈ 1 day in 7 around these days, so it's mist and drizzle more than downpours.
+- **Buy the Day 49 05:30 seat** to Puntarenas the day you arrive (Transmonteverde sells it online), and pay the Costa Rica exit tax online.
 
 ## 🚌 Leaving: Santa Elena → Peñas Blancas → Ometepe, Day 49
 
-No through bus: three Costa Rican buses to the border, then the Nicaraguan side as in the [Ometepe guide](ometepe.md). ≈ 13 h, ≈ $22 in fares plus ≈ $20–22 in border fees.
+No through bus: three Costa Rican buses to the border, then the Nicaraguan side as in the [Ometepe guide](ometepe.md). ≈ 12 h, ≈ $16 in Costa Rican fares plus ≈ $20–22 in border fees. Transmonteverde's Day 49 departures were read live from its booking engine (✅ 04:20 and 15:00 via Las Juntas, 05:30 via Guacimal, 07:45 via Lagartos, all to Puntarenas); the onward buses are 🟡 (BuscoBus weekday tables, Nov 2026).
 
-1. **Transmonteverde 04:20 (route 625 via Las Juntas) → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ≈ 06:20**, ₡2,685 ✅ transmonteverde.com booking engine, read for Jan 2027 dates (seats sold online; other departures 05:30 via Guacimal, 07:45 via Lagartos, 15:00 via Las Juntas).
-2. **Reyna del Campo (route 506) [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) 07:00 → Liberia ≈ 09:30**, ₡3,720 (also 07:45 → 10:15).
-3. **Tranbasa (route 521) [Liberia terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) 10:15 → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) ≈ 12:15**, ₡2,140; buses about every 45 min, 05:00–18:30.
-   - ≈ Steps 2–3: times and the ARESEP fares (in force since Oct 2026) from buscobus.co.cr, read for weekdays. Check at the terminals.
-   - **Less backtracking (≈):** get off the 04:20 at Las Juntas for the 06:30 bus to Cañas (₡1,710, Monday–Saturday), then a Cañas → Liberia bus (every 15–30 min, 1½ h, ₡1,990). Same Liberia arrival, but it hangs on the 04:20 reaching Las Juntas before 06:30, which isn't checked.
-4. **The border** (open 06:00–24:00; lines 1–2 h): Costa Rica exit **$8** (pay online at [bancobcr.com](https://www.bancobcr.com/) or at the BCR window); Nicaragua entry **≈ $12–14 in cash** (the $10 tourist stamp plus small charges), with small, clean US$ bills. Submit Nicaragua's free online pre-registration ≥ 7 days ahead (by Day 46).
-5. **Bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac)** (≈ 45 min, ≈ C$30–40), taxi or colectivo 5 km to the **[San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)** port, **ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** (~70 min; the last at 17:45). Ferry times and fares: [Ometepe guide](ometepe.md).
+**Recommended: the 05:30 (safe)**
+1. ✅ **Transmonteverde 05:30 (route 625 via Guacimal) → [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ≈ 07:30**, ₡2,870. Buy the seat online on Day 46.
+2. **Reyna del Campo (route 506) [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) 07:45 → Liberia ≈ 10:15**, ₡3,720. Only 15 min to change; if you miss it, the 08:45 still works.
+3. **Tranbasa (route 521) [Liberia terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) 10:30 → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) ≈ 12:30**, ₡2,140; buses about every 45 min, 05:00–18:30.
+4. **The border** (open 06:00–24:00; ≈ 1 h, lines up to 2 h): Costa Rica exit **$8** (pay online at [bancobcr.com](https://www.bancobcr.com/) or at the BCR window); Nicaragua entry **≈ $12–14 in cash** (the $10 tourist card plus small charges), in small, clean US$ bills. Submit Nicaragua's free online pre-registration (solicitudes.mint.gob.ni) ≥ 7 days ahead, i.e. by Day 42.
+5. **Bus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac)** (≈ 45 min, ≈ C$30–40), microbus or taxi 5 km to the **[San Jorge](https://www.google.com/maps?ftid=0x8f744fb82c59c11b:0x41b77c77a2ecd71b)** port (≈ 15:00), **ferry to [Moyogalpa](https://www.google.com/maps?ftid=0x8f745b686e6a826d:0xc0dad21a021a232a)** at **16:00** (≈ 70 min; 16:30 and the last at 17:45 as fallbacks). Ferry times and fares: [Ometepe guide](ometepe.md).
 
-- **Shuttle:** tourist shuttles from Santa Elena toward the border and Nicaragua exist; not priced, so check in town.
+**Other starts**
+- **Earlier, 04:20 (route 625 via Las Juntas), the most margin:** either stay on to [Puntarenas](https://www.google.com/maps?ftid=0x8fa02f00029accd3:0xbdf9810b7a9d537) ≈ 06:20 for the 07:00 to Liberia (≈ 09:30) and the next Tranbasa → Peñas Blancas (≈ 12:00); or get off at La Irma / Lagarto on the Interamericana ≈ 05:30 and flag the 04:00 Deldú bus from San José to Peñas Blancas (passes ≈ 06:15, 🟡; ₡7,930), at the border ≈ 09:30 and on the island by early afternoon.
+- **Latest, 07:45 (via Lagartos):** get off at Río Lagarto ≈ 09:00 and flag the 08:45 Puntarenas → Liberia (passes ≈ 09:30, 🟡) → Tranbasa ≈ 11:45 → Peñas Blancas ≈ 13:45 → San Jorge ≈ 16:00–16:30 → the **17:45 last ferry**. ≈ 1 h of margin, which a roadside change and a slow border can eat.
+
+**Fallback shuttles**
+- 🟡 **Easy Ride** (monteverdesharedshuttle.com), Monteverde → San Jorge port / Ometepe ferry, **10:00, $129**, a cross-border shared shuttle on request (no live availability). A 10:00 start reaches San Jorge late in the afternoon, so the 17:45 ferry is tight.
+- ✅ **Interbus**, pickup at OutBox Inn 09:10: **→ San Juan del Sur 09:00 → 15:45, $121**, or **→ Granada 09:00 → 16:30, $132**. Neither lists San Jorge, but both pass Rivas: ask to be let off there (🟡) for the 16:00 or 16:30 ferry. [Interbus](https://book.interbusonline.com/apps/book/book.php?type=1)
 
 ---
 <sub>Photos: Google Maps contributors (Reserva Santa Elena ×2, Cerro Amigos). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Ficus_tuerckheimii,_a_strangler_fig_or_Higueron_(11362278535).jpg">Ficus tuerckheimii, a strangler fig or Higueron</a> (Dick Culbert, CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Casado_Tico.jpg">Casado Tico</a> (Richie Diesterheft, CC BY 2.0).</sub>
