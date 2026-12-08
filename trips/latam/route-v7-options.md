@@ -55,6 +55,96 @@ You chose to focus on the mountains and keep out of the hot lowlands. This is op
   - Getting there takes one long 18-hour shuttle day from León.
 - **San Gerardo de Dota.** The lodging is a $80 cabin with older mouse complaints, or Miriam's lodge at $190.
 
+## Fly north instead? Five ways to start, checked live
+
+You asked whether to fly to San Pedro after the sights near Santiago, or to do the Lake District first, and said Chirripó is optional. Without Chirripó, Central America no longer has to start on Day 53, so a route that flies north early and reaches Central America about 18 days sooner becomes possible. Every route keeps Santiago for Days 1 → 4. Seven research agents live-checked the buses, beds and tours on each route's own days: ✅ checked live, 🟡 reported but not live, ❌ doesn't work.
+
+**The five routes:**
+- **D, overland (the decided route above):** over the Andes to Uspallata and Las Vegas, then north-west Argentina, Paso de Jama, San Pedro and Bolivia. ✈ Panama on Day 53.
+- **F, fly on Day 10, then loop through Argentina:** Valparaíso and the Cajón, then ✈ Santiago → Calama. San Pedro, then the Jama bus to Salta (🎄 and 🎆), Cafayate and the Quebrada. Into Bolivia at La Quiaca–Villazón, then Tupiza and a 4-day jeep tour to Uyuni. ✈ Panama on Day 53.
+- **L, Lake District first, then the same loop:** a night bus to Pucón, then Puerto Varas and 3 nights camping in the Cochamó valley. ✈ Puerto Montt → Santiago → Calama around 🎄. Then F's loop from San Pedro. ✈ Panama on Day 53.
+- **N1, fly on Day 10, then straight north:** Valparaíso and the Cajón, then ✈ to Calama. San Pedro 3 nights, the jeep tour, Potosí 🎄, Sucre, La Paz 🎆, Titicaca, Colca and Arequipa. ✈ Panama on ≈ Day 35, then the same Central America stops without Chirripó.
+- **N2, Lake District first, then straight north:** L's Chilean part, then N1's route north. ✈ Panama on ≈ Day 37.
+
+| | **D: overland** | **F: fly Day 10, loop** | **L: Lake District, loop** | **N1: fly Day 10, north** | **N2: Lake District, north** |
+|---|---|---|---|---|---|
+| **Home** | Day 88 | Day 88 | Day 88 | **≈ Day 67** | ≈ Day 71 |
+| **Flights before Panama** | 0 | 1 ($65) | 2 (≈ $100) | 1 ($65) | 2 (≈ $100) |
+| **Bus hours, Santiago → Bolivia** | ≈ 64 h, incl. a 14.7 h night bus | ≈ 45 h | ≈ 50 h | **≈ 11 h** | ≈ 22 h |
+| **🎄 Christmas** | Las Vegas cabin (a village) | Salta ✅ | Flying out of Puerto Montt | Potosí, after the jeep tour ✅ | Flying out of Puerto Montt |
+| **🎆 New Year** | Salta ✅ | Salta ✅ | Salta ✅ (9 seats left on the Jama bus) | La Paz ✅ | Potosí: ❌ no buses out on New Year's Day |
+| **Andes (San Pedro → Arequipa)** | Days 30 → 53 | Days 30 → 53 (San Pedro on Days 10 → 14) | Days 31 → 53 | **Days 10 → 35** | Days 16 → 37 |
+| **What you see** | Aconcagua, Las Vegas, north-west Argentina | North-west Argentina; no Aconcagua | Lake District + north-west Argentina; no Valparaíso, Cajón or Aconcagua | Central Chile, then the Andes; no north-west Argentina | Lake District, then the Andes |
+| **Doable as a backpacker?** | ✅ (see the table above) | ✅ The Tupiza tour needs a group to form | 🟡 Cochamó means carrying a tent and stove | ✅ with the three fixes below | 🟡 L's problems + New Year's Day |
+
+**Weather** (Open-Meteo, 2015–25, each route's own days):
+
+| | Days with rain (≥ 1 mm) | Days with heavy rain (≥ 5 mm) | Days ≥ 30 °C | Mean high |
+|---|---:|---:|---:|---:|
+| D, whole trip (87 days) | 44 % | 18 % | 8.8 | 22.6 °C |
+| N1, whole trip (66 days) | 37 % | 12 % | 5.4 | 21.9 °C |
+| The Andes block: D (January) vs N1 (December) | 57 % vs 52 % | 29 % vs 25 % | ≈ 0 | 19 °C |
+| Central America: D (Day 53 on) vs N1 (Day 35 on) | 38 % vs 34 % | 6 % vs 5 % | 5.9 vs 4.5 | 24 °C |
+| Days 1–35 only: D / F / L | 38 % / 44 % / 40 % | | 2.9 / 2.5 / 2.3 | 23.3 / 23.2 / 22.4 °C |
+
+- **N1 is drier mainly because it skips north-west Argentina's storm season, not because of the month.** The Andes in December are only slightly drier than in January. This year's strong El Niño is forecast to keep the altiplano drier than normal in January anyway.
+- **January is dry season in Central America**, contrary to the earlier note: Panama City gets 43 mm in January (25 in February), Boquete 55 (42). December is the changeover month to avoid (118 and 140 mm).
+- **Costa Rica's cloud forests** stay misty through February. Heavy-rain days at Monteverde: 23 % in January, 12 % in February.
+- **The Lake District** has rain on 36–52 % of days around Christmas: Pucón 38 %, Puerto Varas 36 %, Cochamó ≈ 50 % (highs 17–20 °C).
+
+### N1, leg by leg
+
+| Days | Leg or bed | Checked | Notes |
+|---|---|---|---|
+| 10 | ✈ JetSMART Santiago 14:25 → Calama 16:35, then the Transvip shared van to the hostel door | ✅ $65 + $17 | The 06:00 bus down from Baños Morales reaches the airport in time |
+| 10 → 13 | San Pedro, 3 nights (+1 for Cerro Toco) | ✅ | Lackuntur's dorm is sold out. Backpackers San Pedro $78 for 4 nights (Hostelworld); Copart $89 |
+| 13 → 15 | Jeep tour San Pedro → Uyuni | ✅ Estrella del Sur $260–300 | Seats on Day 13 and Day 14. Leaving on Day 13 puts the Uyuni → Potosí bus on a working day (Christmas Eve); the 18 buses also run on Christmas Day |
+| 15 | Uyuni → Potosí | ✅ $13–15, 18 a day | |
+| 15 → 18 | 🎄 Potosí | ✅ Days 16 → 18 | The guide's Los Faroles is closed. Eucalyptus private room $63 for 2 nights; The Koala Den $22 dorm |
+| 18 → 21 | Sucre | ✅ Villa Oropeza $17 for 3 nights | |
+| 21 | Sucre → La Paz | ✅ BoA 09:05 → 11:25, $66 | The night bus ($31) arrives at 06:00 and wastes a paid night |
+| 21 → 24 | 🎆 La Paz | ✅ Raven, a dorm with curtains, $33 for 3 nights | Backup La Casa Bonita $36 |
+| 24 → 30 | Titicaca, Puno, Colca, Arequipa | 🟡 the guides' picks, not re-priced | Big-town hostels; re-price after the pick |
+| 30 → 35 | 5 spare days | | Cerro Toco, a La Paz mountain day, or fly out earlier (Day 33 costs $373 instead of $288) |
+| 35 | ✈ Arequipa → Lima → Panama City | ✅ $65 + $288 | |
+| 35 → 38 | Panama City + 1 night on San Blas | ✅ | El Machico $38; San Blas (Perro Chico) $193 + ≈ $25 cash |
+| 38 → 42 | Boquete | ⚠️ ✅ | **The Feria de las Flores y del Café runs until Day 39.** 74 % of beds are gone, but ONDA is still at its normal price ($136–143). Better: arrive on Day 40 |
+| 42 | Boquete 04:00 → Paso Canoas → Tracopa 08:00 → km 80 ≈ 14:20 | ✅ | The lodge pickup from km 80 is the only car ride |
+| 42 → 44 | Dota | ✅ | Quetzal Valley Cabins $88 or Iyok Ami $56; Miriam's is full on Day 42 |
+| 44 | km 80 → San José → Transmonteverde 14:30 | ✅ | |
+| 44 → 47 | Monteverde | ✅ OutBox Inn $62 | |
+| 47 | Monteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → San Jorge ferry | 🟡 | The connecting times are third-party; the last ferry is 17:45 |
+| 47 → 56 | Ometepe $27, Granada $14, Miraflor $25, Estelí $28, León $11 | ✅ every guide pick is free | Miraflor's Sunday bus down 🟡 (ask the finca). Nicaragua's pre-arrival form is due ≈ 7 days ahead |
+| 56 | Roneey shuttle León 03:30 → Antigua ≈ 21:30 | ✅ daily, $70 + $11 | Its calendar opens only ≈ 16 days ahead. Backup Tropicana $83 + $20 |
+| 56 → 58 | Antigua | ✅ Somos ≈ $34 | Check-in ends at 23:00 |
+| 58 → 59 | Acatenango | ⚠️ ✅ | **OX's cabin trip is sold out from Day 23 to Day 76.** Its tent version has 6 seats on Day 58, $109 |
+| 59 → 66 | Xela (Casa Seibel $28.53), the trek, Lake Atitlán (Talpetate $22) | ✅ | The Day 62 trek has 17 seats (GTQ 1,300) |
+| 67 | ✈ Guatemala City → Seattle, 02:26 red-eye | ✅ | Award 22.5k + $57 on Days 66–67, or 17.5k on Days 63–65 |
+
+### F and L: what the checks found
+
+- **Paso de Jama:** the only bus is Andesmar, San Pedro 07:30 → Salta 18:00 (Purmamarca turn-off 14:10), $74, Monday–Friday. F's Day 14 bus has 15 seats; L's Day 21 bus has only 9.
+- **Salta and Cafayate:** Salta has plenty of beds over the holidays (Casa Puka $32, Marilian $29). Hostel Alelí in Cafayate is sold out for F's nights; Felisa ($32, a remís ride from the terminal) or the Huaka dorm ($33) instead. Flecha Bus runs 5 times a day each way on every date.
+- **Quebrada:** no dorm passes the review check, and Iruya's Hospedaje Ale is sold out for D and F; El Caucillar is $99 for 2 nights. Posada Suyay in Tilcara is now $111 for 3 nights; Glamping El Obrador $73–86.
+- **Into Bolivia at La Quiaca–Villazón:**
+  - Balut Humahuaca 10:10 → La Quiaca 13:00, then walk across (Argentine side open 07:00–24:00; 1–3 h queues reported at midday).
+  - Then Expreso Tupiza 2 h, $6. No visa for a US citizen.
+  - The Tupiza → Uyuni 4-day tour costs $290–297 + ≈ $32 in park fees and needs a group of 4–5, so message La Torre and Tupiza Tours early.
+  - Miners blocked the Tupiza–Uyuni road at Atocha for 2 days this month; the drivers' strike isn't settled.
+- **Lake District (L, N2):**
+  - Buses: the Santiago → Pucón night bus (11 departures, $25–33) and Pucón → Puerto Varas ($19) are both ✅.
+  - Beds: Willhouse in Pucón $51 for 4 nights, and MaPatagonia in Puerto Varas $48 for 3 nights (rated 9.6).
+  - Villarrica: the volcano is at the lowest alert level and CONAF sells climb permits; 🟡 whether guides are climbing.
+  - Cochamó is camping only: Trawen at La Junta $44, so carry a tent, stove and food. Its buses have no online timetable.
+  - Getting north at Christmas is awkward. Puerto Montt has no hostel free on Christmas Eve, and the first bus to the airport is too late for the 07:25 flight. On Christmas Day, Santiago → Calama is cheap only at 06:00 or 21:31 ($46–47); midday flights cost $168+.
+
+### My read
+
+- **N1 if coming home around Day 67 is fine.** It's the driest and coolest route, has the fewest bus hours and one $65 flight, and every leg checks out. Spare days are left over in Bolivia for strikes. It gives up Aconcagua and north-west Argentina, both new to you.
+- **D, the decided route, if you want the full three months.** The Aconcagua trek is the best mountain day in the south, and its legs are all checked. The price is a 14.7-hour night bus and the Andes in January.
+- **Not F:** it spends 6 nights in Salta (27–28 °C, storms most afternoons) to fill Christmas and New Year.
+- **Not L or N2:** the Lake District rains on a third to a half of days, Cochamó needs camping gear, the Christmas flight north is awkward, and the scenery repeats Bariloche, which you've already done.
+
 ## The decision in one line
 
 With Honduras out (strictly optional), the core route needs only about 77 days: central Chile → Atacama → Uyuni → Bolivia → Titicaca → Arequipa → ✈ Panama → Costa Rica → Nicaragua → ✈ home from Managua. That leaves **one to two spare weeks** before mid-March. The options differ in how they use them.
