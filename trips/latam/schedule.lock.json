@@ -92,20 +92,16 @@
    "kind": "✈ Arequipa → Lima → Panama City on arrival"
   },
   {
-   "id": "san-blas",
-   "guide": "san-blas",
-   "nights": 1
-  },
-  {
-   "id": "panama-city-2",
-   "guide": "panama-city",
-   "nights": 1
+   "id": "el-valle",
+   "guide": "el-valle-de-anton",
+   "nights": 2,
+   "kind": "🚌 Albrook → El Valle bus on arrival"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "✈ Air Panama → David on arrival"
+   "kind": "🚌 bus El Valle → David → Boquete on arrival"
   },
   {
    "id": "san-jose",

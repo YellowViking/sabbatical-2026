@@ -10,13 +10,20 @@ Part of the [LatAm itinerary](itinerary.md). **Decided: [the mainstream route (M
 
 **✅ Decided on 8 Dec 2026.** schedule.json, the itinerary, the budget and every stop guide follow it.
 
+**Public-transport check (8 Dec 2026, user: every stop needs backpacker beds and must be on the mainstream route with public transit).** Every stop has hostels on Hostelworld, and 18 of the 21 bed picks are dorm beds (the 3 tours sleep in their own lodges or tents). Changes from that check:
+- **San Blas → El Valle de Antón** (Day 36 → 38). San Blas is reached only on a tour (a 4×4 on the Guna Yala road, then a boat). El Valle is on the public-bus road west, with two hostels, so Air Panama to David went too. San Blas is now an [alternative](alternatives.md).
+- **San José:** Chillout Hostel Barrio Escalante (dorm, location 9.2) instead of a guesthouse private.
+- **Uyuni jeep tour:** $260 in shared rooms instead of $280 with private bathrooms.
+- Kept as private-room exceptions: Potosí (the dorm option, Koala Den, has 18% bad recent reviews for dirty bathrooms), the Isla del Sol lodge (the island has no dorms) and Copacabana (no well-reviewed dorm; the private is as cheap).
+- Shared tourist shuttles stay where the public route needs three or more changes or a border (Monteverde jeep-boat-jeep, Granada → León, León → Antigua, Atitlán → airport).
+
 You asked for the route backpackers actually take, without remote side villages. **M** keeps N1's start (fly to Calama on Day 10, straight north) and swaps every off-trail stop for a hub. Every bed and leg below was checked live for its exact day.
 
 **How "mainstream" was judged.** A stop counts when three kinds of source agree:
 1. **Guidebooks.** Lonely Planet's itineraries:
    - Chile, two weeks: Santiago, Valparaíso, then north to San Pedro.
    - Bolivia, two weeks: Titicaca (Copacabana and Isla del Sol), the Uyuni jeep tour, Potosí, Sucre, La Paz and the Death Road.
-   - Central America: Antigua with Acatenango; Atitlán; Granada with Laguna de Apoyo and Masaya at night; León with Cerro Negro; Panama City and San Blas.
+   - Central America: Antigua with Acatenango; Atitlán; Granada with Laguna de Apoyo and Masaya at night; León with Cerro Negro; Panama City and San Blas (San Blas was later swapped for El Valle de Antón, which buses reach).
    - None of them names Uspallata, Las Vegas, Iruya, Dota or Miraflor.
    - LP also says Salta is best April to November.
 2. **Blogs and Reddit.** 33 independent blogs and guides (Broke Backpacker, Indie Traveller, Along Dusty Roads, Worldly Adventurer, Nomadic Matt, Wikivoyage and 27 smaller itinerary blogs) and 185 Reddit threads, counted per town.
@@ -43,7 +50,7 @@ You asked for the route backpackers actually take, without remote side villages.
 | 7 → 10 | **Santiago again**, with the Cajón del Maipo as a **day tour**: El Yeso reservoir $22–42 (2,000–4,500 reviews), or the guided Volcán San José hike $150 (4.9 from 550–710) | Ventana Sur dorm $64.08 for 3 nights, as on Day 1 → 4 (Hostelworld 98 from 1,378) | ✅ |
 | 10 | ✈ JetSMART Santiago 14:25 → Calama 16:35, then the Transvip van to San Pedro | $65 + $17 | ✅ |
 | 10 → 13 | San Pedro de Atacama ([guide](guides/san-pedro-de-atacama.md)) | Backpackers San Pedro ≈ $20 a night | ✅ |
-| 13 → 15 | Jeep tour San Pedro → Uyuni ([guide](guides/uyuni-jeep-tour.md)) | Estrella del Sur $260–300 | ✅ |
+| 13 → 15 | Jeep tour San Pedro → Uyuni ([guide](guides/uyuni-jeep-tour.md)) | Estrella del Sur $260, shared rooms | ✅ |
 | 15 | Bus Uyuni → Potosí | $13–15, 18 a day | ✅ |
 | 15 → 17 | 🎄 **Potosí** ([guide](guides/potosi.md)), 2 nights as the sources advise; the mine tour on the morning of Day 17 if it runs after Christmas | Eucalyptus private $66 (Hostelworld 100 from 536); Koala Den dorm $22 | ✅ |
 | 17 | Bus Potosí → Sucre, ≈ 3 h | $5–8, 13 a day on normal days | ✅ |
@@ -55,11 +62,11 @@ You asked for the route backpackers actually take, without remote side villages.
 | 28 | Cruz del Sur Puno 14:45 → Arequipa 21:30 | ≈ $20 | ✅ |
 | 28 → 35 | **Arequipa** ([guide](guides/arequipa.md)), with the **3-day Colca trek from Day 30** ([guide](guides/colca-canyon.md)) and 3 spare days (a buffer for Bolivian blockades) | Lonko $73 for 7 nights; trek $125, or the 2-day tour from $50 | ✅ (guided Misti and Chachani climbs pause January–March) |
 | 35 | ✈ Arequipa → Lima → Panama City | $65 + $288 | ✅ |
-| 35 → 38 | Panama City + 1 night on San Blas ([guide](guides/san-blas.md)) | El Machico $19 a night; San Blas $193 + ≈ $25 cash | ✅ |
-| 38 | ✈ Air Panama 07:00 → David, bus to Boquete | $70 | ✅ |
+| 35 → 38 | Panama City (1) + El Valle de Antón (2) ([guide](guides/el-valle-de-anton.md)); replaced San Blas, which only tours reach | El Machico $23.10; Bodhi El Valle $36.96, both with tax | ✅ |
+| 38 | 🚌 Local buses El Valle → David, then the Boquete bus | ≈ $20 | 🟡 (no operator timetables) |
 | 38 → 42 | Boquete ([guide](guides/boquete.md)); the flower fair's last weekend | ONDA $136 | ✅ normal price |
 | 42 | Bus Boquete → David, **Tracopa direct 08:30 → San José ≈ 16:25** | $21 | ✅ (no 04:00 start any more) |
-| 42 → 43 | San José | Posada Trianon $33.90 (location 9.3; Viajero is 9.0) | ✅ |
+| 42 → 43 | San José | Chillout Hostel dorm $22.60 (location 9.2; Viajero is 9.0) | ✅ |
 | 43 | Bus 08:40 from **Terminal Atlántico Norte** → La Fortuna (Terminal 7-10 closed in 2025) | ≈ $9; Interbus $70 as backup | 🟡 bus times third-party; Interbus ✅ |
 | 43 → 46 | **La Fortuna / Arenal** ([guide](guides/la-fortuna.md)); the park, the free El Chollín hot river | Alpha Arenal, dorm with curtains, $27 for 3 nights | ✅ ⚠️ rain on most days in late January |
 | 46 | Jeep-boat-jeep → Monteverde | MonteTours $39 (needs 4 people, or you pay the empty seats) | ✅ |
@@ -84,7 +91,7 @@ You asked for the route backpackers actually take, without remote side villages.
 **Where the sources differ from M:**
 - **Bocas del Toro**, the most-cited Panama stop (9 blogs), isn't in M.
   - The usual backpacker crossing goes Boquete → Bocas → Sixaola → Puerto Viejo → La Fortuna.
-  - M takes the Pacific highway instead. Bocas and Puerto Viejo are both Caribbean beach stops, back to back, in their damp month (Bocas is driest February–April), and San Blas already covers the islands.
+  - M takes the Pacific highway instead. Bocas and Puerto Viejo are both Caribbean beach stops, back to back, in their damp month (Bocas is driest February–April), and the islands are a tour, not a bus stop (San Blas was dropped for that reason).
   - The Caribbean version adds ≈ 4 days. It isn't checked yet.
 - **Potosí and Sucre split opinion.** Several replies say do one, not both, and going straight from Uyuni to La Paz is also common. M keeps both because they fill Christmas with a checked bed, but gives Potosí only 2 nights.
 - **Puno for 1 night** and **Colca as a tour from Arequipa** are what most people do.
@@ -97,7 +104,7 @@ You asked for the route backpackers actually take, without remote side villages.
 |---|---|---|---|---|
 | **Days 4 → 10** | Valparaíso; Santiago with Cajón day tours | Valparaíso; Cajón overnight | Same as N1 | Same as M |
 | **Then** | ✈ Calama, straight north | ✈ Calama, straight north | Bus over the Andes; Uspallata, Las Vegas, Cafayate, Salta, the Quebrada villages; Jama bus to San Pedro | Bus to Mendoza (city base); 18 h bus to Salta (city base, day tours); Jama bus to San Pedro |
-| **Central America** | Panama City, San Blas, Boquete, La Fortuna, Monteverde, Ometepe, Granada, León, Antigua, Acatenango, Atitlán | Dota, Miraflor, Estelí, Xela and the trek instead of La Fortuna and more Granada, León and Atitlán | N1's, plus Chirripó | As M, 17 days later |
+| **Central America** | Panama City, El Valle de Antón, Boquete, La Fortuna, Monteverde, Ometepe, Granada, León, Antigua, Acatenango, Atitlán | Dota, Miraflor, Estelí, Xela and the trek instead of La Fortuna and more Granada, León and Atitlán | N1's, plus Chirripó | As M, 17 days later |
 | **Home** | **Day 66** | Day 67 | Day 88 | Day 83 |
 | **Nights in off-trail villages** | **0** | 7 (Cajón, Dota, Miraflor), + 4 in common detours (Estelí, the trek's homestays) | 20 (Cajón, Uspallata, Las Vegas, Iruya, San Gerardo de Rivas, Dota, Miraflor) | 0 |
 | **🎄 / 🎆** | Potosí / La Paz | Potosí / La Paz | Las Vegas cabin / Salta | Mendoza / Salta |
@@ -233,7 +240,7 @@ You asked whether to fly to San Pedro after the sights near Santiago, or to do t
 | 24 → 30 | Titicaca, Puno, Colca, Arequipa | 🟡 the guides' picks, not re-priced | Big-town hostels; re-price after the pick |
 | 30 → 35 | 5 spare days | | Cerro Toco, a La Paz mountain day, or fly out earlier (Day 33 costs $373 instead of $288) |
 | 35 | ✈ Arequipa → Lima → Panama City | ✅ $65 + $288 | |
-| 35 → 38 | Panama City + 1 night on San Blas | ✅ | El Machico $38; San Blas (Perro Chico) $193 + ≈ $25 cash |
+| 35 → 38 | Panama City + El Valle de Antón (San Blas until 8 Dec) | ✅ | El Machico $23.10; Bodhi El Valle $36.96 |
 | 38 → 42 | Boquete | ⚠️ ✅ | **The Feria de las Flores y del Café runs until Day 39.** 74 % of beds are gone, but ONDA is still at its normal price ($136–143). Better: arrive on Day 40 |
 | 42 | Boquete 04:00 → Paso Canoas → Tracopa 08:00 → km 80 ≈ 14:20 | ✅ | The lodge pickup from km 80 is the only car ride |
 | 42 → 44 | Dota | ✅ | Quetzal Valley Cabins $88 or Iyok Ami $56; Miriam's is full on Day 42 |
@@ -323,7 +330,7 @@ Options combine: 2 + the Guatemala ending gets home ≈ Day 92.
 | Pucón | none | 0 | ❌ 38 % rainy days on these dates (Lircay 6 %), and the Villarrica crater climbs may still be suspended | [pucon.md](guides/pucon.md) |
 | Honduras: Copán, Lago de Yojoa, Utila | optional | 2 + 2 + 3 | Optional: Copán is unique, but 4 of the ≈ 8 days are long buses on Level 3 roads; Utila ends with a 25k-mile award home from Roatán | [copan-ruinas](guides/copan-ruinas.md) · [lago-de-yojoa](guides/lago-de-yojoa.md) · [utila](guides/utila.md) |
 
-The shared stops already have guides: [Santiago](guides/santiago.md), [San Pedro](guides/san-pedro-de-atacama.md), [Uyuni](guides/uyuni-jeep-tour.md), [Potosí](guides/potosi.md), [Sucre](guides/sucre.md), [La Paz](guides/la-paz.md), [Titicaca](guides/copacabana-isla-del-sol.md), [Puno](guides/puno.md), [Colca](guides/colca-canyon.md), [Arequipa](guides/arequipa.md), [Panama City](guides/panama-city.md), [San Blas](guides/san-blas.md), [Boquete](guides/boquete.md), the [Costa Rica](guides/costa-rica-nicaragua.md) and Nicaragua stops, and the [flight home from Managua](guides/flight-home.md).
+The shared stops already have guides: [Santiago](guides/santiago.md), [San Pedro](guides/san-pedro-de-atacama.md), [Uyuni](guides/uyuni-jeep-tour.md), [Potosí](guides/potosi.md), [Sucre](guides/sucre.md), [La Paz](guides/la-paz.md), [Titicaca](guides/copacabana-isla-del-sol.md), [Puno](guides/puno.md), [Colca](guides/colca-canyon.md), [Arequipa](guides/arequipa.md), [Panama City](guides/panama-city.md), [San Blas](guides/san-blas.md) (now an alternative; [El Valle de Antón](guides/el-valle-de-anton.md) took its nights), [Boquete](guides/boquete.md), the [Costa Rica](guides/costa-rica-nicaragua.md) and Nicaragua stops, and the [flight home from Managua](guides/flight-home.md).
 
 ## Getting between stops: what's checked
 

@@ -1,6 +1,6 @@
 # Southern Peru + Panama: region notes
 
-Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequipa](arequipa.md) · [Colca Canyon](colca-canyon.md) · [Panama City](panama-city.md) · [San Blas](san-blas.md) · [Boquete](boquete.md)
+Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequipa](arequipa.md) · [Colca Canyon](colca-canyon.md) · [Panama City](panama-city.md) · [El Valle de Antón](el-valle-de-anton.md) · [Boquete](boquete.md)
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
@@ -18,9 +18,9 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequ
 | 10 | Arequipa | Day 28 → 30 + Day 32 → 35 (5) | Lonko Hostel dorm **$73 for all 7 nights**, kept through the trek (Booking) | Way Kap $83 · Econunay $64 (Hostelworld) | Taxi from the terminal, S/10–15 |
 | 11 | Colca | Day 30 → 32 (2) | 3-day guided trek from Arequipa, **from $125** with beds and most meals (GetYourGuide) | 2-day tour from $50 · DIY: Paraíso Las Palmeras, Sangalle, $32 a night | 03:00 pickup at the hostel |
 | ✈ | AQP → LIM → PTY | Day 35 | Sky 06:50 + Copa CM760 13:20 → 17:08, from **$65 + $288** (two tickets) | Copa on United miles, 17,500 + $31.49 | Google Flights calendar |
-| 12 | Panama City | Day 35 → 36 + Day 37 → 38 (2) | El Machico dorm **$19 a night** (Booking) | Bodhi $44 for both (Booking) | Metro L2 from the airport, $0.85 ✅ |
-| 13 | San Blas | Day 36 → 37 (1) | Isla Perro Chico private room, Panama San Blas Tours, **$192.85** all in + $25 cash | Sea San Blas, Chichime, $187.25 | 4×4 pickup 05:20 at the hostel |
-| 14 | Boquete | Day 38 → 42 (4) | ONDA Boquete dorm **$136** (Agoda; $143 Booking) | Bambuda Castle $196 (Booking) | Air Panama Albrook → DAV 07:00, $70 ✅ |
+| 12 | Panama City | Day 35 → 36 (1) | El Machico dorm **$23.10** with tax (Booking) | Bodhi Panama City $25.30 (Booking) | Metro L2 from the airport, $0.85 ✅ |
+| 13 | El Valle de Antón | Day 36 → 38 (2) | Bodhi El Valle dorm **$36.96** with tax (Hostelworld; $37.40 Booking) | Mejor-Club $28 (Hostelworld) | El Valle minibus from Albrook, ≈ 2 h, ≈ $4.25–5 ≈ |
+| 14 | Boquete | Day 38 → 42 (4) | ONDA Boquete dorm **$136** (Agoda; $143 Booking) | Bambuda Castle $196 (Booking) | Local buses El Valle → David (≈ 6–8 h, ≈ $17–20 ≈), then the Boquete bus |
 | → | to San José | Day 42 | | | Tracopa direct from David 08:30 → ≈ 16:25, $21 ✅ |
 
 ## Region-wide warnings (read first)
@@ -65,9 +65,9 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequ
 6. **Copacabana → Puno:** Titicaca Bolivia's 13:30/$10 is from their own page, but booking is by WhatsApp form, and it's unclear whether the arrival time is Bolivian or Peruvian.
 7. **Flights not booked.** Sky's cheapest fare is personal-item only, and Copa's basic bag rules aren't checked. The Day 35 prices are Google Flights calendar lows (Dec 2026); the individual flights weren't re-read.
 8. **Boquete is the sold-out risk (the fair's last weekend, Days 38–39).** ONDA was at its normal price ($136 on Agoda), but Doña Cata and Casa Pedro were already sold out. Book soon; Penny House in David ($60) is the overflow.
-9. **Air Panama** (Albrook → DAV 07:00, $70): bag allowance and fare rules not checked. If you bus instead, buy the Albrook → David ticket on Day 35.
+9. **El Valle → David by local bus (Day 38).** No operator publishes these timetables; times and fares are from travel blogs and Wikivoyage. Unconfirmed: whether the Panama City → David coaches stop at the Las Uvas junction or pass full. Santiago de Veraguas is the safe change. **El Valle's trails:** La India Dormida has been closed since the 9 Oct 2026 earthquake; ask at the kiosks before each hike.
 10. **Panama City:** Parque Metropolitano's Cerro Cedro viewpoint and Mono Tití road are closed (notice of Nov 2026); check before going. The Miraflores ship-transit windows change daily.
 11. **Small-print unknowns:**
     - The Panama exit procedure at Paso Canoas (no fee found).
     - The Metro card fee.
-12. **Not checked at all:** Google Maps seller prices came back empty for all ten properties (the placeupdate template returned no sellers for Jan–Feb 2027), so the cross-channel index is from Hostelworld + Booking + Agoda only. Expedia, Hotels.com and Trip.com weren't checked.
+12. **Not checked at all:** Google Maps seller prices came back empty for all the properties (the placeupdate template returned no sellers for Jan–Feb 2027), so the cross-channel index is from Hostelworld + Booking + Agoda only. Expedia, Hotels.com and Trip.com weren't checked.

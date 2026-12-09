@@ -25,9 +25,9 @@ S = [
  (9,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
  (10,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),
  (11,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),
- (12,'Panama City','{}',8.98,-79.52, 0,21,'middle'),
- (13,'San Blas','{}',9.57,-78.83, 0,-12,'middle'),
- (14,'Boquete','{}',8.78,-82.43, 10,9,'start'),
+ (12,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
+ (13,'El Valle de Antón','{}',8.6,-80.13, 4,22,'middle'),
+ (14,'Boquete','{}',8.78,-82.43, -4,22,'middle'),
  (15,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
  (16,'Monteverde','{}',10.3,-84.82, -10,8,'end'),
  (17,'Ometepe','{}',11.5,-85.55, 10,6,'start'),
@@ -39,7 +39,7 @@ S = [
 SHORT = {8:'Isla del Sol', 11:'Colca', 15:'La Fortuna', 20:'Antigua + Acatenango', 21:'Lake Atitlán'}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
-# A guide with two separate stays (Panama City, either side of San Blas) gets both ranges; the night bus Mendoza → Tucumán is nobody's stay.
+# A guide with two separate stays (e.g. Santiago, either side of Valparaíso) gets both ranges; the night bus Mendoza → Tucumán is nobody's stay.
 def from_schedule(S_):
     import datetime as _dt
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'trips', 'latam', 'schedule.json')
@@ -67,7 +67,7 @@ def from_schedule(S_):
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
 GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7-options/trips/latam/')
 GUIDES = dict(enumerate(['santiago','valparaiso','san-pedro-de-atacama','uyuni-jeep-tour','potosi','sucre','la-paz','copacabana-isla-del-sol',
-  'puno','arequipa','colca-canyon','panama-city','san-blas','boquete','la-fortuna','monteverde','ometepe','granada','leon',
+  'puno','arequipa','colca-canyon','panama-city','el-valle-de-anton','boquete','la-fortuna','monteverde','ometepe','granada','leon',
   'acatenango','lake-atitlan'], 1))
 import datetime as _dt0
 TRIP_END = _dt0.date(2027, 3, 7); DAY1 = _dt0.date(2026, 12, 10)
@@ -100,8 +100,7 @@ CARTI, LIB, PBLANCAS, SJORGE, MGA = (9.45,-78.98), (10.63,-85.44), (11.21,-85.61
 PUNTA, ARENAL = (9.98,-84.83), (10.52,-84.86)
 SOMOTO, HN, SV, PANA, GUA = (13.48,-86.58), (13.3,-87.2), (13.7,-89.2), (14.76,-91.14), (14.62,-90.45)
 CAL = [
- ('flight',[12,DAVID]), ('bus',[DAVID,14]),
- ('bus',[12,CARTI]), ('boat',[CARTI,13]),
+ ('bus',[12,13,DAVID,14]),
  ('bus',[14,DAVID,PCANOAS,SISIDRO,SJO,15]),
  ('boat',[15,ARENAL,16]),
  ('bus',[16,PUNTA,LIB,PBLANCAS,SJORGE]), ('boat',[SJORGE,17]),
@@ -261,7 +260,7 @@ for ci,col in enumerate(cols):
         o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
 ny=ty+20+7*17+10
 NOTES = [
- 'Flights: Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama, Panama City → David, ✈ home from Guatemala City. The rest is overland or by boat.',
+ 'Flights: Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama, ✈ home from Guatemala City. The rest is overland or by boat.',
  'Longest days: the Monteverde → Ometepe buses and ferry (≈ 12 h) and the León → Antigua shuttle (≈ 18 h, through Honduras and El Salvador).',
  'Holidays: 🎄 Christmas in Potosí, 🎆 New Year in La Paz. Click a stop for its guide; extras and fallbacks are in alternatives.md.',
  'Beds, buses and flights checked live in Dec 2026 (see itinerary.md). Only the flight in is booked.',

@@ -20,7 +20,8 @@ Part of the [LatAm itinerary](itinerary.md). The route is decided: the [mainstre
 | Day 30 → 32 | **The 2-day Colca tour instead of the 3-day trek** | From $50, with an extra night back in Arequipa. Rain can make the switchbacks muddy and slides can close the road | A few days before | [Colca](guides/colca-canyon.md) |
 | Day 32 → 35 | **Option C: Huacachina + Paracas**, overland from Arequipa to Lima | Uses the 3 spare Arequipa days for the desert oasis and the Paracas reserve, then a Lima airport night and the flight to Panama from Lima (the guide's day numbers are from the earlier plan) | Before booking the Day 35 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
 | Day 35 | **Lima → Panama City on points** | Copa on United miles, 17,500 + $31.49, instead of $288 cash | Before booking the Day 35 flights | [Panama City](guides/panama-city.md) |
-| Day 38 | **Bus instead of Air Panama** | Panama City → David ≈ 7 h, ≈ $20, then the Boquete bus | When booking | [Boquete](guides/boquete.md) |
+| Day 36 → 38 | **San Blas instead of El Valle** (the old plan; tour only) | A 2-day tour from Panama City (4×4 + boat, $192.85 + $25 cash, a private room on Perro Chico), a second Panama City night, then Air Panama Albrook → David on Day 38 ($70). ≈ +$0.25k, and no public transport | Before Day 35 | [San Blas](guides/san-blas.md) |
+| Day 38 | **The El Valle → David buses fail** | A night at Penny House in David (location 9.4), the Boquete bus next morning; one Boquete night lost | On the day | [El Valle](guides/el-valle-de-anton.md) · [Boquete](guides/boquete.md) |
 | Day 42 → 46 | **The Caribbean crossing** (an M extra, not checked) | Boquete → [Bocas del Toro](guides/bocas-del-toro.md) → Sixaola → Puerto Viejo → La Fortuna: the usual backpacker crossing, ≈ +4 days. Both are Caribbean beach stops, damp in January | Before Day 38 | [Bocas del Toro](guides/bocas-del-toro.md) |
 | Day 43 → 46 | **La Fortuna under rain** | Rain falls on most days there in late January. Move its nights to Monteverde or Granada | Watch the forecast from Day 38 | [La Fortuna](guides/la-fortuna.md) |
 | Day 46 | **The jeep-boat-jeep doesn't fill** | MonteTours needs 4 passengers (or you pay the gap): Interbus's road van, $70.40 | The day before | [La Fortuna](guides/la-fortuna.md) |
@@ -40,6 +41,8 @@ Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be l
 - [Utila](guides/utila.md): the Bay Islands; MAZAPAN, $51 for 3 nights.
 
 ## Dropped stops (their guides are kept)
+
+**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/san-blas.md), which only tours reach (El Valle de Antón took its nights).
 
 **Dropped when the mainstream route (M) was chosen** (8 Dec 2026: remote villages and off-trail stops):
 - **Chile and Argentina:** the [Cajón del Maipo](guides/cajon-del-maipo.md) overnight (now a day tour from Santiago), [Uspallata + Aconcagua](guides/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/potrerillos.md), [Mendoza](guides/mendoza.md), [Cafayate](guides/cafayate.md), [Salta](guides/salta.md) and the [Quebrada de Humahuaca](guides/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
@@ -72,7 +75,8 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 | Day 25 → 28 | The Isla del Sol boats and the north's status; the Cruz del Sur ticket Puno → Arequipa on its own site | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) · [Puno](guides/puno.md) |
 | Day 30 | The Colca trek's pickup; the road after rain | [Colca](guides/colca-canyon.md) |
 | Day 35 | The Arequipa → Lima → Panama tickets | [Panama City](guides/panama-city.md) |
-| Day 38 | Air Panama runs Mon–Sat; Volcán Barú's summit road (closed by a landslide) | [Boquete](guides/boquete.md) |
+| Day 36 → 38 | Which El Valle trails are open after the earthquake (La India Dormida is closed); cash for 2 nights (one ATM) | [El Valle de Antón](guides/el-valle-de-anton.md) |
+| Day 38 | The El Valle → David bus connections; Volcán Barú's summit road (closed by a landslide) | [Boquete](guides/boquete.md) |
 | Day 42 | Tracopa's David → San José times; the Costa Rica onward ticket; Nicaragua's advance registration (≥ 7 days before Day 49) | [Boquete](guides/boquete.md) · [La Fortuna](guides/la-fortuna.md) |
 | Day 46 | The jeep-boat-jeep has 4 passengers | [La Fortuna](guides/la-fortuna.md) |
 | Day 49 | The Transmonteverde 05:30 and the last ferry to Ometepe (17:45) | [Monteverde](guides/monteverde.md) · [Ometepe](guides/ometepe.md) |

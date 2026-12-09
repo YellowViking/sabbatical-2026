@@ -56,7 +56,7 @@ DROPPED = [
  ('potrerillos','Las Vegas','Las Vegas / Potrerillos',(-33.03,-69.27),'chile'), ('cafayate','Cafayate','Cafayate',(-26.07,-65.98),'main'),
  ('quebrada-de-humahuaca','Quebrada','Quebrada de Humahuaca',(-23.58,-65.4),'main'),
  ('san-gerardo-de-rivas','Chirripó','San Gerardo de Rivas (Chirripó)',(9.47,-83.58),'ca'), ('san-gerardo-de-dota','Dota','San Gerardo de Dota',(9.55,-83.8),'ca'),
- ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
+ ('san-blas','San Blas','San Blas (tour only)',(9.57,-78.83),'ca'), ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
  ('olmue-la-campana','Olmué','Olmué / La Campana',(-32.99,-71.19),'chile'), ('altos-de-lircay','Lircay','Altos de Lircay',(-35.6,-71.07),'chile'),
  ('la-serena-elqui','La Serena','La Serena + Elqui',(-29.9,-71.25),'chile'), ('pucon','Pucón','Pucón',(-39.27,-71.98),'main'),
  ('torres-del-paine','','Torres del Paine (far south)',None,None),

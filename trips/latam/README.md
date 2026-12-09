@@ -7,7 +7,7 @@
 - ✈ to Calama → **San Pedro de Atacama** (Day 10 → 13) → jeep tour to **Uyuni** (Day 13 → 15).
 - 🎄 Christmas in **Potosí** (Day 15 → 17) → **Sucre** (Day 17 → 21) → ✈ 🎆 New Year in **La Paz**, with the Death Road (Day 21 → 25).
 - **Isla del Sol** and **Copacabana** (Day 25 → 27) → **Puno** (Day 27 → 28) → **Arequipa**, with the Colca trek and 3 spare days (Day 28 → 35).
-- ✈ via Lima to **Panama City** and **San Blas** (Day 35 → 38) → ✈ **Boquete** (Day 38 → 42).
+- ✈ via Lima to **Panama City** (Day 35 → 36) → **El Valle de Antón** (Day 36 → 38) → **Boquete** (Day 38 → 42), by bus.
 - 🚌 Tracopa to **San José** → **La Fortuna** (Day 42 → 46) → jeep-boat-jeep to **Monteverde** (Day 46 → 49).
 - **Ometepe** (Day 49 → 52) → **Granada** (Day 52 → 55) → **León** and Cerro Negro (Day 55 → 57).
 - 🚐 One long shuttle day to **Antigua** and the **Acatenango** overnight (Day 57 → 61) → **Lake Atitlán** (Day 61 → 65) → ✈ home from Guatemala City on Day 66.

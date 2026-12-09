@@ -1,5 +1,7 @@
 # 🇵🇦 San Blas (Guna Yala)
 
+> ⚠️ **Not on the route any more (dropped 8 Dec 2026).** San Blas can only be reached on a tour: a 4×4 on the Guna Yala road, then a boat. No public bus goes there. Its nights went to [El Valle de Antón](el-valle-de-anton.md), on the public-bus road west to Boquete. Kept as an [alternative](../alternatives.md): it fits between Day 35 and Day 38 by giving up El Valle and flying Albrook → David on Day 38. The day numbers below are from that plan.
+
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Peru + Panama](peru-panama.md) · ← [Panama City](panama-city.md) · [Boquete](boquete.md) →
 
 > **Stop 13 · Day 36 → 37 · 1 night**<br>
