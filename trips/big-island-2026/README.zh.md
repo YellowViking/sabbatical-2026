@@ -12,9 +12,9 @@
 | **第 1 → 9 天**（8 晚） | **东边（普纳 Puna）**：帕霍阿 Pāhoa 镇上一家小青旅的独立房间，有完整的公用厨房，密码锁自助入住 | 离基拉韦厄火山 Kīlauea（正在间歇喷发）、希洛 Hilo、哈马库阿海岸 Hāmākua 和冒纳凯阿山 Mauna Kea 都近 |
 | **第 9 → 15 天**（6 晚） | **科纳这边（库克船长镇 Captain Cook）**：Manago 酒店双床房 | 浮潜（凯阿拉凯夸湾 Kealakekua Bay、Two Step）、夜潜看魔鬼鱼（蝠鲼）、海滩；离 KOA 35–40 分钟 |
 
-**住宿合计：两人 14 晚 ≈ $1,360**（每人每晚约 $48）。
+**住宿合计：两人 14 晚 ≈ $1,280**（每人每晚约 $46），前提是 Manago 在 Airbnb 上的价格就是最终价；不然 ≈ $1,360。
 
-**为什么是 8 + 6 晚：** 跨年夜那天才搬去科纳，第一周就能包含周三，赶上希洛市场和卡拉帕纳的 Uncle Robert's 夜市（都只在周三）。各住 7 晚能省 ≈ $55，但周三晚上就留不住了：Manago 的入住时间是下午 3 点到晚上 8 点，前台 8 点下班；要是逛完夜市再走，得开 2 个半小时夜路，晚上 10 点左右才到，还得先打电话请酒店留钥匙。
+**为什么是 8 + 6 晚：** 跨年夜那天才搬去科纳，第一周就能包含周三，赶上希洛市场和卡拉帕纳的 Uncle Robert's 夜市（都只在周三）。各住 7 晚能省 ≈ $90（Manago 在 Airbnb 上住 7 晚有 85 折周租优惠，$589，比住 6 晚的 $594 还便宜；要是酒店前台另收税，就只省 ≈ $60），但周三晚上就留不住了：Manago 的入住时间是下午 3 点到晚上 8 点，前台 8 点下班；要是逛完夜市再走，得开 2 个半小时夜路，晚上 10 点左右才到，还得先打电话请酒店留钥匙。
 
 **每天做什么：** 见[每周安排](#每周安排)（有地图）和[每日行程](#每日行程)。
 
@@ -23,12 +23,12 @@
 | 哪几晚 | 推荐 | 床 | 厨房 | 价格 | 预订 |
 |---|---|---|---|---|---|
 | **第 1 → 9 天** | ★ [Pahoa Village Hostel 青旅](https://www.google.com/maps?ftid=0x7952314ba9cfa21b:0xf0687af3980f2692) 的独立房间 "Guava"，在帕霍阿镇上。Google 4.7（84），Booking 8.5（71 条）；评价里常说房间干净、自助入住很方便 | 1 张大床 + 2 张上下铺 | ✅ 设备齐全的公用厨房，咖啡和茶免费。两个公用卫生间在楼下，房间在楼上 | **≈ $686**（Booking，不可退）· $727（官网，可退） | [Booking](https://www.booking.com/hotel/us/pahoa-village-hostel-pahoa.html?checkin=2026-12-23&checkout=2026-12-31&group_adults=2&no_rooms=1&group_children=0&selected_currency=USD) · [官网](https://hotels.cloudbeds.com/en/reservation/LXtUCu?currency=usd#checkin=2026-12-23&checkout=2026-12-31&adults=2) |
-| *（备选）* | **Secluded Private Bungalow 独立小木屋**，Leilani/Nanawale（[大致位置](https://www.google.com/maps?q=19.523,-154.847)），再往外 15 分钟。141 条评价 4.9 分，离网 | 1 张大床 + 1 张单人床 | ✅ 户外大公用厨房；两个卫生间在屋外几步远 | ≈ $566 | [Airbnb](https://www.airbnb.com/rooms/19878209?check_in=2026-12-23&check_out=2026-12-31&adults=2)。页面上没写能自助入住，要先让房东同意凌晨 12:30 到 |
-| **第 9 → 15 天** | ★ [Manago Hotel](https://www.google.com/maps?ftid=0x795406d348e3debf:0xc33e5ddb77b74fb3)，库克船长镇，"一楼双单人床"房。家族经营的老酒店，楼下有便宜的餐厅，Google 4.5（864） | 2 张单人床 | ❌ 只有冰箱，没有厨房，也没有微波炉。步行 5 分钟内有很多便宜吃的（[见下](#manago-附近吃饭科纳那周)） | **≈ $670**（官网，不可退）· $705（官网可免费取消的价格，或 Airbnb） | [官网](https://book-directonline.com/properties/managohotel?checkInDate=2026-12-31&checkOutDate=2027-01-06&number_adults=2&currency=USD) · [Airbnb](https://www.airbnb.com/rooms/1781540048140135975?check_in=2026-12-31&check_out=2027-01-06&adults=2) |
+| *（备选）* | **Secluded Private Bungalow 独立小木屋**，Leilani/Nanawale（[大致位置](https://www.google.com/maps?q=19.523,-154.847)），再往外 15 分钟。141 条评价 4.9 分，离网 | 1 张大床 + 1 张单人床 | ✅ 户外大公用厨房；两个卫生间在屋外几步远 | ≈ $546 | [Airbnb](https://www.airbnb.com/rooms/19878209?check_in=2026-12-23&check_out=2026-12-31&adults=2)。页面上没写能自助入住，要先让房东同意凌晨 12:30 到 |
+| **第 9 → 15 天** | ★ [Manago Hotel](https://www.google.com/maps?ftid=0x795406d348e3debf:0xc33e5ddb77b74fb3)，库克船长镇，"一楼双单人床"房。家族经营的老酒店，楼下有便宜的餐厅，Google 4.5（864） | 2 张单人床 | ❌ 只有冰箱，没有厨房，也没有微波炉。步行 5 分钟内有很多便宜吃的（[见下](#manago-附近吃饭科纳那周)） | **$594**（Airbnb；结账页没有加税，订之前先问房东前台会不会另收税）· ≈ $670（官网，不可退）· $705（官网可免费取消的价格） | [官网](https://book-directonline.com/properties/managohotel?checkInDate=2026-12-31&checkOutDate=2027-01-06&number_adults=2&currency=USD) · [Airbnb](https://www.airbnb.com/rooms/1781540048140135975?check_in=2026-12-31&check_out=2027-01-06&adults=2) |
 
 **现在就订：**
 1. **Guava 房间。** 青旅只有这一间，两个网站上现在都还能订。Booking 的不可退价最便宜：8 晚含税 ≈ $686（我们的 Genius 价），日期还能改。青旅官网贵 $41（$727），订的时候全额扣款，但入住前 5 天以上可以全退。**密码锁自助入住**，凌晨 12:30 到也不用发消息，预订时填上到达时间就行。青旅页面还写了一次性 $20 清洁费，网上的总价里没有，可能到店收。
-2. **Manago 走酒店官网。** 双床房现在有房。只住 6 晚就没有 Airbnb 的周租折扣了，所以酒店官网的不可退价最便宜（≈ $670）；官网可免费取消的价格和 Airbnb 都是 ≈ $705。酒店的 BookDirect10 优惠码只对全部在 12 月的住宿有效，这次用不上。
+2. **Manago：Airbnb 价如果是最终价，就在 Airbnb 订。** 双床房现在有房。Airbnb 结账页 6 晚**一共 $594.00**，没有税这一行（这里普通 Airbnb 房东结账时会加 15–18% 的税，这家酒店的房源没有加）。订之前先给房东发一句："$594 是全部费用吗？入住时还要另付夏威夷的税吗？" 如果是最终价，就订 Airbnb：最便宜，24 小时内可全额取消，第 1 天之前可部分退款。如果要另收税，酒店官网的不可退价（≈ $670）更便宜；官网可免费取消的价格是 ≈ $705。酒店的 BookDirect10 优惠码只对全部在 12 月的住宿有效，这次用不上。
 
 ### 看过但没选的
 - **"两张分开的床"这个要求筛掉了很多。** 岛上便宜的房间大多是一张大床或沙发床。
