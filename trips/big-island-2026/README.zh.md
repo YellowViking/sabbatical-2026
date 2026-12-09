@@ -14,7 +14,7 @@
 
 **住宿合计：两人 14 晚 ≈ $1,275**（每人每晚约 $46），前提是 Manago 在 Airbnb 上的价格就是最终价；不然 ≈ $1,360。
 
-**全程预算：两人 ≈ $5,950，不含机票**（每人 ≈ $2,975；光租车就 $2,642）。[明细](#预算估算)。
+**全程预算：两人 ≈ $5,380，含机票**（每人 ≈ $2,690）。租车在希洛机场拆成两段，能省 ≈ $1,290。[明细](#预算估算)。
 
 **为什么是 8 + 6 晚：** 跨年夜那天才搬去科纳，第一周就能包含周三，赶上希洛市场和卡拉帕纳的 Uncle Robert's 夜市（都只在周三）。**两边的周租折扣都照样拿到：** 青旅在 Booking 上的价格（74 折）和官网的周租价住 8 晚都适用；Manago 在 Airbnb 上的 85 折周租优惠要住满 7 晚，所以 Manago 也从周三晚上（第 8 天）订起。住 7 晚（$589）比住 6 晚（$594）还便宜，等于空着的那一晚白送。改成各住 7 晚只能省掉青旅第 8 晚（≈ $85），代价是那个周三晚上：Manago 入住时间是下午 3 点到晚上 8 点，逛完夜市再走得开 2 个半小时夜路，晚上 10 点左右才到，还得请酒店留钥匙。
 
@@ -46,6 +46,21 @@
 | Lava Tree Tropic Inn，帕霍阿（Booking，2 张双人床） | ≈ $1,084 | 太贵 |
 | Hoʻokena 海滩公园露营 | ≈ $294 | 自带帐篷和装备才行 |
 
+## 租车
+圣诞那两周是这里一年里租车最贵的时候：一辆车从 KOA 租满全程，最便宜也要 **$2,642**（Kayak）。科纳机场那周车很紧，希洛机场不紧，所以**拆成两段单程租车、第 8 天（本来就去希洛）在希洛机场换车，价格差不多减半：**
+
+| 租车 | 时间 | 最便宜 | 知名租车公司 |
+|---|---|---|---|
+| 第一辆：[KOA](https://www.google.com/maps?ftid=0x79540d7d01ffe7d3:0xab18bf0cbb3f5937) → [希洛机场（ITO）](https://www.google.com/maps?ftid=0x79524c78af8cfe03:0x2e9bfe4565716c7f) | 第 1 天晚 9 点 → 第 8 天中午 | **$628**（[Kayak](https://www.kayak.com/cars/KOA/ITO/2026-12-23-21h/2026-12-30-12h?sort=price_a) → Car Rental 8） | Hertz $1,277 |
+| 第二辆：希洛机场 → KOA | 第 8 天中午 → 第 15 天下午 1 点 | **$726**（[Kayak](https://www.kayak.com/cars/ITO/KOA/2026-12-30-12h/2027-01-06-13h?sort=price_a) → Car Rental 8） | Hertz $852 · Thrifty $864（可免费取消） |
+| **合计** | | **$1,354** | $2,129–2,141 |
+
+- **Car Rental 8 是中介：** 订好之后才告诉你是哪家租车公司。第一辆订的时候付 $578，取车时再付 $50：Kia Soul 或同级车，从 KOA 航站楼坐接驳车去取，满油取满油还，不限里程，含基本第三者责任险（车损险可另加）。Kayak 提示取消可能要收费。
+- **稳妥一点的组合，$1,492：** 第一辆用 Car Rental 8，第二辆订 Thrifty 可免费取消的价格。
+- KOA 几家大租车公司的柜台早 5 点到晚 11 点营业（Costco 上写的），晚 9 点取车没问题；Car Rental 8 告诉你是哪家之后再确认一下营业时间。
+- **也查过，都更贵：** Discount Hawaii Car Rental（一辆车 $4,014）、Costco Travel（$3,953，只剩一辆吉普；拆两段 $3,000）、Turo（每天 $137 起，还不含费用），以及别的换车日（第 4 天 $1,580；第 7 天 $1,467；第 9 天 $1,355，但不顺路）。
+- 在柜台买额外车损险之前，先看看付款的信用卡是不是已经包了租车车损。
+
 ## 落地当晚（第 1 天）
 - **开车：** 从 [KOA](https://www.google.com/maps?ftid=0x79540d7d01ffe7d3:0xab18bf0cbb3f5937) 到帕霍阿的青旅走 Saddle Road（200 号公路）约 2 小时（Google）。路况好，但没有路灯，山顶附近常有雾，**沿途没有加油站和商店**。
 - **入住：** 门上是密码锁，青旅会在到达前发密码。另外两间房和我们共用卫生间，进门轻一点。
@@ -61,12 +76,12 @@
 
 **📖 = Lonely Planet 重点推荐。** 每天都是从住处出发的一个环线，景点按开车顺序排，不走回头路。车程是 Google 地图的数据，不含停留时间。点每天的 **🗺️ 路线** 可以在手机上的 Google 地图里直接打开整条线路。
 
-![大岛每日自驾环线](img/big-island-days-map-52527410.jpg)
+![大岛每日自驾环线](img/big-island-days-map-57f11c48.jpg)
 
 **第一周：东边（第 1 → 9 天）**
 - **平安夜轻松：** 晚到之后，第二天就在住处附近逛普纳海岸，顺便买圣诞节的吃的。
 - **两天看火山：** 圣诞节走山顶的步道，周一沿火山口链路一路开到海边，两天都留到天黑看火山口的红光。公园 24 小时开放，节假日也开。
-- **希洛去两次，都赶在市场日：** 周六逛大市场、看瀑布、和海龟浮潜；周三再逛一次市场，走 Hāʻena 海滩步道，晚上去卡拉帕纳 Kalapana 的 Uncle Robert's 夜市。
+- **希洛去两次，都赶在市场日：** 周六逛大市场、看瀑布、和海龟浮潜；周三再逛一次市场，走 Hāʻena 海滩步道，晚上去卡拉帕纳 Kalapana 的 Uncle Robert's 夜市。周三还要在希洛机场换租车。
 - **周日一个大环线：** 哈马库阿海岸 → 怀皮奥 → 怀梅阿 → 冒纳凯阿山看日落 → 回家。合成一圈开 4 小时 50 分；分两天走要开 6 小时 20 分。
 - **周二是机动日**，留给下雨、休息或者火山喷发。
 - **跨年夜：** 走南线搬去科纳（Punaluʻu、绿沙滩、南角），搬家这天也在看风景。
@@ -98,7 +113,7 @@
 | **第 5 天** · 周日 | **📖 哈马库阿海岸 → 怀皮奥 → 冒纳凯阿山看日落**，一个大环线。7:45 出发。<br>• **8:30** Onomea 观景路边的 [Onomea 海湾步道](https://www.google.com/maps?ftid=0x79524d4d7cc303d9:0x506ba5349f3d052f)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/onomea-trail)：1.1 公里，4.6★）。<br>• **9:30** 📖 [阿卡卡瀑布 ʻAkaka Falls](https://www.google.com/maps?ftid=0x7953ada4f8d1be01:0x728c3dc44022e05c)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/akaka-falls-trail)；8:30 开门，收费），然后是 [Honomū](https://www.google.com/maps?ftid=0x7953ace803ea8ebb:0xf52f0ae7a728ab9) 小镇（Mr. Ed's 面包店周日不开）。<br>• **11:15** [Laupāhoehoe 海角](https://www.google.com/maps?ftid=0x7953a839ea2365c9:0x299a11c9551fcf31)，只看：浪太大不能游。<br>• **12:00** 📖 在[哈马库阿丰收农贸市场 Hāmākua Harvest](https://www.google.com/maps?ftid=0x79530aebae6f8795:0xeed6fcc51061b2f6)（周日 9–2）吃午饭，然后逛 📖 [Honokaʻa](https://www.google.com/maps?ftid=0x79530acde484e5d5:0x2519c4b9dfb4c158) 小镇，📖 [Honokaʻa Chocolate](https://www.google.com/maps?ftid=0x79530be24c5092d5:0xe0a7d4ddde69e340) 巧克力店可以免费试吃（每天 11–4）。<br>• **1:30** 📖 [怀皮奥谷 Waipiʻo 观景台](https://www.google.com/maps?ftid=0x7953768fa3cafd15:0xaaf67e967301d0dd)。下谷的路不对游客开放。<br>• **2:15** 经过[怀梅阿 Waimea](https://www.google.com/maps?ftid=0x79539e564e9c4073:0x9cbcdfa9a1128a77) 上 Saddle Road。**3:20** 📖 [Puʻu Huluhulu](https://www.google.com/maps?ftid=0x7953c006637348eb:0xad3b9bfec126bb1a)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puu-huluhulu-trail)：0.8 公里环线），先适应一下海拔。<br>• **4:15** 📖 海拔 2,800 米的[冒纳凯阿游客中心](https://www.google.com/maps?ftid=0x7953bf006cff862b:0x9590ce9b5623e0d1)（9am–9pm）。歇一个小时，车只能开到这里。在[日落小山](https://www.alltrails.com/trail/hawaii/hawaii/mauna-kea-visitor-center-sunset-hill-trail)上看日落（约 5:55），然后肉眼看星星。接近零度，要带保暖衣服。走 Saddle Road 回家（常有雾），约 8:30 到。<br>*太累的话：* 看完怀皮奥直接回家（1 小时 40 分），冒纳凯阿改到第 7 天。🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.80607,-155.09211/19.85321,-155.15497/19.99275,-155.24115/20.07038,-155.44918/20.11802,-155.58435/19.68748,-155.46701/19.75927,-155.45612/19.49376,-154.94490/data=!4m2!4m1!3e0) | 4 小时 50 分 |
 | **第 6 天** · 周一 | **📖 火山口链路 Chain of Craters Road 一路开到海边。** 8:15 出发。<br>• **9:10** 去[游客中心](https://www.google.com/maps?ftid=0x7953d0f20dc87be1:0xed39a9066d9b953d)问当天的喷发情况。<br>• [Pauahi 火山口](https://www.google.com/maps?ftid=0x7953d6c32728820d:0x13523d33ad810ad0) → [Mauna Ulu](https://www.google.com/maps?ftid=0x7953d76626f25b97:0xfc7b99d7d04f06d2)：走到 Puʻu Huluhulu 山顶看 1969–74 年的熔岩原（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puu-huluhulu-via-napau-crater-trail)：4 公里，爬升 61 米，4.5★）。附近的 Muliwai a Pele 观景台关闭了（NPS）。<br>• [Kealakomo 观景台](https://www.google.com/maps?ftid=0x7953d5be0d418be3:0x38eeda535d35b8f5)（野餐）、📖 [Puʻuloa 岩画](https://www.google.com/maps?ftid=0x79517fd89d20eccd:0x6646c35581b21b68)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puu-loa-petroglyphs-trail)，2.1 公里）、[公路尽头](https://www.google.com/maps?ftid=0x7953d5528028568f:0x2aeb731d43b6ce)，熔岩海崖直落大海。[Hōlei 海蚀拱](https://www.google.com/maps?ftid=0x7953d5529dd5ed09:0x53104d91059f33df)[已在 2026 年 9 月底塌进海里](https://www.nps.gov/havo/learn/news/20261001-nr-holei-sea-arch_collapses.htm)；崖边不稳，站在护栏后面。<br>• 开回山上（45 分钟），天黑后在 📖 [Kīlauea Overlook](https://www.google.com/maps?ftid=0x7953d09fd8df7cc3:0x2a43f85d9c40e464) 看红光，约晚 8 点到家。🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.42966,-155.25716/19.36955,-155.22270/19.36521,-155.21663/19.31658,-155.16187/19.29271,-155.12205/19.29506,-155.09861/19.42328,-155.28417/19.49376,-154.94490/data=!4m2!4m1!3e0) | 3 小时 15 分 |
 | **第 7 天** · 周二 | **机动日。** 可以：<br>• 圣诞几天跑完歇一歇，或者躲雨；<br>• **开始喷发就晚上去火山口**看；<br>• 第 5 天没去成的话，傍晚上**冒纳凯阿**看日落；<br>• 补上第 4 天在希洛没来得及去的地方，或者去希洛城边的 [Kaūmana 熔岩洞](https://www.google.com/maps?ftid=0x7953b51d5103cc47:0x36614e182a36159e)：免费的县立公园，走台阶下到 1881 年形成的熔岩管里（带两个手电，穿包头鞋）。 | — |
-| **第 8 天** · 周三 | **希洛市场、Hāʻena 海滩、卡拉帕纳夜市。**<br>• **8:30** 📖 周三是[希洛农贸市场](https://www.google.com/maps?ftid=0x79524ca9b36f0a31:0x212626be972f9b9)的另一个大日子。早饭：📖 loco moco（米饭 + 汉堡肉饼 + 煎蛋 + 肉汁）就是希洛发明的，老店 [Café 100](https://www.google.com/maps?ftid=0x79524b5c98282083:0xf0da30fa52e226dd)（4.3，2,084 条；周三 7–2）。**10:00** 📖 [Panaʻewa 雨林动物园](https://www.google.com/maps?ftid=0x79524abe4bda19f7:0x7b27d56fb51a7c62)（免费，10–4）。<br>• **12:00** 📖 沿 [Puna 古道](https://www.google.com/maps?ftid=0x7952493d3d0dc19d:0x1df9ea19128ae3e1)走到 [Hāʻena（Shipman）海滩](https://www.google.com/maps?ftid=0x79524994a96e8c21:0x7e147187d60e48c0)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puna-trail)：7.6 公里，1,400 条评价 4.5★）。一路是泥泞的丛林，海滩上有海龟；低潮约下午 3:10。<br>• **5:00** 卡拉帕纳的 [Uncle Robert's](https://www.google.com/maps?ftid=0x79522ecec586be13:0x5ad9361768371ee9) 周三夜市（开到晚 9 点），有音乐和小吃摊。回家 13 分钟。🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.72298,-155.08480/19.65538,-155.07490/19.61828,-154.95963/19.36112,-154.97055/19.49376,-154.94490/data=!4m2!4m1!3e0) | 1 小时 55 分 |
+| **第 8 天** · 周三 | **希洛市场、Hāʻena 海滩、卡拉帕纳夜市。**<br>• **8:30** 📖 周三是[希洛农贸市场](https://www.google.com/maps?ftid=0x79524ca9b36f0a31:0x212626be972f9b9)的另一个大日子。早饭：📖 loco moco（米饭 + 汉堡肉饼 + 煎蛋 + 肉汁）就是希洛发明的，老店 [Café 100](https://www.google.com/maps?ftid=0x79524b5c98282083:0xf0da30fa52e226dd)（4.3，2,084 条；周三 7–2）。**10:00** 📖 [Panaʻewa 雨林动物园](https://www.google.com/maps?ftid=0x79524abe4bda19f7:0x7b27d56fb51a7c62)（免费，10–4）。<br>• **11:30** 到[希洛机场（ITO）](https://www.google.com/maps?ftid=0x79524c78af8cfe03:0x2e9bfe4565716c7f)换车，离动物园 17 分钟：还第一辆车，取第二辆（分段租车，见[租车](#租车)）。<br>• **1:00** 📖 沿 [Puna 古道](https://www.google.com/maps?ftid=0x7952493d3d0dc19d:0x1df9ea19128ae3e1)走到 [Hāʻena（Shipman）海滩](https://www.google.com/maps?ftid=0x79524994a96e8c21:0x7e147187d60e48c0)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puna-trail)：7.6 公里，1,400 条评价 4.5★）。一路是泥泞的丛林，海滩上有海龟；低潮约下午 3:10。<br>• **5:00** 卡拉帕纳的 [Uncle Robert's](https://www.google.com/maps?ftid=0x79522ecec586be13:0x5ad9361768371ee9) 周三夜市（开到晚 9 点），有音乐和小吃摊。回家 13 分钟。🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.72298,-155.08480/19.65538,-155.07490/19.71435,-155.03957/19.61828,-154.95963/19.36112,-154.97055/19.49376,-154.94490/data=!4m2!4m1!3e0) | 2 小时 20 分 |
 | **第 9 天** · 周四 · 🎆 跨年夜 | **走南线去科纳。** 7:00 出发。如果正在喷发，先去看：火山公园就在路上。<br>• **8:20** 📖 [Punaluʻu 黑沙滩](https://www.google.com/maps?ftid=0x795142edc6ddbcf5:0x736dbac0bc597c76)，赶在旅游大巴之前去看海龟。Punaluʻu 面包店周四不开。<br>• **9:15** 📖 从[停车场](https://www.google.com/maps?ftid=0x795131a9408d2c23:0x6958cad4918ebaaf)走去 [Papakōlea 绿沙滩](https://www.google.com/maps?ftid=0x795139eb93432f89:0x19ef898b735b1400)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/papakolea-green-sand-beach)：往返 8.9 公里，没遮挡，风大）。**走路去：** 拉客的皮卡是违法的。贵重物品别留在车里显眼的地方，也别带走沙子。<br>• **12:30** 📖 [南角 South Point](https://www.google.com/maps?ftid=0x795130b0b4266cd3:0xe937be331dd575b6) 悬崖。<br>• *可选* **1:00** 火山国家公园的 [Kahuku 园区](https://www.google.com/maps?ftid=0x7951494c6fc9078d:0xcecb64ce24b0d23f)（周四至周日 8–4；[Puʻu o Lokuana 环线](https://www.alltrails.com/trail/hawaii/hawaii/pu-u-o-lokuana-loop)，2.4 公里）。<br>• 约 **2:30** 到 Manago 入住。节前去 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)（开到晚 8 点）买菜。🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.13576,-155.50479/18.92148,-155.67304/18.91361,-155.68333/19.48923,-155.91099/data=!4m2!4m1!3e0) | 3 小时 15 分 |
 | **第 10 天** · 周五 · 🎆 元旦 | **📖 库克船长纪念碑。**<br>• **7:30** [Kaʻawaloa 步道](https://www.google.com/maps?ftid=0x795406cd06792607:0x5d751a7095c1259b)就在上坡 2 分钟的地方（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/ka-awaloa-captain-cook-monument-trail)：6.1 公里，回程爬升 383 米）。天热要早走，在 📖 [Kaʻawaloa 湾](https://www.google.com/maps?ftid=0x79540148ad6c7a0b:0x99474c9e2b112a7)浮潜，那里是夏威夷最好的珊瑚礁之一。<br>• **下午：** 📖 南科纳观景自驾，从 Manago 门口出发：沿 Napoʻopoʻo 路下到[凯阿拉凯夸湾 Kealakekua Bay](https://www.google.com/maps?ftid=0x79540148498d51a5:0x953da32274188140)，沿海边到 [Hōnaunau 湾（Two Step）](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351)，再开回来。<br>今天很多地方关门。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.49208,-155.91791/19.48238,-155.93090/19.42330,-155.91132/19.48923,-155.91099/data=!4m2!4m1!3e0) | 40 分钟 |
 | **第 11 天** · 周六 | **📖 科哈拉环线。** 6:45 出发。<br>• **8:35** 📖 [Pololū 观景台](https://www.google.com/maps?ftid=0x79537bbc2a268a8b:0x28946c1e3aab8ebe)，走陡坡步道下到黑石滩（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/pololu-trail)）。小停车场由志愿者管理，没有厕所。<br>• **10:35** 📖 [Fresh Off the Grid](https://www.google.com/maps?ftid=0x79537b999abd0655:0x5721972b1a57cee) 农场小摊（10:30 开门，4.8★），然后看 Kapaʻau 的 📖 [卡美哈梅哈国王像](https://www.google.com/maps?ftid=0x79537cf62f77a671:0xc9311834b0b0f081)（他就出生在附近），再逛 [Hāwī](https://www.google.com/maps?ftid=0x79537d731c056fc1:0x58b038c3ce7aa210) 小镇。<br>• **11:15** 走 📖 [科哈拉山路 Kohala Mountain Road](https://www.google.com/maps?ftid=0x79537f2f2df3e16b:0xdcf0328af0b3556d) 去怀梅阿的 [Kamuela 农贸市场](https://www.google.com/maps?ftid=0x79539ccc6041acad:0x27d458dcf4aa2ae)（周六 7:30–1）。午饭：📖 [The Fish and the Hog](https://www.google.com/maps?ftid=0x79539d2007a6d53f:0x4218e5910a93f14f) 烧烤（4.7，2,933 条；周二、周三不开）。<br>• **1:15** 📖 [Hāpuna 海滩](https://www.google.com/maps?ftid=0x7953873dc8ed598d:0xef827fd6b2d6adf9)（收费）。沿海边步道走到 📖 [Kaunaʻoa（冒纳凯阿海滩）](https://www.google.com/maps?ftid=0x79538731432724db:0xbf355e8741b3be15)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/ala-kahakai-national-historic-trail-hapuna-beach-to-mauna-kea-beach)，往返 3.2 公里）；Kaunaʻoa 自己只有 13 个公共车位。<br>• *可选：* 📖 [Lapakahi 州立历史公园](https://www.google.com/maps?ftid=0x795481a42972787b:0x9d6cce29e5c5bb3d)（免费，8–3:30，DLNR），1.6 公里环线穿过一个 600 年前的渔村遗址，在到 Hāwī 前 15 分钟的海边公路上。只有路过时 Pololū 停车场已经满了才去。<br>• **4:30** 📖 [Puakō 岩画](https://www.google.com/maps?ftid=0x7954780e4712edc5:0xca14a3d63deacc25)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puako-petroglyph-archeological-district)，1.9 公里）。<br>约 6:15 到家；下午 4–6 点海边公路堵车。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/20.20358,-155.73385/20.21244,-155.74227/20.23815,-155.83382/20.12155,-155.79140/20.01729,-155.66264/19.99139,-155.82500/19.95202,-155.85649/19.48923,-155.91099/data=!4m2!4m1!3e0) | 4 小时 20 分 |
@@ -176,12 +191,13 @@
 - **下水之前：** 在 [Hawaiʻi Beach Safety](https://www.safebeachday.com/county/big-island/) 看当天的海况风险。
 
 ## 预算：估算
-两个人，不含机票，价格都是 2026 年 12 月 9 日实时查的。按常用的花销类别列，回来后可以拿实际花费逐项对比。
+两个人，含机票，价格都是 2026 年 12 月 9 日实时查的。按常用的花销类别列，回来后可以拿实际花费逐项对比。
 
 | 项目 | 两人估算 | 怎么算的 |
 |---|---|---|
 | 住宿，14 晚 | $1,275 | 帕霍阿青旅 $686（Booking，8 晚）+ Manago 在 Airbnb 上 $589（从第 8 天起订 7 晚，有周租折扣；要是酒店前台另收税，≈ $1,360） |
-| 租车，KOA 机场，第 1 天晚 9 点 → 第 15 天下午 1 点 | $2,642 | [Kayak](https://www.kayak.com/cars/KOA/2026-12-23-21h/2027-01-06-13h?sort=price_a) 上最便宜的：Wisecars，紧凑型，航站楼取车，48 小时内可免费取消。Sixt 是 $2,896。圣诞那两周每天 ≈ $190 |
+| 机票 | $710 | 已订：两人 $709.69 |
+| 租车，两段单程，第 8 天在希洛机场换车 | $1,354 | Kayak 上的 Car Rental 8，$628 + $726（[详见](#租车)）；知名公司 $2,129–2,141；一辆车租满全程 $2,642 |
 | 油费 | $260 | ≈ 2,240 公里（地图上的每天路线，加第 7、15 天，再加 10% 买东西绕路），按每加仑 ≈ 30 英里、每加仑 $5.55（[AAA](https://gasprices.aaa.com/?state=HI) 夏威夷均价） |
 | 买菜，第一周（有厨房） | $300 | 两人 8 天 × $37.50：[美国农业部 USDA](https://www.fns.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports) 中等食物预算（2026 年 10 月）× 1.55 的夏威夷物价系数 |
 | 第一周在外面吃 | $240 | 约 6 顿，每人 $20：帕霍阿的炸鱼薯条、希洛的午饭、Uncle Robert's 夜市 |
@@ -191,9 +207,9 @@
 | 夜潜看魔鬼鱼 | $260 | 每个成人 $130（[Sea Paradise](https://fareharbor.com/embeds/book/seaparadise/items/30735/?full-items=yes&flow=5408)，第 14 天） |
 | 浮潜装备，科纳那周 | $96 | 每人每周 $48，[Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) 基本套装；自己带就是 $0 |
 | 公园和停车费 | $130 | 火山国家公园每车 $30，7 天有效（[NPS](https://www.nps.gov/havo/planyourvisit/fees.htm)）；彩虹瀑布、ʻAkaka 瀑布、Hāpuna 两人各 $20；咖啡活历史农场 $40 |
-| **合计（不含机票）** | **≈ $5,950**（每人 ≈ $2,975） | 租车占 44%。还没订的话现在就订：Kayak 预计会涨价 |
+| **合计（含机票）** | **≈ $5,380**（每人 ≈ $2,690） | 岛上花销 $4,665。租车尽快订：Kayak 预计会涨价 |
 
-没算进去的：机票、可选项目（避难所 $20、Hilo Bay Cafe 的一顿晚饭）、纪念品，以及租车的额外保险。
+没算进去的：可选项目（避难所 $20、Hilo Bay Cafe 的一顿晚饭）、纪念品，以及租车的额外保险。
 
 ## 还没核实的
 - **节假日营业时间：** 基拉韦厄游客中心每天 9–5，节假日也开（NPS）。市场、农场和小店的营业时间来自 Google 地图，节假日可能变。
