@@ -20,11 +20,11 @@
 |---|---|---|
 | Flights | ✅ booked | $709.69 |
 | Pāhoa hostel, "Guava" room, Day 1 → 8 | ✅ booked on Booking.com (non-refundable) | $608.69 with tax |
-| Rental car, Day 1 → 15 | ✅ booked with Budget (details to come) | ≈ $900 |
+| Rental car, Day 1 → 15 | ✅ booked with Budget | $967.18 |
 | Manago Hotel, Day 8 → 15 | ⏳ **to book** on Airbnb, then message the host ([how](#where-we-sleep)) | $589.05 |
 | Manta ray night snorkel, Day 14 | ⏳ **to book** with [Sea Paradise](https://fareharbor.com/embeds/book/seaparadise/items/30735/?full-items=yes&flow=5408); the 6 pm boat sells out | $260 |
 
-**Trip budget: ≈ $4,860 for two, flights included** (≈ $2,430 each). [Details](#budget-the-estimate).
+**Trip budget: ≈ $4,920 for two, flights included** (≈ $2,460 each). [Details](#budget-the-estimate).
 
 **What we do each day:** see [Week by week](#week-by-week) (with maps) and the [day-by-day table](#day-by-day).
 
@@ -171,7 +171,7 @@ For two people, flights included, with prices checked live on 9 Dec 2026. The ro
 |---|---|---|
 | Lodging, 14 nights | $1,198 | Pāhoa hostel $608.69 (7 nights, booked) + the Manago $589.05 on Airbnb (7 nights with the weekly discount; ≈ $1,308 if the hotel adds tax at the desk) |
 | Flights | $710 | As booked: $709.69 for two |
-| Rental car, Day 1 → 15 | $900 | Budget, as booked (approximate; the exact figure is still to come) |
+| Rental car, Day 1 → 15 | $967 | Budget, as booked: $967.18 |
 | Fuel | $280 | ≈ 2,400 km (the mapped days, plus Days 7 and 15 and 10% for shopping) at ≈ 30 mpg and $5.55 a gallon ([AAA](https://gasprices.aaa.com/?state=HI) Hawaiʻi average) |
 | Groceries, week 1 (kitchen) | $262 | 7 days × $37.50 for two: the [USDA](https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports) moderate-cost food plan (Oct 2026) × 1.55 for Hawaiʻi prices |
 | Meals out, week 1 | $240 | ≈ 6 meals at $20 a head: fish and chips in Pāhoa, Hilo lunches, Uncle Robert's |
@@ -181,7 +181,7 @@ For two people, flights included, with prices checked live on 9 Dec 2026. The ro
 | Manta ray night snorkel | $260 | $130 per adult ([Sea Paradise](https://fareharbor.com/embeds/book/seaparadise/items/30735/?full-items=yes&flow=5408), Day 14) |
 | Snorkel gear, Kona week | $96 | $48 per person per week, [Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) basic set; $0 if you bring your own |
 | Park and parking fees | $130 | Volcanoes NP $30 per car for 7 days ([NPS](https://www.nps.gov/havo/planyourvisit/fees.htm)); Rainbow Falls, ʻAkaka Falls and Hāpuna $20 each for two; the Living History Farm $40 |
-| **Total, flights included** | **≈ $4,860** (≈ $2,430 each) | ≈ $4,150 on the island |
+| **Total, flights included** | **≈ $4,920** (≈ $2,460 each) | ≈ $4,210 on the island |
 
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
