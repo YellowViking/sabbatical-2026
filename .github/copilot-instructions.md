@@ -28,6 +28,7 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 - **Guide sections, in order:** title + how many nights it deserves → getting around (arrive/leave, local transit app) → sights (free first; mark paid ones and say why they're worth it) → hikes/nature (AllTrails rating + review count, trailhead transport) → food (locals' price vs tourist price) → drinks (craft beer, cheap bars, wine) → where to sleep → money savers. Use Google Maps place links.
 - **Vetting beds:**
   - **Location first:** Booking location score **≥ 9.2** is a hard floor (9.4+ preferred); see `AGENTS.md` → The traveller.
+  - **No taxi needed:** prefer beds a walk or one public bus from the arrival terminal; taxis are a fallback only (`AGENTS.md` → The traveller).
   - Verify on at least two primary sources: Google Maps (≳4.0★ with its review count) and Booking (≳8.0 with its count), plus Hostelworld for hostels. Read the full score spread and recent 1–3★ reviews (noise, dirt, bugs).
   - Compare **checkout totals including city tax and coupons** across Booking, Agoda, Hostelworld and the property's **own booking engine**.
   - Never pick a bed on an AI summary alone.

@@ -74,8 +74,8 @@ All prices are in **USD**. Earlier forecasts (the mountain route, 87 nights home
 - Chile: an El Yeso / Cajón del Maipo day tour $22–42 (or the guided Volcán San José hike $150), Valle de la Luna CLP 10,800 ≈ $11.
 - Bolivia and Peru: the Cerro Rico mine tour ≈ $10–13, the Death Road with Barracuda $90, Isla del Sol fees ≈ $5, the Uros boat $12, the Colca boleto turístico S/70 ≈ $19 + hot springs S/15.
 - Panama: El Valle's Cerro Gaital, Chorro El Macho and hot springs ≈ $10–15; Volcán Barú park $5–7.
-- Costa Rica: Arenal Volcano National Park $16.95, La Fortuna waterfall ≈ $20, a Monteverde reserve ≈ $25.
-- Nicaragua: the Concepción guide $25–35, Masaya volcano at night $10 + transport, Laguna de Apoyo day pass with transport $20, Cerro Negro $39.90 + $10.
+- Costa Rica: Arenal Volcano National Park $16.95, La Fortuna waterfall ≈ $20, a Monteverde reserve ≈ $25; local buses or the Arenal shuttle pass ($28 for 3 days) instead of taxis.
+- Nicaragua: the Concepción guide $25–35, Masaya volcano at night $10 + a Granada tour, the no-taxi way ($45 a person for 2, ≈ $90 alone; share a hostel group), Laguna de Apoyo day pass with transport $20, Cerro Negro $39.90 + $10.
 - Guatemala: Volcán San Pedro Q50–100 ≈ $7–13 (the Acatenango park fee is in its tour line).
 
 **Admin, ≈ $0.21–0.35k:**

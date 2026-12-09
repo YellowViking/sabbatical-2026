@@ -30,19 +30,19 @@ Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabb
 | Day 15 → 17 | 🎄 **Potosí** (2): Christmas Eve and Christmas Day | Hostal Eucalyptus, private double with bathroom and breakfast (location 9.4), $63, Booking ✅ ($66 Hostelworld) | The Koala Den, 8-bed dorm, $22 (private double $50), Hostelworld · Hostal Colonial, single, $104 | Bus Uyuni 15:00 → Potosí 19:00, $13–15 (18 a day). Cerro Rico mine tour on the morning of Day 17 (🟡 confirm it runs the day after Christmas) | [→](guides/potosi.md) |
 | Day 17 → 21 | **Sucre** (4) | Villa Oropeza, curtained 8-bed dorm (Hostelworld 97 from 1,183; location 9.8), $22, Hostelworld ✅ | Santa Teresa Alley (curtains), $24, Hostelworld | Bus Potosí 14:00 → Sucre 18:00, $7. Tarabuco's Sunday market on Day 18; the Maragua crater hike on Days 19 → 20 | [→](guides/sucre.md) |
 | Day 21 | ✈ | — | — | **BoA Sucre 09:05 → La Paz 11:25** via Cochabamba, $66 | [→](guides/la-paz.md) |
-| Day 21 → 25 | 🎆 **La Paz** (4): New Year's Eve (Day 22) and New Year's Day (Day 23) | Raven La Paz, Sopocachi, curtained 8-bed dorm (location 9.4), $43, Booking ✅ (8 beds left) | La Casa Bonita (curtains), $48 · private: Hotel Sagarnaga, twin, $159 | Minibus 212 from El Alto airport (≈ Bs 4), or a taxi, Bs 80–150. A mountain day on Day 22 or 23 (Pico Austria $115, Chacaltaya from $38); 🚵 **the Death Road on Day 24**, Barracuda $90 (no rides on New Year's Day) | [→](guides/la-paz.md) |
+| Day 21 → 25 | 🎆 **La Paz** (4): New Year's Eve (Day 22) and New Year's Day (Day 23) | Raven La Paz, Sopocachi, curtained 8-bed dorm (location 9.4), $43, Booking ✅ (8 beds left) | La Casa Bonita (curtains), $48 · private: Hotel Sagarnaga, twin, $159 | Minibus 212 from El Alto airport to the hostel's street (≈ Bs 5–8); Mi Teleférico to the bus terminal on Day 25. A mountain day on Day 22 or 23 (Pico Austria $115, Chacaltaya from $38); 🚵 **the Death Road on Day 24**, Barracuda $90 (no rides on New Year's Day) | [→](guides/la-paz.md) |
 | Day 25 → 26 | **Isla del Sol** (1) | Inti Wasi Lodge, Yumani, double with bathroom and breakfast, $18, Booking ✅ | Hostal Inti Wayra, twin, $26 · Hostal Tawri, $17.77, Hostelworld | Vicuña Travel La Paz 07:30 → Copacabana, $7; boat 13:30 to Yumani | [→](guides/copacabana-isla-del-sol.md) |
 | Day 26 → 27 | **Copacabana** (1) | Mia Posada, single with bathroom, $17, Hostelworld ✅ | Hostal Florencia, single, shared bathroom, $5.92 | Boat back from the island | [→](guides/copacabana-isla-del-sol.md) |
 | Day 27 → 28 | **Puno** (1) | Kantaya, 10-bed ensuite dorm, $10.50, Hostelworld ✅ | Iguana (same building), $10.35 · Urpi Wasi, $9 · private: Hostal Milagros Inn, double, $21 | Trans Titicaca Copacabana 13:30 → Puno ≈ 16:30, $10. The Uros islands by boat on the morning of Day 28, $12 | [→](guides/puno.md) |
 | Day 28 | 🚌 | — | — | **Cruz del Sur Puno 14:45 → Arequipa ≈ 21:30**, S/75 ≈ $20 | [→](guides/arequipa.md) |
 | Day 28 → 35 | **Arequipa** (5) with the **Colca trek** (2 nights, Day 30 → 32) | Lonko, 6-bed dorm, rooftop with volcano views (location 9.5), $73 for all 7 nights, Booking ✅; it keeps your bed and bag during the trek | Way Kap (curtains), $83 · Econunay, $64, Hostelworld · private: Los Andes B&B, single, $196 | **Colca:** the 3-day trek from Day 30, 03:00 pickup, ≈ $125 with 2 nights and meals (or the 2-day tour from $50). **Days 32 → 35 are spare:** a blockade buffer, or option C (Huacachina) | [→](guides/arequipa.md) · [Colca](guides/colca-canyon.md) |
 | Day 35 | ✈ | — | — | **Sky Arequipa 06:50 → Lima 08:35 + Copa CM760 Lima 13:20 → Panama City 17:08**: two tickets, self-transfer in Lima, from $65 + $288. On points: Copa on United miles, 17,500 + $31.49 | [→](guides/panama-city.md) |
-| Day 35 → 36 | **Panama City** (1) | El Machico, curtained dorm with breakfast (location 9.2), $23.10 with tax, Booking ✅ | Bodhi Panama City, $25.30 · private: Greg's Place in Albrook, $78 | Metro from Tocumen (Line 2 → Line 1, $0.85) + 🚶 16 min, or a taxi, ≈ 33 min | [→](guides/panama-city.md) |
+| Day 35 → 36 | **Panama City** (1) | El Machico, curtained dorm with breakfast (location 9.2), $23.10 with tax, Booking ✅ | Bodhi Panama City, $25.30 · private: Greg's Place in Albrook, $78 | Metro from Tocumen (Line 2 → Line 1, $0.85) + 🚶 16 min | [→](guides/panama-city.md) |
 | Day 36 → 38 | **El Valle de Antón** (2): crater-rim hikes and cloud forest | Bodhi El Valle, curtained dorm with breakfast (location 9.7; Hostelworld 95 from 993), $36.96 with tax, Hostelworld ✅ ($37.40 Booking) | Mejor-Club, $28 (Hostelworld) · private: Bodhi's budget double, ≈ $105 | Metro to Albrook, then the El Valle minibus, ≈ 2 h, ≈ $4.25–5 | [→](guides/el-valle-de-anton.md) |
 | Day 38 | 🚌 | — | — | **Local buses El Valle → Interamericana → David** (≈ 6–8 h, ≈ $17–20), then the Boquete bus, $1.75–2 | [→](guides/boquete.md) |
 | Day 38 → 42 | **Boquete** (4): the flower and coffee fair's last weekend (Days 38–39) | ONDA Boquete ("Socialtel" on Booking), curtained dorm (location 9.7), $136, Agoda ✅ ($143 Booking) | Bambuda Castle (curtains), $196 · private: Buena Vista, $261 · overflow: Penny House, David, $60 | Volcán Barú sunrise climb, Day 39 → 40 | [→](guides/boquete.md) |
 | Day 42 | 🚌 into Costa Rica | — | — | Bus to David ≈ 06:30, then **Tracopa direct 08:30 → San José ≈ 16:25**, $21 (buy it at the David terminal on Day 38) | [→](guides/boquete.md) |
-| Day 42 → 43 | **San José** (1) | Chillout Hostel Barrio Escalante, 8-bed mixed dorm (location 9.2), $22.60 with VAT, Booking ✅ | Posada Trianon, private single, $33.90 · Casa Mayela, private, $45 | 🚌 city bus ≈ 26 min (or 🚕 10 min) to Terminal Atlántico Norte for the morning bus | [→](guides/la-fortuna.md) |
+| Day 42 → 43 | **San José** (1) | Chillout Hostel Barrio Escalante, 8-bed mixed dorm (location 9.2), $22.60 with VAT, Booking ✅ | Posada Trianon, private single, $33.90 · Casa Mayela, private, $45 | 🚶 38 min from the Tracopa terminal and 38 min to Terminal Atlántico Norte for the morning bus (or a San Pedro city bus; the direct route 16 stopped in Oct 2026) | [→](guides/la-fortuna.md) |
 | Day 43 → 46 | **La Fortuna** (3) | Alpha Arenal, curtained 8-bed dorm (location 9.4), $27, Booking ✅ | Pura Vibra, $36 · Ceiba, $43 · private: Casa Paraíso, ≈ $182 (re-price) | **Bus 08:40 from Atlántico Norte → La Fortuna ≈ 12:10**, ≈ $9.45 🟡; Interbus door to door, $70.40, as the backup. ⚠️ Rain on most days in late January | [→](guides/la-fortuna.md) |
 | Day 46 → 49 | **Monteverde** (3) | OutBox Inn, curtained 8-bed dorm (location 9.7), $62, Booking ✅ | Monteverde Backpackers, ≈ $41, Hostelworld · private: Cowboy Hostel, triple, $105 | **Jeep-boat-jeep 08:00 → Santa Elena ≈ 12:00**, MonteTours $39 (it runs with 4; with fewer you pay the empty seats) | [→](guides/monteverde.md) |
 | Day 49 → 52 | **Ometepe** (3) | Hospedaje Soma, 5-bed mixed dorm, pool (location 9.2), $34.50 with VAT, Booking ✅ | Hospedaje Central: single with A/C $45, or a dorm bed $30 · Nómadas, dorm, $31 | ⚠️ **Transmonteverde 05:30 → Puntarenas → Liberia → Peñas Blancas → Rivas → the San Jorge ferry**, ≈ 12 h, ≈ $25 (times after Puntarenas 🟡); Costa Rica exit $8 + Nicaragua entry ≈ $12–14, cash | [→](guides/ometepe.md) |
@@ -65,24 +65,24 @@ The saved lists were tagged in early December for **the previous (mountain) rout
 - **Dropped stops:** their places stay in the lists, with notes starting "Not on the v7 route ·".
 
 ## Getting to the beds
-Most picks are a short walk from the bus. These need a ride or a climb (from the guides' Book tables):
+No taxis unless nothing else runs (user rule). Most picks are a short walk from the bus; these need a city bus, a cable car or a climb (from the guides' Book tables):
 
 | Stop | Pick | How |
 |---|---|---|
 | [Santiago](guides/santiago.md) | Ventana Sur Hostal | From the airport: Centropuerto bus to República + Metro Line 1 to Baquedano and Line 5 to Santa Isabel (≈ 47 min), then 🚶 7 min |
 | [Valparaíso](guides/valparaiso.md) | Hostal Licanantay | From the Rodoviario: a micro or a 28-min walk; 🚶 10 min from Bellavista station |
 | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) | Backpackers San Pedro | The Transvip van from Calama airport drops you at the door |
-| [Potosí](guides/potosi.md) | Hostal Eucalyptus | From the new bus terminal: 🚕 ≈ 15–20 min |
-| [Sucre](guides/sucre.md) | Villa Oropeza | From the bus terminal: 🚕 ≈ 12 min (31 min on foot) |
-| [La Paz](guides/la-paz.md) | Raven La Paz | From El Alto airport: minibus 212 to Plaza Isabel la Católica (≈ Bs 4), then 🚶 4 min; or a taxi, Bs 80–150 |
+| [Potosí](guides/potosi.md) | Hostal Eucalyptus | From the new bus terminal: 🚌 a micro to the centre (≈ Bs 4, ≈ 30 min), then 🚶 5 min. Taxi only if no micro comes on Christmas Eve night |
+| [Sucre](guides/sucre.md) | Villa Oropeza | From the bus terminal: 🚌 micro A, which runs along the hostel's street (≈ Bs 4–5), or 🚶 31 min, mostly downhill |
+| [La Paz](guides/la-paz.md) | Raven La Paz | From El Alto airport: 🚐 minibus 212, which ends on Raven's street (≈ Bs 5–8, ≈ 45 min). To the bus terminal on Day 25: 🚡 Mi Teleférico, Blanca + Naranja (opens 06:30 on Sundays) |
 | [Isla del Sol](guides/copacabana-isla-del-sol.md) | Inti Wasi | From Yumani pier: a steep stairway, 13 min, with a daypack (the big bag stays in Copacabana) |
-| [Puno](guides/puno.md) | Kantaya | From the bus terminal: 🚕 ≈ 10 min |
-| [Arequipa](guides/arequipa.md) | Lonko | From the bus terminal at ≈ 21:30: 🚕 ≈ 14 min, S/10–15 (tell the hostel you check in at ≈ 22:00) |
+| [Puno](guides/puno.md) | Kantaya | From the bus terminal: 🚶 26 min (2 km, nearly flat), or a combi (≈ S/1) |
+| [Arequipa](guides/arequipa.md) | Lonko | From the bus terminal at ≈ 21:30: 🚕 ≈ 14 min, S/8–15, from the rank inside (the combis stop ≈ 21:00; by day the Transcayma "Embajada" combi, S/1–1.30). Day 35's 05:10 airport run is also a taxi: no bus serves the airport |
 | [Colca](guides/colca-canyon.md) | The Sangalle oasis | On foot only, ≈ 2–3 h down into the canyon, with the trek |
-| [Panama City](guides/panama-city.md) | El Machico | From Tocumen: Metro Line 2 → Line 1 to Iglesia del Carmen ($0.85), then 🚶 16 min; or 🚕 ≈ 33 min |
+| [Panama City](guides/panama-city.md) | El Machico | From Tocumen: 🚇 Metro Line 2 → Line 1 to Iglesia del Carmen ($0.85), then 🚶 16 min |
 | [El Valle de Antón](guides/el-valle-de-anton.md) | Bodhi El Valle | From the market minibus stop: 🚶 5 min |
-| [San José](guides/la-fortuna.md) | Chillout Hostel | From the Tracopa terminal: 🚌 city bus ≈ 34 min, or 🚕 ≈ 11 min |
-| [La Fortuna](guides/la-fortuna.md) | Alpha Arenal | From the bus terminal: 🚶 15 min (taxi ≈ 4 min) |
+| [San José](guides/la-fortuna.md) | Chillout Hostel | From the Tracopa terminal: 🚶 38 min (2.8 km), or a San Pedro bus from the Museo Nacional (≈ 34 min). The direct route 16 bus stopped in Oct 2026 |
+| [La Fortuna](guides/la-fortuna.md) | Alpha Arenal | From the bus terminal: 🚶 15 min |
 | [Ometepe](guides/ometepe.md) | Hospedaje Soma | From Moyogalpa port: 🚶 14 min |
 
 ## Book these first (they sell out or need you)
