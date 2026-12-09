@@ -55,7 +55,7 @@
 
 **📖 = Lonely Planet 重点推荐。** 每天都是从住处出发的一个环线，景点按开车顺序排，不走回头路。车程是 Google 地图的数据，不含停留时间。点每天的 **🗺️ 路线** 可以在手机上的 Google 地图里直接打开整条线路。
 
-![大岛每日自驾环线](img/big-island-days-map-13f48004.jpg)
+![大岛每日自驾环线](img/big-island-days-map-25cca276.jpg)
 
 **第一周：东边（第 1 → 8 天）**
 - **两天看火山：** 圣诞节走山顶的步道，周一沿火山口链路一路开到海边，两天都留到天黑看火山口的红光。公园 24 小时开放，节假日也开。
@@ -74,9 +74,9 @@
 
 **放大图：** 两个火山日，以及科纳那周的几条短线路。
 
-![火山国家公园里的两天](img/big-island-volcano-map-3eef9478.jpg)
+![火山国家公园里的两天](img/big-island-volcano-map-9b2ae465.jpg)
 
-![Manago 附近的科纳一周线路](img/big-island-kona-map-62b51f0b.jpg)
+![Manago 附近的科纳一周线路](img/big-island-kona-map-c68cc0f2.jpg)
 
 ## 每日行程
 

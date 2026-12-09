@@ -55,7 +55,7 @@
 
 **📖 = a Lonely Planet highlight.** Every day is one loop from the base, with the stops in driving order; nothing gets driven twice. Drive times are Google Maps' and leave out stops. Each day's **🗺️ route** opens the whole loop in Google Maps on a phone.
 
-![Day-by-day driving loops on the Big Island](img/big-island-days-map-13f48004.jpg)
+![Day-by-day driving loops on the Big Island](img/big-island-days-map-25cca276.jpg)
 
 **Week 1: the east side (Days 1 → 8)**
 - **Two volcano days.** Christmas Day is on the summit trails and Monday goes down Chain of Craters Road to the sea. Both end with the crater's glow after dark. The park is open 24 h, holidays included.
@@ -74,9 +74,9 @@
 
 **Close-ups:** the two volcano days, and the short Kona-week loops.
 
-![The two volcano days in Hawaiʻi Volcanoes National Park](img/big-island-volcano-map-3eef9478.jpg)
+![The two volcano days in Hawaiʻi Volcanoes National Park](img/big-island-volcano-map-9b2ae465.jpg)
 
-![Kona-week loops near the Manago](img/big-island-kona-map-62b51f0b.jpg)
+![Kona-week loops near the Manago](img/big-island-kona-map-c68cc0f2.jpg)
 
 ## Day by day
 
