@@ -14,6 +14,8 @@
 
 **Lodging total: ≈ $1,280 for 14 nights for two** (≈ $46 per person per night), if the Manago's Airbnb price turns out to be final; ≈ $1,360 otherwise.
 
+**Trip budget: ≈ $5,960 for two without flights** (≈ $2,980 each; the rental car alone is $2,642). [Details](#budget-the-estimate).
+
 **Why 8 + 6 nights:** moving to Kona on New Year's Eve keeps Wednesday in week 1, for the Hilo market and Uncle Robert's Kalapana night market (Wednesdays only). A 7 + 7 split would save ≈ $90 (Airbnb's 7-night Manago price, $589, is below its 6-night $594 thanks to a 15% weekly discount; ≈ $60 if the hotel adds tax at the desk) but can't keep that Wednesday evening: the Manago's check-in is 3–8 pm and its front desk closes at 8 pm, so staying for the night market would mean a 2 h 30 night drive and a ≈ 10 pm arrival that needs a late key arranged by phone.
 
 **What we do each day:** see [Week by week](#week-by-week) (with maps) and the [day-by-day table](#day-by-day).
@@ -172,6 +174,26 @@ The room has a fridge only, so buy breakfast and lunch supplies at the supermark
 - **Little fire ants:** where signs warn of them, don't sit down or put bags on the ground.
 - **Lava and sand:** take none home.
 - **Before swimming:** check the day's hazards on [Hawaiʻi Beach Safety](https://www.safebeachday.com/county/big-island/).
+
+## Budget: the estimate
+For two people, excluding flights, with prices checked live on 9 Dec 2026. The rows follow the usual spending categories, so the real figures can be set against them after the trip.
+
+| Item | Estimate for two | How it's worked out |
+|---|---|---|
+| Lodging, 14 nights | $1,280 | Pāhoa hostel $686 + the Manago $594 on Airbnb (≈ $1,360 if the hotel adds tax at the desk) |
+| Rental car, KOA, Day 1 9 pm → Day 15 1 pm | $2,642 | The cheapest on [Kayak](https://www.kayak.com/cars/KOA/2026-12-23-21h/2027-01-06-13h?sort=price_a): Wisecars, compact, at the terminal, free cancellation up to 48 h. Sixt is $2,896. Christmas week costs ≈ $190 a day |
+| Fuel | $260 | ≈ 2,240 km (the mapped days, plus Days 7 and 15 and 10% for shopping) at ≈ 30 mpg and $5.55 a gallon ([AAA](https://gasprices.aaa.com/?state=HI) Hawaiʻi average) |
+| Groceries, week 1 (kitchen) | $300 | 8 days × $37.50 for two: the [USDA](https://www.fns.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports) moderate-cost food plan (Oct 2026) × 1.55 for Hawaiʻi prices |
+| Meals out, week 1 | $240 | ≈ 6 meals at $20 a head: fish and chips in Pāhoa, Hilo lunches, Uncle Robert's |
+| Breakfast and lunch food, week 2 (fridge only) | $180 | 6 days × $30 for two, from KTA's deli and the fruit stands |
+| Dinners out, week 2 | $360 | 6 × $30 a head with tax and tip (Google's price bands: $10–20 for tacos, pizza and plate lunch; $20–30 at Kona Brewing) |
+| Coffee, treats, drinks | $210 | $15 a day for two |
+| Manta ray night snorkel | $260 | $130 per adult ([Sea Paradise](https://fareharbor.com/embeds/book/seaparadise/items/30735/?full-items=yes&flow=5408), Day 14) |
+| Snorkel gear, Kona week | $96 | $48 per person per week, [Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) basic set; $0 if you bring your own |
+| Park and parking fees | $130 | Volcanoes NP $30 per car for 7 days ([NPS](https://www.nps.gov/havo/planyourvisit/fees.htm)); Rainbow Falls, ʻAkaka Falls and Hāpuna $20 each for two; the Living History Farm $40 |
+| **Total, without flights** | **≈ $5,960** (≈ $2,980 each) | The car is 44% of it. If it isn't booked yet, book now: Kayak expects prices to rise |
+
+Not included: flights, the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
 - **Holiday hours:** the Kīlauea Visitor Center is open 9–5 daily, holidays included (NPS). Market, farm and café hours come from Google Maps and can change over the holidays.
