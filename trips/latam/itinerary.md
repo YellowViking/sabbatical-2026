@@ -69,11 +69,13 @@ Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabb
 Every stop has its own guide in [`guides/`](guides/) (→ column), with a **Book** table at the top: dates and 1 adult are pre-filled in every link. Where a guide's header disagrees with this table on nights or days, this table and schedule.json win.
 
 ## On Google Maps
-**Not yet re-tagged for this route.** The saved lists still follow route M and the mountain route: some old beds are ⭐ Starred, and the new picks (Milagros Inn, Wara Uta, Hostal Cáceres, Lackuntur, Destino Bellavista) aren't saved yet. The conventions stay the same:
+**Partly re-tagged for this route.** In Chile the new picks are ⭐ Starred (Ventana Sur, Destino Bellavista, Lackuntur) and the old Chile picks are unstarred. Elsewhere some old beds are still Starred, and Milagros Inn, Wara Uta and Hostal Cáceres aren't saved yet. The conventions:
 - **Beds:** each night's pick is ⭐ **Starred**. Backups and private alternatives are in **🛏️ Beds – LatAm backups**.
 - **Sights:** in **Want to go**. **Food:** in **Restaurants**. **Drinking places:** in **Craft beer 🍺**.
 - **Hikes, walks and bike routes:** in **🥾 Hikes – LatAm**, **🚶 Walks – LatAm** and **🚲 Bike – LatAm**.
 - **Getting around:** the airports, bus terminals, metro stations, piers and border posts the plan uses are in **🚉 Transit – LatAm**, each with a note giving the trip day and what to catch there.
+- **Lonely Planet picks:** about 400 places from LP *South America* (Chile, Bolivia, Peru) and LP *Central America* for every route stop, plus central and southern Chile, sit in the same lists. Their notes start with the stop and trip days, then "📖 LP" ("📖 LP top pick" for the book's own top choices) and the Google rating. LP beds weren't vetted: check the location score (≥ 9.2) and recent reviews before booking one. LP places that Google lists as closed were left out.
+- **Chile beyond the route:** every place in the [La Serena + Elqui](guides/la-serena-elqui.md), [Pucón](guides/pucon.md), [Torres del Paine](guides/torres-del-paine.md), [Olmué / La Campana](guides/olmue-la-campana.md), [Altos de Lircay](guides/altos-de-lircay.md) and [Cajón del Maipo](guides/cajon-del-maipo.md) guides, plus LP picks for Valdivia, Puerto Varas, Puerto Montt, Chiloé, Futaleufú, Coyhaique, Punta Arenas, Puerto Natales and Tierra del Fuego. Their notes start "Alternative (not on route M) ·" and the place, so zooming out over southern Chile shows what a trip south would add.
 - **Dropped stops:** their places stay in the lists, with notes starting "Not on the v7 route ·".
 
 ## Getting to the beds
