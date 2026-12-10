@@ -2,6 +2,8 @@
 
 <sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
 
+> **10 Dec 2026: the start moves to mid-January.** [start-mid-january.md](start-mid-january.md) compares Central America first with South America first for the new dates. It recommends **Central America first, then the Andes north → south, home from Santiago**. M below stays the plan of record until that pick is made.
+
 Part of the [LatAm itinerary](itinerary.md). **Decided: [the mainstream route (M)](#the-mainstream-route-m-hubs-only-checked-live)**, below: hubs only, every bed and leg checked live, home on Day 66. Day 1 is the landing day in Santiago (the Alaska award, booked, lands at 09:15; `start` in [schedule.json](schedule.json)). Every stop has a guide, linked in order from the [itinerary](itinerary.md). The mountain route and the earlier options further down are kept as the record of the decision.
 
 ![Map of the three route options: shared legs in grey, option 1 in blue, option 2 in orange, option 3 in green, Honduras dotted](latam-options-map.svg)
