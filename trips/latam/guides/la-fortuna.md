@@ -153,6 +153,9 @@ Live-checked for Days 15 → 18 (10 Dec): Alpha Arenal, Ceiba and Pura Vibra on 
   - The water is bluest after dry spells; heavy rain can turn it milky or brown (≈), so book it only for a dry day.
 - **[La Fortuna Waterfall](https://www.google.com/maps?ftid=0x8fa00db4da5826ab:0x3c6ad4ac1b7a026)**: **$20** for foreigners, 07:00–17:00 (🟡 several 2026 sources; some say $18; [AllTrails](https://www.alltrails.com/trail/costa-rica/alajuela/catarata-rio-fortuna)), 🚶 ≈ 1–1¼ h uphill from town (5–6 km, no pavement at the end) or the shuttle pass (08:20, 10:20, 13:20, 15:40). Only if the hot river and the volcano trails aren't enough.
 
+### 🚶 Free walking tours
+None runs in La Fortuna. In **San José**, the best-rated (**[Welcome to Costa Rica](https://www.guruwalk.com/walks/42816-welcome-to-costa-rica-historical-and-cultural-walking-tour)**, ★ 4.85 from 882, 3 h 30, from the [Plaza de la Cultura](https://www.google.com/maps?ftid=0x8fa0e3612d096afb:0x7dc884c98b80e803)) starts at 09:00 and 13:15, so it doesn't fit the Day 18 arrival ≈ 16:15 or the Day 19 07:30 bus.
+
 ## 🍽️ Eat and drink
 
 <table>

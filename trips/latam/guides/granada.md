@@ -169,6 +169,11 @@ All beds live-checked. **Rule (user, v3): location ≥ 9.2 (ideally ≥ 9.4) + r
 | Mombacho Crater Trail | reserve 08:30–16:30 daily; if you walk down, leave the top by 15:00 | not checked yet 🟡; a staffed reserve with a gate | ✅ in daylight; El Tigrillo and El Puma need the reserve's guide |
 | Masaya crater rim at night | night session 17:00–20:00; rangers allow 5–15 min at the rim | not checked 🟡 | ✅ ranger-controlled; the risk is the dark highway stop afterwards, so share a ride back |
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 3, 15:00**, instead of walking the colonial grid alone: **[Walking Tour Granada by local](https://www.guruwalk.com/walks/57518-walking-tour-granada-by-local-experiencias-unicas)** (Antonio; ★ 4.75 from 150; 2 h 30; English 09:30 and 15:00) from the [cathedral](https://www.google.com/maps?ftid=0x8f740c94de092f83:0xb4775303e05d565f) [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.93023285,-85.95429198&travelmode=walking). It ends ≈ 17:30, in time for the malecón at sunset.
+- Or **[Free Tour Granada, the oldest city in the Americas](https://www.guruwalk.com/walks/48978-free-tourgranada-the-oldest-city-in-the-americas)** (Kike; ★ 4.78 from 444; 3 h; English 09:00 and 15:30) from the [Cruz del Siglo](https://www.google.com/maps?ftid=0x8f740d0e47dd63bf:0xe3c5767317e7ef75) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=11.929785,-85.956657&destination=11.9302156,-85.95352966&travelmode=walking); its 15:30 start runs past sunset.
+
 ## 🍽️ Eat and drink
 
 <table>

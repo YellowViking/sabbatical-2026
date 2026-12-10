@@ -160,6 +160,11 @@ Live-checked on 10 Dec for Day 40 → 43 (Hostelworld API and Booking room table
 - **[Casa de la Libertad](https://www.google.com/maps?ftid=0x93fbcf48c19ec0d1:0x6db15529a97180d8)** (Plaza 25 de Mayo 11), where Bolivia's independence was signed in 1825. ✅ casadelalibertad.org.bo (Nov 2026): **Bs 50** for foreigners, guided visits every hour, Mon–Fri 08:30–16:30, Sat–Sun 09:00–13:00, **closed on public holidays** (none falls in this stay). LP's figure was B$15.
 - **[Museo de Arte Indígena (ASUR)](https://www.google.com/maps?ftid=0x93fbcf30d85b7851:0x52c72bd2da393baf)** (Pasaje Iturricha 314, near the [Recoleta](https://www.google.com/maps?ftid=0x93fbcf3a4b73bf57:0xc81656ad53e4deaf)): Jal'qa and Tarabuco weaving, with weavers at work; the Jal'qa are the Maragua communities, so it's good context for the hike. ≈ B$22, Mon–Fri 09:00–12:30 and 14:30–18:00, Sat 09:00–12:00 and 14:30–18:00 (LP). It's also the context for [Tarabuco](https://www.google.com/maps?ftid=0x93fa28ae3e9086ab:0xa1114355f2334cfb)'s Sunday market (Day 41), if you go.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 40, 14:30**, if it's raining or no one's going to Siete Cascadas: **[Free Tour Sucre: Market, Alleyways & La Recoleta Viewpoint](https://www.guruwalk.com/walks/50949-free-tour-sucre-market-alleyways-la-recoleta-viewpoint)** (May; ★ 4.93 from 257; 3 h; English 10:00 and 14:30) from the [Plaza 25 de Mayo](https://www.google.com/maps?ftid=0x93fbcf36656fb06b:0x5e4f23584d3c808f) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.048106,-65.259272&travelmode=walking). It takes in the Recoleta viewpoint, the plan's sunset spot.
+- Or **[Hidden Sucre](https://www.guruwalk.com/walks/54164-pasos-a-traves-de-la-ciudad-blanca-historias-ocultas-sabores-locales-el-verdadero-sucre)** (★ 4.93 from 41; English 10:00 and 15:00) from the [Plaza Monteagudo](https://www.google.com/maps?ftid=0x93fbcf36e7fda7cf:0xddd3394c1ba0f12a) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0486885,-65.2575973&travelmode=walking).
+
 ## 🍽️ Eat and drink
 
 <table>

@@ -220,6 +220,11 @@ Forestal and Merced 88 have the best location but fail on bed bugs; Providencia,
 | Santiago: Bellas Artes and the Parque Forestal at night | ⚠️ | Called a "no man's land" at night (Chilevisión, Dec 2026). Walk the lit main streets. |
 | Santiago: Estación Central and the Alameda at night | ❌ | Take a taxi or Uber after dark. |
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026). The [Plaza de Armas](https://www.google.com/maps?ftid=0x9662c5a390957307:0xef87ffe6bed7c7) is 4 stops from Santa Isabel on Metro Line 5 (or 🚶 42 min).
+- **Day 51, 16:00**, after check-in: **[The Best of Santiago: Essentials in two hours](https://www.guruwalk.com/walks/44376-quick-start-santiago-essentials-in-just-two-hours)** (Santiago 100; ★ 5 from 216; 2 h; English 10:00, 13:00 and 16:00 every day) from the Plaza de Armas.
+- **Day 52 or 57:** the plan's 15:00 Tours 4 Tips walk, or **[Better with a Teacher](https://www.guruwalk.com/walks/43914-better-with-a-teacher-history-culture-and-recommendations-from-a-local)** (Diego; ★ 4.96 from 850; 3 h; English 09:30, 13:30 and 14:00, not on Days 54–55) from the Plaza de Armas.
+
 ## 🍽️ Eat and drink
 
 Prices from menus and Google Maps (USD at CLP 1,031). **Locals' price vs tourist price:** a set lunch (menú) is CLP 2,500–4,000 at La Vega and 3,800–4,500 at Tirso de Molina, against CLP 9,980 for hake at El Galeón in the Mercado Central (≈ 2.5–3×) and 15,980 for its caldillo de congrio (≈ 4×). An empanada de pino is CLP 2,100 at Emporio Zunino and 5,980 at El Galeón. A completo is CLP 3,300 at El Rey de El Completo and 4,950 at Dominó. A schop is CLP 4,500 at the Bierstube and 5,500–6,300 at José Ramón 277.

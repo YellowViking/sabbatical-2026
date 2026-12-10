@@ -144,6 +144,10 @@ Live-checked on 10 Dec for Day 43 → 45 (Booking room tables and the Hostelworl
   - The lakes are colonial reservoirs at 4,500–5,000 m, built by forced indigenous labour to power the silver smelters. Agencies charge ≈ B$160–280 (≈ B$180 per person per day in a group of three; LP).
 - **Viewpoints:** LP's city viewpoints are church bell towers, so they're left out here. The free view of the [Cerro Rico](https://www.google.com/maps?ftid=0x93f94e98331792cf:0x83b0bf8449a74267) from the plaza and [Calle Quijarro](https://www.google.com/maps?ftid=0x93f94e70e1143653:0x7fe6d6a92e5c7b02) does the job.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 44, 09:00**, then the Casa de Moneda's 11:00 English tour: **[Social Free Tour through the historic centre](https://www.guruwalk.com/walks/57330-social-free-tour-through-the-historic-center-of-potosi)** (Julio; ★ 4.44 from 75, the lowest-rated on the route; 2 h; English 09:00 and 14:00) from Ayacucho 3, by the [Plaza 10 de Noviembre](https://www.google.com/maps?ftid=0x93f94e7a0cd112b5:0x53f0d2e9d9362068) [🚶 5 min](https://www.google.com/maps/dir/?api=1&origin=-19.5877093,-65.7557628&destination=-19.588961,-65.75396&travelmode=walking).
+
 ## 🍽️ Eat and drink
 
 <table>

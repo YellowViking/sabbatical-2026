@@ -154,6 +154,11 @@ Day 26 is an evening arrival and Day 33 a morning bus. That leaves Day 27 before
 - **Skip:** the Santa Catalina monastery (a religious site) and the cathedral.
 - **[Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c) (5,822 m) and [Chachani](https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4) (6,057 m):** guided ascents are **paused January–March** (rainy season), so don't plan a climb.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 27 (Sunday), 10:00**, the city and acclimatising day: **[Free Walking Tour Arequipa City](https://www.guruwalk.com/walks/40390-free-walking-tour-arequipa-city)** (Joan; ★ 4.75 from 1,091; 2 h 30; English 10:00, 12:30 and 15:00 every day) from the [Plaza de Armas](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270) [🚶 10 min](https://www.google.com/maps/dir/?api=1&origin=-16.3937216,-71.5339141&destination=-16.3972769,-71.5354529&travelmode=walking). Then the plan's river, San Lázaro and Yanahuara walk. The same times fit Days 31–32.
+- Or **[Free Tour Arequipa](https://www.guruwalk.com/walks/38665-free-tour-arequipa)** (★ 4.68 from 343; English or Spanish, same times) from the [Mario Vargas Llosa library](https://www.google.com/maps?ftid=0x91424a5058ca59a9:0x622e0a9d50f1e8ed) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-16.3937216,-71.5339141&destination=-16.3967191,-71.5366788&travelmode=walking).
+
 ## 🍽️ Eat and drink
 
 <table>

@@ -126,6 +126,10 @@ Day 25 (a Friday), from the late morning (after the El Valle minibus) to sunset;
 - **[Parque Natural Metropolitano](https://www.google.com/maps?ftid=0x8faca88917f4d563:0x13615a6fe608ac41) ([AllTrails](https://www.alltrails.com/trail/panama/panama-city/parque-natural-metropolitano)): ✅ $5 for foreign adults, trails 07:00–16:30.** ⚠️ The park's own notice (Nov 2026) says the **Camino del Mono Tití and the Cerro Cedro viewpoint are closed "until further notice"**, so its best view is shut. Only go if it reopens; [Ancón](https://www.google.com/maps?ftid=0x8faca8b2045dd153:0x7b3744c2c67cec1e) gives the same kind of view for free.
 - **Optional (if you'd rather do rainforest than the canal):** [Pipeline Road](https://www.google.com/maps?ftid=0x8fab5df47d335c3b:0x220356f7f89bf9a2) ([Soberanía NP](https://www.google.com/maps?ftid=0x8faca8ff72eba9c7:0x29cadd5869d6440e), Gamboa; [AllTrails](https://www.alltrails.com/trail/panama/colon/camino-del-oleoducto-pipeline-road)), one of the world's top birding trails. Park fee ≈ $7 for foreigners (MiAmbiente 2022 fee table for Soberanía). It's a half-day by Uber or tour.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 25, 15:00–17:00**, instead of the Miraflores locks: **[CASCO EXPERIENCE – Colonial Tour](https://www.guruwalk.com/walks/64048-casco-experience-colonial-tour)** (Rebeca; ★ 4.96 from 245; 2 h; English 09:00, 11:30 and 15:00) from [Casa Donovan](https://www.google.com/maps?ftid=0x8faca92bcf44777f:0x4d54080e8c96fc4a) in Casco Viejo [🚶 54 min](https://www.google.com/maps/dir/?api=1&origin=8.9780616,-79.5207519&destination=8.9545943,-79.5379785&travelmode=walking). Walk the Cinta Costera there first, and stay in Casco Viejo for the sunset afterwards.
+
 ## 🍽️ Eat and drink
 
 Panama is pricey, so use the hostel kitchen for breakfast and dinner. Prices are ≈ and not checked.

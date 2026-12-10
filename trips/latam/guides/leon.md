@@ -167,6 +167,11 @@ Live-checked; Casa Lula, Poco a Poco Junior, Hostal el Sol and the Hostelworld p
 
 **Free:** [Las Peñitas](https://www.google.com/maps?ftid=0x8f70dcf0b3f38e1d:0xbc0a871b800095e6) / [Poneloya](https://www.google.com/maps?ftid=0x8f70dd1fe18e8327:0xcbc6e2ae82b370be) beach by the bus from the Sutiava mercadito (hourly when full, C$15–18, 30 min; last back ≈ 18:00, after that only taxis at C$150–250), sunset over the Pacific.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 2, 16:00 or 16:15**, after Cerro Negro, instead of the beach: the **[Sunset Mystery Tour](https://www.guruwalk.com/walks/61572-sunset-mystery-tour-culture-history-traditions-food-and-much-more)** (Marlon; ★ 4.96 from 107; 2 h 30; English 16:15) from the [Parque de los Poetas](https://www.google.com/maps?q=12.434913,-86.8803485) [🚶 29 min](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.434913,-86.8803485&travelmode=walking), or **[The essential free walking tour](https://www.guruwalk.com/walks/66742-the-essential-free-walking-tour-in-leon-nicaragua)** (★ 4.89 from 123; 2 h 30; English 09:00 and 16:00) from the north side of the cathedral, in the [Parque Héroes y Mártires](https://www.google.com/maps?ftid=0x8f711f93c75aaaab:0x24b35f985e131295) [🚶 26 min](https://www.google.com/maps/dir/?api=1&origin=12.4431297,-86.8676692&destination=12.4355159,-86.8784444&travelmode=walking).
+- The best-rated, **[Urban Odyssey](https://www.guruwalk.com/walks/55405-urban-odyssey-explore-leon-on-foot-with-a-local-expert)** (★ 4.99 from 365; English 09:30 only), clashes with Cerro Negro on Day 2 and the shuttle on Day 3.
+
 ## 🍽️ Eat and drink
 
 <table>

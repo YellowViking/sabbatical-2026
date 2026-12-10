@@ -191,6 +191,11 @@ The earlier pick.
 
 **Not this trip:** [Huayna Potosí](https://www.google.com/maps?ftid=0x915efd64fda136ef:0x87e81b46234db18c) (6,088 m): agencies don't take climbers up in the January–March wet season (backlog note), and a 2–3-day climb wouldn't fit. Pico Austria and Chacaltaya are the mountain days instead. Rurrenabaque pampas would need +3 days, and wet-season flights cancel often.
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026).
+- **Day 39, if the mountain forecast is bad** (Days 37 and 38 are full): **[La Paz & El Alto: Cable Cars, Secrets and Local Experience](https://www.guruwalk.com/walks/66325-la-paz-el-alto-cable-cars-secrets-and-local-experience)** (Tura Tours; ★ 4.98 from 395; 2 h 45; English 10:00, 14:00 and 17:00 every day) from [Galería Sumaya](https://www.google.com/maps?ftid=0x915f20743e47b641:0x1116ff6d7187bf19) on Calle Linares [🚶 30 min](https://www.google.com/maps/dir/?api=1&origin=-16.5106013,-68.1249727&destination=-16.496215,-68.1387729&travelmode=walking). It rides Mi Teleférico up to El Alto and back, ending at Plaza Murillo; bring small change for the cable cars.
+- Or **[Understand La Paz & El Alto](https://www.guruwalk.com/walks/47008-understand-la-paz-el-alto-daily-life-cable-car)** (Alpaca Steps; ★ 4.84 from 432; English 10:30 and 15:00) from the [Alcaldía](https://www.google.com/maps?ftid=0x915f20719fbfffff:0x568e6a5eb6dc4e0f) [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.5106013,-68.1249727&destination=-16.4981778,-68.1341053&travelmode=walking).
+
 ## 🍽️ Eat and drink
 
 <table>

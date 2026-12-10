@@ -164,6 +164,11 @@ The Santiago guide's rule for a day trip ("❌ after dark, take the bus back bef
 | Viña seafront, Reñaca – Concón coast road | ✅ | ✅ busy promenade ≈ | none found. |
 | Laguna Verde – Las Docas, Quebrada Verde | ❌ alone | ❌ | isolated, few walkers, no record found either way. |
 
+### 🚶 Free walking tours (tip-based)
+Book a free place on GuruWalk and pay the guide what you think it was worth at the end. Days and start times are from GuruWalk's calendar for these trip days (checked Dec 2026). Besides the plan's two Tours 4 Tips walks:
+- **[The Art Tour](https://www.guruwalk.com/walks/44464-the-art-tour-history-and-local-culture-through-art)** (Camilo; ★ 4.98 from 188; 2 h 30; English 11:00, 15:00 and 15:30 every day) from [Plaza Aníbal Pinto](https://www.google.com/maps?ftid=0x9689e12920fed969:0x321a15b86deb5c09) [🚶 8 min](https://www.google.com/maps/dir/?api=1&origin=-33.047651,-71.625873&destination=-33.0438944,-71.6236216&travelmode=walking), the closest start to the bed: an alternative to the Day 54 Highlights walk.
+- **[Authentic Valparaíso](https://www.guruwalk.com/walks/32381-authentic-valparaiso-art-elevators-and-port-city)** (Alexander; ★ 4.82 from 229; 2 h; English 10:00, 13:00 and 16:00) from [Plaza Sotomayor](https://www.google.com/maps?ftid=0x9689e0dbcb0f4a43:0x581ceec022d3e9ea) [🚶 20 min](https://www.google.com/maps/dir/?api=1&origin=-33.047651,-71.625873&destination=-33.03783,-71.627121&travelmode=walking).
+
 ## 🍽️ Eat and drink
 
 Prices from Google Maps menu photos (dates unknown, so ≈) and the Santiago guide's checks; USD at CLP 1,031 (Dec 2026). **Locals' price vs tourist price:**
