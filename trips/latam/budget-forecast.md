@@ -37,12 +37,12 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Nicaragua | Day 1 → 9 | 8 | ≈ $99 | $10 | $3.1 | $3 | **≈ $227** | Casa Lula $22, De Boca en Boca $42, Hospedaje Soma $34.50 |
-| Costa Rica | Day 9 → 16 | 7 | ≈ $104 | $22 | $7.5 | $7 | **≈ $359** | OutBox Inn $62, Alpha Arenal $27, Chillout Hostel (San José) ≈ $14.70 with VAT |
-| Panama | Day 16 → 23 | 7 | ≈ $203 | $17 | $5.0 | $5.5 | **≈ $395** | ONDA $141 (Agoda), Bodhi El Valle $40.70, El Machico $20.90 (Panama adds 10% tax; included). Carnaval nights at normal prices |
-| Peru | Day 23 → 31 | 8 | ≈ $87 | $10.5 | $5.2 | $4 | **≈ $215** | Lonko $73 for 7 nights (the bed is kept through the Colca trek, whose 2 nights are in the trek price), Milagros Inn $14 |
-| Bolivia | Day 31 → 45 | 14 | ≈ $198 | $9 | $3.7 | $3 | **≈ $397** | Mia Posada $22, Wara Uta $25, Raven $46 for 4, Villa Oropeza $16.44 for 3, Eucalyptus private $65, Hostal Cáceres $24; 2 nights on the jeep tour (beds and meals in the tour; ≈ $5/day for drinks) |
-| Chile | Day 45 → 57 | 12 | ≈ $229 | $24 | $9.5 | $7.5 | **≈ $721** | Lackuntur $55, Ventana Sur $64.35 twice (breakfast included), Destino Bellavista single $45. San Pedro is a desert town with a markup |
+| Nicaragua | Day 1 → 9 | 8 | ≈ $99 | $10 | $3.1 | $3 | **≈ $227** | Stay totals: Casa Lula $22 (2 nights), De Boca en Boca $42 (3), Hospedaje Soma $34.50 (3): **≈ $12 a night** |
+| Costa Rica | Day 9 → 16 | 7 | ≈ $104 | $22 | $7.5 | $7 | **≈ $359** | Stay totals: OutBox Inn $62 (3 nights), Alpha Arenal $27 (3), Chillout Hostel, San José ≈ $14.70 with VAT (1): **≈ $15 a night** |
+| Panama | Day 16 → 23 | 7 | ≈ $203 | $17 | $5.0 | $5.5 | **≈ $395** | Stay totals: ONDA $141 (4 nights, Agoda), Bodhi El Valle $40.70 (2), El Machico $20.90 (1), 10% tax included: **≈ $29 a night**, the dearest dorms on the route. Carnaval nights at normal prices |
+| Peru | Day 23 → 31 | 8 | ≈ $87 | $10.5 | $5.2 | $4 | **≈ $215** | Lonko $73 for 7 nights (the bed is kept through the Colca trek, whose 2 nights are in the trek price), Milagros Inn $14 (1): **≈ $11 a night** |
+| Bolivia | Day 31 → 45 | 14 | ≈ $198 | $9 | $3.7 | $3 | **≈ $397** | Mia Posada $22 (1 night), Wara Uta $25 (1), Raven $46 for 4, Villa Oropeza $16.44 for 3, Eucalyptus private $65 for 2, Hostal Cáceres $24 (1): **≈ $17 a night** over the 12 bed nights; 2 nights on the jeep tour (beds and meals in the tour; ≈ $5/day for drinks) |
+| Chile | Day 45 → 57 | 12 | ≈ $229 | $24 | $9.5 | $7.5 | **≈ $721** | Stay totals: Lackuntur $55 (3 nights), Ventana Sur $64.35 twice (3 + 3, breakfast included), Destino Bellavista single $45 (3): **≈ $19 a night**. San Pedro is a desert town with a markup |
 | **Total** | | **56** | **≈ $919** (≈ $16/night) | | | | **≈ $2,314** (≈ $41/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 10 Dec for these nights. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
