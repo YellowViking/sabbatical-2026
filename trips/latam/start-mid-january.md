@@ -17,7 +17,7 @@ Every option is scored with Day 1 = the landing day, which this study took as 13
 - **Altitude rises step by step**, from Arequipa (2,300 m) to Colca, then Puno (3,800 m), then La Paz. The Uyuni tour runs in its usual direction, from Uyuni to San Pedro: you come down from 4,900 m instead of going straight up to it from San Pedro.
 - **The salt flat late in its wet season** (Uyuni on Day 52, rain on 14 % of days) gives the best chance of the mirror effect.
 - **Chile in March** is dry (0 % rain days) and 21–28 °C, and the Chilean holiday month (February) is over by then.
-- **It's the cheapest order with points, and has the least flying.** US spring break falls on the Chile days, where it doesn't matter, and the trip ends before Semana Santa.
+- **It ties with C as the cheapest order with points, and has the least flying.** US spring break falls on the Chile days, where it doesn't matter, and the trip ends before Semana Santa.
 
 **The cost:** the Andes fall in their wet season in every order (see the table). The Peru week is the wettest stretch of A: Colca trek days get rain on 3 of 4 days, mostly as afternoon storms.
 
@@ -32,7 +32,7 @@ Every option is scored with Day 1 = the landing day, which this study took as 13
 | Hot days ≥ 32 °C (León, Granada) | 2.2 | 2.9 | **5.1** (Nicaragua in March) |
 | Festivals and crowds on the route | Panama Carnaval during Boquete and El Valle (beds checked, fine) | Panama Carnaval as in A; Chile in its February holiday peak | ❌ Puno on Candelaria weekend (1 bed left in all of Puno); Bolivian Carnaval at Titicaca; Chile in its January peak; Antigua, Atitlán and Nicaragua in US spring break |
 | Altitude | Steady climb; Uyuni tour downhill to San Pedro | Uyuni tour climbs to 4,900 m on day 1 out of San Pedro (as in M) | As B |
-| Flights, using Alaska points in and home | **≈ $510 + 52.5k miles** | ≈ $680 + 52.5k miles | ≈ $940 + 22.5k miles (SEA → SCL in cash), or the booked award changed to January |
+| Flights, using Alaska points in and home | **≈ $510 + 52.5k miles** | ≈ $680 + 52.5k miles | **≈ $510 + 47.5–52.5k miles** |
 | Flights, all cash | ≈ $1,330 | ≈ $1,410–1,640 | **≈ $1,240** |
 | Extra flying | none | ≈ 4,000 km back south, then north again | none |
 | Home | Day 66 from Santiago | Day 66 from Arequipa via Lima | Day 66 from Guatemala City (red-eye) |
@@ -51,7 +51,8 @@ Every option is scored with Day 1 = the landing day, which this study took as 13
 |---|---|---|---|
 | Seattle → Guatemala City, the week of Day 1 | $278 on 13, 18, 19 and 20 Jan; $295 on 12 Jan | 22,500 + $6 on 12–13 Jan; **17,500 + $6 on 18–19 Jan** | A, B |
 | Seattle → San José / Liberia (CR) | $294 / $339 | 25,000 / 22,500 | not used |
-| Seattle → Santiago | $452 (10, 12, 16 Jan) | not re-quoted (Alaska's search blocked after a few calls) | C |
+| Seattle → Santiago | $452 (10, 12, 16 Jan) | 30,000 + $26, almost every day in January | C |
+| Seattle → Managua / Panama City | $529 / $452 | 25,000 + $31 only on 16–18 Jan / 25,000 + $27 only on 21, 22 and 27 Jan | only if Guatemala is dropped |
 | Panama City → Lima | $261 any day in February | — | A, B |
 | Lima → Arequipa | $67 | — | A |
 | Panama City → Arequipa on one ticket | $1,511, so buy two tickets | — | — |
@@ -59,8 +60,9 @@ Every option is scored with Day 1 = the landing day, which this study took as 13
 | Lima → Panama City | $254 (or United 17,500 + $31) | — | C |
 | Calama ↔ Santiago | $44 (JetSMART) | — | all |
 | Santiago → Seattle, in March | $611 | **30,000 + $69, most days 6–24 Mar** | A |
-| Lima → Seattle, in March | $530 on 2 days, usually $760 | 30,000 + $74 | B (+ Arequipa → Lima $67) |
-| Guatemala City → Seattle, in March | $354 | 22,500 + $57 (February quote) | C |
+| Lima → Seattle, in March | $530 on 2 days, usually $760 | 30,000 + $74 | B (+ Arequipa → Lima $67; Alaska has no award from Arequipa itself) |
+| Guatemala City → Seattle, in March | $354 | 17,500 + $57 on 2–6, 11 and 17 Mar; 22,500 most other days | C |
+| Liberia / San José / Panama City / Managua → Seattle, in March | $359 / $319 / $411 / — | 17,500 + $62 (Liberia, 6 days) / 22,500 + $73 / 25,000 + $97 / 25,000 + $94 | other ways home from CA |
 
 **Leads not used:**
 - seats.aero shows **AAdvantage 9,500 + $24 for Seattle → Liberia** on 7, 8, 10, 15–17 and 19 Jan, which is the cheapest way into Central America. It needs American miles, which don't come from Chase or Amex.
