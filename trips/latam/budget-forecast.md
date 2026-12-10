@@ -13,18 +13,18 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $4.6–5.2k for the trip, and carry about $5.9k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $80–90 a day all-in**, at the low end of the $80–120/day target.
+**Plan on about $4.7–5.3k for the trip, and carry about $6.0k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $80–90 a day all-in**, at the low end of the $80–120/day target.
 
 | Item | Amount | Notes |
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.41k** (≈ $41.50/night) | table (b) |
 | 10% cushion on living | ≈ $0.24k | |
-| **Intercity transport** (buses, boats, shuttles, four short flights, border fees, the award taxes) | ≈ $0.85–0.95k | list (c) and each guide's Book table |
+| **Intercity transport** (buses, boats, shuttles, four short flights, border fees, the award taxes) | ≈ $0.88–0.98k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the Uyuni jeep tour (≈ $220–240 + the border bus and ≈ $20–30 park fees), the 3-day Colca trek (≈ $125) | ≈ $0.39–0.42k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $0.45–0.60k | list (c); the upper end includes the Volcán San José hike instead of the El Yeso tour |
 | Admin: travel insurance, eSIMs | ≈ $0.21–0.35k | |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade or one missed connection |
-| **Expected spend** | **≈ $4.6–5.2k** | |
+| **Expected spend** | **≈ $4.7–5.3k** | |
 | Optional extras | + ≈ $0.1–0.3k | Cerro Toco (≈ $83; a 4th San Pedro night taken from Santiago), Gravity instead of Barracuda on the Death Road (+$64), Pico Austria ≈ $80–115 |
 | **Private-room buffer** | + ≈ $0.7k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Puno, Copacabana, Isla del Sol, Potosí, Uyuni and Valparaíso |
 
@@ -42,7 +42,7 @@ All prices are in **USD**. Earlier forecasts are in git history:
 | Panama | Day 19 → 26 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | Stay totals: ONDA $144.32 (4 nights, Agoda), Bodhi El Valle $40.70 (2), El Machico $20.90 (1), 10% tax included: **≈ $29 a night**, the dearest dorms on the route. Boquete's Carnaval nights at normal prices |
 | Peru | Day 26 → 34 | 8 | ≈ $87 | $10.5 | $5.2 | $4 | **≈ $215** | Lonko $73 for 7 nights (the bed is kept through the Colca trek, whose 2 nights are in the trek price), Milagros Inn $14 (1): **≈ $11 a night** |
 | Bolivia | Day 34 → 48 | 14 | ≈ $198 | $9 | $3.7 | $3 | **≈ $397** | Mia Posada $22 (1 night), Wara Uta $25 (1), Raven $46 for 4, Villa Oropeza $16.44 for 3, Eucalyptus private $65 for 2, Hostal Cáceres $24 (1): **≈ $17 a night** over the 12 bed nights; 2 nights on the jeep tour (beds and meals in the tour; ≈ $5/day for drinks) |
-| Chile | Day 48 → 59 | 11 | ≈ $208 | $24 | $9.5 | $7.5 | **≈ $659** | Stay totals: Lackuntur $55 (3 nights), Ventana Sur $64.35 (3) and ≈ $43 (2), breakfast included, Destino Bellavista single $45 (3): **≈ $19 a night**. San Pedro is a desert town with a markup |
+| Chile | Day 48 → 59 | 11 | ≈ $208 | $24 | $9.5 | $7.5 | **≈ $659** | Stay totals: Lackuntur $55 (3 nights), Ventana Sur $64.35 (3) and $42.90 (2), breakfast included, Destino Bellavista single $45 (3): **≈ $19 a night**. San Pedro is a desert town with a markup |
 | **Total** | | **58** | **≈ $943** (≈ $16/night) | | | | **≈ $2,407** (≈ $41.50/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 10 Dec for these nights. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
@@ -50,12 +50,12 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $0.85–0.95k** (each leg is in its guide's Book table):
-- **Flights, ≈ $0.55–0.62k:**
+**Intercity transport, ≈ $0.88–0.98k** (each leg is in its guide's Book table):
+- **Flights, ≈ $0.57–0.67k:**
   - Panama City → Lima, Copa CM761, Day 26: $261.
   - Lima → Arequipa, LATAM LA2115, Day 26: $72.78 Basic, or $125.88 Light with a cabin bag (LATAM's own site, 10 Dec). These are two separate tickets.
-  - BoA La Paz → Sucre via Cochabamba, Day 40: $60.
-  - JetSMART Calama → Santiago, Day 51: $43, plus a bag if the fare is basic.
+  - BoA La Paz → Sucre via Cochabamba, Day 40: $89–110 (BoA's own site $109.20, Booking.com $89; the earlier $60 is gone). The Day 39 overnight bus, $31–32, would save ≈ $70 more with the Raven night.
+  - JetSMART Calama → Santiago, Day 51, 10:28: $43, plus a bag if the fare is basic.
   - Award taxes, in and home: $99.79.
 - **Nicaragua, ≈ $0.05k:**
   - Managua airport → León by city buses and a minibus, ≈ $2.30.
@@ -79,7 +79,7 @@ All prices are in **USD**. Earlier forecasts are in git history:
   - Copacabana → La Paz, $7.
   - Sucre → Potosí, $7; Potosí → Uyuni, $11.
   - The jeep tour's border bus (Bs 120) is in the tour line.
-- **Chile, ≈ $0.04k:** Transvip San Pedro → Calama airport ≈ $19, the airport bus + Metro twice, and the Pullman to Valparaíso and back.
+- **Chile, ≈ $0.04k:** Transvip San Pedro → Calama airport ≈ $19, the airport bus + Metro twice, and the Pullman to Valparaíso and back (≈ CLP 7,830 out on Saturday, ≈ CLP 6,800 back on Tuesday, from the January timetables).
 
 **Core sights, park fees and day tours, ≈ $0.40–0.55k:**
 - **Nicaragua:**
@@ -96,7 +96,7 @@ All prices are in **USD**. Earlier forecasts are in git history:
   - The Cerro Rico mine tour ≈ $10–13 and the Potosí mint.
 - **Chile:**
   - Valle de la Luna, CLP 10,800 ≈ $11.
-  - The El Yeso day tour, $21, or the guided Volcán San José hike, $150.
+  - The El Yeso day tour, $20.70, or the guided Volcán San José hike, $150.
 
 **Admin, ≈ $0.21–0.35k:**
 - Travel insurance ≈ $150–250 for 8 weeks, and eSIMs ≈ $60–100.
