@@ -7,6 +7,7 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 | Trip | Dates | Countries | Status |
 |---|---|---|---|
 | [**Europe 2026**](trips/europe-2026/README.md) · [budget forecast](trips/europe-2026/budget-forecast.md) · [actual spend](trips/europe-2026/budget-actual.md): Scandinavia → Baltics → Central Europe → Slovenia/Croatia → Italy → Sicily | 24 Aug – 20 Nov 2026 (89 days, one Schengen stint) | Denmark, Sweden, Norway, Finland, Estonia, Latvia, Lithuania, Poland, Czechia, Austria, Croatia, Slovenia, Italy | ✅ Done |
+| [**Big Island, Hawaiʻi**](trips/big-island-2026/README.md) ([中文](trips/big-island-2026/README.zh.md)): Christmas and New Year, a week in Puna then a week in South Kona, by rental car | 23 Dec 2026 – 6 Jan 2027 (2 weeks) | United States (Hawaiʻi) | 🧳 Next: flights, car and week-1 bed booked |
 | [**Latin America**](trips/latam/README.md) | — | — | 🧭 Next: planning |
 
 [![Europe 2026 route map](trips/europe-2026/europe-route.svg)](trips/europe-2026/README.md)
