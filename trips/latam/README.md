@@ -1,16 +1,14 @@
 # Latin America: next leg (planning)
 
-**Status:** route decided: **the mainstream route (M)**, chosen on 8 Dec 2026. The Alaska award into Santiago is booked; nothing else is. 65 nights, home on Day 66.
+**Status:** route decided on 10 Dec 2026 for a **mid-January start**: route M's hubs in reverse, **Central America first, Guatemala dropped** (a revisit), then the Andes north to south and home from Santiago. 56 nights, home on Day 57. Nothing is booked yet; the old Santiago award was cancelled. [Why: start-mid-january.md](start-mid-january.md).
 
-**The route, in trip days** (Day 1 = landing in Santiago; the [itinerary](itinerary.md) has every stay, bed and leg):
-- ✈ Seattle → **Santiago** (Day 1 → 4) → **Valparaíso** (Day 4 → 7) → **Santiago** again, with the Cajón del Maipo as a day tour (Day 7 → 10).
-- ✈ to Calama → **San Pedro de Atacama** (Day 10 → 13) → jeep tour to **Uyuni** (Day 13 → 15).
-- 🎄 Christmas in **Potosí** (Day 15 → 17) → **Sucre** (Day 17 → 21) → ✈ 🎆 New Year in **La Paz**, with the Death Road (Day 21 → 25).
-- **Isla del Sol** and **Copacabana** (Day 25 → 27) → **Puno** (Day 27 → 28) → **Arequipa**, with the Colca trek and 3 spare days (Day 28 → 35).
-- ✈ via Lima to **Panama City** (Day 35 → 36) → **El Valle de Antón** (Day 36 → 38) → **Boquete** (Day 38 → 42), by bus.
-- 🚌 Tracopa to **San José** → **La Fortuna** (Day 42 → 46) → jeep-boat-jeep to **Monteverde** (Day 46 → 49).
-- **Ometepe** (Day 49 → 52) → **Granada** (Day 52 → 55) → **León** and Cerro Negro (Day 55 → 57).
-- 🚐 One long shuttle day to **Antigua** and the **Acatenango** overnight (Day 57 → 61) → **Lake Atitlán** (Day 61 → 65) → ✈ home from Guatemala City on Day 66.
+**The route, in trip days** (Day 1 = landing in Managua at 13:03; the [itinerary](itinerary.md) has every stay, bed and leg):
+- ✈ Seattle → Miami → Managua → **León** and Cerro Negro (Day 1 → 3) → **Granada** (Day 3 → 6) → **Ometepe** (Day 6 → 9).
+- 🛂 Peñas Blancas into Costa Rica → **Monteverde** (Day 9 → 12) → jeep-boat-jeep to **La Fortuna** (Day 12 → 15) → a night in **San José** (Day 15 → 16).
+- 🚌 Tracopa to David → **Boquete** (Day 16 → 20) → 🎭 **El Valle de Antón** over Panama's Carnaval (Day 20 → 22) → **Panama City** (Day 22 → 23).
+- ✈ via Lima to **Arequipa**, with the Colca trek and 3 spare days (Day 23 → 30) → **Puno** (Day 30 → 31) → **Copacabana** and **Isla del Sol** (Day 31 → 33).
+- **La Paz**, with the Death Road (Day 33 → 37) → ✈ **Sucre** (Day 37 → 40) → **Potosí** (Day 40 → 42) → **Uyuni** and the jeep tour to **San Pedro de Atacama** (Day 42 → 45; San Pedro Day 45 → 48).
+- ✈ Calama → **Santiago** (Day 48 → 51) → **Valparaíso** (Day 51 → 54) → **Santiago** again, with the Cajón del Maipo as a day tour (Day 54 → 57) → ✈ home on Day 57.
 
 **[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](route-v7-options.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [weather study](weather.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/).
 
@@ -50,6 +48,7 @@ From [blog.buyuchen.org](https://blog.buyuchen.org) plus trips the blog doesn't 
 
 ## How the route was chosen
 
+- **Mid-January start, decided 10 Dec 2026.** The trip moved to mid-January, after the Big Island. Three orders of M's stops were scored on 10 years of daily weather, festivals, fares and award space ([start-mid-january.md](start-mid-january.md)). Central America first wins: its dry season, no clash with Puno's Candelaria or Bolivia's Carnaval, a gradual climb in altitude, and Chile in March after its holidays. Guatemala came out as a revisit (Antigua twice; Atitlán repeats Ometepe and Titicaca), which also leaves a week at home before China.
 - **Mainstream route (M), decided 8 Dec 2026.** The user asked for the route backpackers actually take, without remote side villages. M keeps only towns that Lonely Planet's itineraries, 33 travel blogs plus 185 Reddit threads, and Hostelworld's hostel counts all treat as hubs. It flies north on Day 10 and puts the Andes in December and Central America in its January–February dry season. Every bed and leg was checked live. [route-v7-options.md](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live) has the comparison with the mountain route (D) and an overland version (OM).
 - **Mountain route, decided 7 Dec 2026, superseded.** Option 2's crossing of the Andes (Uspallata, Christmas above Potrerillos, Cafayate, Salta, the Quebrada villages), then Central America's highlands (Chirripó, Dota, Miraflor, Xela). It came home on Day 88. Its guides are kept as alternatives.
 - **Earlier drafts (Nov–Dec 2026), superseded:** [route-v7.md](route-v7.md) (the switch to a Santiago entry, with a Torres del Paine start), [route-v7-chile-first.md](route-v7-chile-first.md) (the first Chile-first options) and [route-v5-brainstorm.md](route-v5-brainstorm.md), which records how v4 (full Brazil, incl. the north-east and Bahia) became v5, section by section:

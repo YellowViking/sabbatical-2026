@@ -1,5 +1,7 @@
 # 🇬🇹 Antigua (for Acatenango)
 
+> ⚠️ **Not on the route any more (dropped 10 Dec 2026).** With the start moved to mid-January, Guatemala came out: it would be your third visit (Antigua twice, Tikal in 2024), and its 9 nights plus the three-border shuttle bought one unique night, Acatenango. The trip now flies into Managua instead. The guide is kept for a future trip. Its day numbers are from the earlier route M (see [alternatives](../alternatives.md)).
+
 Part of the [LatAm itinerary](../itinerary.md) · ← [León](leon.md) · [Lake Atitlán](lake-atitlan.md) →
 
 > **Stop 20 · Day 57 → 61 · 4 nights (3 in Antigua, 1 on the volcano) · 🎭 Carnaval Days 59–62 (no price rise here)**<br>

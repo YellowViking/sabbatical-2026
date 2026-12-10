@@ -2,11 +2,13 @@
 
 <sub>Checked 10 Dec 2026: weather, fares, award space and hostel availability. Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them. **It's a proposal, not yet a decision:** schedule.json and the guides still follow the December plan.
+Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them.
+
+> **✅ Decided 10 Dec 2026: A without Guatemala.** The December award to Santiago is cancelled. schedule.json, the guides, the [itinerary](itinerary.md) and the [map](latam-route-draft.svg) now follow this order, with **Day 1 = Tue 19 Jan**: the Alaska award leaves Seattle on the evening of 18 Jan and lands in Managua at 13:03. 56 nights, home on Day 57 (16 Mar), a week before the China start.
 
 Every option is scored with Day 1 = the landing day, which this study took as 13 January (the cheapest Seattle → Guatemala City day that week). A start of 12 or 14 January changes the scores by less than 0.5 rain days.
 
-## Recommendation: A without Guatemala (fly into Managua), then the Andes north to south, home from Santiago
+## The pick: A without Guatemala (fly into Managua), then the Andes north to south, home from Santiago
 
 **Updated 10 Dec: Guatemala comes out.** It would be your third visit: Guatemala City, Antigua (twice) and Tikal are already on the [visited list](README.md#already-visited-skip-these), so Guatemala only fills gaps. What it would add:
 - **Atitlán** looks like two stops already on the route: Ometepe (volcanoes in a lake) and Titicaca.
@@ -20,34 +22,35 @@ The plan without it:
 2. **✈ Panama City → Lima → Arequipa on Day 23.** Then the Andes in climbing order: Arequipa and Colca, Puno, Titicaca, La Paz, Sucre, Potosí, and the Uyuni jeep tour, which ends in San Pedro de Atacama.
 3. **✈ Calama → Santiago, Day 48.** Santiago and Valparaíso in March. Fly home from Santiago on Day 57.
 
-**It's 56 nights.** With Day 1 on 17 January you're home on 14 March, 9 days before the China start. The weather score doesn't change: 12.9 rain days in all, rain on 48 % of the Andes days.
+**It's 56 nights.** The award leaves on the evening of 18 January, so Day 1 is 19 January and you're home on 16 March, a week before the China start. Sucre drops from 4 nights to 3 so that the jeep tour can start the morning after a night in Uyuni town. The weather score doesn't change: 12.9 rain days in all, rain on 48 % of the Andes days.
 
 **The cash alternative is to fly into Liberia** in Costa Rica: $339, or 25,000 + $44. From there:
 - Take the bus north across the Peñas Blancas border to León.
 - On the way south you cross that border again.
 - That costs one extra ≈ 1.5-hour leg and a second set of border fees.
 
-| Days (Day 1 = 17 Jan) | Stop | Rain | °C | Notes |
+| Days | Stop | Rain | °C | Notes |
 |---|---|---:|---|---|
 | 1 → 3 | León | 0 % | 32 / 24 | 1.5 h from Managua airport; Cerro Negro volcano boarding; 21 hostels free on Hostelworld |
 | 3 → 6 | Granada | 0 % | 31 / 23 | |
-| 6 → 9 | Ometepe | 3 % | 27 / 24 | then the Peñas Blancas border into Costa Rica |
+| 6 → 9 | Ometepe | 1 % | 27 / 24 | then the Peñas Blancas border into Costa Rica |
 | 9 → 12 | Monteverde | 20 % | 23 / 14 | |
-| 12 → 15 | La Fortuna | 27 % | 27 / 21 | |
-| 15 → 16 | San José | 1 % | 23 / 16 | |
-| 16 → 20 | Boquete | 14 % | 23 / 16 | |
-| 20 → 22 | El Valle | 6 % | 30 / 25 | 🎭 Carnaval weekend (5–7 Feb 2027): Bodhi still had dorm beds at $23 |
-| 22 → 23 | Panama City | 7 % | 30 / 25 | ✈ to Lima → Arequipa on Carnaval Monday |
-| 23 → 30 | Arequipa, with the **Colca trek** on Days 25–27 | 44 % (Colca 69 %) | 20 / 13 | |
-| 30 → 31 | Puno | 66 % | 15 / 7 | 10 places free that night (1 on Candelaria weekend) |
-| 31 → 33 | Isla del Sol, Copacabana | 50 % | 14 / 8 | |
-| 33 → 37 | La Paz | 53 % | 16 / 7 | ✈ BoA La Paz → Sucre |
-| 37 → 41 | Sucre | 44 % | 21 / 11 | |
-| 41 → 43 | Potosí | 41 % | 14 / 5 | |
-| 43 → 45 | **Uyuni jeep tour** (Uyuni → San Pedro) | 22 % | 16 / 4 | |
-| 45 → 48 | San Pedro de Atacama | 6 % | 27 / 13 | |
-| 48 → 51 | Santiago | 0 % | 29 / 15 | |
-| 51 → 54 | Valparaíso | 0 % | 22 / 15 | |
+| 12 → 15 | La Fortuna | 29 % | 27 / 21 | the wettest Central American stop |
+| 15 → 16 | San José | 1 % | 24 / 16 | for the early Tracopa bus to Panama |
+| 16 → 20 | Boquete | 13 % | 23 / 16 | |
+| 20 → 22 | El Valle | 6 % | 30 / 25 | 🎭 Panama Carnaval, 6–9 Feb 2027 |
+| 22 → 23 | Panama City | 4 % | 30 / 25 | ✈ to Lima → Arequipa on Day 23 (Ash Wednesday) |
+| 23 → 30 | Arequipa, with the **Colca trek** on Days 25–27 | 49 % (Colca 70 %) | 20 / 14 | 3 spare nights as the blockade buffer |
+| 30 → 31 | Puno | 66 % | 15 / 7 | after Candelaria: 12 places free that night |
+| 31 → 33 | Copacabana, Isla del Sol | 47–54 % | 14 / 8 | |
+| 33 → 37 | La Paz | 44 % | 16 / 7 | ✈ BoA La Paz → Sucre |
+| 37 → 40 | Sucre | 50 % | 21 / 11 | 3 nights (was 4) |
+| 40 → 42 | Potosí | 45 % | 14 / 5 | |
+| 42 → 43 | Uyuni town | 24 % | 19 / 7 | a night in town, so the tour starts rested |
+| 43 → 45 | **Uyuni jeep tour** (Uyuni → San Pedro) | 13 % | 14 / 1 | |
+| 45 → 48 | San Pedro de Atacama | 5 % | 27 / 13 | ✈ Calama → Santiago on Day 48 |
+| 48 → 51 | Santiago | 0 % | 28 / 14 | |
+| 51 → 54 | Valparaíso | 0 % | 21 / 14 | |
 | 54 → 57 | Santiago, with Cajón del Maipo | 0 % | 28 / 14 | ✈ home on Day 57 (30,000 + $69) |
 
 The comparison below, of the three orders, still uses the 65-night version with Guatemala. Dropping Guatemala changes none of the conclusions.
@@ -140,7 +143,7 @@ Rain = share of days with ≥ 2 mm. Temperatures are average highs and lows.
 
 ## Length and the China start
 
-- **Without Guatemala (the recommendation): 56 nights, home on 14 March** with Day 1 on 17 January.
+- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start.
 - **With Guatemala, 65 nights from a 13 January start brings you home on 19 March.** That leaves 4 days before the China draft starts on 23 March (branch `china-2027`).
 - **To get a week at home, drop the 3 spare Arequipa nights** (62 nights, home 16 March). In A, the 9 Chile nights at the end act as the buffer instead: a Bolivian blockade just shortens Santiago.
 - **Starting on 18–19 January saves 5,000 miles** (17,500 against 22,500), but brings you home on 24–25 March unless the trip is shortened.

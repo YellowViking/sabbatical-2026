@@ -1,5 +1,7 @@
 # 🇬🇹 Lake Atitlán (San Pedro La Laguna)
 
+> ⚠️ **Not on the route any more (dropped 10 Dec 2026).** Guatemala came out with the mid-January start: a third visit, and a volcano-ringed lake looks too much like Ometepe and Titicaca, which stay on the route. The flight home now leaves from Santiago. The guide is kept; its day numbers are from the earlier route M (see [alternatives](../alternatives.md)).
+
 Part of the [LatAm itinerary](../itinerary.md) · ← [Antigua (Acatenango)](acatenango.md) · ✈ home
 
 > **Stop 21 · Day 61 → 66 · 4 nights, then the shuttle to Guatemala City and the 02:26 red-eye home on Day 66 · 🎭 Carnaval Days 61–62 (no squeeze found)**<br>

@@ -1,25 +1,24 @@
 # 🇵🇦 El Valle de Antón
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Panama City](panama-city.md) · [Boquete](boquete.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Panama + southern Peru](peru-panama.md) · ← [Boquete](boquete.md) · [Panama City](panama-city.md) →
 
-> **Stop 13 · Day 36 → 38 · 2 nights**<br>
+> **Stop 7 · Day 20 → 22 · 2 nights · 🎭 Carnaval Sunday to Tuesday (Carnaval runs Sat 6 – Tue 9 Feb 2027)**<br>
 > 🏞️ A cool mountain village inside an extinct volcano's crater, 600 m up and 2 h from Panama City: crater-rim ridge hikes, cloud forest, waterfalls and a market<br>
-> 🛏️ **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** (Bodhi Hostel & Lounge), a curtained bunk in a mixed dorm with breakfast, **≈ $37 for the 2 nights with the 10% tax** (location **9.7**; Hostelworld 95 from 993)<br>
-> 🚌 **In:** the El Valle minibus from [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667), Day 36, ≈ 2 h, ≈ $4.25–5 · **Out:** Day 38, local buses west via the Interamericana and David to [Boquete](boquete.md), ≈ 7–9 h, ≈ $20
-
-<sub>Prices last checked: Dec 2026, USD, 1 adult.</sub>
+> 🛏️ **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** (Bodhi Hostel & Lounge), a curtained bunk in a mixed dorm with breakfast, **$40.70 for the 2 nights with the 10% tax on Booking** (✅ 10 Dec; location **9.7**; Hostelworld 95 from 993)<br>
+> 🚌 **In:** Day 20, local buses from [Boquete](boquete.md) via David and the Interamericana to the [Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction, then the El Valle minibus, ≈ 7–8 h, ≈ $20–25 · **Out:** Day 22 (Carnaval Tuesday), the **≈ 07:00 El Valle minibus to [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667)** in Panama City, ≈ 2 h, ≈ $4.25–5, ahead of the holiday traffic back to the city
+<sub>Prices last checked: 10 Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZSNPEbcVz9w0Ee8YdCBITgRqP6jFfOdVThBsh9tVgrMBlyIiWmDpmLEYp_3qR1NPpwyL4iA83xf5411hr_o4FZxfajmzrsquat9g6HCSjanjgcvUKH7YTVHzAN8PVXwsTnKBONA=w1200-h360-p-k-no" alt="The El Valle crater from the Cerro Cara Iguana ridge" width="100%">
 
 <sub>The crater from the Cerro Cara Iguana ridge, the hike that starts at the hostel. Photo: Google Maps.</sub>
 
-**Why it's here:** it took San Blas's place on 8 Dec 2026. San Blas can only be reached on a tour (a 4×4 on the Guna Yala road, then a boat). El Valle is the backpacker stop on the public-bus road west to David and Boquete, with two hostels, so you get mountain hiking without a tour. San Blas stays as an [alternative](../alternatives.md).
+**Why it's here:** it took San Blas's place on 8 Dec 2026. San Blas can only be reached on a tour (a 4×4 on the Guna Yala road, then a boat). El Valle is the backpacker stop on the public-bus road between Boquete and Panama City, with two hostels, so you get mountain hiking without a tour. San Blas stays as an [alternative](../alternatives.md).
 
 ## 🗺️ Map
 
 ![Map of El Valle de Antón: Bodhi El Valle, the market bus stop, the India Dormida, Cara Iguana and Gaital trails, Chorro El Macho and the hot springs](img/el-valle-de-anton-map-0b5e0010.jpg)
 
-★ **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** (the pick, book [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/92204/bodhi-hostel-and-lounge/?from=2027-01-14&to=2027-01-16&guests=1)) · **1** [Mejor-Club](https://www.google.com/maps/search/?api=1&query=Mejor-Club%20hostel%20El%20Valle%20de%20Ant%C3%B3n) (backup, [Hostelworld](https://www.hostelworld.com/hostels/p/330406/mejor-club/?from=2027-01-14&to=2027-01-16&guests=1)) · **B** [El Valle Market](https://www.google.com/maps?ftid=0x8fac58db67de225d:0x79f6742e3343b80f), where the Panama City minibus stops 🚶 5 min · **2** [Piedra Pintada](https://www.google.com/maps?ftid=0x8fac59e4f5d3ed27:0xac26e734bc298877) and the [India Dormida trailhead](https://www.google.com/maps?ftid=0x8fac595a2b9de123:0x21b86d469f7a4c17) 🚶 31 min · **3** [Cerro Cara Iguana](https://www.google.com/maps?ftid=0x8fac58e40d3636b3:0xcd47b9ad8be64bd5) (the loop starts at the hostel; summit 🚶 56 min) · **4** [Cerro Gaital](https://www.google.com/maps?ftid=0x8fac58b44386a581:0x2dc935305375c0fa) trailhead 🚶 43 min · **5** [Chorro El Macho](https://www.google.com/maps?ftid=0x8fac5f144820523b:0x7ae7a9cbb3fa919b) 🚶 44 min · **6** [Square Trees Nature Trail](https://www.google.com/maps?ftid=0x8fac59f9cc7c7ff7:0xbd086ed36a151476) 🚶 32 min · **7** [Pozos Termales](https://www.google.com/maps?ftid=0x8fac58daaaaaaaab:0x501deafed3313160) 🚶 22 min · **8** [Fonda San José](https://www.google.com/maps?ftid=0x8fac5909755567c5:0x4c1f4b4f8d7ace6) 🚶 20 min
+★ **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** (the pick, book [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/92204/bodhi-hostel-and-lounge/?from=2027-02-07&to=2027-02-09&guests=1)) · **1** [Mejor-Club](https://www.google.com/maps/search/?api=1&query=Mejor-Club%20hostel%20El%20Valle%20de%20Ant%C3%B3n) (backup, [Hostelworld](https://www.hostelworld.com/hostels/p/330406/mejor-club/?from=2027-02-07&to=2027-02-09&guests=1)) · **B** [El Valle Market](https://www.google.com/maps?ftid=0x8fac58db67de225d:0x79f6742e3343b80f), where the minibuses to Panama City and the Interamericana stop 🚶 5 min · **2** [Piedra Pintada](https://www.google.com/maps?ftid=0x8fac59e4f5d3ed27:0xac26e734bc298877) and the [India Dormida trailhead](https://www.google.com/maps?ftid=0x8fac595a2b9de123:0x21b86d469f7a4c17) 🚶 31 min · **3** [Cerro Cara Iguana](https://www.google.com/maps?ftid=0x8fac58e40d3636b3:0xcd47b9ad8be64bd5) (the loop starts at the hostel; summit 🚶 56 min) · **4** [Cerro Gaital](https://www.google.com/maps?ftid=0x8fac58b44386a581:0x2dc935305375c0fa) trailhead 🚶 43 min · **5** [Chorro El Macho](https://www.google.com/maps?ftid=0x8fac5f144820523b:0x7ae7a9cbb3fa919b) 🚶 44 min · **6** [Square Trees Nature Trail](https://www.google.com/maps?ftid=0x8fac59f9cc7c7ff7:0xbd086ed36a151476) 🚶 32 min · **7** [Pozos Termales](https://www.google.com/maps?ftid=0x8fac58daaaaaaaab:0x501deafed3313160) 🚶 22 min · **8** [Fonda San José](https://www.google.com/maps?ftid=0x8fac5909755567c5:0x4c1f4b4f8d7ace6) 🚶 20 min
 
 🧭 Walking times are from the ★ bed (OpenStreetMap's foot router; Google Maps has no transit or walking data here). Everything in the valley is walkable or a $3–5 taxi.
 
@@ -29,63 +28,60 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 
 | Day | Plan |
 |---|---|
-| **Day 36** | 🚌 Morning: Metro from [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b) (Iglesia del Carmen, Line 1) to Albrook, then the El Valle minibus from [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) (≈ 2 h). Drop the bag at Bodhi (check-in from 14:00). Afternoon: 🥾 **[Cerro Cara Iguana](https://www.google.com/maps?ftid=0x8fac58e40d3636b3:0xcd47b9ad8be64bd5)** from the hostel ([AllTrails](https://www.alltrails.com/trail/panama/cocle/cerro-cara-iguana-circuito-circular): 8.9 km loop, +388 m, ★ 4.6 from 391; or the 4.3 km out-and-back to the top). Sunset on the ridge, then the [hot springs](https://www.google.com/maps?ftid=0x8fac58daaaaaaaab:0x501deafed3313160) if you're tired. |
-| **Day 37** | 🥾 **07:30 [Cerro Gaital](https://www.google.com/maps?ftid=0x8fac58b44386a581:0x2dc935305375c0fa)** cloud forest ([AllTrails](https://www.alltrails.com/trail/panama/cocle/farm-pass-and-el-gaital-trail): 7.9 km loop, +494 m, ★ 4.5 from 145; the gate shuts at 14:30, so start early). Back past the **[Square Trees](https://www.google.com/maps?ftid=0x8fac59f9cc7c7ff7:0xbd086ed36a151476)** and on to **[Chorro El Macho](https://www.google.com/maps?ftid=0x8fac5f144820523b:0x7ae7a9cbb3fa919b)** (waterfall, $3; $5 with the pool). Evening: dinner at a fonda; early night for the bus. |
-| **Day 38** | 🚌 **≈ 06:30** bus down to the Interamericana, then west to David and up to Boquete, ≈ 7–9 h (see *Leaving*). In Boquete by mid-afternoon. |
+| **Day 20** | 🚌 From [Boquete](boquete.md): ≈ 06:30 bus to David, a Panama City coach to the [Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction, then the El Valle minibus up the hill (≈ 7–8 h; steps in the [Boquete guide](boquete.md#-leaving-boquete--david--las-uvas--el-valle-de-antón-day-20)). Get off at the market; Bodhi is 🚶 5 min (check-in from 14:00). 🎭 Carnaval Sunday: the Sunday market is packed up by noon, before you arrive. Late afternoon: 🥾 the short **[Cerro Cara Iguana](https://www.google.com/maps?ftid=0x8fac58e40d3636b3:0xcd47b9ad8be64bd5)** out-and-back from the hostel ([AllTrails](https://www.alltrails.com/trail/panama/cocle/cerro-cara-iguana--2): 4.3 km, +304 m) for sunset on the ridge (≈ 18:25), with a headlamp for the way down; the full 8.9 km loop needs ≈ 3–3.5 h, so save it for Day 21 if you're in after 15:00. |
+| **Day 21** | 🥾 **07:30 [Cerro Gaital](https://www.google.com/maps?ftid=0x8fac58b44386a581:0x2dc935305375c0fa)** cloud forest ([AllTrails](https://www.alltrails.com/trail/panama/cocle/farm-pass-and-el-gaital-trail): 7.9 km loop, +494 m, ★ 4.5 from 145; the gate shuts at 14:30, so start early). Back past the **[Square Trees](https://www.google.com/maps?ftid=0x8fac59f9cc7c7ff7:0xbd086ed36a151476)** and on to **[Chorro El Macho](https://www.google.com/maps?ftid=0x8fac5f144820523b:0x7ae7a9cbb3fa919b)** (waterfall, $3; $5 with the pool). If you skipped it on Day 20, the **Cara Iguana loop** ([AllTrails](https://www.alltrails.com/trail/panama/cocle/cerro-cara-iguana-circuito-circular): 8.9 km, +388 m) fits the afternoon instead of the waterfall. 🎭 Carnaval Monday: weekenders from the city fill the trails and fondas (≈). Evening: dinner at a fonda; early night for the bus. |
+| **Day 22** | 🚌 **≈ 07:00** El Valle minibus from the main street to [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) (≈ 2 h, ≈ $4.25–5), in Panama City by ≈ 09:00, before the Carnaval Tuesday return traffic builds (from ≈ 10:00). Metro to [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b) and the afternoon in [Panama City](panama-city.md). |
 
-⚠️ **The India Dormida trail is closed.** A 9 Oct 2026 earthquake set off landslides on the mountain, and the authorities closed it with no reopening date (AllTrails closure alert; MiAMBIENTE and SINAPROC notices reported by Panamanian media). Local reports say you can still walk as far as the Piedra Pintada petroglyph rock. Check at the kiosk; if it has reopened, swap it for Gaital on Day 37 ([AllTrails](https://www.alltrails.com/trail/panama/cocle/la-india-dormida): 3.5 km loop, +296 m, ★ 4.7 from 297).
+⚠️ **The India Dormida trail is closed.** A 9 Oct 2026 earthquake set off landslides on the mountain, and the authorities closed it with no reopening date (AllTrails closure alert; MiAMBIENTE and SINAPROC notices reported by Panamanian media). Local reports say you can still walk as far as the Piedra Pintada petroglyph rock. Check at the kiosk; if it has reopened, swap it for Gaital on Day 21 or do it on Day 20 ([AllTrails](https://www.alltrails.com/trail/panama/cocle/la-india-dormida): 3.5 km loop, +296 m, ★ 4.7 from 297).
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked.
 
-**Beds** (Day 36 → 38, 2 nights)
+**Beds** (Day 20 → 22, 2 nights, Carnaval Sunday and Monday; re-checked 10 Dec: beds free in both hostels. Booking's Panama prices are before the 10% hotel tax)
 
 | | Where | Total | Location | From the market bus stop | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** ("Bodhi Hostel & Lounge") · bunk in a mixed dorm (9 or 15 beds, triple bunks with curtains), breakfast | **$36.96** Hostelworld (2 × $16.80 + 10% tax) · $37.40 Booking ($34 + 10%) ✅ | **9.7** | 🚶 5 min (400 m) | [Hostelworld](https://www.hostelworld.com/hostels/p/92204/bodhi-hostel-and-lounge/?from=2027-01-14&to=2027-01-16&guests=1) · [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Mejor-Club](https://www.google.com/maps/search/?api=1&query=Mejor-Club%20hostel%20El%20Valle%20de%20Ant%C3%B3n)** · bed in a 10–12-bed mixed dorm; new and small | $28 ✅ (2 × $14, Hostelworld) | 88 *(HW)* | 🚶 ≈ 20 min, at the India Dormida road | [Hostelworld](https://www.hostelworld.com/hostels/p/330406/mejor-club/?from=2027-01-14&to=2027-01-16&guests=1) |
-| Private | **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** · budget double, shared bathroom | ≈ $105 (Hostelworld $95.54 + 10%) · $107 Booking ($97 + 10%) ✅ | 9.7 | 🚶 5 min | [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⚠️ Below the floor | [Hostal La Casa de Juan](https://www.booking.com/hotel/pa/hostal-la-casa-de-juan.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · mixed dorm, $29 (Booking 7.8 from 472) · [Casa Hostal Bouvá](https://www.booking.com/hotel/pa/bouva.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · budget double with breakfast, $63 (8.0 from 243) | | ⚠️ 8.9 · ⚠️ 8.6 | | |
+| ⭐ **Pick** | **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** ("Bodhi Hostel & Lounge") · bunk in a mixed dorm (9 or 15 beds, triple bunks with curtains), breakfast | **$40.70** Booking ($37 + 10%; other rates $41 and $43 + 10%) · $43.89 Hostelworld (2 × $19.95 + 10%, 15-bed; 9-bed $21 a night) ✅ | **9.7** | 🚶 5 min (400 m) | [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/92204/bodhi-hostel-and-lounge/?from=2027-02-07&to=2027-02-09&guests=1) |
+| Backup | **[Mejor-Club](https://www.google.com/maps/search/?api=1&query=Mejor-Club%20hostel%20El%20Valle%20de%20Ant%C3%B3n)** · bed in a 10–12-bed mixed dorm; new and small | $34 ✅ (2 × $17, Hostelworld) | 88 *(HW)* | 🚶 ≈ 20 min, at the India Dormida road | [Hostelworld](https://www.hostelworld.com/hostels/p/330406/mejor-club/?from=2027-02-07&to=2027-02-09&guests=1) |
+| Private | **[Bodhi El Valle](https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac)** · double room | ≈ $139 (Hostelworld 2 × $63 + 10%) ✅ | 9.7 | 🚶 5 min | [Hostelworld](https://www.hostelworld.com/hostels/p/92204/bodhi-hostel-and-lounge/?from=2027-02-07&to=2027-02-09&guests=1) · [Booking](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⚠️ Below the floor | [Hostal La Casa de Juan](https://www.booking.com/hotel/pa/hostal-la-casa-de-juan.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · mixed dorm, $29 + tax ✅ (Booking 7.8 from 472) · [Casa Hostal Bouvá](https://www.booking.com/hotel/pa/bouva.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · budget double with breakfast (not re-checked; $63 earlier) (8.0 from 243) | | ⚠️ 8.9 · ⚠️ 8.6 | | |
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | **El Valle minibus** · [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) (platform 48 ≈) → El Valle market | Day 36; every ≈ 30 min, ≈ 06:30–18:30 (hourly on Sundays ≈) · ≈ 2 h | ≈ $4.25–5 | on the day (window or on board; cash) |
-| Out | Local bus El Valle → the Interamericana (Las Uvas junction) | Day 38 ≈ 06:30; buses run until ≈ 19:00 | ≈ $1–2 ≈ | on the day |
-| Out | Westbound bus to [David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) (flag a Panama City → David coach, or change at Santiago de Veraguas) | Day 38; Panama City → David coaches pass at least hourly | ≈ $15–18 ≈ | on the day, cash |
-| Out | **Boquete bus** · David terminal → Boquete park | every 20–30 min until ≈ 19:45, ≈ 45–60 min | $1.75–2.00 | on the day |
+| In | **Panama City coach** · [David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → [Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction, then the **El Valle minibus** up the hill | Day 20 from ≈ 07:30; ≈ 5–6 h + ≈ 45 min | ≈ $15–22 + ≈ $1–2 ≈ | on the day, cash (steps in the [Boquete guide](boquete.md)) |
+| ⚠️ Out | **El Valle minibus (TUVASA)** · El Valle main street / market → [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) | **Day 22 ≈ 07:00**; every ≈ 30 min on normal days (hourly on Sundays and holidays ≈), ≈ 2 h; the last direct one ≈ 15:00–15:30 ≈ | ≈ $4.25–5 | on the day (on board or at the stop; cash) |
 
 <details><summary>How to read these tables</summary>
 
 - **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred), and ⚠️ marks one below 9.2. *(HW)* means Hostelworld's location rating, used where a property isn't on Booking (it runs high).
-- **From the market bus stop:** walking time on OpenStreetMap's foot router, from where the Panama City minibus stops.
+- **From the market bus stop:** walking time on OpenStreetMap's foot router, from where the minibuses stop.
 - ≈ = from travel blogs, Wikivoyage or Rome2Rio, not from the operator: Panama's minibus lines publish no timetables.
 
 </details>
 
-## 🚌 Getting here: Panama City → El Valle, Day 36
+## 🚌 Getting here: Boquete → David → Las Uvas → El Valle, Day 20
 
-- **Metro to Albrook:** Line 1 from [Iglesia del Carmen](https://www.google.com/maps?ftid=0x8faca8ef83cfcb39:0x67b1785745634491) (🚶 16 min from El Machico) to Albrook ($0.35 ≈); the station joins the terminal by a bridge. The terminal turnstile costs $0.10 and takes only a RapiPass or Metro card, not cash, so keep the card from Day 35 (Wikivoyage).
-- **The minibus:** small air-conditioned buses signed "El Valle" leave from ≈ platform 48 at [Albrook](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) about every 30 min from ≈ 06:30 to 18:30 (Lost & Found hostel blog, Mar 2026; el-valle-panama.com). The ride is 1 h 45 to 2 h 30, ≈ $4.25–5, cash. Sources disagree on paying at a window or on board, so ask at the "El Valle de Antón" window first.
-- Keep your bag on your lap at Albrook: it's the city's bag-snatching hotspot (PanamaSpot).
+The full steps are in the [Boquete guide](boquete.md#-leaving-boquete--david--las-uvas--el-valle-de-antón-day-20): ≈ 06:30 Boquete bus to the [David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11); the first Panama City coach with a seat (TDP, Padafront or Panachif; ≈ 5–6 h), off at the **[Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction** ("la entrada de El Valle", by San Carlos); then the El Valle minibus from San Carlos or Panama City up the hill (≈ 45 min, ≈ $1–2 ≈). ≈ 7–8 h in all, ≈ $20–25, cash.
+- It's **Carnaval Sunday**: be at the David terminal by ≈ 07:30, as coaches can fill (≈). If you miss the junction or the minibus, stay on to [Albrook](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667) and take the El Valle minibus from there (TUVASA, window B-22, ≈ 06:00–18:30, ≈ 2 h).
 - Get off at the **market** in the centre; Bodhi is 🚶 5 min east along the main street, next to the Melo store.
 
 ## 🛏️ Where to sleep
 
-Live-checked for Days 36 → 38 (Dec 2026). **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** Only Bodhi passes it; El Valle has just two hostels (Hostelworld lists Bodhi and Mejor-Club).
+Live-checked for Days 20 → 22 (10 Dec 2026), which are Carnaval Sunday and Monday: both hostels still had beds at normal prices. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** Only Bodhi passes it; El Valle has just two hostels (Hostelworld lists Bodhi and Mejor-Club).
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S184aA7GTmspMLSx3eJ4vS2h9kJQDNjCMhZSaEPQ0ez4G4nvwP5FZ1bIMC0MfTtY-JsDZlmSQNvwxqcr1Cg-DjnNaPu0Wu6Z4sh7D9h3zy6v_46Wc_YY9JxME2rP7QVSux72w=w640-h400-p-k-no" width="100%" alt="Bodhi El Valle: the hostel building and its garden"><br><b><a href="https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac">Bodhi El Valle</a></b> · ≈ $18.50 a night with tax · location 9.7<br>On the main street by the market, with a garden, a kitchen and a co-working room.</td>
-<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMKycRnIIVjLdwMoZ1psC0HEFtTLDY-i8CbQ-3pI6-SThynQ-d6PtxOXu2icg-vvDG49-Kbk2wCCSeUbaqKx68Rvnd6G4yLgPELPOd9WAgMlA6XBnAI_mlH4DHzUF9x3tyjopIOAmqVgc=w640-h400-p-k-no" width="100%" alt="El Valle market hall"><br><b><a href="https://www.google.com/maps?ftid=0x8fac58db67de225d:0x79f6742e3343b80f">El Valle Market</a></b> · free · 🚶 5 min<br>Produce, crafts and the bus stop for Panama City. Busiest on Sunday mornings.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S184aA7GTmspMLSx3eJ4vS2h9kJQDNjCMhZSaEPQ0ez4G4nvwP5FZ1bIMC0MfTtY-JsDZlmSQNvwxqcr1Cg-DjnNaPu0Wu6Z4sh7D9h3zy6v_46Wc_YY9JxME2rP7QVSux72w=w640-h400-p-k-no" width="100%" alt="Bodhi El Valle: the hostel building and its garden"><br><b><a href="https://www.google.com/maps?ftid=0x8fac58c386711149:0x8c11b4fdc42035ac">Bodhi El Valle</a></b> · ≈ $20.35 a night with tax · location 9.7<br>On the main street by the market, with a garden, a kitchen and a co-working room.</td>
+<td width="50%" valign="top"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMKycRnIIVjLdwMoZ1psC0HEFtTLDY-i8CbQ-3pI6-SThynQ-d6PtxOXu2icg-vvDG49-Kbk2wCCSeUbaqKx68Rvnd6G4yLgPELPOd9WAgMlA6XBnAI_mlH4DHzUF9x3tyjopIOAmqVgc=w640-h400-p-k-no" width="100%" alt="El Valle market hall"><br><b><a href="https://www.google.com/maps?ftid=0x8fac58db67de225d:0x79f6742e3343b80f">El Valle Market</a></b> · free · 🚶 5 min<br>Produce, crafts and the minibus stop. Busiest on Sunday mornings.</td>
 </tr>
 </table>
 
 ### ⭐ Pick: Bodhi El Valle (Bodhi Hostel & Lounge)
 - **Room:** bunk in a mixed dorm (Booking "Bunk Bed in Mixed Dormitory Room"; Hostelworld has a 9-bed and a 15-bed ensuite dorm).
-- **Price:** **US$36.96 for the 2 nights on Hostelworld** ($16.80 a night in the 15-bed dorm, $17.85 in the 9-bed, + Panama's 10% tax paid at the hostel; breakfast included; free cancellation until 24 h before, 15% deposit) · **Booking $34 + 10% = $37.40** (rebookable, non-refundable, breakfast $0.50) **or $38 + 10%** with breakfast and free cancellation until 3 days before. ✅ Dec 2026, both channels.
+- **Price:** **US$40.70 for the 2 nights on Booking** ($37 + Panama's 10% tax; the other rates are $41 and $43 + 10%, the dearer ones with breakfast or free cancellation) · **Hostelworld $43.89** ($19.95 a night in the 15-bed dorm, $21 in the 9-bed, + 10% tax paid at the hostel). ✅ 10 Dec 2026, both channels, for Carnaval Sunday and Monday; it was $37–38 for the earlier plan's dates, so there's hardly a holiday premium.
 - **Reviews:** Booking **8.9 (1,048; 4.3% below 7)**, location **9.7**; Hostelworld **95 (993)**, location 99, and none of the newest 50 below 70; Google 4.6 (705).
 - **Where:** on the main street ("Calle Principal, next to Melo"), 🚶 5 min from the market bus stop; the Cara Iguana loop starts at the door.
 - **Checks:**
@@ -94,12 +90,12 @@ Live-checked for Days 36 → 38 (Dec 2026). **Rule (user): Booking location ≥ 
   - **Bad reviews:** the 15-bed dorm is big and the top bunk is high ("14 beds, 3 bunks on top of each other", Feb 2026); cold showers and no AC in some reviews (El Valle is cool at night); one 2026 review called the private rooms' bathrooms dirty. Book the 9-bed dorm if it's free.
 
 ### Backup: Mejor-Club
-- Bed in its one 10–12-bed mixed dorm, **$14 a night on Hostelworld** (✅ Dec 2026; cash on arrival, free cancellation until 1 day before).
+- Bed in its one 10–12-bed mixed dorm, **$17 a night on Hostelworld** (✅ 10 Dec 2026; cash on arrival, free cancellation until 1 day before).
 - A new eco-hostel with 17 reviews (Hostelworld **97**; location 88). It's at the corner of the India Dormida road, ≈ 1.5 km west of the market, with a kitchen, a garden and a small gym. Not on Booking, so the location score is Hostelworld's.
 
 ### Not picks
-- [Hostal La Casa de Juan](https://www.booking.com/hotel/pa/hostal-la-casa-de-juan.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD): mixed dorm $29 for 2 nights, but location ⚠️ 8.9 and 7.2 for cleanliness (Booking 7.8 from 472).
-- [Casa Hostal Bouvá](https://www.booking.com/hotel/pa/bouva.html?checkin=2027-01-14&checkout=2027-01-16&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD): a guesthouse with no dorm; budget double with breakfast $63, location ⚠️ 8.6.
+- [Hostal La Casa de Juan](https://www.booking.com/hotel/pa/hostal-la-casa-de-juan.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD): mixed dorm $29 + tax for 2 nights, but location ⚠️ 8.9 and 7.2 for cleanliness (Booking 7.8 from 472).
+- [Casa Hostal Bouvá](https://www.booking.com/hotel/pa/bouva.html?checkin=2027-02-07&checkout=2027-02-09&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD): a guesthouse with no dorm; budget double with breakfast ≈ $63 (earlier check), location ⚠️ 8.6.
 - "Panama Beach Lodge" shows up in Booking's El Valle search but is on the coast, 15 miles away.
 
 ## 🥾 Hikes and nature (free or cheap, all from the village)
@@ -129,19 +125,16 @@ Live-checked for Days 36 → 38 (Dec 2026). **Rule (user): Booking location ≥ 
 
 ## 💵 Good to know
 
-- **Cash:** one 24-hour ATM (Banco Nacional) that runs dry on busy weekends (PanamaSpot). Bring enough from Panama City for the 2 nights, the fees and the buses.
-- **Weather:** El Valle sits ≈ 600 m up, so it's cooler and wetter than the coast. January is dry season, but cloud and short showers on the rims are common; start hikes early.
+- **Cash:** one 24-hour ATM (Banco Nacional) that runs dry on busy weekends (PanamaSpot), and a Carnaval weekend is the busiest kind. Take enough cash in Boquete or David for the 2 nights, the fees and the buses.
+- **Weather:** dry season: rain on 6% of these days in the 10-year normals. The normals' 30/25 °C is a lowland grid point; El Valle sits ≈ 600 m up, so it's cooler (nights ≈ 17–19 °C ≈), and cloud on the rims is common. Start hikes early.
+- **🎭 Carnaval (Sat 6 – Tue 9 Feb 2027):** your two nights are Carnaval Sunday and Monday. The big parades are elsewhere (Las Tablas, Penonomé ≈), but city weekenders come up to the cool valley, so expect busier trails, fondas and buses (≈). On Tuesday the whole country drives back to Panama City: in 2026 the Interamericana ran with reversed lanes into the city from 10:00 to 18:00 on Carnaval Tuesday (Telemetro, TVN), so the ≈ 07:00 minibus is the one to catch.
 - **Earthquake aftermath:** a 9 Oct 2026 earthquake and later tremors (one on 3 Dec) caused landslides around the crater. The Cerro La Cruz road was reopened in November, but trails can close at short notice. Ask at the hostel or the kiosks before each hike.
 
-## 🚌 Leaving: El Valle → David → Boquete, Day 38
+## 🚌 Leaving: El Valle → Panama City, Day 22
 
-There's no direct bus; it's three or four local buses, ≈ 7–9 h door to door and ≈ $20 (Lost & Found hostel blog, Oct 2026; el-valle-panama.com; Wikivoyage). Leave early.
-
-1. **≈ 06:30 El Valle → the Interamericana:** any bus to San Carlos or Panama City from the main street (≈ 45 min down the hill). Get off at the **[Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction** on the highway.
-2. **West to David:** flag a westbound Panama City → David coach (TDP or Padafront; they pass at least hourly, ≈ 5–6 h, ≈ $15–18), or a bus to **Santiago de Veraguas** and change there for David (the route the Lost & Found blog describes). 🟡 Not confirmed whether the David coaches stop for passengers at Las Uvas or arrive full; Santiago is the safe change.
-3. **[David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → Boquete:** the Boquete bus, every 20–30 min, ≈ 45–60 min, $1.75–2.00. **Buy the Day 42 Tracopa ticket to San José** at its window in the same terminal (Local #3, Mon–Sat 07:00–15:00).
-- 🌸 Day 38 is the last weekend of Boquete's flower and coffee fair, so Chiriquí buses are busier than usual (≈).
-- **Fallback:** if the connections fail, sleep in David at [Penny House](https://www.booking.com/hotel/pa/penny-house-hostal-david.html?checkin=2027-01-16&checkout=2027-01-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (location 9.4) and take the Boquete bus in the morning.
+- **The minibus:** small air-conditioned buses signed "Panamá" (TUVASA, Transporte Unidos de El Valle) leave from the main street by the market for **[Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667)**, ≈ 2 h, ≈ $4.25–5 cash (Lost & Found hostel blog, Mar 2026; el-valle-panama.com; grantnt.com for the operator). On normal days they run about every 30 min; on a holiday like Carnaval Tuesday expect fewer (≈). **Take one at ≈ 07:00**, ahead of the Carnaval return traffic (from ≈ 10:00). The last direct one is ≈ 15:00–15:30 (PanamaSpot); after that, a local bus to Las Uvas or San Carlos and a passing coach.
+- **At Albrook:** keep your bag on your lap; it's the city's bag-snatching hotspot (PanamaSpot). The terminal joins the **Albrook** Metro station by a bridge. Buy a Metro card at the station machines (≈ $2 ≈; the airport trip tomorrow needs it too). On Carnaval Tuesday the Metro runs holiday hours, from 07:00 (elmetrodepanama.com).
+- **To the hostel:** Metro Line 1 to **[Iglesia del Carmen](https://www.google.com/maps?ftid=0x8faca8ef83cfcb39:0x67b1785745634491)**, then 🚶 16 min to [El Machico](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b) (details in the [Panama City guide](panama-city.md)).
 
 ---
 <sub>Photos: Google Maps contributors (Cerro Cara Iguana ×2, Bodhi El Valle, El Valle Market, Chorro El Macho, Cerro Gaital).</sub>

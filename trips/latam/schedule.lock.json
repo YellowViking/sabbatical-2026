@@ -1,71 +1,66 @@
 {
- "start": "2026-12-10",
- "trip_day_1": "2026-12-10",
+ "start": "2027-01-19",
+ "trip_day_1": "2027-01-19",
  "stays": [
   {
-   "id": "santiago",
-   "guide": "santiago",
-   "nights": 3
-  },
-  {
-   "id": "valparaiso",
-   "guide": "valparaiso",
-   "nights": 3
-  },
-  {
-   "id": "santiago-2",
-   "guide": "santiago",
-   "nights": 3,
-   "kind": "back in Santiago; the Cajón del Maipo as a day tour"
-  },
-  {
-   "id": "san-pedro",
-   "guide": "san-pedro-de-atacama",
-   "nights": 3,
-   "kind": "✈ JetSMART Santiago → Calama on arrival, then the shuttle"
-  },
-  {
-   "id": "uyuni-tour",
-   "guide": "uyuni-jeep-tour",
-   "nights": 2
-  },
-  {
-   "id": "potosi",
-   "guide": "potosi",
+   "id": "leon",
+   "guide": "leon",
    "nights": 2,
-   "label": "Christmas"
+   "kind": "✈ Seattle → Miami → Managua (Alaska award, AA flights) lands 13:03; on to León the same afternoon"
   },
   {
-   "id": "sucre",
-   "guide": "sucre",
-   "nights": 4
+   "id": "granada",
+   "guide": "granada",
+   "nights": 3,
+   "kind": "🚐 León → Granada on arrival"
   },
   {
-   "id": "la-paz",
-   "guide": "la-paz",
+   "id": "ometepe",
+   "guide": "ometepe",
+   "nights": 3,
+   "kind": "🚌 Granada → Rivas, ferry San Jorge → Moyogalpa on arrival"
+  },
+  {
+   "id": "monteverde",
+   "guide": "monteverde",
+   "nights": 3,
+   "kind": "🛂 ferry back, Peñas Blancas border into Costa Rica, then up to Santa Elena on arrival"
+  },
+  {
+   "id": "la-fortuna",
+   "guide": "la-fortuna",
+   "nights": 3,
+   "kind": "jeep-boat-jeep from Monteverde on arrival"
+  },
+  {
+   "id": "san-jose",
+   "guide": "la-fortuna",
+   "nights": 1,
+   "kind": "🚌 La Fortuna → San José on arrival"
+  },
+  {
+   "id": "boquete",
+   "guide": "boquete",
    "nights": 4,
-   "label": "New Year",
-   "kind": "✈ BoA Sucre → La Paz on arrival"
+   "kind": "🚌 Tracopa San José → David, then the Boquete bus, on arrival"
   },
   {
-   "id": "isla-del-sol",
-   "guide": "copacabana-isla-del-sol",
-   "nights": 1
+   "id": "el-valle",
+   "guide": "el-valle-de-anton",
+   "nights": 2,
+   "kind": "🚌 bus Boquete → David → El Valle on arrival"
   },
   {
-   "id": "copacabana",
-   "guide": "copacabana-isla-del-sol",
-   "nights": 1
-  },
-  {
-   "id": "puno",
-   "guide": "puno",
-   "nights": 1
+   "id": "panama-city",
+   "guide": "panama-city",
+   "nights": 1,
+   "kind": "🚌 El Valle → Albrook bus on arrival"
   },
   {
    "id": "arequipa",
    "guide": "arequipa",
-   "nights": 2
+   "nights": 2,
+   "kind": "✈ Panama City → Lima → Arequipa on arrival"
   },
   {
    "id": "chivay",
@@ -86,77 +81,76 @@
    "kind": "spare days: blockade buffer"
   },
   {
-   "id": "panama-city",
-   "guide": "panama-city",
+   "id": "puno",
+   "guide": "puno",
    "nights": 1,
-   "kind": "✈ Arequipa → Lima → Panama City on arrival"
+   "kind": "🚌 Arequipa → Puno on arrival"
   },
   {
-   "id": "el-valle",
-   "guide": "el-valle-de-anton",
-   "nights": 2,
-   "kind": "🚌 Albrook → El Valle bus on arrival"
+   "id": "copacabana",
+   "guide": "copacabana-isla-del-sol",
+   "nights": 1,
+   "kind": "🚌 Puno → Copacabana across the border on arrival"
   },
   {
-   "id": "boquete",
-   "guide": "boquete",
+   "id": "isla-del-sol",
+   "guide": "copacabana-isla-del-sol",
+   "nights": 1,
+   "kind": "⛴ boat Copacabana → Isla del Sol on arrival"
+  },
+  {
+   "id": "la-paz",
+   "guide": "la-paz",
    "nights": 4,
-   "kind": "🚌 bus El Valle → David → Boquete on arrival"
+   "kind": "⛴ boat back to Copacabana, then the bus to La Paz on arrival"
   },
   {
-   "id": "san-jose",
-   "guide": "la-fortuna",
-   "nights": 1,
-   "kind": "Tracopa David → San José on arrival"
-  },
-  {
-   "id": "la-fortuna",
-   "guide": "la-fortuna",
-   "nights": 3
-  },
-  {
-   "id": "monteverde",
-   "guide": "monteverde",
+   "id": "sucre",
+   "guide": "sucre",
    "nights": 3,
-   "kind": "jeep-boat-jeep from La Fortuna on arrival"
+   "kind": "✈ BoA La Paz → Sucre on arrival"
   },
   {
-   "id": "ometepe",
-   "guide": "ometepe",
-   "nights": 3
-  },
-  {
-   "id": "granada",
-   "guide": "granada",
-   "nights": 3
-  },
-  {
-   "id": "leon",
-   "guide": "leon",
+   "id": "potosi",
+   "guide": "potosi",
    "nights": 2,
-   "kind": "the 03:30 shuttle to Antigua on the last morning"
+   "kind": "🚌 Sucre → Potosí on arrival"
   },
   {
-   "id": "antigua",
-   "guide": "acatenango",
-   "nights": 3
-  },
-  {
-   "id": "acatenango",
-   "guide": "acatenango",
+   "id": "uyuni",
+   "guide": "uyuni-jeep-tour",
    "nights": 1,
-   "kind": "volcano overnight"
+   "kind": "🚌 Potosí → Uyuni on arrival; the jeep tours leave the next morning"
   },
   {
-   "id": "atitlan",
-   "guide": "lake-atitlan",
-   "nights": 4
+   "id": "uyuni-tour",
+   "guide": "uyuni-jeep-tour",
+   "nights": 2,
+   "kind": "3-day tour Uyuni → San Pedro de Atacama (2 nights in the tour's lodges)"
   },
   {
-   "id": "red-eye",
-   "guide": "lake-atitlan",
-   "nights": 1,
-   "kind": "shuttle to Guatemala City airport, 02:26 flight home"
+   "id": "san-pedro",
+   "guide": "san-pedro-de-atacama",
+   "nights": 3,
+   "kind": "🛂 the tour drops you at the Chilean border; transfer to San Pedro on arrival"
+  },
+  {
+   "id": "santiago",
+   "guide": "santiago",
+   "nights": 3,
+   "kind": "✈ Calama → Santiago on arrival"
+  },
+  {
+   "id": "valparaiso",
+   "guide": "valparaiso",
+   "nights": 3,
+   "kind": "🚌 Santiago → Valparaíso on arrival"
+  },
+  {
+   "id": "santiago-2",
+   "guide": "santiago",
+   "nights": 3,
+   "kind": "back in Santiago; the Cajón del Maipo as a day tour; ✈ home on the last day"
   }
  ]
 }

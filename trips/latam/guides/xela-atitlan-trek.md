@@ -1,5 +1,7 @@
 # 🇬🇹 Xela + the trek to Lake Atitlán
 
+> ⚠️ **Not on the route (Guatemala dropped 10 Dec 2026).** It was an optional extra to route M; with Guatemala out of the plan, it would need its own trip. Day numbers are from route M (see [alternatives](../alternatives.md)).
+
 Part of the [LatAm itinerary](../itinerary.md) · ← [Antigua (Acatenango)](acatenango.md) · [Lake Atitlán](lake-atitlan.md) →
 
 > **Stop 30 · Day 81 → 85 · 4 nights (2 in Xela, 2 village homestays on the trek)**<br>

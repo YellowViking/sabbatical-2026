@@ -1,38 +1,44 @@
-# Southern Peru + Panama: region notes
+# Panama + southern Peru: region notes
 
-Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequipa](arequipa.md) · [Colca Canyon](colca-canyon.md) · [Panama City](panama-city.md) · [El Valle de Antón](el-valle-de-anton.md) · [Boquete](boquete.md)
+Part of the [LatAm itinerary](../itinerary.md). Stops: [Boquete](boquete.md) · [El Valle de Antón](el-valle-de-anton.md) · [Panama City](panama-city.md) · [Arequipa](arequipa.md) · [Colca Canyon](colca-canyon.md) · [Puno](puno.md)
 
-<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
+<sub>Prices last checked: 10 Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
-**5. Southern Peru and Panama: stops 9–14 (Day 27 → 42)**
+**Panama, then southern Peru: stops 6–11 (Day 16 → 31)**
 
-*Checked Dec 2026 (earlier ones Nov 2026). Prices are USD totals for the stay unless marked.*
+*Checked 10 Dec 2026 (earlier ones Nov 2026). Prices are USD totals for the stay unless marked.*
 - *✅ = verified on the operator's or authority's own site; ≈ = estimate or secondary source (AI Mode, aggregators, LP).*
-- *Bed prices are live for the exact dates and 1 adult. Booking figures come from the property's room table (stay total, signed-in Genius). Hostelworld figures are its API's average nightly price × nights; Hostelworld adds a small booking fee at checkout. Agoda figures are the signed-in city-search totals.*
+- *Bed prices are live for the exact dates and 1 adult. Booking figures come from the property's room table (stay total, signed-in Genius; Panama's are before the 10% hotel tax). Hostelworld figures are its API's average nightly price × nights; Hostelworld adds a small booking fee at checkout. Agoda figures are the signed-in city-search totals, with tax.*
 - *"Below 7" = the share of all Booking reviews scored under 7, read from Booking's own review-score filter.*
 
 | # | Stop | Nights | Bed pick (total, channel) | Backup | Key transport |
 |---|---|---|---|---|---|
-| 9 | Puno | Day 27 → 28 (1) | Kantaya Hostel dorm **$10.50** (Hostelworld) | Iguana $10.35 (Hostelworld) · Urpi Wasi $9 (Booking) | Trans Titicaca from Copacabana 13:30, $10 ✅ |
-| 🚌 | Puno → Arequipa | Day 28 | | | Cruz del Sur 14:45 → ≈ 21:30, S/75 ✅ |
-| 10 | Arequipa | Day 28 → 30 + Day 32 → 35 (5) | Lonko Hostel dorm **$73 for all 7 nights**, kept through the trek (Booking) | Way Kap $83 · Econunay $64 (Hostelworld) | Taxi from the terminal, S/10–15 |
-| 11 | Colca | Day 30 → 32 (2) | 3-day guided trek from Arequipa, **from $125** with beds and most meals (GetYourGuide) | 2-day tour from $50 · DIY: Paraíso Las Palmeras, Sangalle, $32 a night | 03:00 pickup at the hostel |
-| ✈ | AQP → LIM → PTY | Day 35 | Sky 06:50 + Copa CM760 13:20 → 17:08, from **$65 + $288** (two tickets) | Copa on United miles, 17,500 + $31.49 | Google Flights calendar |
-| 12 | Panama City | Day 35 → 36 (1) | El Machico dorm **$23.10** with tax (Booking) | Bodhi Panama City $25.30 (Booking) | Metro L2 from the airport, $0.85 ✅ |
-| 13 | El Valle de Antón | Day 36 → 38 (2) | Bodhi El Valle dorm **$36.96** with tax (Hostelworld; $37.40 Booking) | Mejor-Club $28 (Hostelworld) | El Valle minibus from Albrook, ≈ 2 h, ≈ $4.25–5 ≈ |
-| 14 | Boquete | Day 38 → 42 (4) | ONDA Boquete dorm **$136** (Agoda; $143 Booking) | Bambuda Castle $196 (Booking) | Local buses El Valle → David (≈ 6–8 h, ≈ $17–20 ≈), then the Boquete bus |
-| → | to San José | Day 42 | | | Tracopa direct from David 08:30 → ≈ 16:25, $21 ✅ |
+| → | from San José | Day 16 | | | Tracopa direct 07:30 → Paso Canoas → David ≈ 15:30 Costa Rica time (≈ 16:30 in Panama), $21 ✅, then the Boquete bus ($1.75–2) |
+| 6 | Boquete | Day 16 → 20 (4) | ONDA Boquete dorm **$141** with tax (Agoda; $162 + tax Booking) | Doña Cata $56 + tax (Booking) · Bambuda Castle $163 + tax (Booking) | |
+| 🚌 | Boquete → El Valle | Day 20 (Carnaval Sunday) | | | Boquete bus 06:30 → David, a Panama City coach to the Las Uvas junction, the El Valle minibus; ≈ 7–8 h, ≈ $20–25 ≈ |
+| 7 | El Valle de Antón | Day 20 → 22 (2) | Bodhi El Valle dorm **$40.70** with tax (Booking) | Mejor-Club $34 (Hostelworld) | |
+| 🚌 | El Valle → Panama City | Day 22 (Carnaval Tuesday) | | | El Valle minibus ≈ 07:00 → Albrook ≈ 09:00, ≈ $4.25–5 ≈; Metro Line 1 |
+| 8 | Panama City | Day 22 → 23 (1) | El Machico dorm **$20.90** with tax (Booking) | Bodhi Panama City $19.80 (Booking; ⚠️ location 9.0) | |
+| ✈ | PTY → LIM → AQP | Day 23 (Ash Wednesday) | | | Metro from 05:00 to Tocumen; **Copa CM761 08:43 → 12:25 + LATAM LA2330 16:05 → 17:35**, two tickets, **$261 + $82** ✅ |
+| 9 | Arequipa | Day 23 → 25 + Day 27 → 30 (5) | Lonko Hostel dorm **$73 for all 7 nights**, kept through the trek (Booking) | Way Kap $84 (Booking) · Econunay $55 (Agoda/Booking; ⚠️ location 9.1) | Combi from the avenue outside the airport ≈; taxi desk as the fallback |
+| 10 | Colca | Day 25 → 27 (2) | 3-day guided trek from Arequipa, **from $125** with beds and most meals (GetYourGuide, listed for Day 25 ✅) | 2-day tour from $50 · DIY: Paraíso Las Palmeras, Sangalle, $32 a night | 03:00 pickup at the hostel |
+| 🚌 | Arequipa → Puno | Day 30 | | | **Transzela 09:30 → 15:30, $21** ✅ (backup Cruz del Sur 14:00 → 21:00, S/65 ✅) |
+| 11 | Puno | Day 30 → 31 (1) | Milagros Inn single, private bath, **$14** (Booking) | Casa de Primo $20 · Urpi Wasi dorm $9 (Booking) | |
+| → | to Copacabana | Day 31 | | | **Trans Titicaca 06:30 → ≈ 11:30** (Bolivian time ≈), $13 ✅ (Transzela $15) |
 
 ## Region-wide warnings (read first)
 
-- **Yellow-fever card.** Panama requires a yellow-fever certificate from travellers ≥1 year arriving from risk countries; Peru (and Bolivia, Brazil, Paraguay) are on the list (CDC destination page, updated Apr 2025). Costa Rica requires it too for people coming from Brazil, Peru, Bolivia, Argentina, Colombia, Ecuador and others (CDC; Tica Bus's migration page repeats it). The vaccine must be ≥10 days old. Carry the card on the Day 35 flight to Panama **and** at Paso Canoas on Day 42.
-- **Boquete's flower and coffee fair** ends with its last weekend on Days 38–39: book the Boquete bed early. Panama's Carnaval (Days 59–62) comes long after you've left.
-- **Time zones:** Bolivia UTC−4 → Peru UTC−5 (gain 1 h at Kasani); Peru and Panama are both UTC−5; Costa Rica is UTC−6 (gain 1 h at Paso Canoas).
+- **🎭 Panama's Carnaval, Sat 6 – Tue 9 Feb 2027 (Days 19–22).** The cities empty from Friday (Day 18). It covers Boquete's last nights, the Day 20 ride to El Valle (Carnaval Sunday), the El Valle nights and the Day 22 bus into Panama City on Carnaval Tuesday, when everyone drives back: in 2026 the Interamericana ran with reversed lanes into the city 10:00–18:00 that day (Telemetro, TVN), so take the ≈ 07:00 minibus. Beds were still free at normal prices on 10 Dec. Panama City's own Carnaval was on the Cinta Costera in 2026 (water-truck *culecos* by day, concerts at night).
+- **Yellow-fever card:** not needed to enter Panama from Costa Rica, nor Peru (≈); **Bolivia asks for it on Day 31** (see the [itinerary](../itinerary.md)'s entry-paperwork row). The vaccine must be ≥ 10 days old.
+- **Time zones:** Costa Rica UTC−6 → Panama UTC−5 (clocks go forward 1 h at Paso Canoas on Day 16); Panama and Peru are both UTC−5; Peru → Bolivia UTC−4 (forward 1 h at Kasani on Day 31).
+- **Altitude, step by step:** sea level (Panama, Day 22) → Arequipa 2,335 m (Day 23) → the Colca's Patapampa pass ≈ 4,900 m and Chivay 3,600 m (Day 25) → back to Arequipa → Puno 3,830 m (Day 30) → Bolivia. The two easy Arequipa days before Colca are the acclimatisation.
+- **The Andean rainy season is at its peak:** rain on 49% of the Arequipa days in the 10-year normals, ≈ 70% in the Colca and 66% in Puno (23% heavy). Storms build in the afternoon; plan hikes and viewpoints for the morning.
+- **Fiesta de la Candelaria** fills Puno in early February (Cruz del Sur's Arequipa → Puno fare was S/100 on its main days); it's over by Day 30, when the fare is back to S/65 and Hostelworld lists 12 places with beds.
 
 ## Peru: tips from Lonely Planet (LP, *South America on a Shoestring*)
 
 - **Season:** Dec–Feb is the rainy season in the highlands (Puno, Colca) and high season on the coast (option C).
-  - From January to April, LP warns that highland bus times can double, with landslide delays. Keep slack between Colca and any flight.
+  - From January to April, LP warns that highland bus times can double, with landslide delays. The spare Arequipa days (24, 28, 29) are the slack around Colca.
 - **Safety:**
   - ⚠️ **Puno's hill lookouts** (Kuntur Wasi and Huajsapata): LP advises against them because of robberies, and a Jul 2026 local report says it's still a problem. Go by day only; see the [Puno guide](puno.md).
   - **Taxis are unmetered.** Agree the fare first; a short ride is ≈ S/3–5. Avoid street-hailed "pirate" taxis, which LP links to crimes against passengers, especially in **Arequipa**. Use taxis called by the hostel or the ranks inside terminals.
@@ -52,22 +58,19 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Puno](puno.md) · [Arequ
   - SIM cards cost ≈ S/15 in cities (LP).
   - Don't carry coca leaves across a border.
 
-## Open issues: Peru + Panama
+## Open issues: Panama + southern Peru
 
-1. **Yellow-fever card.** Panama (arrival from Peru) and Costa Rica (arrival with Peru in recent travel) both list it as an entry requirement. Confirm you have a valid ICVP before booking the Copa ticket.
-2. **Onward-travel proof.** Panama and Costa Rica each want a ticket out of *their* country. The flight home from Guatemala City covers neither directly.
-   - Plan: buy a **Tica Bus San José → Managua ($33)** before Day 42 for Costa Rica.
-   - For Copa check-in in Lima, carry the flight-home itinerary plus that bus ticket.
-   - Tica Bus's refund/change policy isn't checked.
+1. **Onward-travel proof.** Panama wants a ticket out of Panama at Paso Canoas (Day 16): buy the **Day 23 Copa flight to Lima** before then. Copa may ask at check-in for proof you'll leave Peru: carry the Day 31 Puno → Copacabana bus ticket or the flight home.
+2. **Day 23 is two separate tickets.** CM761 lands in Lima 12:25 and LA2330 leaves 16:05: a 3 h 40 min self-transfer, including Peruvian immigration and a fresh check-in. If Copa is late, LATAM's LA2117 18:40 and LA2319 19:50 are the same-day fallbacks (≈ $72–85 more). LATAM's Basic fare is a personal item only (Light +$40); Copa's basic-fare bag rules aren't checked. Sky's cheaper 14:30 flight ($66) leaves only 2 h 05 min after Copa lands, under the 3 h minimum for separate tickets, so it isn't the pick.
 3. **Volcán Barú access.** The summit road at "La Nevera" was closed by a landslide in Jul 2026, and I found no reopening notice. Re-check MiAmbiente the week before. The foreigner fee is $5 or $7 (online portal vs the 2022 resolution); not confirmed.
-4. **The Colca trek** is booked through GetYourGuide with an Arequipa agency (Baby Lama, 4.9 from only 10 reviews); its date filter doesn't confirm seats, so confirm with the agency before paying. Pickups are ≈ 03:00. Rain can make the switchbacks muddy and slides can close the road; the 2-day tour (from $50) is the fallback.
-5. **Condors** in January aren't guaranteed (low season); LP goes further and says they're unlikely at all in Jan–Feb.
-6. **Copacabana → Puno:** Titicaca Bolivia's 13:30/$10 is from their own page, but booking is by WhatsApp form, and it's unclear whether the arrival time is Bolivian or Peruvian.
-7. **Flights not booked.** Sky's cheapest fare is personal-item only, and Copa's basic bag rules aren't checked. The Day 35 prices are Google Flights calendar lows (Dec 2026); the individual flights weren't re-read.
-8. **Boquete is the sold-out risk (the fair's last weekend, Days 38–39).** ONDA was at its normal price ($136 on Agoda), but Doña Cata and Casa Pedro were already sold out. Book soon; Penny House in David ($60) is the overflow.
-9. **El Valle → David by local bus (Day 38).** No operator publishes these timetables; times and fares are from travel blogs and Wikivoyage. Unconfirmed: whether the Panama City → David coaches stop at the Las Uvas junction or pass full. Santiago de Veraguas is the safe change. **El Valle's trails:** La India Dormida has been closed since the 9 Oct 2026 earthquake; ask at the kiosks before each hike.
-10. **Panama City:** Parque Metropolitano's Cerro Cedro viewpoint and Mono Tití road are closed (notice of Nov 2026); check before going. The Miraflores ship-transit windows change daily.
-11. **Small-print unknowns:**
-    - The Panama exit procedure at Paso Canoas (no fee found).
-    - The Metro card fee.
-12. **Not checked at all:** Google Maps seller prices came back empty for all the properties (the placeupdate template returned no sellers for Jan–Feb 2027), so the cross-channel index is from Hostelworld + Booking + Agoda only. Expedia, Hotels.com and Trip.com weren't checked.
+4. **Boquete → El Valle on Carnaval Sunday (Day 20).** No operator on this road publishes timetables or sells online; times and fares are from travel blogs, Wikivoyage and Rome2Rio. Unconfirmed: whether a David → Panama City coach drops you at the Las Uvas junction (it should; you may pay the full fare) and how full they are on Carnaval Sunday. Santiago de Veraguas is the safe change. **El Valle's trails:** La India Dormida has been closed since the 9 Oct 2026 earthquake; ask at the kiosks before each hike.
+5. **The Colca trek** is booked through GetYourGuide with an Arequipa agency (Baby Lama, 4.9 from only 10 reviews); its date filter showed it for Day 25 but doesn't confirm seats, so confirm with the agency before paying. Pickups are ≈ 03:00. Rain can make the switchbacks muddy and slides can close the road; the 2-day tour (from $50) and the spare Arequipa days are the fallback. Tangol's $60 2-day trek wasn't in the date-filtered list.
+6. **Condors** in February aren't guaranteed (low season); LP says they're unlikely at all in Jan–Feb.
+7. **Puno's hostels aren't on sale yet.** Booking had no hostel in Puno for Day 30, and Kantaya/Iguana's Hostelworld calendars ran only to late January on 10 Dec. Milagros Inn's $14 private room can be booked now; re-check Kantaya in January.
+8. **Tracopa's arrival time.** Tracopa's own estimated stop times put David at ≈ 15:30 (likely Costa Rica time, so ≈ 16:30 in Panama); BuscoBus lists ≈ 14:30. Either way the Boquete buses run until ≈ 22:00 (a lead), and Penny House in David ($15) is the overflow.
+9. **Panama City:** Parque Metropolitano's Cerro Cedro viewpoint and Mono Tití road are closed (notice of Nov 2026); check before going. The Miraflores ship-transit windows change daily, and Carnaval Tuesday runs holiday bus and Metro hours.
+10. **Small-print unknowns:**
+    - Costa Rica's land exit tax at Paso Canoas (≈ $8–9) and whether Tracopa's fare includes it.
+    - The Metro card fee in Panama City.
+    - Where in Arequipa the airport combis stop, and which of the two terminals Transzela uses.
+11. **Not checked at all:** Google Maps seller prices came back empty for all the properties (the placeupdate template returned no sellers for Jan–Feb 2027), so the cross-channel index is from Hostelworld + Booking + Agoda only. Expedia, Hotels.com and Trip.com weren't checked.
