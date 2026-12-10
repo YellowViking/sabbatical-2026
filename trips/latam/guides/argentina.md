@@ -4,15 +4,15 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Uspallata + Aconcagua](u
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
-**3. Argentina: Uspallata → Las Vegas / Potrerillos → night bus Mendoza → Tucumán → Cafayate → Salta → Quebrada de Humahuaca (stops 4–8, Day 10 → 30)**
+**3. Argentina: Uspallata → Las Vegas / Potrerillos → night bus Mendoza → Tucumán → Cafayate → Salta → Quebrada de Humahuaca (stops 4–8, Day 13 → 33)**
 
 **Route:**
-- **[Uspallata + Aconcagua](uspallata-aconcagua.md), Day 10 → 13 (3 nights):** over the Andes by bus from Santiago; the Aconcagua day trek to Confluencia on Day 12.
-- **[Las Vegas / Potrerillos](potrerillos.md), Day 13 → 17 (4 nights):** 🎄 Christmas Eve (Day 15) and Christmas Day (Day 16) in a cabin at 1,860 m. Then the night bus Mendoza 16:00 → Tucumán 06:40 (Day 17 → 18).
-- **[Cafayate](cafayate.md), Day 18 → 21 (3 nights):** the Quebrada de las Conchas hike and the Río Colorado falls, with a rain buffer.
-- **[Salta](salta.md), Day 21 → 24 (3 nights):** 🎆 New Year's Eve (Day 22) and New Year's Day (Day 23).
-- **[Quebrada de Humahuaca](quebrada-de-humahuaca.md), Day 24 → 30 (6 nights):** Tilcara 3, Iruya 2, Purmamarca 1; the extra nights are January rain buffers.
-- **Day 30:** Andesmar over Paso de Jama to [San Pedro de Atacama](san-pedro-de-atacama.md) in Chile.
+- **[Uspallata + Aconcagua](uspallata-aconcagua.md), Day 13 → 16 (3 nights):** over the Andes by bus from Santiago; the Aconcagua day trek to Confluencia on Day 15.
+- **[Las Vegas / Potrerillos](potrerillos.md), Day 16 → 20 (4 nights):** 🎄 Christmas Eve (Day 18) and Christmas Day (Day 19) in a cabin at 1,860 m. Then the night bus Mendoza 16:00 → Tucumán 06:40 (Day 20 → 21).
+- **[Cafayate](cafayate.md), Day 21 → 24 (3 nights):** the Quebrada de las Conchas hike and the Río Colorado falls, with a rain buffer.
+- **[Salta](salta.md), Day 24 → 27 (3 nights):** 🎆 New Year's Eve (Day 25) and New Year's Day (Day 26).
+- **[Quebrada de Humahuaca](quebrada-de-humahuaca.md), Day 27 → 33 (6 nights):** Tilcara 3, Iruya 2, Purmamarca 1; the extra nights are January rain buffers.
+- **Day 33:** Andesmar over Paso de Jama to [San Pedro de Atacama](san-pedro-de-atacama.md) in Chile.
 
 **Exchange rate used:** USD at **ARS 1,650 = US$1**, between the official rate (1,615) and MEP (1,695) (dolarapi.com). A foreign Visa/Mastercard is charged near the MEP rate, so card prices land a little under these USD figures. Plataforma10 shows its own USD at ≈1,592.
 
@@ -28,20 +28,20 @@ Part of the [LatAm itinerary](../itinerary.md). Stops: [Uspallata + Aconcagua](u
 
 | Day | Leg | Operator | Dep → arr | Price | Source |
 |---|---|---|---|---|---|
-| Day 10 | Santiago → Uspallata over Paso Cristo Redentor | Andesmar, or CATA | 10:00 → 16:30; CATA 09:30 → 15:55 | ARS 55,000 ≈ $33; CATA ARS 60,000 ≈ $36 | ✅ Plataforma10 (see the [Uspallata guide](uspallata-aconcagua.md)) |
-| Day 12 | Uspallata → Puente del Inca (Aconcagua) and back | Andesmar | 08:08 → 09:30; back 20:00 → 21:22 | ARS 12,200 ≈ $7.40 each way | Plataforma10 |
-| Day 13 | Uspallata → Potrerillos → Las Vegas | Andesmar | 08:00 → 09:08; 09:47 → 10:37 | ARS 12,200 + 4,200 ≈ $10 | Plataforma10 (see the [Las Vegas guide](potrerillos.md)) |
-| Day 17 | Las Vegas → Mendoza | Andesmar | 10:50 → 12:35 | ARS 10,100 ≈ $6 | Plataforma10 |
-| Day 17 → 18 | Mendoza → Tucumán, overnight | Autotransportes San Juan | 16:00 → 06:40 | ARS 137,000 ≈ $83 semicama (cama ejecutivo 158,000 ≈ $96) | ✅ Plataforma10 |
-| Day 18 | Tucumán → Cafayate via Tafí del Valle and the Infiernillo pass | Aconquija | 10:00 → 16:20 (also 06:00, 14:00, 19:00) | ARS 44,000 ≈ $27 | ✅ Plataforma10 (see the [Las Vegas guide](potrerillos.md)) |
-| Day 19 | Cafayate → Quebrada de las Conchas trailhead, and back | Flecha Bus | out 08:30; back ≈ 14:20 (the 11:00 from Salta) | part of the ARS 29,000 Salta fare | ✅ flechabus.com.ar |
-| Day 21 | Cafayate → Salta through the Quebrada de las Conchas | Flecha Bus | **11:30 → 15:20** (also 04:10, 08:30, 16:00, 19:45) | ARS 29,000 ≈ $18 | ✅ **flechabus.com.ar** (not on Plataforma10) |
-| Day 24 | Salta → San Salvador de Jujuy | 20 de Junio or Balut | 08:05 → 10:00; Balut 09:30 → 11:45 | ARS 20,000 ≈ $12; Balut ARS 18,000 ≈ $11 | ✅ Plataforma10 |
-| Day 24 | Jujuy → Tilcara | Evelia / Balut, about every 30–60 min | e.g. 10:30 → 12:10, 11:30 → 13:15 | ARS 9,000–9,500 ≈ $6 | Plataforma10 *(Dec timetable)* |
-| Day 25 | Tilcara ↔ Humahuaca (Hornocal 4x4) | Evelia / Balut | 07:15 → 08:00; back e.g. 12:30, 14:15, 15:10 | ARS 4,500 ≈ $3 each way | Plataforma10 *(Dec timetable)* |
-| Day 27 | Tilcara → Humahuaca → **Iruya** | Evelia, then Transporte Iruya | 07:15 → 08:00; 08:20 → ≈ 11:20 on a gravel road | ARS 4,500 + ARS 9,500 ≈ $9 | Iruya times and fares are leads (Dec 2026); confirm at the Humahuaca terminal |
-| Day 29 | Iruya → Humahuaca → Purmamarca | Transporte Iruya, then Evelia / Balut | 06:00 → ≈ 09:00; 09:30 → 10:40 | ARS 9,500 + ARS 6,700 ≈ $10 | Iruya: leads; Purmamarca: Plataforma10 *(Dec timetable)* |
-| **Day 30** | **Purmamarca → San Pedro de Atacama** over Paso de Jama | **Andesmar** | **03:40 → 11:30** (7 h 50). From Jujuy 02:45 | **ARS 120,000** (semicama) ≈ **$73** | ✅ Plataforma10, 38 seats at the earlier check; it runs every day except Saturdays. Andesmar's shop calls the stop "Parador Purmamarca" |
+| Day 13 | Santiago → Uspallata over Paso Cristo Redentor | Andesmar, or CATA | 10:00 → 16:30; CATA 09:30 → 15:55 | ARS 55,000 ≈ $33; CATA ARS 60,000 ≈ $36 | ✅ Plataforma10 (see the [Uspallata guide](uspallata-aconcagua.md)) |
+| Day 15 | Uspallata → Puente del Inca (Aconcagua) and back | Andesmar | 08:08 → 09:30; back 20:00 → 21:22 | ARS 12,200 ≈ $7.40 each way | Plataforma10 |
+| Day 16 | Uspallata → Potrerillos → Las Vegas | Andesmar | 08:00 → 09:08; 09:47 → 10:37 | ARS 12,200 + 4,200 ≈ $10 | Plataforma10 (see the [Las Vegas guide](potrerillos.md)) |
+| Day 20 | Las Vegas → Mendoza | Andesmar | 10:50 → 12:35 | ARS 10,100 ≈ $6 | Plataforma10 |
+| Day 20 → 21 | Mendoza → Tucumán, overnight | Autotransportes San Juan | 16:00 → 06:40 | ARS 137,000 ≈ $83 semicama (cama ejecutivo 158,000 ≈ $96) | ✅ Plataforma10 |
+| Day 21 | Tucumán → Cafayate via Tafí del Valle and the Infiernillo pass | Aconquija | 10:00 → 16:20 (also 06:00, 14:00, 19:00) | ARS 44,000 ≈ $27 | ✅ Plataforma10 (see the [Las Vegas guide](potrerillos.md)) |
+| Day 22 | Cafayate → Quebrada de las Conchas trailhead, and back | Flecha Bus | out 08:30; back ≈ 14:20 (the 11:00 from Salta) | part of the ARS 29,000 Salta fare | ✅ flechabus.com.ar |
+| Day 24 | Cafayate → Salta through the Quebrada de las Conchas | Flecha Bus | **11:30 → 15:20** (also 04:10, 08:30, 16:00, 19:45) | ARS 29,000 ≈ $18 | ✅ **flechabus.com.ar** (not on Plataforma10) |
+| Day 27 | Salta → San Salvador de Jujuy | 20 de Junio or Balut | 08:05 → 10:00; Balut 09:30 → 11:45 | ARS 20,000 ≈ $12; Balut ARS 18,000 ≈ $11 | ✅ Plataforma10 |
+| Day 27 | Jujuy → Tilcara | Evelia / Balut, about every 30–60 min | e.g. 10:30 → 12:10, 11:30 → 13:15 | ARS 9,000–9,500 ≈ $6 | Plataforma10 *(Dec timetable)* |
+| Day 28 | Tilcara ↔ Humahuaca (Hornocal 4x4) | Evelia / Balut | 07:15 → 08:00; back e.g. 12:30, 14:15, 15:10 | ARS 4,500 ≈ $3 each way | Plataforma10 *(Dec timetable)* |
+| Day 30 | Tilcara → Humahuaca → **Iruya** | Evelia, then Transporte Iruya | 07:15 → 08:00; 08:20 → ≈ 11:20 on a gravel road | ARS 4,500 + ARS 9,500 ≈ $9 | Iruya times and fares are leads (Dec 2026); confirm at the Humahuaca terminal |
+| Day 32 | Iruya → Humahuaca → Purmamarca | Transporte Iruya, then Evelia / Balut | 06:00 → ≈ 09:00; 09:30 → 10:40 | ARS 9,500 + ARS 6,700 ≈ $10 | Iruya: leads; Purmamarca: Plataforma10 *(Dec timetable)* |
+| **Day 33** | **Purmamarca → San Pedro de Atacama** over Paso de Jama | **Andesmar** | **03:40 → 11:30** (7 h 50). From Jujuy 02:45 | **ARS 120,000** (semicama) ≈ **$73** | ✅ Plataforma10, 38 seats at the earlier check; it runs every day except Saturdays. Andesmar's shop calls the stop "Parador Purmamarca" |
 
 **Plan B for the night bus:** Mendoza → Salta (≈ 18 h 25, ≈ $108; check times), then Flecha to Cafayate; see the [Cafayate guide](cafayate.md).
 
@@ -85,12 +85,12 @@ Only for the [Colonia](colonia.md) / [Córdoba](cordoba.md) alternatives; the fe
 
 1. **Bus timetables not yet on sale for January** (re-check 2–3 weeks before):
    - Evelia and Balut in the Quebrada; Transporte Iruya isn't on Plataforma10 at all (times and fares are leads).
-   - ✅ On sale and verified: Andesmar / CATA Santiago → Uspallata (Day 10), Autotransportes San Juan Mendoza → Tucumán (Day 17), Aconquija Tucumán → Cafayate (Day 18), Flecha Cafayate ↔ Salta, Salta → Jujuy (Day 24), **Andesmar Purmamarca → San Pedro (Day 30, ARS 120,000, 38 seats)**.
+   - ✅ On sale and verified: Andesmar / CATA Santiago → Uspallata (Day 13), Autotransportes San Juan Mendoza → Tucumán (Day 20), Aconquija Tucumán → Cafayate (Day 21), Flecha Cafayate ↔ Salta, Salta → Jujuy (Day 27), **Andesmar Purmamarca → San Pedro (Day 33, ARS 120,000, 38 seats)**.
 2. **Andesmar's boarding point in Purmamarca ("Parador Purmamarca") is not pinned down.** Leads say the RN52 roadside at the village entrance; confirm with Andesmar.
    - Andesmar's shop began serving a **captcha** after several checks, so I stopped querying it. The user's own browser will be fine for buying.
-   - **If Day 30 sells out:** the bus runs every day except Saturdays; take the nearest day it runs and add or drop a Quebrada night. Buy Day 30 early.
-3. **Holidays:** 🎄 Christmas in Las Vegas (Day 15–16: shops shut on Christmas Day and only one bus goes down) and 🎆 New Year in Salta (Day 22–23). Details in the [Las Vegas](potrerillos.md) and [Salta](salta.md) guides.
-4. **Tilcara:** Hospedaje Familiar (the earlier pick) and Elvalle2 are sold out for Day 24 → 27. The new pick is **Posada Suyay**, a single room, $78 for 3 nights (location 9.6); Casa Atelier ($106) is the backup.
+   - **If Day 33 sells out:** the bus runs every day except Saturdays; take the nearest day it runs and add or drop a Quebrada night. Buy Day 33 early.
+3. **Holidays:** 🎄 Christmas in Las Vegas (Day 18–19: shops shut on Christmas Day and only one bus goes down) and 🎆 New Year in Salta (Day 25–26). Details in the [Las Vegas](potrerillos.md) and [Salta](salta.md) guides.
+4. **Tilcara:** Hospedaje Familiar (the earlier pick) and Elvalle2 are sold out for Day 27 → 30. The new pick is **Posada Suyay**, a single room, $78 for 3 nights (location 9.6); Casa Atelier ($106) is the backup.
 5. **Curtains:** confirmed at Espacio Prana (Uspallata), Marilian and Casa Puka (Salta). Cafayate, Tilcara and Purmamarca have no passing dorm, so their picks are private rooms (Alelí, Posada Suyay, MiskyPacha); Las Vegas is a whole cabin (La Normita).
 6. **Purmamarca:** Giramundo, the only hostel, has no bed curtains (Nov 2026 review), 15% of reviews below 7 and late live music next door, so the pick is a MiskyPacha double with bathroom ($31), quieter before the 03:40 alarm.
 7. **The latest re-pricing covered Booking and Hostelworld only.** Agoda, the Google Maps sellers and the properties' own engines were not re-checked for the new dates.

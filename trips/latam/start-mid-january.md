@@ -5,6 +5,8 @@
 Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them.
 
 > **✅ Decided 10 Dec 2026: A without Guatemala.** The December award to Santiago is cancelled. schedule.json, the guides, the [itinerary](itinerary.md) and the [map](latam-route-draft.svg) now follow this order, with **Day 1 = Tue 19 Jan**: the Alaska award leaves Seattle on the evening of 18 Jan and lands in Managua at 13:03. 56 nights, home on Day 57 (16 Mar), a week before the China start.
+>
+> **Later the same day: +2 days.** A 3-night stop in **Liberia** (Rincón de la Vieja) now splits the Ometepe → Monteverde border day, and every stop after it moved 3 days later. The last Santiago stay drops to 2 nights because Alaska's award calendar has no 30k seats home on 19–21 Mar. **58 nights; home on Day 59 (Thu 18 Mar, AA940 at 23:15, in Seattle on the 19th).** The tables below are from before that change; the [itinerary](itinerary.md) and schedule.json are current.
 
 Every option is scored with Day 1 = the landing day, which this study took as 13 January (the cheapest Seattle → Guatemala City day that week). A start of 12 or 14 January changes the scores by less than 0.5 rain days.
 
@@ -143,7 +145,7 @@ Rain = share of days with ≥ 2 mm. Temperatures are average highs and lows.
 
 ## Length and the China start
 
-- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start.
+- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start. *Then Liberia was added: 58 nights, flying home on 18 March and in Seattle on the 19th, 4 days before the China start.*
 - **With Guatemala, 65 nights from a 13 January start brings you home on 19 March.** That leaves 4 days before the China draft starts on 23 March (branch `china-2027`).
 - **To get a week at home, drop the 3 spare Arequipa nights** (62 nights, home 16 March). In A, the 9 Chile nights at the end act as the buffer instead: a Bolivian blockade just shortens Santiago.
 - **Starting on 18–19 January saves 5,000 miles** (17,500 against 22,500), but brings you home on 24–25 March unless the trip is shortened.

@@ -14,21 +14,22 @@ Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 202
 |---|---|---|---|---|
 | Day 1 | **The Miami connection misses** | AA rebooks you on the next Miami → Managua flight; León loses its first afternoon (or a night, spent near Managua airport) | On the day | [León](guides/leon.md) |
 | Days 1 → 3 | **Cerro Negro with fewer than 4** | Bigfoot moves you to its afternoon sunset tour | The day before | [León](guides/leon.md) |
-| Day 9 | **The bus chain to Monteverde looks too tight** (ferry, Rivas, the Peñas Blancas border, then buses via Liberia) | A door-to-door shuttle from the San Jorge pier or Rivas, or a night in Liberia and Monteverde the next morning (one Monteverde night lost) | Day 6 | [Ometepe](guides/ometepe.md) · [Monteverde](guides/monteverde.md) |
-| Day 12 | **The jeep-boat-jeep doesn't fill** | It runs with 4 passengers (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
-| Days 12 → 15 | **La Fortuna under rain** | It's the wettest stop in Central America (rain on ≈ 3 days in 10, heavy on ≈ 1 in 6). Move a night to Monteverde, or to San José for the Poás or Irazú crater | Watch the forecast from Day 9 | [La Fortuna](guides/la-fortuna.md) |
-| Days 16 → 20 | **The Caribbean crossing** (not checked) | La Fortuna → Puerto Viejo → Sixaola → [Bocas del Toro](guides/bocas-del-toro.md) → Almirante → Boquete instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days. Both are Caribbean beach stops | Before Day 15 | [Bocas del Toro](guides/bocas-del-toro.md) |
-| Day 20 | 🎭 **Carnaval Sunday buses** (Boquete → David → El Valle) | Panama's buses fill over Carnaval weekend. Leave early; if a leg is full, a night at Penny House in David (location 9.4) and El Valle the next morning | Day 19 | [Boquete](guides/boquete.md) · [El Valle](guides/el-valle-de-anton.md) |
-| Days 20 → 22 | **San Blas instead of El Valle** (the old plan; tour only) | A 2-day tour from Panama City (4×4 + boat, ≈ $193 + $25 cash), with Panama City nights either side; no public transport, and the islands are busiest at Carnaval | Before Day 16 | [San Blas](guides/san-blas.md) |
-| Day 23 | **The Copa flight is late into Lima** | The two tickets are separate. Later LATAM flights to Arequipa leave at 18:40 and 19:50 (≈ $72–85); buy a new one if you miss yours | On the day | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
-| Days 23 → 30 | **Option C: Huacachina + Paracas**, overland from Lima | Fly only Panama City → Lima, then bus south: Paracas, the Huacachina oasis, Nazca, Arequipa. It uses the 3 spare Arequipa days (the guide's day numbers are from an earlier plan) | Before booking the Day 23 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
-| Days 25 → 27 | **The 2-day Colca tour instead of the 3-day trek** | From $50, with an extra night back in Arequipa. It's the wet season: rain can make the switchbacks muddy, and slides can close the road | A few days before | [Colca](guides/colca-canyon.md) |
-| Days 31 → 33 | **Isla del Sol's north stays closed** | The south (Yumani) is open: the night there, the Inca steps and the southern ridge. Ask in Copacabana before walking north | On the island | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
-| Days 31 → 45 | **Bolivian road blockades** | Fly round a blocked road (BoA links La Paz, Sucre and Uyuni), and take the lost days out of the 9 Chile nights at the end. Storms can also shut the Hito Cajón border on the jeep tour for 1–3 days | Re-check the week before Day 31, then before each bus | [La Paz](guides/la-paz.md) · [Potosí](guides/potosi.md) · [Uyuni](guides/uyuni-jeep-tour.md) |
-| Day 37 | **No BoA seat to Sucre** | The overnight bus La Paz → Sucre (≈ 11 h, ≈ $31–32, cama) on the evening of Day 36 | When booking | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
-| Days 45 → 48 | **Cerro Toco** (5,600 m) | Needs a 4th San Pedro night: take it from the last Santiago stay | When booking the jeep tour | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
-| Day 48 | **The Calama flight is cancelled** | The next JetSMART, Sky or LATAM flight to Santiago; a lost night comes out of Santiago | On the day | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) · [Santiago](guides/santiago.md) |
-| Day 48 | **Overland instead of flying to Santiago (OM, not taken)** | San Pedro → Salta by the Jama bus, then Mendoza and over the Andes to Santiago: ≈ +5 days, and it repeats Argentina 2026 | Not taken | [Salta](guides/salta.md) · [Mendoza](guides/mendoza.md) |
+| Day 9 | **The border is slow** (Ometepe → Peñas Blancas → Liberia) | Tranbasa's border bus to Liberia runs every 45 min until 18:30. After that, a guesthouse in La Cruz (30 min from the border) and Liberia in the morning; a taxi only as the last resort | On the day | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
+| Day 12 | **The 08:30 Transmonteverde bus is missed at La Irma** | The 14:30 from Puntarenas takes the same road (La Irma ≈ 15:20); the daily 15:45 goes via the Lagartos turn-off. Or Transmonteverde's direct bus from San José (06:30, 14:30) if you stay on to the capital | On the day | [Liberia](guides/rincon-de-la-vieja.md) · [Monteverde](guides/monteverde.md) |
+| Day 15 | **The jeep-boat-jeep doesn't fill** | It runs with 4 passengers (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
+| Days 15 → 18 | **La Fortuna under rain** | It's the wettest stop in Central America (rain on ≈ 3 days in 10, heavy on ≈ 1 in 6). Move a night to Monteverde, or to San José for the Poás or Irazú crater | Watch the forecast from Day 12 | [La Fortuna](guides/la-fortuna.md) |
+| Days 19 → 23 | **The Caribbean crossing** (not checked) | La Fortuna → Puerto Viejo → Sixaola → [Bocas del Toro](guides/bocas-del-toro.md) → Almirante → Boquete instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days. Both are Caribbean beach stops | Before Day 18 | [Bocas del Toro](guides/bocas-del-toro.md) |
+| Day 23 | 🎭 **Carnaval Sunday buses** (Boquete → David → El Valle) | Panama's buses fill over Carnaval weekend. Leave early; if a leg is full, a night at Penny House in David (location 9.4) and El Valle the next morning | Day 22 | [Boquete](guides/boquete.md) · [El Valle](guides/el-valle-de-anton.md) |
+| Days 23 → 25 | **San Blas instead of El Valle** (the old plan; tour only) | A 2-day tour from Panama City (4×4 + boat, ≈ $193 + $25 cash), with Panama City nights either side; no public transport, and the islands are busiest at Carnaval | Before Day 19 | [San Blas](guides/san-blas.md) |
+| Day 26 | **The Copa flight is late into Lima** | The two tickets are separate. Later LATAM flights to Arequipa leave at 18:40 and 19:50 (≈ $72–85); buy a new one if you miss yours | On the day | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
+| Days 26 → 33 | **Option C: Huacachina + Paracas**, overland from Lima | Fly only Panama City → Lima, then bus south: Paracas, the Huacachina oasis, Nazca, Arequipa. It uses the 3 spare Arequipa days (the guide's day numbers are from an earlier plan) | Before booking the Day 26 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
+| Days 28 → 30 | **The 2-day Colca tour instead of the 3-day trek** | From $50, with an extra night back in Arequipa. It's the wet season: rain can make the switchbacks muddy, and slides can close the road | A few days before | [Colca](guides/colca-canyon.md) |
+| Days 34 → 36 | **Isla del Sol's north stays closed** | The south (Yumani) is open: the night there, the Inca steps and the southern ridge. Ask in Copacabana before walking north | On the island | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
+| Days 34 → 48 | **Bolivian road blockades** | Fly round a blocked road (BoA links La Paz, Sucre and Uyuni), and take the lost days out of the 9 Chile nights at the end. Storms can also shut the Hito Cajón border on the jeep tour for 1–3 days | Re-check the week before Day 34, then before each bus | [La Paz](guides/la-paz.md) · [Potosí](guides/potosi.md) · [Uyuni](guides/uyuni-jeep-tour.md) |
+| Day 40 | **No BoA seat to Sucre** | The overnight bus La Paz → Sucre (≈ 11 h, ≈ $31–32, cama) on the evening of Day 39 | When booking | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
+| Days 48 → 51 | **Cerro Toco** (5,600 m) | Needs a 4th San Pedro night: take it from the last Santiago stay | When booking the jeep tour | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Day 51 | **The Calama flight is cancelled** | The next JetSMART, Sky or LATAM flight to Santiago; a lost night comes out of Santiago | On the day | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) · [Santiago](guides/santiago.md) |
+| Day 51 | **Overland instead of flying to Santiago (OM, not taken)** | San Pedro → Salta by the Jama bus, then Mendoza and over the Andes to Santiago: ≈ +5 days, and it repeats Argentina 2026 | Not taken | [Salta](guides/salta.md) · [Mendoza](guides/mendoza.md) |
 
 ## Honduras (optional, not in the plan)
 
@@ -51,7 +52,7 @@ Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be l
 **Dropped when the mountain route was chosen:**
 - **Patagonia:** [Torres del Paine](guides/torres-del-paine.md) (the W trek; three flights, and it repeats the Patagonia already seen).
 - **The east:** [Foz do Iguaçu](guides/foz-do-iguacu.md), [Asunción](guides/asuncion.md), [Montevideo](guides/montevideo.md), [Colonia](guides/colonia.md) and [Córdoba + Los Gigantes](guides/cordoba.md): hot and humid, with El Niño floods forecast and the Iguaçu walkway shut by high water.
-- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md), [Rincón de la Vieja](guides/rincon-de-la-vieja.md) and [San Juan del Sur](guides/san-juan-del-sur.md), cut for the cooler highlands (San Gerardo de Dota, Miraflor) and Guatemala.
+- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md) and [San Juan del Sur](guides/san-juan-del-sur.md), cut for the cooler highlands (San Gerardo de Dota, Miraflor) and Guatemala.
 - **The old ending:** the [flight home from Managua](guides/flight-home.md) (25,000 + $94); the route now flies **into** Managua and home from Santiago.
 
 **Considered for the decision but not used:** [Altos de Lircay](guides/altos-de-lircay.md) and [La Serena + Elqui](guides/la-serena-elqui.md) (option 1), [Olmué / La Campana](guides/olmue-la-campana.md) (the Darwin summit needs 2 people with passes) and [Pucón](guides/pucon.md) (wet: 38 % rainy days).
@@ -70,17 +71,19 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 | Day 1 | The award seat (book it now: 2–3 seats at 25,000 + $30.60); Nicaragua's free advance registration, ≥ 7 days before Day 1; the airport → León connection | [León](guides/leon.md) |
 | Days 1 → 3 | Cerro Negro's group size | [León](guides/leon.md) |
 | Day 6 | The Granada → San Jorge shuttle or bus, and the last ferry to Ometepe | [Granada](guides/granada.md) · [Ometepe](guides/ometepe.md) |
-| Day 9 | The border day's bus times; proof of a ticket out of Costa Rica (the Tracopa ticket to David on Day 16 does it) | [Ometepe](guides/ometepe.md) · [Monteverde](guides/monteverde.md) |
-| Day 12 | The jeep-boat-jeep has 4 passengers | [La Fortuna](guides/la-fortuna.md) |
-| Day 16 | Tracopa's San José → David ticket (one direct run, 07:30); proof of onward travel out of Panama (the Day 23 flight) | [La Fortuna](guides/la-fortuna.md) · [Boquete](guides/boquete.md) |
-| Days 16 → 20 | Volcán Barú's summit road (closed by a landslide earlier) | [Boquete](guides/boquete.md) |
-| Days 20 → 22 | 🎭 Carnaval bus times; which El Valle trails are open after the earthquake (La India Dormida is closed); cash for 2 nights (one ATM) | [El Valle de Antón](guides/el-valle-de-anton.md) |
-| Day 23 | The Panama City → Lima and Lima → Arequipa tickets (separate; a cabin bag needs LATAM's Light fare) | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
-| Day 25 | The Colca trek's pickup; the road after rain | [Colca](guides/colca-canyon.md) |
-| Day 30 | The Puno → Copacabana bus | [Puno](guides/puno.md) |
-| Day 31 | 🛂 The yellow-fever certificate (Bolivia asks every arrival; get the shot ≥ 10 days before); blockades; the Isla del Sol boats and the north's status | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
-| Day 37 | BoA's La Paz → Sucre flight | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
-| Day 43 | Reserve the jeep tour 1–2 weeks ahead by WhatsApp; blockades on the Potosí → Uyuni road | [Uyuni](guides/uyuni-jeep-tour.md) |
-| Day 48 | The Calama → Santiago flight; add a bag if the fare is basic | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
-| Days 54 → 57 | Book the Cajón del Maipo day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
-| Day 57 | The award flight home leaves late in the evening: keep the bed or a bag store for the day | [Santiago](guides/santiago.md) |
+| Day 9 | The border day's bus times; proof of a ticket out of Costa Rica (Tracopa sells only at its window, so the Tica Bus San José → Managua ticket, $33) | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
+| Day 10 | The Rincón de la Vieja ticket (SINAC, online only; the park is closed on Mondays) and the hostel's park shuttle | [Liberia](guides/rincon-de-la-vieja.md) |
+| Day 12 | Pulmitán's morning times from Liberia and Transmonteverde's 08:30 passing La Irma | [Liberia](guides/rincon-de-la-vieja.md) · [Monteverde](guides/monteverde.md) |
+| Day 15 | The jeep-boat-jeep has 4 passengers | [La Fortuna](guides/la-fortuna.md) |
+| Day 19 | Tracopa's San José → David ticket (one direct run, 07:30); proof of onward travel out of Panama (the Day 26 flight) | [La Fortuna](guides/la-fortuna.md) · [Boquete](guides/boquete.md) |
+| Days 19 → 23 | Volcán Barú's summit road (closed by a landslide earlier) | [Boquete](guides/boquete.md) |
+| Days 23 → 25 | 🎭 Carnaval bus times; which El Valle trails are open after the earthquake (La India Dormida is closed); cash for 2 nights (one ATM) | [El Valle de Antón](guides/el-valle-de-anton.md) |
+| Day 26 | The Panama City → Lima and Lima → Arequipa tickets (separate; a cabin bag needs LATAM's Light fare) | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
+| Day 28 | The Colca trek's pickup; the road after rain | [Colca](guides/colca-canyon.md) |
+| Day 33 | The Puno → Copacabana bus | [Puno](guides/puno.md) |
+| Day 34 | 🛂 The yellow-fever certificate (Bolivia asks every arrival; get the shot ≥ 10 days before); blockades; the Isla del Sol boats and the north's status | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
+| Day 40 | BoA's La Paz → Sucre flight | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
+| Day 46 | Reserve the jeep tour 1–2 weeks ahead by WhatsApp; blockades on the Potosí → Uyuni road | [Uyuni](guides/uyuni-jeep-tour.md) |
+| Day 51 | The Calama → Santiago flight; add a bag if the fare is basic | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Days 57 → 59 | Book the Cajón del Maipo day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
+| Day 59 | The award flight home leaves late in the evening: keep the bed or a bag store for the day | [Santiago](guides/santiago.md) |

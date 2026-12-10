@@ -25,9 +25,9 @@ COPAN, CHIQUI, LACEIBA, UTILA = (14.84,-89.15), (14.8,-89.54), (15.77,-86.79), (
 XELA, COBAN, SEMUC, FLORES = (14.84,-91.52), (15.47,-90.37), (15.53,-89.96), (16.93,-89.89)
 # alternative legs: (colour key, drawn like this mode, stops/waypoints, opacity, guide)
 ALEGS = [
- ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,9],1,'huacachina-paracas'),
- ('carib','bus',[5,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
- ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,6],1,'bocas-del-toro'),
+ ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,10],1,'huacachina-paracas'),
+ ('carib','bus',[6,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
+ ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,7],1,'bocas-del-toro'),
 ]
 MAIN_KEYS = {'optc'}            # drawn on the main map; the rest only in the Central America inset
 _days = lambda n: SN[n][2]
@@ -59,7 +59,7 @@ DROPPED = [
  ('florianopolis','Florianópolis','Florianópolis',(-27.6,-48.5),'main'), ('porto-alegre','Porto Alegre','Porto Alegre',(-30.03,-51.23),'main'),
  ('punta-del-diablo','Punta del Diablo','Punta del Diablo',(-34.04,-53.54),'main'), ('cabo-polonio','Cabo Polonio','Cabo Polonio',(-34.4,-53.78),'main'),
  ('uvita','Uvita','Uvita',(9.16,-83.74),'ca'),
- ('rincon-de-la-vieja','Rincón de la Vieja','Rincón de la Vieja',(10.77,-85.35),'ca'), ('san-juan-del-sur','San Juan del Sur','San Juan del Sur',(11.25,-85.87),'ca'),
+ ('san-juan-del-sur','San Juan del Sur','San Juan del Sur',(11.25,-85.87),'ca'),
 ]
 PLACE_FIRST = ['teresopolis','rio-de-janeiro','ilha-grande','paraty','sao-paulo','cabo-polonio','punta-del-diablo','montevideo','colonia']
 DROP_ROWS = 9

@@ -1,15 +1,13 @@
-# 🇨🇷 Liberia / Rincón de la Vieja
+# 🇨🇷 Liberia + Rincón de la Vieja
 
-> ⚠️ **Not on the decided route.** An alternative (see [alternatives](../alternatives.md)); its day numbers are from the earlier route it was planned for.
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Ometepe](ometepe.md) · [Monteverde](monteverde.md) →
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna / Arenal](la-fortuna.md) · [San Juan del Sur / Playa Maderas](san-juan-del-sur.md) →
+> **Stop 4 · Day 9 → 12 · 3 nights**<br>
+> 🏞️ Hot, dry Guanacaste cattle town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090), and the night that splits the Ometepe → Monteverde border day in two. Dry season: 0 % rain days, 31/23 °C (Las Pailas: 3 %, 24/18 °C)<br>
+> 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, **$45 for 3 nights ($15/night)** on Booking (location 9.6, 9.0 from 345, ✅ 10 Dec) · backup [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375), a 6-bed dorm, $45 for 3 nights (⚠️ location 9.0)<br>
+> 🚌 **In:** Day 9 (Wed) from [Ometepe](ometepe.md): the 06:45 ferry, buses to the [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) border, then Tranbasa's border bus to Liberia (≈ 6 h, ≈ $12) · **Out:** Day 12 (Sat), the **07:00 Pulmitán bus** to [La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica), then **Transmonteverde's 08:30 from Puntarenas** up to [Monteverde](monteverde.md) ≈ 10:30
 
-> **Stop 26 · Day 76 → 78 · 2 nights**<br>
-> 🏞️ Hot, dry Guanacaste town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)<br>
-> 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, $28 for 2 nights (✅ location 9.5)<br>
-> 🚌 **In:** La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia, Day 76 · **Out:** bus to the Nicaraguan border, Day 78
-
-<sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
+<sub>Prices last checked: 10 Dec 2026, USD, 1 adult.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqj1Pap7uwjknMvXUBRXk34BPZkW1XMxEac1YcjgBMmV1vViSKB54mdhoVu7rBq7DXNwdqEOTUVOplkRuvTCxVthcehrpIq8uQh7Kfo-CX-3QHnqKZkqgfqiOpKK2EebU2s0Gqtg=w1200-h360-p-k-no" alt="A mud pool and dry forest in Rincón de la Vieja National Park" width="100%">
 
@@ -19,13 +17,13 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 ![Map of Liberia: the beds, the bus terminal and the central market](img/rincon-de-la-vieja-map-420c312a.jpg)
 
-**In town:** ★ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** (the pick, [book](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) (Terminal Municipal, where the Cañas bus arrives) · **1** [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375) (backup, [book](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6) (private alt, [book](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Mercado Municipal de Liberia](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17) [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.6308963,-85.4435211&travelmode=walking)
+**In town:** ★ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** (the pick, [book](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **B** [main bus terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) (Terminal Municipal, where the border bus arrives) · **1** [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375) (backup, [book](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **2** [Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6) (dearer private, [book](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)) · **3** [Mercado Municipal de Liberia](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17) [🚶 3 min](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.6308963,-85.4435211&travelmode=walking)
 
 ![Map of the area: Liberia, Curubandé and the Las Pailas sector of Rincón de la Vieja](img/rincon-de-la-vieja-area-map-195666b4.jpg)
 
 **Around:** ★ Liberia · **4** [Soda Curubanda](https://www.google.com/maps?ftid=0x8f75651d584d014f:0x3b3b3cff32a451a5) [🚕 ≈ 19 min](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.721161,-85.4077216&travelmode=driving) in [Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), where the bus stops · **5** [Parque Nacional Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090) [🚕 ≈ 1 h](https://www.google.com/maps/dir/?api=1&origin=10.6322397,-85.4441777&destination=10.7739423,-85.3499813&travelmode=driving), Sector Las Pailas · **6** [La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)
 
-🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 taxi · 🚗 by road (tour or bus). Click it for the route.
+🧭 The time after each place is from the ★ bed (Google Maps): 🚶 walk · 🚌 bus · 🚕 drive time (you go by shuttle or bus) · 🚗 by road (tour or bus). Click it for the route.
 
 **Open the live map:** [town](https://www.google.com/maps/@10.6316,-85.4410,16z) · [area](https://www.google.com/maps/@10.70,-85.40,12z)
 
@@ -33,30 +31,33 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 
 | Day | Plan |
 |---|---|
-| **Day 76** | 🚌 La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (≈ 4½–5½ h). Buy the park ticket online and book a shuttle. |
-| **Day 77** | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090).** Leave by **07:00** to be at the gate at opening. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m), then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja): 10.1 km return, +339 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m). Carry 3 L of water. |
-| **Day 78** | 🚌 Bus to the Nicaraguan border; pay the **$8 exit tax online** first. |
+| **Day 9** (Wed) | 🛂🚌 From [Ometepe](ometepe.md): the 06:45 ferry, Rivas, the [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) border (≈ 09:00), then **Tranbasa's border bus** (every 45 min) to [Liberia's terminal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) ≈ 12:00–13:00. 🚶 3 min to [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f). Afternoon: buy the park ticket online (SINAC) and book the Day 10 park shuttle at the hostel or at [Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375). |
+| **Day 10** (Thu) | 🌋 **[Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (open Tue–Sun, so Thursday is fine). Shuttle at ≈ 07:00 to be at the gate at 08:00. The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop) ★ 4.7 from 651: 4 km loop, +103 m) past the mud pots and fumaroles, then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja) ★ 4.7 from 539: 10.1 km return, +343 m), the blue pool. Start the long trail before noon. Carry 3 L of water. |
+| **Day 11** (Fri) | 💧 **[Llanos de Cortés waterfall](https://www.google.com/maps/search/?api=1&query=Catarata%20Llanos%20de%20Cort%C3%A9s%2C%20Bagaces%2C%20Costa%20Rica)** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/llanos-del-cortes-waterfall) ★ 4.7 from 68): a 12 m curtain fall into a sandy swimming pool. Any southbound Reyna del Campo bus towards Cañas from the [Terminal Municipal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3), ≈ 25–30 min; get off at the Llanos de Cortés turn-off and walk ≈ 1.5–2 km on a flat dirt road. Go early (heat). Afternoon free; or a second park day on the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) trail instead. |
+| **Day 12** (Sat) | 🚌 To [Monteverde](monteverde.md): the **07:00 Pulmitán bus** (towards San José) from the [Pulmitán terminal](https://www.google.com/maps/search/?api=1&query=Terminal%20Pulmitan%20de%20Liberia) (🚶 5 min), off at **[La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica)** ≈ 08:15–08:30, then **Transmonteverde's 08:30 from Puntarenas** (via Las Juntas) passing ≈ 09:20, Santa Elena ≈ 10:30. |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed was the cheapest when checked. ⚠️ = time-sensitive.
 
-**Beds** (Day 76 → 78, 2 nights)
+**Beds** (Day 9 → 12, 3 nights)
 
-| | Where | Total | Location | From the bus terminal | Book |
+| | Where | Total (per night) | Location | From the bus terminal | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** · bed in a mixed dorm; bunks with privacy curtains | **$28** ✅ | 9.5 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Backup | **[Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)** · standard 6-bed mixed dorm, ensuite, **no bed curtains** | $30 ✅ | ⚠️ 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-02-23&to=2027-02-25&guests=1) |
-| Private alt | **[Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6)** · single room | $152 ✅ | 9.6 | 🚶 14 min (1.0 km) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6290625,-85.43731249999999&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/liberia-liberia.html?checkin=2027-02-23&checkout=2027-02-25&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** · bed in a mixed dorm; bunks with privacy curtains | **$45** ($15) ✅ 10 Dec | 9.6 | 🚶 3 min (200 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.6322397,-85.4441777&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)** · 6-bed mixed dorm, ensuite, **no bed curtains**; runs its own park shuttle | $45 ($15) ✅ 10 Dec | ⚠️ 9.0 | 🚶 2 min (180 m) · [route](https://www.google.com/maps/dir/?api=1&origin=10.6306412,-85.4440852&destination=10.631971,-85.4447684&travelmode=walking) | [Booking](https://www.booking.com/hotel/cr/hospedaje-dodero.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/51177/hospedaje-dodero/?from=2027-01-27&to=2027-01-30&guests=1) |
+| Private alt | **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)** · double room | $132 ($44) ✅ 10 Dec | 9.6 | 🚶 3 min | [Booking](https://www.booking.com/hotel/cr/hostel-pura-vida-liberia.html?checkin=2027-01-27&checkout=2027-01-30&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 **Transport and tickets**
 
 | | Leg | When | Price | Book |
 |---|---|---|---:|---|
-| In | La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4) → Liberia (no direct bus) | **Day 76**, 08:00 (also 12:15, 17:30) | ≈ $12–14 | at the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) (check the day before) |
-| ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 77** (closed Mondays) | ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
-| Park | Round-trip shuttle Liberia → the park gate | Day 77, leave by 07:00 | ≈ $25–40 | Liberia hostels/agencies |
-| ⚠️ Out | **Costa Rica land exit tax** | online, before leaving Liberia | $8 | see the [San Juan del Sur guide](san-juan-del-sur.md) |
+| In | Ometepe → [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) → Liberia: ferry, Nicaraguan buses, then **Tranbasa route 521** | **Day 9**: border buses every 45 min 05:00–18:30, ≈ 1 h 30 ✅ [Tranbasa timetable](http://www.grupotranbasa.com/uploads/horarios_liberianos.pdf) | ≈ $12 in all (Tranbasa ≈ ₡2,140 / $4.25 🟡) | at the stops; see [Ometepe](ometepe.md) |
+| ⚠️ Entry | Proof of onward travel out of Costa Rica (a Tica Bus San José → Managua ticket) | buy before Day 9 | $33 | [Tica Bus](https://ticabus.com/) |
+| ⚠️ Ticket | **[Rincón de la Vieja, Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (SINAC, online only; no cash or card at the gate) | **Day 10** (open Tue–Sun 08:00–15:00, closed Mondays ✅ sinac.go.cr) | $15 + VAT ≈ $16.95 | [SINAC](https://serviciosenlinea.sinac.go.cr/) |
+| Park | Round-trip shuttle Liberia → the Las Pailas gate | Day 10, ≈ 07:00, back ≈ 14:00–15:00 | ≈ $20–40 🟡 | at the hostel or Dodero (its Hostelworld page lists the shuttle, "contact for prices") |
+| Day trip | Reyna del Campo bus towards Cañas → the Llanos de Cortés turn-off | Day 11, every ≈ 30 min from 04:30 🟡 | ≈ ₡1,000 + entry ≈ $7 🟡 | on the bus; pay at the gate |
+| Out | **Pulmitán** Liberia → San José, off at [La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica); then **Transmonteverde** (route 625) Puntarenas → Monteverde via Las Juntas | **Day 12 (Sat)**: Pulmitán 07:00 🟡; Transmonteverde 08:30 from Puntarenas (Mon–Sat and Sundays) ✅, passes La Irma ≈ 09:20 🟡 | Pulmitán < ₡5,270 + Transmonteverde ≤ ₡2,870 (≈ $12) | cash on board · [Transmonteverde](https://transmonteverde.com/) |
 
 <details><summary>How to read these tables</summary>
 
@@ -66,28 +67,25 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 </details>
 
-## 🚌 Getting here: La Fortuna → Tilarán → Cañas → Liberia, Day 76
+## 🚌 Getting here: Ometepe → Peñas Blancas → Liberia, Day 9
 
-No direct bus.
-- **La Fortuna → [Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) (Transpisa):** weekdays **08:00**, 12:15, 17:30; ≈ 2–2¾ h, ≈ ₡3,500 / $7.80 (times ≈ yoviajocr.com, read for a weekday).
-- **[Tilarán](https://www.google.com/maps?ftid=0x8f9ff9003944b0f7:0x984276eab54aaec2) → [Cañas](https://www.google.com/maps?ftid=0x8f9ffac433f75185:0x545a3d7fdfa04db4):** weekdays 9 a day, 06:00–19:45; 1 h, ₡830 / $1.90.
-- **[Cañas](https://www.google.com/maps?ftid=0x8f9ffb4712e3a9fd:0x692ce8d63ea32d73) → Liberia (Reyna del Campo, route 524):** weekdays about every 30 min, 04:30–21:30; 1½ h, ₡1,990 / $4.50.
-- Both Cañas legs ≈ buscobus.co.cr (read), with the ARESEP fares in force since Oct 2026.
-- **In all:** ≈ 4½–5½ h and $12–14 (AI lead + LP route; check the [La Fortuna terminal](https://www.google.com/maps?ftid=0x8fa00d0aef06d4c9:0x9d4857be7750c35e) the day before).
-- **Shuttle:** shared La Fortuna → Liberia ≈ $45–65, ~3 h (≈).
-- **Río Celeste on the way:** see the [La Fortuna guide](la-fortuna.md) (Cañas → Bijagua, long).
+The full step list (ferry times, the border, fees) is in the [Ometepe guide](ometepe.md#-leaving-moyogalpa--peñas-blancas--liberia-day-9). In short:
+- **06:45 ferry** Moyogalpa → San Jorge, the local bus to Rivas, the *ruteado* bus to the border (≈ 09:00).
+- **Border:** Nicaraguan exit ≈ $3–4 cash; Costa Rican entry is free, but have the onward ticket (Tica Bus) ready.
+- **[Tranbasa](http://www.grupotranbasa.com/uploads/horarios_liberianos.pdf) route 521** (Transportes Liberianos del Norte) from the Costa Rican post to [Liberia's Terminal Municipal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3): every 45 min 05:00–18:30 (…09:30, 10:15, 11:00…), via La Cruz, ≈ 1 h 30 ✅ (company timetable, read 10 Dec). Fare ≈ ₡2,140 ($4.25) 🟡.
+- **In all:** ≈ 6 h and ≈ $12. If the border is slow, there's a bus every 45 min until 18:30.
 
 ## 🛏️ Where to sleep
 
-**Base: Liberia, not the park.** Liberia has the hostels, the cheap bus to the Nicaraguan border (Day 78) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a car or shuttle to the gate and cost more. With one park day, stay in Liberia and buy a shuttle.
+**Base: Liberia, not the park.** Liberia has the hostels, the buses (border, Monteverde, Llanos de Cortés) and supermarkets. The lodges near the park ([Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440), [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193), [Rinconcito](https://www.google.com/maps?ftid=0x8f7567bae477b735:0x3054eff47e131bd8)) still need a shuttle to the gate and cost more.
 
-All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does.
+**Rule (user): Booking location ≥ 9.2, ideally ≥ 9.4, then bed privacy curtains.** [Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f) passes both; no other Liberia hostel does. Hostelworld lists 7 Liberia places for these nights (10 Dec); the others are Casa Mar ($20, location 8.6 on Booking), Sunset House ($25, 2.6 km out) and private rooms from $50.
 
 ### ⭐ Pick: Hostel Pura Vida en Liberia
 - **Room:** bed in a mixed dorm ("Mixed Dormitory Room").
-- **Price:** **$28 for 2 nights** (✅ IVA treatment unchecked) · Booking.com (not on Hostelworld).
-- **Reviews:** Booking **9.0 (348; 9 % below 7)**, location **9.5** ("short walk to supermarkets, restaurants, banks and the town centre", 34 mentions).
-- **Where:** ~1 km from downtown.
+- **Price:** **$45 for 3 nights ($15/night)** · Booking.com, ✅ 10 Dec (not on Hostelworld). A double room is $132 ($44/night).
+- **Reviews:** Booking **9.0 (345)**, location **9.6** ("short walk to supermarkets, restaurants, banks and the town centre").
+- **Where:** 200 m from the Terminal Municipal (the border bus) and ≈ 330 m from the Pulmitán terminal (the Day 12 bus).
 - **Checks:**
   - **Curtains verified:** "there is a curtain for privacy" (Booking, mixed dorm, Apr 2025); "comes with a lil curtain for privacy" (Feb 2024); Booking's photo of the 3-bunk dorm shows curtains on the bunks (a Google Maps photo of a 2-bunk room shows none, so ask for a curtained bed).
   - Kitchen: "had everything we needed to make dinner and breakfast" (May 2026); the fridge was broken in Jul 2025.
@@ -95,15 +93,13 @@ All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.2, 
 
 ### Backup: Hospedaje Dodero
 - **Room:** standard 6-bed mixed dorm, ensuite.
-- **Price:** **$30 on Booking** (✅ 8.4/896, location 9.0) vs **$33.90 on Hostelworld** ($30 + IVA).
-- **Reviews:** HW **8.7 (2,456; 12.4 % < 7)**, newest 94–100 (Nov 2026).
+- **Price:** **$45 for 3 nights on Booking** ($15/night; 8.4 from 892, location ⚠️ 9.0) · Hostelworld $15/night (86 % from 2,463), ✅ 10 Dec.
 - **Where:** 100 m north of the main bus terminal.
-- **Checks:** shared kitchen with cooker; A/C rooms; **no bed curtains** ("the bunks didn't have curtains for privacy", Hostelworld Mar 2026); road noise on the street side.
-- **Hostelworld's other Liberia hostels:** [Casa Mar](https://www.google.com/maps?ftid=0x8f757daf8b59f209:0x6b91813b3decd31a) (8.3/68, $45.20 incl. IVA), [Sunset House](https://www.google.com/maps?ftid=0x8f757da228970a19:0x1812289a56803f40) (9.4 but 23 reviews, pool, 2.6 km out).
+- **Checks:** shared kitchen with cooker; A/C rooms; **no bed curtains** ("the bunks didn't have curtains for privacy", Hostelworld Mar 2026); road noise on the street side. Sells round-trip transport to Rincón de la Vieja (Hostelworld listing).
 
-### Private alt (location first): Hotel Liberia
-- Single room · Booking location **9.6** (score 8.7, 243 reviews, 8 % below 7) · **$152 for 2 nights** (room table, ✅) · Booking.com · 0.65 km from the centre.
-- **Cheaper:** [Casa Binisa](https://www.google.com/maps/search/?api=1&query=10.6331567,-85.4218905), whole 2-bedroom townhouse with kitchen, location 9.1 (115 reviews, 1 % bad), **$120**, 1.7 km out; [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375)'s single (shared bath) $45.20 incl. IVA on Hostelworld.
+### Private alt
+- **[Pura Vida](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)'s double room**, $132 for 3 nights ($44/night), same location score.
+- Dearer: [Hotel Liberia](https://www.google.com/maps?ftid=0x8f757d98dd659bb5:0xadfa68043f08eb6), location 9.6, twin room $280 for 3 nights ($93/night) ✅ 10 Dec.
 
 ## 🌳 Things to do (outdoors first)
 
@@ -114,14 +110,16 @@ All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.2, 
 </tr>
 </table>
 
-- **[Parque Nacional Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (Day 77): **$15 + IVA ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's SICORE (no cash or card at the gate; LP).
-  - The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop): 4 km loop, +103 m): mud pots, fumaroles, the Volcancito.
-  - Then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** trail (10.1 km return, +339 m; [AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja)) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas): 8.5 km return, +476 m).
-  - The crater trail is closed (active volcano; hike backlog + LP).
+- **[Parque Nacional Rincón de la Vieja, Sector Las Pailas](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090)** (Day 10): **$15 + VAT ≈ $16.95**, Tue–Sun 08:00–15:00, **closed Mondays** ✅ sinac.go.cr park page. **Tickets online only** on SINAC's site (no cash or card at the gate; LP).
+  - The **Las Pailas loop** ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/fumarolic-lagoon-and-water-pots-loop) ★ 4.7 from 651: 4 km loop, +103 m): mud pots, fumaroles, the Volcancito.
+  - Then the **[La Cangreja waterfall](https://www.google.com/maps?ftid=0x8f756f859e640b81:0x114fe135e1df195c)** trail ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/catarata-la-cangreja) ★ 4.7 from 539: 10.1 km return, +343 m) or the [Cataratas Escondidas](https://www.google.com/maps?ftid=0x8f756f000bb85793:0x56a44fc0cbf184dd) ([AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/cataratas-escondidas) ★ 4.7 from 87: 8.5 km return, +476 m).
+  - The crater trail is closed (an active volcano, with eruptions as recent as 2023; LP).
+  - The [Oropéndola waterfall](https://www.alltrails.com/trail/costa-rica/guanacaste/oropendola-waterfall) and the Río Negro hot springs are on Hacienda Guachipelín's land, outside the park ticket (LP).
 - **Getting to the gate without a car:**
-  - Public bus Liberia → [Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440) (Tranbasa), weekdays **06:45**, 12:00, 17:15 (25 min, ₡1,130 / $2.50; ≈ buscobus.co.cr, read), stops ~10 km short of the gate (LP: "your accommodation can arrange further transport").
-  - [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193) charges $1.60/person to use its private road (LP).
-  - **Practical:** a **round-trip shuttle from Liberia** (≈ $25–40, sold by Liberia hostels/agencies) or a taxi (≈ $40–50 each way). Leave by 07:00 to be at the gate at opening.
+  - **Shuttle (the practical way):** a round trip from Liberia, ≈ $20–40, sold by the hostels (Dodero's own) and agencies 🟡. Leave ≈ 07:00.
+  - **Public bus:** Tranbasa route 523 has a branch Liberia → [Curubandé](https://www.google.com/maps?ftid=0x8f7564e272a5f9e3:0xe50def219ea99440) → [Hacienda Guachipelín](https://www.google.com/maps?ftid=0x8f7566063c949539:0x746ab30f3140d193) ✅ (Tranbasa's route list), ≈ 3 a day (≈ 06:45, 12:00, 17:15 🟡; 25 min to Curubandé, ₡1,130). From the end of the line it's still several km uphill to the gate, and Guachipelín charges $1.60 to use its private road (LP), so it's a fallback.
+  - A taxi (≈ $40–55 each way 🟡) only if neither works.
+- **[Llanos de Cortés waterfall](https://www.google.com/maps/search/?api=1&query=Catarata%20Llanos%20de%20Cort%C3%A9s%2C%20Bagaces%2C%20Costa%20Rica)** (Day 11; [AllTrails](https://www.alltrails.com/trail/costa-rica/guanacaste/llanos-del-cortes-waterfall) ★ 4.7 from 68): a wide 12 m fall into a sandy pool you can swim in, ≈ 5 km before Bagaces. Entry ≈ $7, daily ≈ 08:00–16:00 🟡. By bus: any southbound Reyna del Campo bus towards Cañas (route 524) from the [Terminal Municipal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3), ≈ 25–30 min; ask for "la entrada de Llanos de Cortés" and walk ≈ 1.5–2 km on the flat access road. Ignore touts at the turn-off selling another "upper" trail. Go in the morning: the road has no shade.
 
 ## 🍽️ Eat and drink
 
@@ -137,13 +135,18 @@ All live-checked; the beds re-checked. **Rule (user): Booking location ≥ 9.2, 
 - **Craft beer:** check nearer the time.
 
 ## ℹ️ Good to know
-- **Guanacaste in February is hot and dry** (low 30s °C): start early, carry 3 L of water.
-- ⚠️ Pay the **CR land exit tax ($8) online** before leaving Liberia (stop 32).
+- **Guanacaste in late January is hot and dry** (31/23 °C in town, no rain in 10 years of records for these days): start early, carry 3 L of water, wear a hat.
+- **Money:** ATMs in Liberia; colones for the buses (small notes), US$ is fine at the hostel.
+- **Cash for the park:** none needed at the gate (online ticket), but the shuttle is cash.
 
-## 🚌 Leaving: Liberia → the Nicaraguan border, Day 78
+## 🚌 Leaving: Liberia → La Irma → Monteverde, Day 12
 
-- The cheap bus to the border leaves from Liberia. Times, the border crossing and the onward leg are in the [San Juan del Sur guide](san-juan-del-sur.md).
-- Pay the **$8 land exit tax online** first.
+≈ 3½ h. Two buses, one change at a highway junction.
+
+1. **[Pulmitán](https://www.google.com/maps/search/?api=1&query=Terminal%20Pulmitan%20de%20Liberia) Liberia → San José at 07:00** (also 05:00, 05:45, 06:00; ≈ hourly later 🟡), from the Pulmitán terminal, 🚶 5 min from Pura Vida. Ask for **[La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica)** ("la entrada a Las Juntas", by Restaurante La Irma on the Interamericana), ≈ 1 h 15–1 h 30 🟡. Fare: less than the ₡5,270 to San José 🟡. Alternative: Reyna del Campo's Liberia → Puntarenas bus (route 506; 05:00, 07:45 🟡) from the Terminal Municipal.
+2. **Transmonteverde (route 625), Puntarenas → Monteverde via Las Juntas, the 08:30**: runs Monday to Saturday and on Sundays and holidays ✅ (company timetable image, read 10 Dec); it passes La Irma ≈ 09:20 🟡 and reaches Santa Elena ≈ 10:30. Fare ≤ ₡2,870 ✅ (transmonteverde.com rates).
+3. **If you miss it:** the 14:30 from Puntarenas takes the same road (La Irma ≈ 15:20), and the daily 15:45 goes via Lagartos (the next turn-off south, *Entrada de Lagartos*). Wait at Restaurante La Irma.
+4. **To the bed:** the [Monteverde guide](monteverde.md) has the walk from the Santa Elena bus stop.
 
 ---
 <sub>Photos: Google Maps contributors (Parque Nacional Rincón de la Vieja ×2, La Cangreja waterfall, Mercado Municipal de Liberia, Soda Curubanda).</sub>

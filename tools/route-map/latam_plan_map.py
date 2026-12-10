@@ -17,24 +17,25 @@ S = [
  (1,'León','{}',12.43,-86.88, -10,4,'end'),
  (2,'Granada','{}',11.93,-85.96, 10,2,'start'),
  (3,'Ometepe','{}',11.5,-85.55, 10,6,'start'),
- (4,'Monteverde','{}',10.3,-84.82, -10,8,'end'),
- (5,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
- (6,'Boquete','{}',8.78,-82.43, -4,22,'middle'),
- (7,'El Valle de Antón','{}',8.6,-80.13, 4,22,'middle'),
- (8,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
- (9,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),
- (10,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),
- (11,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
- (12,'Copacabana + Isla del Sol','{}',-16.0,-69.1, 8,-13,'start'),
- (13,'La Paz','{}',-16.5,-68.15, 12,4,'start'),
- (14,'Sucre','{}',-19.04,-65.26, 12,-2,'start'),
- (15,'Potosí','{}',-19.59,-65.75, 12,10,'start'),
- (16,'Uyuni','town + jeep tour {}',-20.46,-66.83, -12,8,'end'),
- (17,'San Pedro de Atacama','{}',-22.91,-68.2, 12,8,'start'),
- (18,'Santiago','{}',-33.44,-70.65, -11,15,'end'),
- (19,'Valparaíso','{}',-33.04,-71.62, -6,-13,'start'),
+ (4,'Liberia + Rincón de la Vieja','{}',10.63,-85.44, -10,4,'end'),
+ (5,'Monteverde','{}',10.3,-84.82, -10,8,'end'),
+ (6,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
+ (7,'Boquete','{}',8.78,-82.43, -4,22,'middle'),
+ (8,'El Valle de Antón','{}',8.6,-80.13, 4,22,'middle'),
+ (9,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
+ (10,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),
+ (11,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),
+ (12,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
+ (13,'Copacabana + Isla del Sol','{}',-16.0,-69.1, 8,-13,'start'),
+ (14,'La Paz','{}',-16.5,-68.15, 12,4,'start'),
+ (15,'Sucre','{}',-19.04,-65.26, 12,-2,'start'),
+ (16,'Potosí','{}',-19.59,-65.75, 12,10,'start'),
+ (17,'Uyuni','town + jeep tour {}',-20.46,-66.83, -12,8,'end'),
+ (18,'San Pedro de Atacama','{}',-22.91,-68.2, 12,8,'start'),
+ (19,'Santiago','{}',-33.44,-70.65, -11,15,'end'),
+ (20,'Valparaíso','{}',-33.04,-71.62, -6,-13,'start'),
 ]
-SHORT = {10:'Colca', 12:'Isla del Sol', 5:'La Fortuna'}
+SHORT = {4:'Liberia', 11:'Colca', 13:'Isla del Sol', 6:'La Fortuna'}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
 # A guide with two separate stays (e.g. Santiago, either side of Valparaíso) gets both ranges; the night bus Mendoza → Tucumán is nobody's stay.
@@ -64,7 +65,7 @@ def from_schedule(S_):
 
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
 GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7-options/trips/latam/')
-GUIDES = dict(enumerate(['leon','granada','ometepe','monteverde','la-fortuna','boquete','el-valle-de-anton','panama-city',
+GUIDES = dict(enumerate(['leon','granada','ometepe','rincon-de-la-vieja','monteverde','la-fortuna','boquete','el-valle-de-anton','panama-city',
   'arequipa','colca-canyon','puno','copacabana-isla-del-sol','la-paz','sucre','potosi','uyuni-jeep-tour','san-pedro-de-atacama',
   'santiago','valparaiso'], 1))
 import datetime as _dt0
@@ -73,41 +74,42 @@ S = from_schedule(S); st = {s[1]: s for s in S}; SN = {s[0]: s for s in S}
 TDN = lambda x: (x - DAY1).days + 1
 HOME = f"Day {TDN(TRIP_END)}"; SPARE = (_dt0.date(2027, 3, 15) - TRIP_END).days
 _dnum = lambda s, i: s[2].replace('Day ', '').replace('–', ' ').replace('·', ' ').split()[i] if 'Day' in s[2] else '?'
-CL_RANGE = f"Day {_dnum(SN[18], 0)} → {TDN(TRIP_END)}"; CA_RANGE = f"Day 1 → {_dnum(SN[9], 0)}"
+CL_RANGE = f"Day {_dnum(SN[19], 0)} → {TDN(TRIP_END)}"; CA_RANGE = f"Day 1 → {_dnum(SN[10], 0)}"
 def gurl(page): return GUIDE_BASE + page if page.endswith('.md') or '#' in page else GUIDE_BASE + 'guides/' + page + '.md'
 def alink(page, inner): return f'<a href="{gurl(page)}" xlink:href="{gurl(page)}" target="_top">{inner}</a>'
-CHI = {s[1] for s in S if s[0] >= 18}
-CA = {s[1] for s in S if s[0] <= 8}
+CHI = {s[1] for s in S if s[0] >= 19}
+CA = {s[1] for s in S if s[0] <= 9}
 # waypoints (lat, lon)
 PASO, MDZ, TUC, JUJ, JAMA = (-32.82,-70.07), (-32.89,-68.84), (-26.82,-65.22), (-24.19,-65.3), (-23.24,-67.03)   # used by the alternatives map
 CJC, YESO = (-22.5,-68.9), (-33.68,-70.09)
 LAG, SALAR, LIMA, PTY = (-22.2,-67.8), (-20.2,-67.6), (-12.02,-77.11), (8.98,-79.52)
 L = [
  ('flight',[PTY,LIMA]),
- ('flight',[LIMA,9]),
- ('bus',[9,10,9]),
- ('bus',[9,11,12,13]),
- ('flight',[13,14]),
- ('bus',[14,15,16]),
- ('jeep',[16,SALAR,LAG,17]),
- ('bus',[17,CJC]),
- ('flight',[CJC,18]),
+ ('flight',[LIMA,10]),
+ ('bus',[10,11,10]),
+ ('bus',[10,12,13,14]),
+ ('flight',[14,15]),
+ ('bus',[15,16,17]),
+ ('jeep',[17,SALAR,LAG,18]),
+ ('bus',[18,CJC]),
+ ('flight',[CJC,19]),
 ]
-CHL = [('bus',[18,19,18])]
+CHL = [('bus',[19,20,19])]
 DAVID, PCANOAS, SISIDRO, KM80, SJO = (8.43,-82.43), (8.54,-82.84), (9.37,-83.7), (9.57,-83.8), (9.93,-84.08)
 CARTI, LIB, PBLANCAS, SJORGE, MGA = (9.45,-78.98), (10.63,-85.44), (11.21,-85.61), (11.43,-85.84), (12.14,-86.25)
-PUNTA, ARENAL = (9.98,-84.83), (10.52,-84.86)
+PUNTA, ARENAL, IRMA = (9.98,-84.83), (10.52,-84.86), (10.24,-84.99)
 SOMOTO, HN, SV, PANA, GUA = (13.48,-86.58), (13.3,-87.2), (13.7,-89.2), (14.76,-91.14), (14.62,-90.45)
 CAL = [
  ('bus',[MGA,1]),
  ('bus',[1,MGA,2]),
  ('bus',[2,SJORGE]), ('boat',[SJORGE,3,SJORGE]),
- ('bus',[SJORGE,PBLANCAS,LIB,4]),
- ('boat',[4,ARENAL,5]),
- ('bus',[5,SJO]),
- ('bus',[SJO,SISIDRO,PCANOAS,DAVID,6]),
- ('bus',[6,DAVID,7]),
- ('bus',[7,8]),
+ ('bus',[SJORGE,PBLANCAS,4]),
+ ('bus',[4,IRMA,5]),
+ ('boat',[5,ARENAL,6]),
+ ('bus',[6,SJO]),
+ ('bus',[SJO,SISIDRO,PCANOAS,DAVID,7]),
+ ('bus',[7,DAVID,8]),
+ ('bus',[8,9]),
 ]
 CAL_OPT = []
 MODES = {  # light, dark, dash, width, label  (slots 1–5 of the validated categorical palette, fixed order)
@@ -202,7 +204,7 @@ for s_ in S:
 waypoint(o, P, *LIMA, 'Lima (change planes)', -8, 4, 'end', 'Lima: change planes')
 waypoint(o, P, *CJC, 'Calama (fly out)', -8, 4, 'end', 'Calama airport: the van from San Pedro, then the flight to Santiago')
 # home arrow from Santiago
-x,y=P(*SN[18][3:5]); o.append(f'<path class="m-flight" d="M{x+6:.0f},{y-6:.0f} Q{x-120:.0f},{y-190:.0f} {x-230:.0f},{y-230:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
+x,y=P(*SN[19][3:5]); o.append(f'<path class="m-flight" d="M{x+6:.0f},{y-6:.0f} Q{x-120:.0f},{y-190:.0f} {x-230:.0f},{y-230:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
 o.append(f'<text x="{x-232:.0f}" y="{y-258:.0f}" class="ink2 t-date halo" text-anchor="start">✈ home to Seattle, {HOME}</text><text x="{x-232:.0f}" y="{y-243:.0f}" class="ink2 t-date halo" text-anchor="start">(Alaska award)</text>')
 
 # --- central Chile inset (Pacific, lower left)
@@ -264,7 +266,7 @@ for ci,col in enumerate(cols):
 ny=ty+20+7*17+10
 NOTES = [
  'Flights: ✈ in to Managua, Panama City → Lima → Arequipa, La Paz → Sucre, Calama → Santiago, ✈ home from Santiago. The rest is overland or by boat.',
- 'Longest days: Ometepe → Monteverde (ferry, the Peñas Blancas border, buses) and the 3-day jeep tour from Uyuni across the Lípez to San Pedro.',
+ 'Longest days: Ometepe → Liberia (ferry, the Peñas Blancas border, buses) and the 3-day jeep tour from Uyuni across the Lípez to San Pedro.',
  'The altitude climbs step by step: Arequipa (2,300 m) → Colca → Puno (3,800 m) → La Paz. Click a stop for its guide; extras and fallbacks are in alternatives.md.',
  'Beds, buses and flights re-checked in Dec 2026 for the new days (see itinerary.md). Nothing is booked yet.',
 ]

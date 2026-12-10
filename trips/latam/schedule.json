@@ -22,10 +22,16 @@
    "kind": "🚌 Granada → Rivas, ferry San Jorge → Moyogalpa on arrival"
   },
   {
+   "id": "liberia",
+   "guide": "rincon-de-la-vieja",
+   "nights": 3,
+   "kind": "🛂 ferry back, Peñas Blancas border into Costa Rica, then the bus to Liberia on arrival (added 10 Dec 2026 to split the border day; base for Rincón de la Vieja)"
+  },
+  {
    "id": "monteverde",
    "guide": "monteverde",
    "nights": 3,
-   "kind": "🛂 ferry back, Peñas Blancas border into Costa Rica, then up to Santa Elena on arrival"
+   "kind": "🚌 Liberia → La Irma, then Transmonteverde up to Santa Elena on arrival"
   },
   {
    "id": "la-fortuna",
@@ -150,8 +156,8 @@
   {
    "id": "santiago-2",
    "guide": "santiago",
-   "nights": 3,
-   "kind": "back in Santiago; the Cajón del Maipo as a day tour; ✈ home on the last day"
+   "nights": 2,
+   "kind": "back in Santiago; the Cajón del Maipo as a day tour; ✈ home at 23:15 on the last day (the Alaska award has no 30k seats 19–21 Mar, so the flight is on 18 Mar)"
   }
  ],
  "optional": [
@@ -262,11 +268,6 @@
   },
   {
    "guide": "uvita",
-   "anchor": null,
-   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "rincon-de-la-vieja",
    "anchor": null,
    "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
   },
