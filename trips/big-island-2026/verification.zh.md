@@ -1,6 +1,6 @@
 # 夏威夷大岛行程：潮汐、船位与场次复核（2026-12-09）
 
-← 主行程文档：[README.zh.md](README.zh.md)（以下结论已同步到主文档第 12、14 天；船位每天在变，以主文档和 FareHarbor 实时页面为准）
+← 主行程文档：[README.zh.md](README.zh.md)（12 月 11 日起魔鬼鱼改订 Viator 上的 My Kona Adventures，第 13 天 6:30，下面 Sea Paradise 的船位只作记录；以下结论已同步到主文档第 12、14 天；船位每天在变，以主文档和 FareHarbor 实时页面为准）
 
 已于 **2026 年 12 月 9 日**对照 **NOAA 潮汐站、FareHarbor 实时票仓、官网班次与天文台数据**完成复核，核心结论与预警如下：
 
