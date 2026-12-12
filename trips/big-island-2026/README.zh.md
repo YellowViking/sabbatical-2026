@@ -22,9 +22,9 @@
 | 帕霍阿青旅 "Guava" 房，第 1 → 8 天 | ✅ 已在 Booking.com 订好（不可退） | $608.69，含税 |
 | 租车，第 1 → 15 天 | ✅ 已订 Budget | $967.18 |
 | Manago 酒店，第 8 → 15 天 | ✅ 已在 Airbnb 订好 | $589.05 |
-| 夜潜看魔鬼鱼，**第 12 天**（1 月 3 日周日）晚上 7:20 | ⏳ 正在 [Groupon](https://www.groupon.com/deals/my-kona-adventures) 买两张券（My Kona Adventures 的 "Night Time Manta Ray Snorkeling for 1 Adult" × 2）。12 月 12 日运营方邮件回复：1 月 3 日 6:30 和 7:20 都还有两人的位子，潜水衣免费，没看到魔鬼鱼的免费重游也适用于团购券；但这还不算预订。买完马上把两张券码发到 mykonaadventures@gmail.com 预订（要留信用卡；取消需提前 48 小时）。Groupon 只在购买后 3 天内可全额退款。如果位子没了：[Viator](https://www.viator.com/tours/Big-Island-of-Hawaii/Manta-Ray-Night-Snorkel/d669-85674P1)，$171 | $108 + 税 |
+| 夜潜看魔鬼鱼，**第 12 天**（1 月 3 日周日）晚上 7:20 | ⏳ 两人各在 [Groupon](https://www.groupon.com/deals/my-kona-adventures) 买 1 张券（My Kona Adventures 的 "Night Time Manta Ray Snorkeling for 1 Adult"；每个账号限 1 张；用优惠码 `FAMFUN` 是 $48.69，12 月 12 日截止）。12 月 12 日运营方邮件回复：1 月 3 日 6:30 和 7:20 都还有两人的位子，潜水衣免费，没看到魔鬼鱼的免费重游也适用于团购券；但这还不算预订。买完马上把两张券码发到 mykonaadventures@gmail.com 预订（要留信用卡；取消需提前 48 小时）。Groupon 只在购买后 3 天内可全额退款。如果位子没了：[Viator](https://www.viator.com/tours/Big-Island-of-Hawaii/Manta-Ray-Night-Snorkel/d669-85674P1)，$171 | 每人约 $51 |
 
-**全程预算：两人 ≈ $4,800，含机票**（每人 ≈ $2,400）。[明细](#预算估算) · [谁付了什么](#谁付了什么)。
+**全程预算：两人 ≈ $4,750，含机票**（每人 ≈ $2,375）。[明细](#预算估算) · [谁付了什么](#谁付了什么)。
 
 **每天做什么：** 见[每周安排](#每周安排)（有地图）和[每日行程](#每日行程)。
 
@@ -191,10 +191,10 @@
 | 第二周早饭和午饭（只有冰箱） | $210 | 两人 7 天 × $30，从 KTA 熟食柜台和水果摊买 |
 | 第二周晚饭在外面吃 | $360 | 第 9–14 天：6 顿 × 每人 $30，含税和小费（Google 价位：塔可、披萨、盒饭 $10–20；Kona Brewing $20–30） |
 | 咖啡、零食、饮料 | $210 | 两人每天 $15 |
-| 夜潜看魔鬼鱼 | $113 | 两张 [Groupon 团购券](https://www.groupon.com/deals/my-kona-adventures)，每张 $54（2026 年 12 月 12 日；原价 $119），结账时另加约 4.7% 的夏威夷税，第 12 天。潜水衣免费，小费另付 |
-| 浮潜装备，科纳那周 | $96 | 每人每周 $48，[Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) 基本套装；自己带就是 $0 |
+| 夜潜看魔鬼鱼 | $102 | 两张 [Groupon 团购券](https://www.groupon.com/deals/my-kona-adventures)，两人各买一张：用优惠码 FAMFUN 是 $48.69（2026 年 12 月 12 日；团购价 $54，原价 $119），另加约 4.7% 的夏威夷税，第 12 天。潜水衣免费，小费另付 |
+| 浮潜装备 | $51 | 已买：Walmart 两套 Reef Tourer 面镜和呼吸管，含税 $50.67（2026 年 12 月 11 日），不用在 [Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) 租（一周 $96）。不含脚蹼 |
 | 公园和停车费 | $156 | 火山国家公园每车 $30，7 天有效（[NPS](https://www.nps.gov/havo/planyourvisit/fees.htm)）；彩虹瀑布、ʻAkaka 瀑布、Hāpuna 两人各 $20；咖啡活历史农场 $40；Panaʻewa 动物园 $26 |
-| **合计（含机票）** | **≈ $4,800**（每人 ≈ $2,400） | 岛上花销 ≈ $4,090 |
+| **合计（含机票）** | **≈ $4,750**（每人 ≈ $2,375） | 岛上花销 ≈ $4,040 |
 
 没算进去的：可选项目（避难所 $20、Hilo Bay Cafe 的一顿晚饭）、纪念品，以及租车的额外保险。
 
@@ -208,9 +208,10 @@
 | 帕霍阿青旅，第一周 | YellowViking | $608.69 |
 | Manago 酒店，第二周 | Leo-ATP | $589.05 |
 | Budget 租车 | Leo-ATP | $967.18 |
-| **合计** | YellowViking $1,318.38 · Leo-ATP $1,556.23 | **$2,874.61**（每人 $1,437.31） |
+| 两套面镜和呼吸管（Walmart，Reef Tourer，2026 年 12 月 11 日） | YellowViking | $50.67 |
+| **合计** | YellowViking $1,369.05 · Leo-ATP $1,556.23 | **$2,925.28**（每人 $1,462.64） |
 
-**结清：YellowViking 付给 Leo-ATP $118.93。** 魔鬼鱼团购券（≈ $113）和岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
+**结清：YellowViking 付给 Leo-ATP $93.59。** 魔鬼鱼团购券各买各的，不用分；岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
 
 ## 还没核实的
 - **节假日营业时间：** 市场、农场和小店的营业时间来自 Google 地图，节假日可能变。
