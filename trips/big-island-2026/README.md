@@ -22,7 +22,7 @@
 | Pāhoa hostel, "Guava" room, Day 1 → 8 | ✅ booked on Booking.com (non-refundable) | $608.69 with tax |
 | Rental car, Day 1 → 15 | ✅ booked with Budget | $967.18 |
 | Manago Hotel, Day 8 → 15 | ✅ booked on Airbnb | $589.05 |
-| Manta ray night snorkel, **Day 12** (Sun 3 Jan), 7:20 pm | ⏳ each of us buys 1 voucher on [Groupon](https://www.groupon.com/deals/my-kona-adventures) (My Kona Adventures, "Night Time Manta Ray Snorkeling for 1 Adult"; one per account; code `FAMFUN`, which ends 12 Dec, makes it $48.69). On 12 Dec the operator emailed that 6:30 and 7:20 pm on 3 Jan were open for two, wetsuits are free and the free re-ride covers vouchers; that isn't a reservation yet. Right after buying, email both voucher codes to mykonaadventures@gmail.com to book (they keep a card on file; 48 h cancellation notice). Groupon refunds in full only within 3 days of purchase. If the seats go: [Viator](https://www.viator.com/tours/Big-Island-of-Hawaii/Manta-Ray-Night-Snorkel/d669-85674P1), $171 | ≈ $51 each |
+| Manta ray night snorkel, **Day 12** (Sun 3 Jan), 7:20 pm | 🎟️ 2 vouchers bought on [Groupon](https://www.groupon.com/deals/my-kona-adventures) on 12 Dec (My Kona Adventures, "Night Time Manta Ray Snorkeling for 1 Adult" × 2, with code `FAMFUN`; they expire 13 Mar 2027 and sit in the Groupon app). ⏳ Booking requested by email on 12 Dec for 3 Jan at 7:20 pm, or 6:30 pm. The operator had said both were open for two, wetsuits are free and the free re-ride covers vouchers; it's booked only once their confirmation email arrives. Cancelling needs 48 h notice; Groupon refunds in full only until 15 Dec. If the seats go: [Viator](https://www.viator.com/tours/Big-Island-of-Hawaii/Manta-Ray-Night-Snorkel/d669-85674P1), $171 | $97.38 |
 
 **Trip budget: ≈ $4,750 for two, flights included** (≈ $2,375 each). [Details](#budget-the-estimate) · [who paid what](#who-paid-what).
 
@@ -191,10 +191,10 @@ For two people, flights included, with prices checked live on 9 Dec 2026. The ro
 | Breakfast and lunch food, week 2 (fridge only) | $210 | 7 days × $30 for two, from KTA's deli and the fruit stands |
 | Dinners out, week 2 | $360 | Days 9–14: 6 × $30 a head with tax and tip (Google's price bands: $10–20 for tacos, pizza and plate lunch; $20–30 at Kona Brewing) |
 | Coffee, treats, drinks | $210 | $15 a day for two |
-| Manta ray night snorkel | $102 | Two [Groupon vouchers](https://www.groupon.com/deals/my-kona-adventures), one bought by each of us: $48.69 with code FAMFUN (12 Dec 2026; $54 deal, $119 list), plus ≈ 4.7 % Hawaiʻi tax, Day 12. Wetsuits free; tips extra |
+| Manta ray night snorkel | $97 | Two [Groupon vouchers](https://www.groupon.com/deals/my-kona-adventures), bought 12 Dec 2026: $97.38 with code FAMFUN ($108 deal price, $238 list), Day 12. Wetsuits free; tips extra |
 | Snorkel gear | $51 | Bought: 2 Reef Tourer mask & snorkel sets from Walmart, $50.67 with tax (11 Dec 2026), instead of renting at [Snorkel Bob's](https://snorkelbob.com/snorkel-gear-packages/) ($96 for the week). Fins not included |
 | Park and parking fees | $156 | Volcanoes NP $30 per car for 7 days ([NPS](https://www.nps.gov/havo/planyourvisit/fees.htm)); Rainbow Falls, ʻAkaka Falls and Hāpuna $20 each for two; the Living History Farm $40; the Panaʻewa zoo $26 |
-| **Total, flights included** | **≈ $4,750** (≈ $2,375 each) | ≈ $4,040 on the island |
+| **Total, flights included** | **≈ $4,750** (≈ $2,375 each) | ≈ $4,030 on the island |
 
 
 ## Who paid what
@@ -208,9 +208,10 @@ Each of us pays half of every shared cost. Bookings so far:
 | Manago Hotel, week 2 | Leo-ATP | $589.05 |
 | Budget rental car | Leo-ATP | $967.18 |
 | 2 mask & snorkel sets (Walmart, Reef Tourer, 11 Dec 2026) | YellowViking | $50.67 |
-| **Total** | YellowViking $1,369.05 · Leo-ATP $1,556.23 | **$2,925.28** ($1,462.64 each) |
+| 2 manta snorkel vouchers (Groupon, My Kona Adventures, 12 Dec 2026) | YellowViking | $97.38 |
+| **Total** | YellowViking $1,466.43 · Leo-ATP $1,556.23 | **$3,022.66** ($1,511.33 each) |
 
-**To square up: YellowViking pays Leo-ATP $93.59.** Each of us buys his own manta voucher, so that isn't split; costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
+**To square up: YellowViking pays Leo-ATP $44.90.** Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
