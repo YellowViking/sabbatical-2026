@@ -30,6 +30,6 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 
 ## Live web research / booking automation
 
-Start from an API, not from clicks (see `AGENTS.md`). The default browser path is Playwright over CDP on `:9222` (`~/.local/share/cdp-tools/pw.mjs`). Use Google AI Mode (`skills/google-ai-mode-research/`) only for leads, and confirm facts on official sites.
+Start from an API, not from clicks (see `AGENTS.md`). The default browser path is Playwright over CDP on `:9222` (`~/.local/share/cdp-tools/pw.mjs`). Use Google AI Mode (`skills/google-ai-mode-research/`) and Google Maps' Ask Maps (`AGENTS.md`) only for leads, and confirm facts on official sites.
 - **Flights:** scan every practical gateway for both cash and award fares. Rank on onward cost and time, self-transfer risk, backtracking and season before live-confirming the finalist.
 - Follow the repo's Maps, AI Mode and Sheets skills before inventing a new browser workflow. Stop any booking flow before passenger or payment details unless the traveller says to go ahead.
