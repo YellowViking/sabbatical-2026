@@ -49,6 +49,17 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
   - **Aeroplan:** free within 24 h of booking; after that, a cancellation costs CA$150 online.
   - **So, to keep cash:** the 16 Jan Alaska award stays the pick over $529 cash. Hold awards on Alaska where you can, because they can be moved for free to a buffer day. A LifeMiles ticket costs $150 to move.
 
+**Guatemala City or Belize City first (checked 14 Dec; user: "what about going to gua or belize first?").** Both are cheaper in points than Managua, but both are visited countries (Guatemala twice, Belize in 2016), and each is a long way from León by land:
+
+| Fly into | Alaska award (calendar + full search, 14 Dec) | Cash | Then to León | All in, to León |
+|---|---|---|---|---|
+| ⭐ Managua (the pick) | 25,000 + $36.20, 16 Jan → 21:05 on 17 Jan | $529 | the airport night ($50), then a ≈ 2 h bus | 25,000 + ≈ $90; León on Day 0 |
+| Guatemala City | **17,500 + $5.60 on 18, 19, 21, 22 Jan** (25,000 on 12, 13, 17 Jan; 32,500–37,500 on 15–16 Jan). Alaska's own LAX → GUA **lands at 01:17** | $278 (18–20 Jan), $328 (12–13 Jan) | a night in Antigua, then the 05:00 tourist shuttle through El Salvador and Honduras, **≈ 17–19 h, $70–100** (Fenix Trails, GuateGo, CA Travelers via Google, ≈), plus border fees; or Copa GUA → MGA nonstop $333 | 17,500 + ≈ $150–190 and 2 days; on the 17,500 dates León slips to Day 2–3, so the plan shifts. On dates that keep León on Day 0 it costs 25,000+ |
+| Belize City | **17,500 + $7.10 on 16–19 Jan**: 17 Jan AS505 06:00 → Los Angeles → AS78 → **Belize 17:52, 9.9 h in one day**, 9 seats | $316–319 (Alaska) | ≈ 3 days by land (Flores 5–6 h + $20 Belize exit tax, then Guatemala City or Antigua, then the 17–19 h shuttle); flying on is $479+ (Copa via Panama) | 17,500 + ≈ $200+ and 3 days ✗ |
+
+- Neither is worth it just to save points: Guatemala City saves 7,500 points but costs ≈ $60–100 more in cash, a 01:17 landing, and an 18-hour, three-border shuttle; Belize is the best flight but the furthest from León.
+- **The one reason to start in Guatemala City:** **Honduras**, which is new (only a connection so far). Antigua → Copán Ruinas (≈ 6–7 h shuttle, $46–55 ≈) → [Lago de Yojoa](guides/lago-de-yojoa.md) (Pulhapanzak falls, Cerro Azul Meámbar, D&D's brewery) → a night in Comayagua → Tegucigalpa → León. ≈ 7–8 extra days at the front, so you'd leave about 11–12 Jan (25,000 + $5.60, landing 01:17), and nothing from León on moves. Against it: the [Copán guide](guides/copan-ruinas.md) counts 4 of the ≈ 8 days as long buses on roads the State Department rates Level 3, with bus robberies reported; and it leaves only ≈ 5 days at home after the Big Island.
+
 **Also checked 14 Dec (user: "what about other central america cities? or we start with south america first and travel south to north?"):**
 
 | Option | Flight in (Alaska award, 17 Jan) | Cash | Verdict |
