@@ -33,7 +33,12 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
   - **The award home from Santiago, 30,000 + $69.19 against $611 cash: ≈ 1.8 ¢.** That one stays on miles.
   - Short awards against cheap cash fares are usually a weak use of points; Managua at 25,000 is the exception, worth about as much as the award home.
 - **Book the 16 Jan seat soon.** It had 8–9 seats on 14 Dec, and the same flight two days later went from 25,000 to 50,000 within four days. A watch checks it (and the home award) twice a day until you book. If 25,000 opens on 17 Jan (landing on Day 0), that saves the airport night. If the 16 Jan seat goes before you book, the original flight in cash ($529, landing on Day 1) fits the plan with no changes: León is 2 nights again. AA's cash fare was $529 on most days from 12 to 24 Jan on both checks (10 and 14 Dec), so cash stays the fallback.
-- **Leads not checked:** United to Managua (via Houston; Chase points move to United 1:1) needs a sign-in on united.com. seats.aero shows **AAdvantage 9,500 + $24** to Liberia (American miles don't come from Chase or Amex).
+- **Star Alliance checked 14 Dec (user: "flying to managua at bad timing is still not optimal"; "star alliance tends to be more optimal there?"):**
+  - **Aeroplan** (Chase or Amex, 1:1) is **22,500 + ≈ CA$90** on every day from 15 to 19 Jan. **LifeMiles** (Amex or Capital One) is 25,000 + $35–100 on 16, 17, 19 and 20 Jan, with nothing on 15 or 18 Jan.
+  - Both programs sell the same seats: United to its hubs, then Avianca via San Salvador or Miami. **United's own Houston → Managua flight (lands 13:18) isn't open to partners** on any of these days.
+  - So every Star Alliance award lands at midnight (00:05), early morning after a night in an airport (07:05 via Miami, 08:40 via San Salvador), or late. The one clean option is a 13-hour red-eye: 17:30 → Los Angeles → San Salvador → 08:40, 22,500. It's open only on 19 Jan, which lands on Day 2.
+  - **Midday landings exist only in cash:** United via San Francisco and Houston (17 or 18 Jan, 17:44 or 19:28 → 13:18) at **$529**; American's red-eye via Miami (18 Jan → 13:03) at $529; Copa via Panama City (16 Jan → 13:08) at $556.
+  - Still not checked: AAdvantage 9,500 + $24 to Liberia on seats.aero (American miles don't come from Chase or Amex).
 
 **Also checked 14 Dec (user: "what about other central america cities? or we start with south america first and travel south to north?"):**
 
