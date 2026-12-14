@@ -17,7 +17,7 @@ All prices are in **USD**. Earlier forecasts are in git history:
 **Plan on about $6.4–7.1k for the trip, and carry about $7.9k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $90–100 a day all-in** over the 71 days, inside the $80–120/day target.
 
 It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
-- **Living, +$0.3k:** 5 more nights, and 20 of the 70 in Chile in its summer peak (≈ $67 a day there with the bed).
+- **Living, +$0.3k:** 5 more nights, and 20 of the 70 in Chile in its summer peak (≈ $68 a day there with the bed).
 - **Transport, +$0.3k:** five short-flight tickets, two of them into and out of Patagonia, and the dear Balmaceda → Calama flight.
 - **Day trips, +$0.5–0.7k:** the plan now pays for its big days out (the Exploradores glacier, Pico Austria, Tiwanaku, the El Hoyo overnight), where the 10 Dec plan had fewer.
 
@@ -43,13 +43,13 @@ It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Chile | Day 1 → 21 | 20 | ≈ $530 | $24 | $9.5 | $7.5 | **≈ $1,350** | Ventana Sur, Santiago, $64.41 (3 nights × $21.47, breakfast included) · Lucky's, Pucón, $83 (4 × $20.75) · MaPatagonia, Puerto Varas, $39.20 (2 × $19.60) · Carretera Austral $271 (Quelen, Villa Cerro Castillo, $70 for 3 × $23.33; Hostal Los Álamos, Puerto Río Tranquilo, a private double, $177 for 3 × $59, because the village has no dorm beds; Patagon Backpackers, Coyhaique, $24 for 1) · Lackuntur, San Pedro, $72 (4 × $18): **≈ $26 a night**. Chile is in its summer holiday peak |
+| Chile | Day 1 → 21 | 20 | ≈ $531 | $24 | $9.5 | $7.5 | **≈ $1,351** | Ventana Sur, Santiago, $64.41 (3 nights × $21.47, breakfast included) · Lucky's, Pucón, $104 (4 × $20.75, + the floating Day 8 night, $21, booked separately) · La Guapa, Puerto Varas, $20 (1 night; if the floating night goes there instead, MaPatagonia's $39.20 for 2 nights replaces Lucky's $21 + La Guapa's $20) · Carretera Austral $271 (Quelen, Villa Cerro Castillo, $70 for 3 × $23.33; Hostal Los Álamos, Puerto Río Tranquilo, a private double, $177 for 3 × $59, because the village has no dorm beds; Patagon Backpackers, Coyhaique, $24 for 1) · Lackuntur, San Pedro, $72 (4 × $18): **≈ $27 a night**. Chile is in its summer holiday peak |
 | Bolivia | Day 21 → 37 | 16 | ≈ $189 | $9 | $3.7 | $3 | **≈ $419** | Hostal Cáceres, Uyuni, $24 (1 night) · Hostal Eucalyptus, Potosí, private, $65 (2 × $32.50) · Villa Oropeza, Sucre, $22.04 (4 × $5.51) · Raven, La Paz, $40 (5 × $8) · Don Pancho, Isla del Sol, $38 (2 × $19): **≈ $13.50 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
 | Peru | Day 37 → 44 | 7 | ≈ $59 | $10.5 | $5.2 | $4 | **≈ $168** | Gran Puno Inn, $19 (1 night) · Way Kap, Arequipa, $40 for 4 nights (4 × $10), booked as two stays around the Colca trek, whose 2 nights are in the trek price: **≈ $12 a night** over the 5 bed nights |
 | Panama | Day 44 → 51 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | El Machico, Panama City, $62.70 (3 × $20.90) · ONDA, Boquete, $143.19 (4 × $35.80, Agoda), 10% tax included: **≈ $29 a night**, the dearest dorms on the route |
 | Costa Rica | Day 51 → 59 | 8 | ≈ $131 | $22 | $7.5 | $7 | **≈ $423** | Chillout Hostel, San José, $14.69 (1 night) · Alpha Arenal, La Fortuna, $33.90 (3 × $11.30) · OutBox Inn, Monteverde, $50.85 (2 × $25.43) · Pura Vida, Liberia, $31.64 (2 × $15.82), 13% VAT included: **≈ $16 a night** |
 | Nicaragua | Day 59 → 71 | 12 | ≈ $195 | $10 | $3.1 | $3 | **≈ $388** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, $50.60 (4 × $12.65) · Runway 108 by Managua airport, $50 (1), 15% VAT included: **≈ $16 a night** |
-| **Total** | | **70** | **≈ $1,310** (≈ $19/night) | | | | **≈ $3,146** (≈ $45/night) | |
+| **Total** | | **70** | **≈ $1,311** (≈ $19/night) | | | | **≈ $3,147** (≈ $45/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 14 Dec for these nights. Booking prices are the Genius (Level 3) price when signed in, which saved ≈ $60 over the signed-out prices. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking). They are leads, not quotes, and match the dish prices in the guides. The table assumes two bar beers a day; a third is about +$0.2k.

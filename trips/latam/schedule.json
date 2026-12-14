@@ -12,14 +12,14 @@
   {
    "id": "pucon",
    "guide": "pucon",
-   "nights": 4,
-   "kind": "🚌✈ Santiago → Pucón: Villarrica, Huerquehue, El Cañi (4 nights: one is the weather buffer for the Villarrica climb)"
+   "nights": 5,
+   "kind": "🚌✈ Santiago → Pucón: Villarrica, Huerquehue, El Cañi (4 fixed nights: one is the weather buffer for the Villarrica climb) (the Day 8 night floats between Pucón and Puerto Varas by weather)"
   },
   {
    "id": "puerto-varas",
    "guide": "puerto-varas",
-   "nights": 2,
-   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno"
+   "nights": 1,
+   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (the Day 8 night floats between Pucón and Puerto Varas by weather)"
   },
   {
    "id": "carretera-austral",

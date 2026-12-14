@@ -276,14 +276,7 @@ Prices from menus and Google Maps (USD at CLP 1,031). **Locals' price vs tourist
   - TransAraucanía runs its Pucón shared van "con un mínimo de pasajeros" (its own page), so a lone booking may not go. Arrivals are booked by phone or WhatsApp (+56 9 9324 9597); the online form only books rides to the airport.
   - Nothing flies to Pucón's own airfield that day (Kayak), and the afternoon Temuco flights (JetSMART 16:54 $36, Sky 18:07 $53) land too late to beat the bus.
   - **If a Pucón afternoon is worth ≈ $50–70 to you** (the agency fitting, or Ojos del Caburgua), book LATAM 07:53 and the van once TransAraucanía confirms it in writing; the bus stays as the backup.
-- **Or a Thursday (Day 3) night bus.** The plan keeps the day bus, but this is a fair swap if you'd rather have the day in Pucón:
-  - **What you give up:** only the Day 3 evening after the Cajón hike, plus a night in a bus seat. You'd check out on the Day 3 morning and ask Ventana Sur to keep the bag until the evening (you're back from the hike ≈ 16:00).
-  - **What you get:** the third Santiago night isn't needed. Book Ventana Sur for Day 1 → 3, which saves **$21.47** and still meets its 2-night minimum. You also get **a full Day 4 in Pucón**. Ojos del Caburgua + Playa Blanca fits a 10:00 arrival there (weekday buses every 30 min, see the [Pucón guide](pucon.md)), which frees a later Pucón day for El Cañi or a second try at the crater.
-  - **The buses** (✅ on Turbus's own site, checked 14 Dec, for the Day 3 night; [search](https://www.turbus.cl/es/pasajes-bus/santiago,-chile/puc%C3%B3n,-chile?date_onward=14-01-2027)):
-    - **Turbus 23:59 → 10:10**, semi cama **CLP 38,900 ≈ $37.58**, from the [Terminal Alameda](https://www.google.com/maps?ftid=0x9662c4f675c1542b:0x443fcf6e4d76c0e0). It's $7.73 less than the day bus, so ≈ $29 saved in all. The Metro shuts at 23:00, so leave the hostel by ≈ 22:15 ([🚌 31 min](https://www.google.com/maps/dir/?api=1&origin=-33.4449448,-70.6273015&destination=-33.4531148,-70.686288&travelmode=transit)) and wait at the terminal.
-    - **JAC 21:35 → 07:40**, salón cama **CLP 54,300 ≈ $52.46**, a flatter seat and an earlier arrival, for $7.15 more than the day bus (≈ $14 saved in all). Check the boarding terminal on the ticket.
-    - **JAC 20:50 → 06:45**, CLP 54,300, the same, an hour earlier.
-  - **Not a Friday night bus** (JAC 20:50 → 06:45, CLP 54,300): it wastes the first Pucón night, which is already paid for.
+- **No night bus:** a Thursday (Day 3) one (Turbus 23:59 → 10:10, CLP 38,900 ≈ $37.58 ✅) would buy a full Day 4 in Pucón, but it's no longer needed: the floating Day 8 in [Pucón](pucon.md#-the-floating-day-day-8) covers the squeeze there, so the plan keeps the third night here and the day bus. A Friday one would waste the first Pucón night.
 - **Optional side trip:** [Altos de Lircay](altos-de-lircay.md), a forest and basalt-plateau reserve near Talca, works as a 3-night detour by train from Estación Central. It would replace part of the Lake District, not add to it.
 
 ---
