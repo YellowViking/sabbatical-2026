@@ -85,7 +85,7 @@ PASO, MDZ, TUC, JUJ, JAMA = (-32.82,-70.07), (-32.89,-68.84), (-26.82,-65.22), (
 CJC = (-22.5,-68.9)
 POTOSI = (-19.59,-65.75)   # cut as a stop on 14 Dec 2026: a lunch stop on the Day 24 buses Uyuni → Sucre
 LAG, SALAR, LIMA, PTY = (-22.2,-67.8), (-20.2,-67.6), (-12.02,-77.11), (8.98,-79.52)
-# Chile, Day 1 → 16: the bus south on Ruta 5, the lakes, ✈ Puerto Montt → Punta Arenas, the bus to Puerto Natales and the W trek, ✈ Punta Arenas → Santiago → Calama
+# Chile, Day 1 → 16: the bus south on Ruta 5, the lakes, ✈ Puerto Montt → Puerto Natales (nonstop, a Friday), the park by bus (Base Torres by day, a night at Paine Grande), the bus to Punta Arenas, ✈ Punta Arenas → Santiago → Calama
 TALCA, CHILLAN, OSORNO = (-35.43,-71.66), (-36.6,-72.1), (-40.57,-73.13)
 PMC, PUQ, TDP = (-41.44,-73.09), (-53.0,-70.85), (-50.94,-72.97)
 L = [                       # main map (a leg tuple may end with 'e' / 'w': the side a flight arc bulges to)
@@ -103,8 +103,9 @@ CHL = [                     # Chile inset
  ('bus',[1,TALCA,CHILLAN,2]),
  ('bus',[2,OSORNO,3]),
  ('bus',[3,PMC]),
- ('flight',[PMC,PUQ],'w'),
- ('bus',[PUQ,4,TDP]),
+ ('flight',[PMC,4],'e'),
+ ('bus',[4,TDP]),
+ ('bus',[4,PUQ]),
  ('flight',[PUQ,1],'e'),
 ]
 DAVID, PCANOAS, SISIDRO, KM80, SJO = (8.43,-82.43), (8.54,-82.84), (9.37,-83.7), (9.57,-83.8), (9.93,-84.08)
@@ -201,7 +202,7 @@ def inset_box(o, x0, y0, w, h, title, cid):
     o.append(f'<clipPath id="{cid}"><rect x="{x0:.0f}" y="{y0:.0f}" width="{w:.0f}" height="{h:.0f}"/></clipPath><g clip-path="url(#{cid})">')
 
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America route v10, mid-January start, South America first: ✈ Santiago → Pucón → Puerto Varas → ✈ Punta Arenas and Torres del Paine → ✈ Calama → San Pedro de Atacama → Uyuni → Sucre (by bus via Potosí) → ✈ La Paz → Titicaca → Puno → Arequipa and Colca → ✈ Panama → Costa Rica → Ometepe → Granada → León → ✈ home from Managua</title>', f'<style>{CSS}</style>',
+   '<title>Latin America route v10, mid-January start, South America first: ✈ Santiago → Pucón → Puerto Varas → ✈ Puerto Natales and Torres del Paine → ✈ Calama → San Pedro de Atacama → Uyuni → Sucre (by bus via Potosí) → ✈ La Paz → Titicaca → Puno → Arequipa and Colca → ✈ Panama → Costa Rica → Ometepe → Granada → León → ✈ home from Managua</title>', f'<style>{CSS}</style>',
    f'<rect width="{W}" height="{H}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
@@ -241,9 +242,9 @@ o.append(f'<path class="m-flight" d="M{CX0+82:.0f},{CY0+46:.0f} Q{(CX0+82+x)/2:.
 o.append(f'<path class="m-flight" d="M{x+3:.0f},{y-8:.0f} Q{x+8:.0f},{y-30:.0f} {x+22:.0f},{CY0-2:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
 for i,t in enumerate(['✈ on to Calama,', f'Day {_dnum(SN[5], 0)}']):
     o.append(f'<text x="{CX0+CW-6:.0f}" y="{CY0+16+i*14:.0f}" class="ink2 t-date halo" text-anchor="end">{t}</text>')
-waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', 'Puerto Montt airport (El Tepual): ✈ to Punta Arenas')
-waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: ✈ in from Puerto Montt; ✈ out to Santiago and Calama; buses to Puerto Natales, 3 h')
-waypoint(o, PC, *TDP, 'the W trek', -8, 4, 'end', 'Torres del Paine: the W trek, by park bus from Puerto Natales')
+waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', 'Puerto Montt airport (El Tepual): ✈ nonstop to Puerto Natales (Day 11, a Friday)')
+waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: the 07:15 bus from Puerto Natales (≈ 2 h 30), then ✈ out to Santiago and Calama')
+waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: Base Torres as a day trip, then a night in a tent at Paine Grande (Grey, the Valle del Francés), by park bus and catamaran from Puerto Natales')
 for s_ in S:
     if s_[1] in CHI: draw_stop(o, PC, s_, dates=False, r=7.5)
 x,y=PC(*SN[4][3:5]); o.append(f'<text x="{x-10:.0f}" y="{y+18:.0f}" class="ink2 t-date halo" text-anchor="end">Puerto Natales</text>')
@@ -289,8 +290,8 @@ for ci,col in enumerate(cols):
         o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
 ny=ty+20+ROWS*17+10
 NOTES = [
- 'Flights: ✈ in to Santiago, Puerto Montt → Punta Arenas, Punta Arenas → Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua.',
- 'The rest is overland or by boat (Santiago → Pucón: the bus, or ✈ to Temuco). Buses link Punta Arenas airport, Puerto Natales and the park.',
+ 'Flights: ✈ in to Santiago, Puerto Montt → Puerto Natales, Punta Arenas → Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua.',
+ 'The rest is overland or by boat (Santiago → Pucón: the bus, or ✈ to Temuco). Buses link Puerto Natales, the park and Punta Arenas airport.',
  'Longest days: Puerto Natales → Calama (a bus and two flights), the 3-day jeep tour across the Lípez to Uyuni, Boquete → San José (Tracopa), Liberia → Ometepe (Peñas Blancas).',
  'Altitude: 4 nights in San Pedro (2,400 m) before the jeep tour climbs to 4,900 m. Click a stop for its guide; extras and dropped stops are in alternatives.md.',
 ]

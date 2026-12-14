@@ -56,8 +56,8 @@ Three full days, Saturday to Monday, plus the **floating Day 8** (Tuesday), whic
 
 ## 🔀 The floating day (Day 8)
 
-Pucón has four outings (the crater, Huerquehue, El Cañi, Ojos del Caburgua + Playa Blanca) for three full days, and Puerto Varas is the route's wettest stop: Puerto Montt's El Tepual station averages **9.7 days** with 1 mm or more of rain in January, about one day in three, against **3.6** at Temuco. So one night floats between the two, by weather. The Day 10 flight from Puerto Montt doesn't change.
-- **Fixed:** Pucón Day 4 → 8 (4 nights) and Puerto Varas Day 9 → 10 (1 night).
+Pucón has four outings (the crater, Huerquehue, El Cañi, Ojos del Caburgua + Playa Blanca) for three full days, and Puerto Varas is the route's wettest stop: Puerto Montt's El Tepual station averages **9.7 days** with 1 mm or more of rain in January, about one day in three, against **3.6** at Temuco. So one night floats between the two, by weather. The Day 11 flight from Puerto Montt doesn't change.
+- **Fixed:** Pucón Day 4 → 8 (4 nights) and Puerto Varas Day 9 → 11 (2 nights).
 - **Floating:** the Day 8 → 9 night, **in Pucón by default**.
 - **Decide by the evening of Day 5.** Lucky's floating night cancels free only before Day 6; switching later costs that $21 night.
 
@@ -70,8 +70,8 @@ Pucón has four outings (the crater, Huerquehue, El Cañi, Ojos del Caburgua + P
 
 **Booking it** (1 adult, USD, ✅ 14 Dec):
 - **Lucky's floating night (Day 8 → 9)** as its **own booking**, apart from the 4 fixed nights ($83): the 4-bed mixed dorm, **$21** on [Booking](https://www.booking.com/hotel/cl/lucky-39-s-hostel.html?checkin=2027-01-19&checkout=2027-01-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (the Genius price when signed in; $24 without; breakfast $8 extra), free cancellation before Day 6. One 5-night booking costs the same $104, but its free cancellation ends before Day 2, so it can't float.
-- **Puerto Varas's fixed night (Day 9 → 10):** [La Guapa Hostel](https://www.google.com/maps?ftid=0x96182729d10ab57b:0xe143a58759d5c1), $20, free cancellation before Day 8 (see the [Puerto Varas guide](puerto-varas.md)).
-- **If you move:** cancel Lucky's floating night (free before Day 6) and La Guapa, and book [MaPatagonia's dorm](https://www.hostelworld.com/hostels/p/50464/mapatagonia-hostel/?from=2027-01-19&to=2027-01-21&guests=1) for Day 8 → 10 on Hostelworld, **$39.20** for the 2 nights. JAC runs the same timetable on Day 8 and Day 9 ✅, so only the ticket date changes.
+- **Puerto Varas's fixed nights (Day 9 → 11):** [MaPatagonia Hostel](https://www.google.com/maps?ftid=0x961826d5cdc11f7d:0x6011ad57543d5db2), $37.94 on Booking or $39.20 on Hostelworld (see the [Puerto Varas guide](puerto-varas.md)). Its dorm sells only for 2 nights or more.
+- **If you move:** cancel Lucky's floating night (free before Day 6) and rebook [MaPatagonia's dorm](https://www.hostelworld.com/hostels/p/50464/mapatagonia-hostel/?from=2027-01-19&to=2027-01-22&guests=1) for Day 8 → 11 on Hostelworld, **$58.80** for the 3 nights ✅ 14 Dec, cancelling the 2-night booking. Booking's cancellation terms for that booking weren't read, so check them before you book it; the Hostelworld deposit isn't refunded. JAC runs the same timetable on Day 8 and Day 9 ✅, so only the ticket date changes.
 
 ## 🔖 Book (one click)
 

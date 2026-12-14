@@ -17,14 +17,14 @@
   {
    "id": "puerto-varas",
    "guide": "puerto-varas",
-   "nights": 1,
-   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (the Day 8 night floats between Pucón and Puerto Varas by weather)"
+   "nights": 2,
+   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (2 nights since 14 Dec, the night back from Torres del Paine; the Day 8 night floats between Pucón and Puerto Varas by weather)"
   },
   {
    "id": "torres-del-paine",
    "guide": "torres-del-paine",
-   "nights": 6,
-   "kind": "✈ Puerto Montt → Punta Arenas, 🚌 to Puerto Natales: the W trek in Torres del Paine (Days 11–14) + 1 spare day; replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"); 6 nights (one spare, not two)"
+   "nights": 5,
+   "kind": "✈ Puerto Montt → Puerto Natales direct (Friday; the airport opens only Fri–Sun in January): Base Torres as a day trip + one night in an own tent at Paine Grande (Grey, Valle del Francés) + 1 spare day; out by bus to Punta Arenas; replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"), then the budget plan the same day (user: \"figure out a budget way to visit tdp\")"
   },
   {
    "id": "san-pedro",
