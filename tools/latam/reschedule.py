@@ -70,9 +70,29 @@ def mapper(old_stays, new_stays):
 # ---------- booking links: real dates inside URLs ----------
 ISO = re.compile(r'\b(2026-1[12]-\d\d|2027-0[1-3]-\d\d)\b'); DMY = re.compile(r'\b(\d\d)-(\d\d)-(2026|2027)\b')
 TFS = re.compile(r'tfs=([A-Za-z0-9_-]+)')
+URL = re.compile(r'https?://[^\s)\]>|"]+')
+def _dates(u):
+    out = [(m.start(), m.end(), D.fromisoformat(m.group(1)), 'iso') for m in ISO.finditer(u)]
+    out += [(m.start(), m.end(), D(int(m.group(3)), int(m.group(2)), int(m.group(1))), 'dmy') for m in DMY.finditer(u)]
+    return sorted(out)
+def _pair_url(mm, f):
+    """A check-in/check-out pair inside one link keeps its stay: the last night moves with its stay, check-out = +1 day.
+    (Needed when stays are reordered: the old check-out date belongs to the old next stay.)"""
+    u = mm.group(0); ds = _dates(u)
+    if len(ds) != 2 or not (0 < (ds[1][2] - ds[0][2]).days <= 31): return u
+    a = f(ds[0][2]); b = f(ds[1][2] - TD(days=1)) + TD(days=1)
+    for (st, en, _, kind), new in sorted(zip(ds, (a, b)), reverse=True):
+        txt = new.isoformat() if kind == 'iso' else f'{new.day:02d}-{new.month:02d}-{new.year}'
+        u = u[:st] + txt + u[en:]
+    return '\x00' + u + '\x01'   # protected from the single-date pass below
 def map_urls(s, f):
-    s = ISO.sub(lambda mm: f(D.fromisoformat(mm.group(1))).isoformat(), s)
-    s = DMY.sub(lambda mm: (lambda n: f'{n.day:02d}-{n.month:02d}-{n.year}')(f(D(int(mm.group(3)), int(mm.group(2)), int(mm.group(1))))), s)
+    s = URL.sub(lambda mm: _pair_url(mm, f), s)
+    parts = re.split(r'(\x00[^\x01]*\x01)', s)
+    for i, part in enumerate(parts):
+        if part.startswith('\x00'): parts[i] = part[1:-1]; continue
+        part = ISO.sub(lambda mm: f(D.fromisoformat(mm.group(1))).isoformat(), part)
+        parts[i] = DMY.sub(lambda mm: (lambda n: f'{n.day:02d}-{n.month:02d}-{n.year}')(f(D(int(mm.group(3)), int(mm.group(2)), int(mm.group(1))))), part)
+    s = ''.join(parts)
     def tfs(mm):
         raw = mm.group(1); pad = '=' * (-len(raw) % 4)
         try: b = base64.urlsafe_b64decode(raw + pad)
@@ -89,7 +109,9 @@ def map_days(s, g):
     def rep(mm):
         a = g(int(mm.group('a')))
         if mm.group('b') is None: return f"{mm.group('w')} {a}"
-        return f"{mm.group('w')} {a}{mm.group('sep')}{g(int(mm.group('b')))}"
+        b = int(mm.group('b'))
+        nb = g(b - 1) + 1 if b > int(mm.group('a')) else g(b)   # the leaving day follows its stay (reorders)
+        return f"{mm.group('w')} {a}{mm.group('sep')}{nb}"
     return DAYTOK.sub(rep, s)
 
 def day_row(n, tags, rest, date, events):

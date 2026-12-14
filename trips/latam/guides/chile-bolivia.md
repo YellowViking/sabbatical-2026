@@ -4,18 +4,18 @@ Part of the [LatAm itinerary](../itinerary.md). Stops, in route order: [Copacaba
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
-**3. Bolivia, then Chile: Titicaca → La Paz → Sucre → Potosí → Uyuni → San Pedro de Atacama → Santiago + Valparaíso (stops 13–20, Day 34 → 64, 25 nights plus 5 spare days; ✈️ home from Santiago on Day 64)**
+**3. Bolivia, then Chile: Titicaca → La Paz → Sucre → Potosí → Uyuni → San Pedro de Atacama → Santiago + Valparaíso (stops 13–20, Day 27 → 65, 25 nights plus 5 spare days; ✈️ home from Santiago on Day 64)**
 
-The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday), across the altiplano by bus and the Uyuni jeep tour, down into Chile at Hito Cajón on Day 48 (a Sunday), a short flight from Calama to Santiago on Day 51 (a Wednesday), then 5 spare days (Days 59 → 64) and the night flight home on Day 64 (a Tuesday).
+The last section runs north to south: into Bolivia from Puno on Day 27 (a Sunday), across the altiplano by bus and the Uyuni jeep tour, down into Chile at Hito Cajón on Day 10 (a Sunday), a short flight from Calama to Santiago on Day 1 (a Wednesday), then 5 spare days (Days 64 → 65) and the night flight home on Day 64 (a Tuesday).
 
 **Money for this section (checked Nov–Dec 2026).**
 - **Bolivia:** the boliviano **floated in June 2026**. ✅ Banco Central de Bolivia official rate in Nov 2026: **Bs 11.78 = US$1** (bcb.gob.bo home page; it moved between ≈ Bs 9.7 and 12.3 since June). Old 6.96 prices and the old "blue dollar" trick are gone: AI-summary leads (La Paz Life, Bus Hop, salardeuyuni.com, Sep–Nov 2026) say the parallel rate is now within ~1–2% of the official one and foreign cards/ATMs convert at the market rate. ATMs cap withdrawals at ≈ Bs 2,000–2,800 per go, some banks charge Bs 0–50, and **ATMs in Copacabana and Uyuni run dry at weekends; there are none on Isla del Sol or on the jeep tour.** Small shops add 5–10% for cards, and local QR payments don't work with foreign apps.
-  - **How to get bolivianos:** arrive from Puno on Day 34, a Sunday (when Copacabana's ATMs are the likeliest to be dry), with some US dollars to change in Copacabana, then withdraw in La Paz (Days 36–40) and top up in Sucre and Potosí. Bring ≈ US$150–200 in clean, untorn 2013+ $50/$100 notes as a backup for a casa de cambio.
-  - **For the jeep tour:** take out enough in Potosí or Uyuni by Day 45 to carry **≈ Bs 400 in small notes** onto the tour: park fees, the exit tax, toilets and the Bs 120 border bus (see the [jeep tour guide](uyuni-jeep-tour.md)).
-  - **Spend down before Chile:** bolivianos are hard to change in San Pedro. Swap the spares for Chilean pesos in Uyuni on Day 45 (LP names the exchange shops on Av. Potosí).
-- **Chile (San Pedro, Santiago, Valparaíso):** CLP 1,024 = US$1 (open.er-api). Cards work almost everywhere; keep some CLP cash for park gates, micros and tips. San Pedro's ATMs often run out (LP), so get pesos there on Day 48 and carry a few US dollars to change on Caracoles.
+  - **How to get bolivianos:** arrive from Puno on Day 27, a Sunday (when Copacabana's ATMs are the likeliest to be dry), with some US dollars to change in Copacabana, then withdraw in La Paz (Days 23–27) and top up in Sucre and Potosí. Bring ≈ US$150–200 in clean, untorn 2013+ $50/$100 notes as a backup for a casa de cambio.
+  - **For the jeep tour:** take out enough in Potosí or Uyuni by Day 16 to carry **≈ Bs 400 in small notes** onto the tour: park fees, the exit tax, toilets and the Bs 120 border bus (see the [jeep tour guide](uyuni-jeep-tour.md)).
+  - **Spend down before Chile:** bolivianos are hard to change in San Pedro. Swap the spares for Chilean pesos in Uyuni on Day 16 (LP names the exchange shops on Av. Potosí).
+- **Chile (San Pedro, Santiago, Valparaíso):** CLP 1,024 = US$1 (open.er-api). Cards work almost everywhere; keep some CLP cash for park gates, micros and tips. San Pedro's ATMs often run out (LP), so get pesos there on Day 10 and carry a few US dollars to change on Caracoles.
 - **Bolivia visa:** for a US passport, ✅ visa-free for up to 90 days since Dec 2025 (US Embassy La Paz notice, Dec 2025). Other passports: check.
-- **Bolivia unrest (live risk):** in Nov 2026 the government raised diesel to Bs 20.57/L; drivers blocked the Oruro–Potosí–Chuquisaca road the same day and Chuquisaca's drivers' federation called an **indefinite blockade from 25 Nov** (Correo del Sur). A 53-day blockade wave had ended in mid-November. A lead (AP via an AI summary, 9–10 Dec 2026 ≈, not read first-hand) says the transport strike ended on 8–9 Dec with diesel set at Bs 17.90/L **for three months**, which runs out around Days 49–50, a few days after the Sucre → Potosí → Uyuni buses (Days 43 and 45), as you leave Bolivia. Bus fares are likely to rise, and blockades can freeze those buses for days. Re-check a week before Day 40 (ABC Bolivia road map, Correo del Sur, Opinión). The La Paz → Sucre leg is already a flight.
+- **Bolivia unrest (live risk):** in Nov 2026 the government raised diesel to Bs 20.57/L; drivers blocked the Oruro–Potosí–Chuquisaca road the same day and Chuquisaca's drivers' federation called an **indefinite blockade from 25 Nov** (Correo del Sur). A 53-day blockade wave had ended in mid-November. A lead (AP via an AI summary, 9–10 Dec 2026 ≈, not read first-hand) says the transport strike ended on 8–9 Dec with diesel set at Bs 17.90/L **for three months**, which runs out around Days 11–12, a few days after the Sucre → Potosí → Uyuni buses (Days 17 and 45), as you leave Bolivia. Bus fares are likely to rise, and blockades can freeze those buses for days. Re-check a week before Day 19 (ABC Bolivia road map, Correo del Sur, Opinión). The La Paz → Sucre leg is already a flight.
 
 **Weather (share of days with ≥ 2 mm of rain / with ≥ 10 mm, and the mean high / low, for these exact stays: CHIRPS rain and ERA5 temperatures, 2016–25).** This section runs from the wettest weeks of the altiplano's rainy season into dry central Chile.
 
@@ -34,11 +34,11 @@ The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday
 
 - Titicaca is wet: rain on about half the days, and a heavy fall on one in seven to nine (only Puno and the Colca, in the Peru section, are wetter). The *invierno altiplánico* brings afternoon thunderstorms, with hail or snow above ≈ 4,000 m. Mornings are usually the dry window, so every hike starts early.
 - The salar still holds water in early March: the mirror is likely, Isla Incahuasi likely isn't reachable (see the [jeep tour guide](uyuni-jeep-tour.md)).
-- Chile is dry and warm. Its summer holidays end with February, so the beds and tours from Day 48 on are past the high season.
+- Chile is dry and warm. Its summer holidays end with February, so the beds and tours from Day 10 on are past the high season.
 
-**Moon (≈, computed).** Full on Day 33 (the Puno night), so the Isla del Sol night (Day 35) is ≈ 94 % lit, rising ≈ 20:20. On the salar nights (Days 46–47) it's only ≈ 5 → 2 % lit and rises ≈ 05:00–05:45, so the nights are dark. New moon on Day 49: on San Pedro's three nights (Day 48 → 51) it sets with or just after the sun (≈ 0–3 % lit), the darkest skies of the trip.
+**Moon (≈, computed).** Full on Day 29 (the Puno night), so the Isla del Sol night (Day 28) is ≈ 94 % lit, rising ≈ 20:20. On the salar nights (Days 14–15) it's only ≈ 5 → 2 % lit and rises ≈ 05:00–05:45, so the nights are dark. New moon on Day 11: on San Pedro's three nights (Day 10 → 13) it sets with or just after the sun (≈ 0–3 % lit), the darkest skies of the trip.
 
-**Clocks.** Peru is UTC−5 and Bolivia UTC−4, so set your watch **forward 1 h at Kasani (Day 34)**. Chile is on summer time (UTC−3) until early April, so **forward 1 h again at Hito Cajón (Day 48)**. Santiago and Valparaíso: sunset ≈ 20:00.
+**Clocks.** Peru is UTC−5 and Bolivia UTC−4, so set your watch **forward 1 h at Kasani (Day 27)**. Chile is on summer time (UTC−3) until early April, so **forward 1 h again at Hito Cajón (Day 10)**. Santiago and Valparaíso: sunset ≈ 20:00.
 
 **Section tips from Lonely Planet** (*South America on a Shoestring*, researched ≈ 2019; per-stop details are in each guide, marked (LP)):
 - **Safety:** LP says crime against tourists is rising in La Paz and, less so, in Copacabana. It names Potosí's mine tours, the Death Road bike trips and the Uyuni 4WD tours as the activities where cheap agencies cut safety corners, so choose those three on safety, not price. Stay away from protests and blockades (LP).
@@ -54,22 +54,22 @@ The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday
 ---
 
 ## Open issues: Chile + Bolivia
-0. **Chile's SAG food declaration:** The Broke Backpacker says the agricultural form is now filed online ≈ 48 h before entry. Check whether that applies to the land entry at San Pedro on Day 48 (PDI and SAG are at the post on the edge of town; the Day 51 flight to Santiago is domestic).
+0. **Chile's SAG food declaration:** The Broke Backpacker says the agricultural form is now filed online ≈ 48 h before entry. Check whether that applies to the land entry at San Pedro on Day 10 (PDI and SAG are at the post on the edge of town; the Day 1 flight to Santiago is domestic).
 
-1. **Bolivian transport strikes and blockades (biggest risk).** The diesel rise (Nov 2026) triggered blockades on the Oruro–Potosí–Chuquisaca road; the reported three-month price deal from 8–9 Dec ≈ expires around Days 49–50, just after you leave Bolivia, but a new strike could start sooner. Re-check the week before Day 40. If roads are blocked: fly La Paz → Uyuni (BoA or EcoJet, not priced) and drop Sucre/Potosí, or wait it out in Sucre. This section has little slack: a lost day comes out of San Pedro (Day 50, the Cerro Toco day), because the Day 51 flight and the Day 59 flight home are fixed. Bus fares in this section (Tickets Bolivia, Dec 2026) will likely go up.
-2. **Hito Cajón closures** (storms or snow, 1–3 days at a time in the rainy season): the tour may wait or reroute via Ollagüe ≈. One day late still makes the Day 51 flight (San Pedro loses Day 50); two days late means moving the JetSMART Calama → Santiago flight.
-3. **The jeep tour isn't bookable online for Day 46 yet:** Estrella del Sur's WeTravel calendar ends on Day 41, so book by WhatsApp; 2027 prices aren't published (WWT lists prices valid to 31 Dec 2026). In early March the salar is usually flooded: the mirror is likely, Isla Incahuasi likely skipped (Bs 30 saved).
-4. **La Paz → Sucre on Day 40 (a Saturday) has no nonstop** on Google Flights: BoA via Cochabamba, 06:10 → 08:30, ≈ US$89–110 (Dec 2026; see the [La Paz guide](la-paz.md)). EcoJet's new SRE–LPB route shows no schedule; check flyecojet.aero before buying.
-5. **Isla del Sol north end (Day 35):** access was still inconsistent in late 2026 (LakeTiticaca.com, La Paz Life ≈). Ask the Copacabana hostel the day before; the fallback is the south half only.
+1. **Bolivian transport strikes and blockades (biggest risk).** The diesel rise (Nov 2026) triggered blockades on the Oruro–Potosí–Chuquisaca road; the reported three-month price deal from 8–9 Dec ≈ expires around Days 11–12, just after you leave Bolivia, but a new strike could start sooner. Re-check the week before Day 19. If roads are blocked: fly La Paz → Uyuni (BoA or EcoJet, not priced) and drop Sucre/Potosí, or wait it out in Sucre. This section has little slack: a lost day comes out of San Pedro (Day 12, the Cerro Toco day), because the Day 1 flight and the Day 64 flight home are fixed. Bus fares in this section (Tickets Bolivia, Dec 2026) will likely go up.
+2. **Hito Cajón closures** (storms or snow, 1–3 days at a time in the rainy season): the tour may wait or reroute via Ollagüe ≈. One day late still makes the Day 1 flight (San Pedro loses Day 12); two days late means moving the JetSMART Calama → Santiago flight.
+3. **The jeep tour isn't bookable online for Day 14 yet:** Estrella del Sur's WeTravel calendar ends on Day 20, so book by WhatsApp; 2027 prices aren't published (WWT lists prices valid to 31 Dec 2026). In early March the salar is usually flooded: the mirror is likely, Isla Incahuasi likely skipped (Bs 30 saved).
+4. **La Paz → Sucre on Day 19 (a Saturday) has no nonstop** on Google Flights: BoA via Cochabamba, 06:10 → 08:30, ≈ US$89–110 (Dec 2026; see the [La Paz guide](la-paz.md)). EcoJet's new SRE–LPB route shows no schedule; check flyecojet.aero before buying.
+5. **Isla del Sol north end (Day 28):** access was still inconsistent in late 2026 (LakeTiticaca.com, La Paz Life ≈). Ask the Copacabana hostel the day before; the fallback is the south half only.
 6. **Unverified prices (≈):**
    - Pico Austria (1-day US$80–115, 2-day US$190–270): only platform listings and AI leads, no operator page read.
    - Bolivian counter bus fares, the Copacabana boats (Bs 25–40) and the island fees.
    - Valle de Marte and Garganta del Diablo gates; bike hire; all food prices.
-   - The Transvip van San Pedro → Calama airport on Day 51 (CLP 17,900 is the fare in the other direction).
-   - The Santiago ⇄ Valparaíso buses on Day 54 (Saturday) and Day 57 (Tuesday): Pullman sells only ≈ 6 weeks ahead (to 23 Jan when checked, 10 Dec). Its January fares were CLP 7,830 on Saturdays and 6,800 back on Tuesdays.
+   - The Transvip van San Pedro → Calama airport on Day 1 (CLP 17,900 is the fare in the other direction).
+   - The Santiago ⇄ Valparaíso buses on Day 4 (Saturday) and Day 7 (Tuesday): Pullman sells only ≈ 6 weeks ahead (to 23 Jan when checked, 10 Dec). Its January fares were CLP 7,830 on Saturdays and 6,800 back on Tuesdays.
 7. **Bookings and beds to re-check before paying:**
    - The ✈️ home flight, if not yet booked: AA912 Santiago 22:15 → Miami, then via Charlotte to Seattle, 30,000 Alaska miles + $69.19 (✅ 14 Dec, 7 seats on that Tuesday; see the [Santiago guide](santiago.md)). It's a red-eye, so keep a bed for the night before.
-   - The ✈️ JetSMART Calama → Santiago flight on Day 51, now the 10:28 → 12:36 ($43, ✅ 10 Dec; the old 12:01 doesn't fly on that Wednesday).
+   - The ✈️ JetSMART Calama → Santiago flight on Day 1, now the 10:28 → 12:36 ($43, ✅ 10 Dec; the old 12:01 doesn't fly on that Wednesday).
    - Hostal Cáceres in Uyuni has only 30 Booking reviews; Hostal Lackuntur (San Pedro) is back as the pick after being full for the old dates; Hostal Licanantay (Valparaíso) is full, replaced by Destino Bellavista.
    - Each Bolivian stop's pick and backup are in its own guide.
    - Google Maps showed no seller prices for the 11 properties tried in Nov 2026, so the Maps index check added nothing in this region.
@@ -78,6 +78,6 @@ The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday
 10. **Where LP (≈ 2019) disagrees with the guides** (left as they are):
     - LP says US citizens need a US$160 Bolivian visa; the guides' Dec 2025 US Embassy notice (visa-free) is newer and wins.
     - LP has the Bolivian exit formalities in Uyuni town for this tour; the operators' 2026 pages put them at Hito Cajón.
-    - LP says Potosí's **Uyuni buses use the old terminal** (Av. Universitaria); Tickets Bolivia (Dec 2026) lists the new bus terminal. Check the ticket on Day 45.
-    - LP lists the Tiquina launch as running 05:00–21:00; the Copacabana guide says the strait closes at 18:30. Either way the Day 36 afternoon bus to La Paz is fine.
+    - LP says Potosí's **Uyuni buses use the old terminal** (Av. Universitaria); Tickets Bolivia (Dec 2026) lists the new bus terminal. Check the ticket on Day 16.
+    - LP lists the Tiquina launch as running 05:00–21:00; the Copacabana guide says the strait closes at 18:30. Either way the Day 23 afternoon bus to La Paz is fine.
     - Fees have moved a lot since LP: the Valle de la Luna (CLP 3,000 in LP vs ✅ CLP 10,800), the Potosí mint (B$40 + B$20 vs ✅ Bs 70) and the Casa de la Libertad (B$15 vs ✅ Bs 50).
