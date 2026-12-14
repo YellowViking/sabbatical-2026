@@ -1,5 +1,5 @@
 {
- "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) (14 Dec): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) ; Potosí cut, its 2 nights to Sucre (14 Dec): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2027-01-12",
  "trip_day_1": "2027-01-12",
  "stays": [
@@ -46,16 +46,10 @@
    "kind": "the tour ends in Uyuni town on arrival"
   },
   {
-   "id": "potosi",
-   "guide": "potosi",
-   "nights": 2,
-   "kind": "🚌 Uyuni → Potosí on arrival"
-  },
-  {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 4,
-   "kind": "🚌 Potosí → Sucre on arrival (+1 night on 14 Dec so that La Paz comes after Carnaval; Sucre has Carnaval weekend)"
+   "nights": 6,
+   "kind": "🚌 Uyuni → Potosí → Sucre on arrival (day buses via Potosí with a ≈ 2 h lunch stop; Potosí was cut on 14 Dec and its 2 nights moved here; Sucre covers Carnaval, so La Paz still comes after it)"
   },
   {
    "id": "la-paz",
@@ -390,6 +384,11 @@
    "guide": "el-valle-de-anton",
    "anchor": null,
    "note": "dropped 14 Dec 2026: India Dormida, Piedra Pintada and Chorro de los Enamorados closed since the 9 Oct 2026 earthquake; its 2 nights moved to Panama City"
+  },
+  {
+   "guide": "potosi",
+   "anchor": null,
+   "note": "Cut 14 Dec 2026: its 2 nights went to Sucre (Day 24 → 30); a lunch stop on the Day 24 bus; kept as reference with its old-plan days"
   }
  ],
  "fixed_events": [

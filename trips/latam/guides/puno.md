@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) · [Arequipa](arequipa.md) →
 
-> **Stop 11 · Day 37 → 38 · 1 night · transit (Candelaria ended a week before)**<br>
+> **Stop 10 · Day 37 → 38 · 1 night · transit (Candelaria ended a week before)**<br>
 > 🏞️ An evening and a morning on Lake Titicaca's Peruvian shore at 3,830 m: the Plaza, Jr. Lima and a hill viewpoint, with the Uros floating islands as an option<br>
 > 🛏️ **[Gran Puno Inn](https://www.google.com/maps?ftid=0x915d69eaa27e5b27:0x482d25f37546d8ef)**, a single room with breakfast, **$19** ✅ ([Booking](https://www.booking.com/hotel/pe/gran-puno-lnn.html?checkin=2027-02-17&checkout=2027-02-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD); location 9.5; no dorm bed passes for this night)<br>
 > 🚌 **In:** Trans Titicaca from Copacabana, Day 37 (a Wednesday) 13:30 → ≈ 16:30 ($10), across the [Kasani](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e) border · **Out:** Transzela to Arequipa, Day 38 (a Thursday) 11:45 → 17:45 ($21)

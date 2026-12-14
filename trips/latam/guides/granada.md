@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Ometepe](ometepe.md) · [León](leon.md) →
 
-> **Stop 20 · Day 63 → 66 · 3 nights**<br>
+> **Stop 19 · Day 63 → 66 · 3 nights**<br>
 > 🏞️ Colonial lake town with three day trips: the warm crater lake of Laguna de Apoyo, Mombacho's cloud forest, and Masaya's crater glowing at night. Dry season: 2 % rain days, 33/23 °C<br>
 > 🛏️ **[De Boca en Boca](https://www.google.com/maps?ftid=0x8f740c9344aa1867:0x8edfa53b22b155bb)** (Granada), a dorm bed with a privacy curtain, **$48.30 for 3 nights** with the 15% VAT (location 9.8, ✅ 14 Dec; Booking = Agoda) · backup [Hostal Azul](https://www.google.com/maps?ftid=0x8f740ceb2c2d89dd:0x66b361f1ea616204), the same $48.30 (curtains, location 9.7)<br>
 > 🚌 **In:** Day 63 (Mon) from [Ometepe](ometepe.md): the 09:00 ferry, a minibus to [Rivas](https://www.google.com/maps?ftid=0x8f744edc609489f9:0xa75109492a7deac) and the Rivas → Granada bus (≈ $4, here ≈ 13:30), or [Bigfoot's 10:00 shuttle](https://www.bigfoothostelleon.com/booking-calendar/from-ometepe-rivas-to-granada-shared-shuttle?date=2027-03-15&timezone=America%2FManagua) from the San Jorge pier ($24.90, here ≈ 12:00) · **Out:** Day 66 (Thu), [Bigfoot's shared shuttle](https://www.bigfoothostelleon.com/booking-calendar/from-granada-to-leon-shared-shuttle?date=2027-03-18&timezone=America%2FManagua) to [León](leon.md) at 06:00 → ≈ 09:00 ($19.90) or [12:00](https://www.bigfoothostelleon.com/booking-calendar/from-granada-to-leon-shared-shuttle-23?date=2027-03-18&timezone=America%2FManagua) ($24.90), or two minibuses via Managua (≈ $3.15)

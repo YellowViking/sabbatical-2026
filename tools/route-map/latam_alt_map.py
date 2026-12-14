@@ -26,9 +26,9 @@ COPAN, CHIQUI, LACEIBA, UTILA = (14.84,-89.15), (14.8,-89.54), (15.77,-86.79), (
 XELA, COBAN, SEMUC, FLORES = (14.84,-91.52), (15.47,-90.37), (15.53,-89.96), (16.93,-89.89)
 # alternative legs: (colour key, drawn like this mode, stops/waypoints, opacity, guide)
 ALEGS = [
- ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,12],1,'huacachina-paracas'),
- ('carib','bus',[16,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
- ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,15],1,'bocas-del-toro'),
+ ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,11],1,'huacachina-paracas'),
+ ('carib','bus',[15,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
+ ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,14],1,'bocas-del-toro'),
 ]
 MAIN_KEYS = {'optc'}            # drawn on the main map; the rest only in the Central America inset
 _days = lambda n: SN[n][2]
@@ -56,6 +56,7 @@ DROPPED = [
  ('uspallata-aconcagua','Uspallata','Uspallata + Aconcagua',(-32.59,-69.35),'chile'),
  ('potrerillos','Las Vegas','Las Vegas / Potrerillos',(-33.03,-69.27),'chile'), ('cafayate','Cafayate','Cafayate',(-26.07,-65.98),'main'),
  ('quebrada-de-humahuaca','Quebrada','Quebrada de Humahuaca',(-23.58,-65.4),'main'),
+ ('potosi','Potosí','Potosí (now a lunch stop on the bus)',(-19.59,-65.75),'main'),
  ('san-gerardo-de-rivas','Chirripó','San Gerardo de Rivas (Chirripó)',(9.47,-83.58),'ca'), ('san-gerardo-de-dota','Dota','San Gerardo de Dota',(9.55,-83.8),'ca'),
  ('san-blas','San Blas','San Blas (tour only)',(9.57,-78.83),'ca'), ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
  ('olmue-la-campana','Olmué','Olmué / La Campana',(-32.99,-71.19),'chile'),
@@ -162,7 +163,7 @@ draw_legs(o, P, L, op=0.22); draw_legs(o, P, CHL, op=0.22)   # the main route, f
 for k,st_,items,op,gd in ALEGS:
     if k in MAIN_KEYS: alt_leg(o, P, k, st_, items, op, gd)
 for s_ in S:
-    if 2 <= s_[0] <= 13: faded_stop(o, P, s_)
+    if 2 <= s_[0] <= 12: faded_stop(o, P, s_)
     else: tiny(o, P, *s_[3:5], tip=f'{s_[0]}. {s_[1]}: {s_[2]}', op=0.5)
 wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, on to Panama City; option C ends here')
 tiny(o, P, *PARACAS, tip='Paracas (Ballestas islands)')
@@ -205,7 +206,7 @@ draw_legs(o, PI, CAL, op=0.22)
 for k,st_,items,op,gd in ALEGS:
     if k not in MAIN_KEYS: alt_leg(o, PI, k, st_, items, op, gd)
 for s_ in S:
-    if s_[0] >= 14: faded_stop(o, PI, s_)
+    if s_[0] >= 13: faded_stop(o, PI, s_)
 x,y = PI(*MGA); occ_dot(x, y, 3)
 o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2" opacity="0.5"><title>Managua airport: ✈ home on {HOME}</title></circle>')
 for p in PINS:

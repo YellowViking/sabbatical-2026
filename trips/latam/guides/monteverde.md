@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [La Fortuna](la-fortuna.md) · [Liberia / Rincón de la Vieja](rincon-de-la-vieja.md) →
 
-> **Stop 17 · Day 55 → 57 · 2 nights**<br>
+> **Stop 16 · Day 55 → 57 · 2 nights**<br>
 > 🏞️ Cool, windy cloud-forest town (Santa Elena): reserve trails at dawn, a fig tree you can climb inside, a hill with a view toward Arenal. On the continental divide: rain on 7 % of these days (heavy on 3 %), ≈ 22/15 °C, and mist and wind most afternoons<br>
 > 🛏️ **[OutBox Inn](https://www.google.com/maps?ftid=0x8fa01b882444e4e1:0x9acf7748d3d1d36c)**, a bed in a 4-bed dorm with privacy curtains, **$50.85 for 2 nights** on Booking with the 13 % VAT (location 9.7, ✅ 14 Dec; 3 beds left, its 8-bed dorm is sold out there) · backup [Monteverde Backpackers](https://www.google.com/maps?ftid=0x8fa01978f5f77c49:0xdfc8493fb544bbda), ≈ $27.12 with IVA on Hostelworld (location 9.4, no curtains)<br>
 > 🚙⛴️ **In:** Day 55 (Sun), **jeep-boat-jeep** from [La Fortuna](la-fortuna.md) 08:00 → ≈ 12:00 (MonteTours $39) · **Out:** 🚌 Day 57 (Tue), **Transmonteverde 15:00** down to [La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica) on the Interamericana ≈ 16:15, then a northbound bus to [Liberia](rincon-de-la-vieja.md) ≈ 18:00 (≈ $10 in all)

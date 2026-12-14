@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · [Boquete](boquete.md) →
 
-> **Stop 14 · Day 44 → 47 · 3 nights · in by air on a Wednesday evening · 🥾 Day 45 Cerro Ancón, Casco Viejo and the Amador Causeway · 🌳 Day 46 the rainforest at Gamboa (Pipeline Road) by city bus · out on Saturday morning by coach**<br>
+> **Stop 13 · Day 44 → 47 · 3 nights · in by air on a Wednesday evening · 🥾 Day 45 Cerro Ancón, Casco Viejo and the Amador Causeway · 🌳 Day 46 the rainforest at Gamboa (Pipeline Road) by city bus · out on Saturday morning by coach**<br>
 > 🏞️ The canal, Casco Viejo and a bayside skyline, with rainforest a short ride out<br>
 > 🛏️ **[El Machico Hostel](https://www.google.com/maps?ftid=0x8faca8e14b172001:0x4bfdc8cb4d358a6b)**, a bed in a mixed dorm with privacy curtains and breakfast, **$62.70 for the 3 nights** on Booking, the Genius price when signed in ($57 + 10% tax; $20.90 a night; $69.30 without, or on Agoda) (✅ 14 Dec; location 9.2)<br>
 > ✈️ **In:** Day 44 (Wed), **Copa CM760 Lima 13:20 → [Tocumen](https://www.google.com/maps?ftid=0x8fab553175c2905f:0x97c42a4d90dbc27a) 17:08** (the flights from Arequipa are in the [Arequipa guide](arequipa.md)), then **Metro Line 2 → Line 1** ($0.85, ≈ 60–75 min) · **Out:** 🚌 Day 47 (Sat), Metro Line 1 to [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667), the **≈ 07:00 coach to David** (TDP or Panachif, ≈ 6–7½ h, ≈ $15–22 🟡), then the Boquete bus: in [Boquete](boquete.md) ≈ 15:00–16:00

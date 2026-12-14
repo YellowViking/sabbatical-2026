@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [La Paz](la-paz.md) · [Puno](puno.md) →
 
-> **Stop 10 · Day 35 → 37 · 2 nights on Isla del Sol · no night in Copacabana: off the La Paz bus and onto the 13:30 boat; into Peru on Day 37**<br>
+> **Stop 9 · Day 35 → 37 · 2 nights on Isla del Sol · no night in Copacabana: off the La Paz bus and onto the 13:30 boat; into Peru on Day 37**<br>
 > 🏞️ Lake Titicaca: two nights on Isla del Sol, a whole day for the Inca ridge walk across it (up to 4,050 m) and a sunrise over the lake · 🌔 a waxing moon (≈ 70–80% lit, high at sunset)<br>
 > 🛏️ **[Las Cabañas de Don Pancho](https://www.google.com/maps?ftid=0x915dc580344d11bb:0xeab9fb6e18b5fcec)**, Yumani, single room, **$38 for the 2 nights** on [Booking](https://www.booking.com/hotel/bo/hostal-las-cabanas.html?checkin=2027-02-15&checkout=2027-02-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (location 9.4, ✅ 14 Dec; backup [Wara Uta Lodge](https://www.google.com/maps?ftid=0x915dc5813f43ec63:0xf0c2fc995d9da115), $69 signed in to Booking). Fallback if the bus is late: a night in Copacabana at [Mia Posada](https://www.google.com/maps?ftid=0x915dd3a1110f320f:0x2c69ab6db25be2d7), $22 ([Hostelworld](https://www.hostelworld.com/hostels/p/322936/mia-posada-hostel-coworking/?from=2027-02-15&to=2027-02-16&guests=1))<br>
 > 🚌 **In:** Trans Titicaca from La Paz, Day 35 (a Monday) 08:00 → ≈ 12:00 ($7.27), then ⛴️ the 13:30 boat to Yumani (≈ 15:00) · **Out:** ⛴️ the 10:30 boat off the island, then Trans Titicaca to Puno across the Kasani border, Day 37 (a Wednesday) 13:30 → ≈ 16:30 (≈ 15:30 Peru time; $10 ✅)

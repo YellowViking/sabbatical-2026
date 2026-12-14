@@ -45,16 +45,10 @@
    "kind": "the tour ends in Uyuni town on arrival"
   },
   {
-   "id": "potosi",
-   "guide": "potosi",
-   "nights": 2,
-   "kind": "🚌 Uyuni → Potosí on arrival"
-  },
-  {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 4,
-   "kind": "🚌 Potosí → Sucre on arrival (+1 night on 14 Dec so that La Paz comes after Carnaval; Sucre has Carnaval weekend)"
+   "nights": 6,
+   "kind": "🚌 Uyuni → Potosí → Sucre on arrival (day buses via Potosí with a ≈ 2 h lunch stop; Potosí was cut on 14 Dec and its 2 nights moved here; Sucre covers Carnaval, so La Paz still comes after it)"
   },
   {
    "id": "la-paz",

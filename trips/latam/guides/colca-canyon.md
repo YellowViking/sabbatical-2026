@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then ✈ [Panama City](panama-city.md) →
 
-> **Stop 13 · Day 40 → 42 · 2 nights in the canyon (Saturday to Monday) · a guided trek from Arequipa**<br>
+> **Stop 12 · Day 40 → 42 · 2 nights in the canyon (Saturday to Monday) · a guided trek from Arequipa**<br>
 > 🏞️ [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) at dawn, then down into one of the world's deepest canyons, a night in a canyon village, a night at the [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) oasis and a 05:00 climb out<br>
 > 🛏️ Beds and most meals come with the trek: night 1 in a village lodge on the canyon floor, night 2 at the oasis. The big bag waits in your Arequipa hostel's storage ([Way Kap](https://www.google.com/maps?ftid=0x91424b61e2926327:0xd9b279a9a0f7da9e), booked around the trek)<br>
 > 🚌 **In:** 03:00 hostel pickup in Arequipa, Day 40 ([3-day trek](https://www.getyourguide.com/en-gb/chivay-l129313/from-arequipa-colca-canyon-trekking-3-days-t635570/?date_from=2027-02-20&date_to=2027-02-20&currency=USD), $125, a seat for 1 on sale for Day 40, a Saturday, ✅ 14 Dec) · **Out:** back at the hostel on Day 42 (a Monday), late afternoon

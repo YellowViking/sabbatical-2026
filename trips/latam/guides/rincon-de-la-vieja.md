@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Monteverde](monteverde.md) · [Ometepe](ometepe.md) →
 
-> **Stop 18 · Day 57 → 59 · 2 nights**<br>
+> **Stop 17 · Day 57 → 59 · 2 nights**<br>
 > 🏞️ Hot, dry Guanacaste cattle town; the base for the mud pots, fumaroles and waterfalls of [Rincón de la Vieja](https://www.google.com/maps?ftid=0x8f757d1636b1ee43:0x1a60c9435d695090), and the stop that splits the Monteverde → Ometepe border day in two. Dry season: rain on 4 % of these days, ≈ 35/23 °C (Las Pailas: 3 %, ≈ 27/20 °C)<br>
 > 🛏️ **[Hostel Pura Vida en Liberia](https://www.google.com/maps?ftid=0x8f757d2cf20af0c7:0x7ca4a2146794c10f)**, a bed in a mixed dorm with privacy curtains, **$31.64 for 2 nights ($15.82/night)** with the 13 % VAT on Booking or Agoda (location 9.6, 9.0 from 346, ✅ 14 Dec; 1 bed left at this rate) · backup [Hospedaje Dodero](https://www.google.com/maps?ftid=0x8f757cd628fb08bb:0x919f0c2ddd372375), a 6-bed dorm, $33.90 for 2 nights (⚠️ location 9.0)<br>
 > 🚌 **In:** Day 57 (Tue) from [Monteverde](monteverde.md): Transmonteverde's 15:00 down to [La Irma](https://www.google.com/maps/search/?api=1&query=La%20Irma%2C%20Las%20Juntas%2C%20Guanacaste%2C%20Costa%20Rica), then a northbound bus to Liberia ≈ 17:45–18:30 (≈ $10) · **Out:** 🛂 Day 59 (Thu), **Tranbasa's 06:30** from the [Terminal Municipal](https://www.google.com/maps?ftid=0x8f757d29c113415f:0xa7abf91e18fcc9b3) to the [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) border ≈ 08:00 (₡2,140, $4.80), then on to [Ometepe](ometepe.md) by the 12:00 ferry (≈ 6½ h, ≈ $30 with the $8 Costa Rican exit tax and ≈ $13–14 Nicaraguan entry)

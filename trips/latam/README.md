@@ -6,7 +6,7 @@
 - ✈ Seattle → Dallas → **Santiago** (Day 0 → 1; Santiago Day 1 → 4) → 🚌 **Pucón** and Villarrica (Day 4 → 9) → **Puerto Varas** and the Saltos del Petrohué (Day 9 → 10; the Day 8 night floats between the two by weather).
 - ✈ Puerto Montt → Balmaceda → the **Carretera Austral**: Cerro Castillo, the Marble Caves, the Exploradores glacier, Coyhaique (Day 10 → 17).
 - ✈ Balmaceda → Santiago → Calama → **San Pedro de Atacama** (Day 17 → 21) → the jeep tour to **Uyuni** (Day 21 → 24).
-- **Potosí** (Day 24 → 26) → **Sucre** over Bolivia's Carnaval (Day 26 → 30) → ✈ **La Paz**, with the Death Road and a mountain day (Day 30 → 35) → by way of Copacabana to **Isla del Sol** (Day 35 → 37).
+- 🚌 via Potosí (a lunch stop; cut as a stop on 14 Dec) → **Sucre** over Bolivia's Carnaval, with the Maragua trek (Day 24 → 30) → ✈ **La Paz**, with the Death Road and a mountain day (Day 30 → 35) → by way of Copacabana to **Isla del Sol** (Day 35 → 37).
 - **Puno** (Day 37 → 38) → **Arequipa**, with the Colca trek and a spare day (Day 38 → 44).
 - ✈ via Lima to **Panama City** (Day 44 → 47) → **Boquete** (Day 47 → 51).
 - 🚌 Tracopa to **San José** (Day 51 → 52) → **La Fortuna** (Day 52 → 55) → jeep-boat-jeep to **Monteverde** (Day 55 → 57) → **Liberia** and Rincón de la Vieja (Day 57 → 59).

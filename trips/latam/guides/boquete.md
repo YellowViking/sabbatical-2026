@@ -2,7 +2,7 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Panama City](panama-city.md) · [La Fortuna](la-fortuna.md) (via a night in San José) →
 
-> **Stop 15 · Day 47 → 51 · 4 nights · 🎷 the Panamá Barú Jazz festival's last two days (Days 47–48)**<br>
+> **Stop 14 · Day 47 → 51 · 4 nights · 🎷 the Panamá Barú Jazz festival's last two days (Days 47–48)**<br>
 > 🏞️ Cool coffee-country town in the highlands, below Volcán Barú (3,474 m)<br>
 > 🛏️ **[ONDA Boquete](https://www.google.com/maps?ftid=0x8fa5edeb0f96a23f:0xae690fb789f58a8)** ("Socialtel Boquete" on Booking), a bunk in a mixed dorm with a privacy curtain, **$143.19 for the 4 nights on Agoda** ($35.80 a night) or $165 + tax on Booking (✅ 14 Dec), location 9.7<br>
 > 🚌 **In:** Day 47 (Sat), from [Panama City](panama-city.md): Metro Line 1 to [Albrook terminal](https://www.google.com/maps?ftid=0x8faca8a3bb04874b:0xb87b93195ae1d667), a **≈ 07:00 coach to the [David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11)** (TDP or Panachif, ≈ 6–7½ h, ≈ $15–22 🟡), then the Boquete bus (≈ 1 h, $1.75–2.00); in Boquete ≈ 15:00–16:00 · **Out:** Day 51 (Wed), 🚌 ≈ 06:30 bus to [David](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11), then the **Tracopa direct bus 08:30 → [Paso Canoas](https://www.google.com/maps?ftid=0x8fa5ac393622886f:0xfbe9297518d5403) → San José ≈ 16:25 ($21)**; the San José night is in the [La Fortuna guide](la-fortuna.md)
