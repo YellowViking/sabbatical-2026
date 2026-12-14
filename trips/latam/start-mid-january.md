@@ -40,6 +40,14 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
   - **Midday landings exist only in cash:** United via San Francisco and Houston (17 or 18 Jan, 17:44 or 19:28 → 13:18) at **$529**; American's red-eye via Miami (18 Jan → 13:03) at $529; Copa via Panama City (16 Jan → 13:08) at $556.
   - **For a South America start (also checked 14 Dec):** Seattle → Santiago has nothing on LifeMiles and costs 45,000+ on Aeroplan (23–37 h), so Alaska's 30,000 + $25.60 (14.7 h, lands 08:35) stays the pick. Home from Managua is best on **LifeMiles: 25,000 + $60.49 on United's own Managua → Houston flight**, which United does release going north: 13:25 → 22:57 (10.5 h, 9 seats) on 17 Mar, or 05:45 → 19:20 (14.6 h) on 23 Mar. Alaska's 25,000 + $94 (15–17 h) is shown on its calendar for both days, but a full search on 14 Dec found only 50,000. Home from Santiago costs 45,000 on LifeMiles and 40,000 on Aeroplan, against Alaska's 30,000.
   - Still not checked: AAdvantage 9,500 + $24 to Liberia on seats.aero (American miles don't come from Chase or Amex).
+- **Change and cancel rules (checked 14 Dec; user: "we should aim to preserve cash"):**
+  - **Alaska:** changes and cancellations are free up to departure; the points and taxes go back to the account (alaskaair.com, via Google). Both of this plan's awards (16 Jan in, 23 Mar home) are on Alaska.
+  - **LifeMiles, Star Alliance awards** (LifeMiles terms, section b):
+    - The $25 booking fee is never refunded.
+    - A date change costs **$150** plus local taxes. It keeps the same origin and destination and is done by phone or at a sales point, not online.
+    - A refund costs a fee set per route and channel, shown at booking. A partly used ticket isn't refundable.
+  - **Aeroplan:** free within 24 h of booking; after that, a cancellation costs CA$150 online.
+  - **So, to keep cash:** the 16 Jan Alaska award stays the pick over $529 cash. Hold awards on Alaska where you can, because they can be moved for free to a buffer day. A LifeMiles ticket costs $150 to move.
 
 **Also checked 14 Dec (user: "what about other central america cities? or we start with south america first and travel south to north?"):**
 
