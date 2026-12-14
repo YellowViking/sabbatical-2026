@@ -85,7 +85,7 @@ PASO, MDZ, TUC, JUJ, JAMA = (-32.82,-70.07), (-32.89,-68.84), (-26.82,-65.22), (
 CJC = (-22.5,-68.9)
 POTOSI = (-19.59,-65.75)   # cut as a stop on 14 Dec 2026: a lunch stop on the Day 24 buses Uyuni → Sucre
 LAG, SALAR, LIMA, PTY = (-22.2,-67.8), (-20.2,-67.6), (-12.02,-77.11), (8.98,-79.52)
-# Chile, Day 1 → 16: the bus south on Ruta 5, the lakes, ✈ Puerto Montt → Puerto Natales (nonstop, a Friday), the park by bus (Base Torres by day, a night at Paine Grande), the bus to Punta Arenas, ✈ Punta Arenas → Santiago → Calama
+# Chile, Day 1 → 16: the bus south on Ruta 5, the lakes, ✈ Puerto Montt → Puerto Natales (nonstop, a Friday), the park by bus (a night at Paine Grande, Base Torres by day), the bus to Punta Arenas, ✈ Punta Arenas → Santiago → Calama
 TALCA, CHILLAN, OSORNO = (-35.43,-71.66), (-36.6,-72.1), (-40.57,-73.13)
 PMC, PUQ, TDP = (-41.44,-73.09), (-53.0,-70.85), (-50.94,-72.97)
 L = [                       # main map (a leg tuple may end with 'e' / 'w': the side a flight arc bulges to)
@@ -244,7 +244,7 @@ for i,t in enumerate(['✈ on to Calama,', f'Day {_dnum(SN[5], 0)}']):
     o.append(f'<text x="{CX0+CW-6:.0f}" y="{CY0+16+i*14:.0f}" class="ink2 t-date halo" text-anchor="end">{t}</text>')
 waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', 'Puerto Montt airport (El Tepual): ✈ nonstop to Puerto Natales (Day 11, a Friday)')
 waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: the 07:15 bus from Puerto Natales (≈ 2 h 30), then ✈ out to Santiago and Calama')
-waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: Base Torres as a day trip, then a night in a tent at Paine Grande (Grey, the Valle del Francés), by park bus and catamaran from Puerto Natales')
+waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: a night in the Paine Grande refugio (Grey, the Valle del Francés), then Base Torres as a day trip, by park bus and catamaran from Puerto Natales')
 for s_ in S:
     if s_[1] in CHI: draw_stop(o, PC, s_, dates=False, r=7.5)
 x,y=PC(*SN[4][3:5]); o.append(f'<text x="{x-10:.0f}" y="{y+18:.0f}" class="ink2 t-date halo" text-anchor="end">Puerto Natales</text>')
