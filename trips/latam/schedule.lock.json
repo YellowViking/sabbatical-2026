@@ -21,16 +21,16 @@
    "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (the Day 8 night floats between Pucón and Puerto Varas by weather)"
   },
   {
-   "id": "carretera-austral",
-   "guide": "carretera-austral",
-   "nights": 7,
-   "kind": "✈ Puerto Montt → Balmaceda: Coyhaique, Villa Cerro Castillo, Puerto Río Tranquilo (Marble Caves); added 14 Dec; 7 nights since the 14 Dec rebalance (3 in Río Tranquilo: Marble Caves wind spare)"
+   "id": "torres-del-paine",
+   "guide": "torres-del-paine",
+   "nights": 6,
+   "kind": "✈ Puerto Montt → Punta Arenas, 🚌 to Puerto Natales: the W trek in Torres del Paine (Days 11–14) + 1 spare day; replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"); 6 nights (one spare, not two)"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
-   "nights": 4,
-   "kind": "✈ Balmaceda → Santiago → Calama, then the transfer to San Pedro (4 nights: time at 2,400 m before the jeep tour climbs to 4,900 m)"
+   "nights": 5,
+   "kind": "✈ Punta Arenas → Santiago → Calama (lands 20:12), then the transfer to San Pedro (5 nights since 14 Dec: the late arrival day plus three days at 2,400 m before the jeep tour climbs to 4,900 m)"
   },
   {
    "id": "uyuni-tour",

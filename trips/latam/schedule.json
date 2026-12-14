@@ -1,5 +1,5 @@
 {
- "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) ; Potosí cut, its 2 nights to Sucre (14 Dec): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) ; Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2027-01-12",
  "trip_day_1": "2027-01-12",
  "stays": [
@@ -22,16 +22,16 @@
    "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (the Day 8 night floats between Pucón and Puerto Varas by weather)"
   },
   {
-   "id": "carretera-austral",
-   "guide": "carretera-austral",
-   "nights": 7,
-   "kind": "✈ Puerto Montt → Balmaceda: Coyhaique, Villa Cerro Castillo, Puerto Río Tranquilo (Marble Caves); added 14 Dec; 7 nights since the 14 Dec rebalance (3 in Río Tranquilo: Marble Caves wind spare)"
+   "id": "torres-del-paine",
+   "guide": "torres-del-paine",
+   "nights": 6,
+   "kind": "✈ Puerto Montt → Punta Arenas, 🚌 to Puerto Natales: the W trek in Torres del Paine (Days 11–14) + 1 spare day; replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"); 6 nights (one spare, not two)"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
-   "nights": 4,
-   "kind": "✈ Balmaceda → Santiago → Calama, then the transfer to San Pedro (4 nights: time at 2,400 m before the jeep tour climbs to 4,900 m)"
+   "nights": 5,
+   "kind": "✈ Punta Arenas → Santiago → Calama (lands 20:12), then the transfer to San Pedro (5 nights since 14 Dec: the late arrival day plus three days at 2,400 m before the jeep tour climbs to 4,900 m)"
   },
   {
    "id": "uyuni-tour",
@@ -231,11 +231,6 @@
    "note": "Dropped 6 Dec 2026 (v7: fly into Santiago instead of Rio): the Rio–São Paulo corridor, kept as an alternative with its old-plan days"
   },
   {
-   "guide": "torres-del-paine",
-   "anchor": null,
-   "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
-  },
-  {
    "guide": "foz-do-iguacu",
    "anchor": null,
    "note": "Dropped in v7 (mountain route): kept as an alternative with its old-plan days"
@@ -389,6 +384,11 @@
    "guide": "potosi",
    "anchor": null,
    "note": "Cut 14 Dec 2026: its 2 nights went to Sucre (Day 24 → 30); a lunch stop on the Day 24 bus; kept as reference with its old-plan days"
+  },
+  {
+   "guide": "carretera-austral",
+   "anchor": null,
+   "note": "Dropped 14 Dec 2026 (user: mainstream stops only): Villa Cerro Castillo has 1 hostel, Puerto Río Tranquilo no dorm beds, buses run only some days and the glacier tour needs 2; kept as an alternative with its Day 10 → 17 plan"
   }
  ],
  "fixed_events": [

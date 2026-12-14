@@ -1,3 +1,6 @@
+> ⚠️ **Dropped from the route on 14 Dec 2026**; its 7 nights (Day 10 → 17) went to [Torres del Paine](torres-del-paine.md). The user's rule: "make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene". Here Villa Cerro Castillo has one hostel, Puerto Río Tranquilo has no dorm beds (the pick was a $177 private), the buses run only on some days and the glacier tour needs 2 people.<br>
+> The rest of this page is kept as reference; nothing on it is booked. Don't book Quelen, Los Álamos or the Sky flight to Balmaceda; if any is booked, check its cancellation terms.
+
 # 🇨🇱 Carretera Austral (Villa Cerro Castillo, Puerto Río Tranquilo and Coyhaique)
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Puerto Varas](puerto-varas.md) · [San Pedro de Atacama](san-pedro-de-atacama.md) →

@@ -5,7 +5,7 @@
 import sys, os, math, json
 SRC = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'latam_plan_map.py'), encoding='utf-8').read()
 exec(SRC[:SRC.index("o=[f'<svg")])          # defines W, P, S, SN, L, CAL, MODES, GUIDES, land_paths, path, alink, CSS, …
-# the main map reaches Aysén (≈ −48°), like the route map, so the Lake District and the Carretera Austral show faded
+# the main map reaches Aysén (≈ −48°), like the route map, so the Lake District shows faded (Torres del Paine is further south)
 
 AC = {  # alternative colours: light, dark (legible on both page colours)
  'om':   ('#7b1fa2','#ce93d8'), 'optc': ('#2e7d32','#81c784'), 'carib':('#00838f','#4dd0e1'),
@@ -60,7 +60,7 @@ DROPPED = [
  ('san-gerardo-de-rivas','Chirripó','San Gerardo de Rivas (Chirripó)',(9.47,-83.58),'ca'), ('san-gerardo-de-dota','Dota','San Gerardo de Dota',(9.55,-83.8),'ca'),
  ('san-blas','San Blas','San Blas (tour only)',(9.57,-78.83),'ca'), ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
  ('olmue-la-campana','Olmué','Olmué / La Campana',(-32.99,-71.19),'chile'),
- ('torres-del-paine','','Torres del Paine (far south)',None,None),
+ ('carretera-austral','','Carretera Austral (far south; dropped 14 Dec)',None,None),
  ('foz-do-iguacu','Foz do Iguaçu','Foz do Iguaçu',(-25.55,-54.58),'main'), ('asuncion','Asunción','Asunción',(-25.28,-57.63),'main'),
  ('encarnacion','Encarnación','Encarnación',(-27.33,-55.87),'main'), ('montevideo','Montevideo','Montevideo',(-34.9,-56.16),'main'),
  ('colonia','Colonia','Colonia',(-34.47,-57.84),'main'), ('cordoba','Córdoba','Córdoba',(-31.42,-64.18),'main'),
