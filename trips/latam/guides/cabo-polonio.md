@@ -76,7 +76,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 ## 🚌 Getting here: Punta del Diablo → Cabo Polonio, Day 19
 
-There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee)** onto the Montevideo → Cabo Polonio line (the full leg, with sources, is in the [Punta del Diablo guide](punta-del-diablo.md#-leaving-punta-del-diablo--cabo-polonio-day-21)):
+There's no direct bus; change at **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee)** onto the Montevideo → Cabo Polonio line (the full leg, with sources, is in the [Punta del Diablo guide](punta-del-diablo.md#-leaving-punta-del-diablo--cabo-polonio-day-19)):
 1. 🚌 **Rutas del Sol 09:20** Punta del Diablo → **[Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) 11:00** (or Cynsa 11:30 → 13:00).
 2. 🚌 **Rutas del Sol 13:30** [Rocha](https://www.google.com/maps?ftid=0x9574bb8cb9054e9b:0xb7f2c13fbaca24ee) → La Paloma → La Pedrera → **[Cabo Polonio gate](https://www.google.com/maps?ftid=0x957342384f461179:0xdfa493de97a0d471) 14:30** (Puerta del Polonio, Ruta 10 km 264.5).
 3. 🚚 **4x4 truck** into the village, ≈ 20 min, **UYU 470 return** (pay at the gate; cash or debit).
