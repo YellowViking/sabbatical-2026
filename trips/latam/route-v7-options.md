@@ -32,6 +32,14 @@ You asked for the route backpackers actually take, without remote side villages.
    - San Pedro, Uyuni, La Paz, Antigua and Lake Atitlán are each named by 12–13 blogs.
    - Dota gets 0, Iruya and Chirripó 1 each, Uspallata 2 and Miraflor 3.
    - Nobody sleeps in Uspallata or Potrerillos (0 threads): they are stops on the Mendoza day tours.
+   - **Re-read 14 Dec:** [Indie Traveller's Gringo Trail page](https://www.indietraveller.co/latin-america-gringo-trail/) (edited 11 Dec). Of its must-stops and backpacker hubs:
+     - **On the route:** the salt flats, Ometepe, Costa Rica's national parks.
+     - **Already visited:** Cartagena, Medellín, the Galápagos, Machu Picchu and Cusco, the Amazon, Baños, Tikal, Yucatán.
+     - **Left out on purpose:** Atitlán (Guatemala is a revisit, and it looks like Ometepe and Titicaca), Bocas del Toro (see below), Utila (Honduras is optional).
+     - **Off this route:** Rio, Puerto Escondido and El Tunco.
+     - **The gap:** Iguazú. It is now an [option in place of Valparaíso](alternatives.md#fallbacks-and-options-on-the-route).
+     - **Its other advice fits the plan:** start where the flight in is cheapest; Costa Rica and Nicaragua pair well (Costa Rica is the dear one); ≈ $40 a day in hostels, against ≈ $41.50 a night for living costs here.
+     - **One flag:** it suggests 8–10 weeks for 2–3 countries; this route does 6 countries in 58 nights.
 3. **Hostelworld.** The number of hostels, and of reviews, in each town. Hubs have dozens of hostels and thousands of reviews; the questioned villages have almost none.
 
 | Town | Hostels on Hostelworld | Reviews | Blogs naming it |
