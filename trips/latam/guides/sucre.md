@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 7 · Day 24 → 30 · 6 nights · 🎭 Carnaval (Saturday to Tuesday)**<br>
 > 🏞️ The white colonial city, the warmest stop of the section, over the four days of Carnaval: first a 2-day Inca-trail hike into the Maragua crater on normal-day transport (Days 25–26), then the big *Carnaval Grande* parade on Sunday (Day 27 🟡), and Siete Cascadas and Cerro Churuquella on the holidays (Days 28–29), which double as the trek's weather spare and the section's buffer<br>
-> 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a mixed dorm with privacy curtains, **US$33.06 for 6 nights** (US$5.51 a night) on Hostelworld (US$34 on Booking; 9.7 from 1,184; Booking location 9.8, ✅ 14 Dec)<br>
+> 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a mixed dorm with privacy curtains, **US$33.06 for 6 nights** (US$5.51 a night) on Hostelworld (US$34 on Booking; 9.7 from 1,184; Booking location 9.8, ✅ 14 Dec). **The 6 nights include the trek night** (Day 25, when you sleep in Maragua): for US$5.51 the big bag stays on your own bed, the booking still works if the trek moves to Days 28–29, and you don't hunt for a bed on Carnaval Saturday. Splitting it (Day 24 → 25 + Day 26 → 30, bag in storage) saves only that US$5.51<br>
 > 🚌 **In:** day buses from Uyuni via Potosí, Day 24 (Thursday) 07:00 → ≈ 17:00, US$22.55, with a lunch stop in Potosí · ✈ **Out:** BoA Sucre → Cochabamba → La Paz, Day 30 (Ash Wednesday) 09:05 → 11:25, ≈ US$89–121
 
 <sub>Prices last checked: 14 Dec 2026 (Hostelworld API, Booking room tables, Tickets Bolivia, Google Flights' booking page, GuruWalk's calendar), USD, 1 adult.</sub>
@@ -47,7 +47,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (first = cheapest when checked). ⚠️ = time-sensitive.
 
-**Beds** (Day 24 → 30, 6 nights)
+**Beds** (Day 24 → 30, 6 nights, the Maragua trek night included on purpose: see the header)
 
 | | Where | Total | Location | From the bus terminal / to the airport minibus | Book |
 |---|---|---:|:---:|---|---|
