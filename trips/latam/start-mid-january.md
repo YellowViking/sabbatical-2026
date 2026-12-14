@@ -1,12 +1,32 @@
 # LatAm starting in mid-January: Central America first or South America first?
 
-<sub>Checked 10 Dec 2026: weather, fares, award space and hostel availability. Re-check before booking.</sub>
+<sub>Checked 10 Dec 2026: weather, fares, award space and hostel availability. Flights into Central America re-checked 14 Dec. Re-check before booking.</sub>
 
 Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them.
 
 > **✅ Decided 10 Dec 2026: A without Guatemala.** The December award to Santiago is cancelled. schedule.json, the guides, the [itinerary](itinerary.md) and the [map](latam-route-draft.svg) now follow this order, with **Day 1 = Tue 19 Jan**: the Alaska award leaves Seattle on the evening of 18 Jan and lands in Managua at 13:03. 56 nights, home on Day 57 (16 Mar), a week before the China start.
 >
 > **Later the same day: +2 days.** A 3-night stop in **Liberia** (Rincón de la Vieja) now splits the Ometepe → Monteverde border day, and every stop after it moved 3 days later. The last Santiago stay drops to 2 nights because Alaska's award calendar has no 30k seats home on 19–21 Mar. **58 nights; home on Day 59 (Thu 18 Mar, AA940 at 23:15, in Seattle on the 19th).** The tables below are from before that change; the [itinerary](itinerary.md) and schedule.json are current.
+
+## Re-checked 14 Dec: where to fly in
+
+**The planned award is gone.** Seattle → Managua on Mon 18 Jan now costs 50,000 miles; the 25,000 seats are left only on 16, 23 and 24 January. Below is every way into the route's Central American end, priced on 14 Dec for 1 adult, one way. The return award from Santiago (Day 59, AA940, 30,000 + $69.19, 9 seats) is unchanged.
+
+| Fly into | Points (Alaska) | Cash (Google Flights) | Lands | What it changes |
+|---|---|---|---|---|
+| ⭐ **Liberia (LIR)**, leave **Sun 17 Jan** | **25,000 + $44.36**, 9 seats: AA2142 21:44 → Miami → AA1377 | $362 (American, same flights) | **Mon 18 Jan 12:39** | A night in Liberia (Hostel Pura Vida ≈ $15), then on Tue 19 Jan the buses north to León: Tranbasa to Peñas Blancas, the border, Rivas, Managua, the León interlocal, ≈ 8–9 h, ≈ $12 in fares + ≈ $20 in border fees (Costa Rica's $7–8 land exit tax, Nicaragua's ≈ $12–13 land entry) 🟡. From León on, every date stays as planned. You leave home a day earlier and cross Peñas Blancas twice |
+| Liberia, leave Mon 18 Jan | 25,000 + $44.36 (9 seats) | $362; $292 on Air Canada (2 stops, 21 h) | Tue 19 Jan 12:39 | As above, but every later stop moves a day; the home flight is fixed, so one spare Arequipa night goes |
+| Managua (MGA), the planned flight, Mon 18 Jan | 50,000 + $30.60 | **$529**: AA 21:44 → Miami → AA327 | Tue 19 Jan 13:03 | Nothing (Day 1 = León as planned) |
+| Managua, Sat 16 Jan | 25,000 + $36.20 | $529 | Sun 17 Jan **21:05** (a 5–11 h wait in Miami) | Two more days away; a night arrival in Managua (taxi to a bed) and León the next day |
+| Managua, Sat 23 / Sun 24 Jan | 25,000 + $30.60 | $529 | 24 / 25 Jan | The whole trip moves 5–6 days later, past the fixed home flight and into the China start: ✗ |
+| San José (SJO) | 25,000 + $44.68 from 17 Jan | $294 | 19 Jan 14:00 | The wrong end of Costa Rica: ≈ 10 h by bus to Nicaragua ✗ |
+| Panama City (PTY) | 25,000 + $26.85 only on 21–22 Jan | $452 | — | The far end of the route ✗ |
+
+**The pick: ⭐ Liberia on the 17 Jan award.** It costs the same 25,000 miles as the planned Managua award, plus $14 more in taxes and ≈ $50 on the ground. Keeping Managua means $529 in cash instead: ≈ $435 more, though you keep the miles. Liberia is already a stop on the route; the cost is one long bus day north at the start.
+- **If you'd rather keep the miles:** the same Liberia flights are $362 in cash, still ≈ $115 under Managua after the bus day. Against that cash fare, 25,000 miles are worth ≈ $318, about 1.3 ¢ a mile, roughly what Alaska miles are usually worth, so miles or cash is a toss-up.
+- **Lead:** seats.aero still shows **AAdvantage 9,500 + $24** Seattle → Liberia on 15, 17 and 19 January. American miles don't come from Chase or Amex.
+
+Other flights on the route, re-checked 14 Dec, are unchanged: Panama City → Lima $261, Lima → Arequipa $67, Calama → Santiago $44–49. Google shows La Paz → Sucre at $55 on Day 40; BoA's own site said $109.20 on 10 Dec, so re-check there before booking.
 
 Every option is scored with Day 1 = the landing day, which this study took as 13 January (the cheapest Seattle → Guatemala City day that week). A start of 12 or 14 January changes the scores by less than 0.5 rain days.
 

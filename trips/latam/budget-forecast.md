@@ -29,7 +29,7 @@ All prices are in **USD**. Earlier forecasts are in git history:
 | **Private-room buffer** | + ≈ $0.7k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Puno, Copacabana, Isla del Sol, Potosí, Uyuni and Valparaíso |
 
 **Flights on points (Alaska):**
-- **In:** Seattle → Miami → Managua on Mon 18 Jan (AS428 + AA2125 + AA327, landing Day 1 at 13:03): **25,000 miles + $30.60**, 2–3 seats when checked. **Not booked yet.**
+- **In:** ⚠️ re-checked 14 Dec: the 25,000 award to Managua on Mon 18 Jan is gone (50,000 now). The cheapest like-for-like replacement is **Seattle → Miami → Liberia on Sun 17 Jan, 25,000 miles + $44.36** (9 seats), plus ≈ $50 for a night in Liberia and the buses and border fees north to León: ≈ $64 more in all, inside the ranges above ([options](start-mid-january.md#re-checked-14-dec-where-to-fly-in)). Cash to Managua on the planned flight is $529. **Not booked yet.**
 - **Home:** Santiago → Dallas → Seattle, AA940 at 23:15 on Day 59: **30,000 miles + $69.19**, 9 seats. Not booked yet; it's a refundable main-cabin award.
 - Both sets of taxes ($99.79) are in transport.
 
