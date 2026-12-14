@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 7 · Day 24 → 26 · 2 nights · the two days before Carnaval**<br>
 > 🏞️ Colonial mining city at 4,070 m under the Cerro Rico: a UNESCO centre and a live mine<br>
-> 🛏️ **[Hostal Eucalyptus](https://www.google.com/maps?ftid=0x93f94e7a9401f26d:0xfbc50e0e209d8cf6)**, a private double with bathroom and breakfast, **US$72 for 2 nights** (US$36 a night) on Booking (location 9.4, ✅ 14 Dec); backup [The Koala Den](https://www.google.com/maps?ftid=0x93f94e7102f3861f:0xd5afa03f5d1aa500), a private double for US$60 on Hostelworld. The old backup, Los Faroles, is full. No dorm in town passes the rules<br>
+> 🛏️ **[Hostal Eucalyptus](https://www.google.com/maps?ftid=0x93f94e7a9401f26d:0xfbc50e0e209d8cf6)**, a private double with bathroom and breakfast, **US$65 for 2 nights** (US$32.50 a night) on Booking, the Genius price when signed in (US$72 without; location 9.4, ✅ 14 Dec); backup [The Koala Den](https://www.google.com/maps?ftid=0x93f94e7102f3861f:0xd5afa03f5d1aa500), a private double for US$60 on Hostelworld. The old backup, Los Faroles, is full. No dorm in town passes the rules<br>
 > 🚌 **In:** bus from Uyuni, Day 24 (Thursday) 07:30 → 11:30, US$13 · ⛏️ **Mine tour:** Day 24, 13:30 · 🚌 **Out:** bus to Sucre, Day 26 (Carnaval Saturday) 07:00 → ≈ 10:30, US$7
 
 <sub>Prices last checked: 14 Dec 2026 (Booking room tables, the Hostelworld API, Tickets Bolivia, GuruWalk's calendar), USD, 1 adult.</sub>
@@ -47,7 +47,7 @@ Dates and 1 adult are pre-filled. Prices move, so compare the channels shown (fi
 
 | | Where | Total | Location | From the bus | Book |
 |---|---|---:|:---:|---|---|
-| ⭐ **Pick** | **[Hostal Eucalyptus](https://www.google.com/maps?ftid=0x93f94e7a9401f26d:0xfbc50e0e209d8cf6)** · standard double, private bathroom, breakfast | **US$72** ✅ (2 nights, US$36 a night; not on Hostelworld for these nights) | 9.4 | 🚌 micro to the centre from the old terminal (≈ Bs 4), ≈ 2.3 km; [Plaza 10 de Noviembre](https://www.google.com/maps?ftid=0x93f94e7a0cd112b5:0x53f0d2e9d9362068) ≈ 300 m, ≈ 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.5781373,-65.7649127&destination=-19.5895395,-65.7506064&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/eucalyptus-potosi-villa-imperial-de-potosi.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Hostal Eucalyptus](https://www.google.com/maps?ftid=0x93f94e7a9401f26d:0xfbc50e0e209d8cf6)** · standard double, private bathroom, breakfast | **US$65** ✅ 14 Dec (Booking, Genius price when signed in: 2 nights, US$32.50 a night; US$72 without; not on Hostelworld for these nights) | 9.4 | 🚌 micro to the centre from the old terminal (≈ Bs 4), ≈ 2.3 km; [Plaza 10 de Noviembre](https://www.google.com/maps?ftid=0x93f94e7a0cd112b5:0x53f0d2e9d9362068) ≈ 300 m, ≈ 5 min on foot · [route](https://www.google.com/maps/dir/?api=1&origin=-19.5781373,-65.7649127&destination=-19.5895395,-65.7506064&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/eucalyptus-potosi-villa-imperial-de-potosi.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup | **[The Koala Den](https://www.google.com/maps?ftid=0x93f94e7102f3861f:0xd5afa03f5d1aa500)** · private double, ensuite (no dorm beds on sale for these nights) | **US$60** ✅ (2 nights, US$30 a night) | 9.3 *(HW)* | 🚌 micro to the centre (≈ Bs 4), then 🚶 7 min · [route](https://www.google.com/maps/dir/?api=1&origin=-19.5781373,-65.7649127&destination=-19.585739699999998,-65.7526159&travelmode=walking) | [Hostelworld](https://www.hostelworld.com/hostels/p/317982/the-koala-den-hostel/?from=2027-02-04&to=2027-02-06&guests=1) |
 | Private alt | **[Hostal Colonial](https://www.google.com/maps?ftid=0x93f94f0066cbdc3f:0x955b0bb446cc40d8)** · small single, breakfast, heated | US$110 ✅ (2 nights, US$55 a night) | 9.8 | 🚌 micro to the centre (≈ Bs 4), then 🚶 3 min · [route](https://www.google.com/maps/dir/?api=1&origin=-19.5781373,-65.7649127&destination=-19.588839999999998,-65.7521033&travelmode=walking) | [Booking](https://www.booking.com/hotel/bo/hostal-colonial-potosi.html?checkin=2027-02-04&checkout=2027-02-06&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
@@ -83,11 +83,11 @@ Live-checked on 14 Dec for Day 24 → 26 (Booking room tables and the Hostelworl
 
 ### ⭐ Pick: Hostal Eucalyptus
 - **Unit:** standard double with private bathroom, breakfast.
-- **Price:** **US$72 for the 2 nights on Booking** ✅ (US$36 a night). Not on Hostelworld for these nights.
+- **Price:** **US$65 for the 2 nights on Booking** ✅ 14 Dec, the Genius price when signed in (US$32.50 a night, free cancellation; US$72 without). Not on Hostelworld for these nights.
 - **Reviews:** Booking 8.6 (530), **location 9.4**.
 - **Where:** ≈ 300 m east of [Plaza 10 de Noviembre](https://www.google.com/maps?ftid=0x93f94e7a0cd112b5:0x53f0d2e9d9362068), so the centre, the mint and the mine-tour offices are all on foot.
 - **Checks:** ✅ kitchen (Hostelworld listing). Heating isn't mentioned: sleep in warm layers. Booking's listing says it takes dollars or euros by Revolut or Google Play, or cash.
-- **Why not the backup:** the Koala Den is US$12 cheaper, but its reviews are weaker (cleanliness 7.4) and the lobby is noisy until midnight. In the coldest stop of the section, a quiet private room with breakfast is worth the difference.
+- **Why not the backup:** the Koala Den is US$5 cheaper, but its reviews are weaker (cleanliness 7.4) and the lobby is noisy until midnight. In the coldest stop of the section, a quiet private room with breakfast is worth the difference.
 - **Los Faroles** (Booking 8.7 from 694, location 9.6), the old backup, shows **no availability** for these nights.
 
 ### Backup: The Koala Den

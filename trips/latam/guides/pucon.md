@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 2 · Day 4 → 8 · 4 nights** (lakes, araucaria forest and an active volcano: the route's first taste of the south)<br>
 > 🌋 **Villarrica crater climb** on the first clear day, guided only (CLP 150,000–155,000 ≈ $145–150), **if groups are reaching the crater** (⚠️ unconfirmed, see below) · 🥾 **Huerquehue**: the Los Lagos trail through araucarias to four lakes · 🥾 **El Cañi**: araucaria forest, lagoons and the Melidekiñ viewpoint over a line of volcanoes · 💧 free: La Poza and the lakefront at sunset; Ojos del Caburgua falls for ≈ CLP 3,500 🟡 and a swim at Playa Blanca on Lago Caburgua · 🚌 every outing by local bus ✅ (timetables below)<br>
-> 🛏️ **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)**, a bed in a 4-bed mixed dorm, **$90.20 for 4 nights on Hostelworld** ($22.55 a night) ✅ 14 Dec (Booking 9.5 from 742, location 9.7), 🚶 10–12 min from the bus terminals; backup **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)**, 6-bed mixed dorm, $81.60 on Hostelworld ✅ (location 9.8); private room: **[Hostal Emalafquen](https://www.google.com/maps?q=-39.2770958,-71.9712906)**, a twin with its own bathroom, $200 on Hostelworld ✅ (or Soley's basic twin with shared bath, $128.84)<br>
+> 🛏️ **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)**, a bed in a 4-bed mixed dorm, **$83 for 4 nights on Booking** ($20.75 a night, the Genius price when signed in; $98 without; Hostelworld $90.20) ✅ 14 Dec (Booking 9.5 from 742, location 9.7), 🚶 10–12 min from the bus terminals; backup **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)**, 6-bed mixed dorm, $81.60 on Hostelworld ✅ (location 9.8); private room: **[Hostal Emalafquen](https://www.google.com/maps?q=-39.2770958,-71.9712906)**, a twin with its own bathroom, $200 on Hostelworld ✅ (or Soley's basic twin with shared bath, $128.84)<br>
 > 🚌 **In:** Day 4 (Fri) Turbus day bus from Santiago's [Terminal Alameda](https://www.google.com/maps?ftid=0x9662c4f675c1542b:0x443fcf6e4d76c0e0), 10:00 → 21:25 at the [Pucón Turbus terminal](https://www.google.com/maps?ftid=0x96147f42f5527ca7:0x739e368f2625d6d6), semi cama CLP 46,900 ≈ $45.31 ✅ · **Out:** Day 8 (Tue) 🚌 JAC 08:00 → [Puerto Varas](puerto-varas.md) 12:50, salón cama CLP 26,500 ≈ $25.60 ✅
 
 <sub>Prices last checked: 14 Dec 2026 (Hostelworld's API and Booking room tables, Turbus's own results pages (which also sell JAC), Pases Parques, Politur's and Aguaventura's own pages, the rural bus companies' own timetables: Buses Caburgua's posters and Buses Alto Huife's website), USD, 1 adult. CLP 1,035 = US$1.</sub>
@@ -61,7 +61,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 | | Where | Total | Location | From the bus | Book |
 |---|---|---:|:---:|---|---|
-| ⚠️ ⭐ **Pick** | **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)** · bed in a 4-bed **mixed** dorm, kitchen; the best reviews in town | **$90.20** ($22.55 a night) ✅ | 9.7 | 🚶 10 min from the Turbus terminal | [Hostelworld](https://www.hostelworld.com/hostels/p/321166/luckys-hostel/?from=2027-01-15&to=2027-01-19&guests=1) · [Booking](https://www.booking.com/hotel/cl/lucky-39-s-hostel.html?checkin=2027-01-15&checkout=2027-01-19&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) $98 |
+| ⚠️ ⭐ **Pick** | **[Lucky's Hostel](https://www.google.com/maps?ftid=0x96147f6ba3be3d59:0xbef49fef242b2112)** · bed in a 4-bed **mixed** dorm, kitchen; the best reviews in town | **$83** ($20.75 a night) ✅ 14 Dec (Booking, Genius price when signed in; $98 without; breakfast $8 extra) · Hostelworld $90.20 ($22.55 a night) | 9.7 | 🚶 10 min from the Turbus terminal | [Booking](https://www.booking.com/hotel/cl/lucky-39-s-hostel.html?checkin=2027-01-15&checkout=2027-01-19&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/321166/luckys-hostel/?from=2027-01-15&to=2027-01-19&guests=1) $90.20 |
 | Backup | **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)** · bed in a 6-bed mixed dorm, on the lake at La Poza; three kitchens | $81.60 ✅ | 9.8 | [🚶 ≈ 15 min](https://www.google.com/maps/dir/?api=1&origin=-39.275748,-71.9668013&destination=-39.277189,-71.9794301&travelmode=walking) from the Turbus terminal | [Hostelworld](https://www.hostelworld.com/hostels/p/335259/soley-hostel/?from=2027-01-15&to=2027-01-19&guests=1) · [Booking](https://www.booking.com/hotel/cl/soley-hostel.html?checkin=2027-01-15&checkout=2027-01-19&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) $88 |
 | Private room | **[Hostal Emalafquen](https://www.google.com/maps?q=-39.2770958,-71.9712906)** · twin room with its own bathroom, guest kitchen; a small guesthouse | **$200** ($50 a night) ✅ | Hostelworld 10 | [🚶 ≈ 6 min](https://www.google.com/maps/dir/?api=1&origin=-39.275748,-71.9668013&destination=-39.2770958,-71.9712906&travelmode=walking) from the Turbus terminal | [Hostelworld](https://www.hostelworld.com/hostels/p/38472/hostal-emalafquen/?from=2027-01-15&to=2027-01-19&guests=1) |
 
@@ -93,7 +93,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 - **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred). Emalafquen's is Hostelworld's location rating (100%, shown as 10), which runs higher than Booking's.
 - **From the bus** is the walk from the Turbus terminal, where the Day 4 bus arrives (OpenStreetMap).
 - Prices are totals in USD for 1 adult. **Hostelworld** totals are its average nightly price × 4, before its small booking fee; Booking's are its room-table totals.
-- **Lucky's** sells the same-priced female and mixed 4-bed dorms; the links are for the mixed one. Hostelworld is $7.80 cheaper than Booking for it.
+- **Lucky's** sells the same-priced female and mixed 4-bed dorms; the links are for the mixed one. Signed in, Booking's Genius price ($83) is $7.20 below Hostelworld's $90.20; signed out, Hostelworld is $7.80 cheaper than Booking.
 - Bus fares are from the operators' own results pages, posters and websites (the rural buses sell only at their offices or on board). Climb prices are from the agencies' own pages.
 - Symbols: 🚶 walk · 🚌 bus · 🚗 by road · ⚠️ time-sensitive · ≈ not confirmed on an official page · 🟡 unconfirmed.
 
@@ -122,7 +122,7 @@ Live-checked for Day 4 → 8 (Friday to Tuesday, so a summer weekend), 1 adult.
 
 ### ⭐ Pick: Lucky's Hostel
 - **Unit:** a bed in the 4-bed **mixed** dorm. Colo Colo 111.
-- **Price:** **Hostelworld $90.20 for 4 nights** ($22.55 a night) ✅; Booking $98 for the same mixed bed.
+- **Price:** **Booking $83 for 4 nights** ($20.75 a night), the Genius price when signed in (free cancellation, breakfast $8 extra; $98 without) ✅ 14 Dec; Hostelworld $90.20 ($22.55 a night) for the same mixed bed.
 - **Reviews:** Booking **9.5 (742)**, location **9.7**. Hostelworld 100% (86).
 - **Checks:** reviews call it quiet and spotless, with a big, well-equipped kitchen (a gas cooker). Booking lists privacy curtains. Creaky bunks.
 
@@ -133,7 +133,7 @@ Live-checked for Day 4 → 8 (Friday to Tuesday, so a summer weekend), 1 adult.
 - **Reviews:** Booking 8.7 (196), location **9.8**. Hostelworld 95% (133).
 - **Checks:**
   - Right on the lake at La Poza, with three kitchens and a cooker. Social.
-  - ⚠️ Cleanliness complaints: a November 2026 reviewer called it the "most dirty", and others mention cold showers. That's why it's $8.60 cheaper and still the backup.
+  - ⚠️ Cleanliness complaints: a November 2026 reviewer called it the "most dirty", and others mention cold showers. That's why it's $1.40 cheaper and still the backup.
   - **Its cheapest private room:** a basic twin with shared bath, **$128.84 for 4 nights** on Hostelworld ($32.21 a night) ✅.
 
 ### Private room: Hostal Emalafquen

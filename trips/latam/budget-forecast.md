@@ -14,23 +14,23 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $6.5–7.2k for the trip, and carry about $8.0k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $91–101 a day all-in** over the 71 days, inside the $80–120/day target.
+**Plan on about $6.4–7.1k for the trip, and carry about $7.9k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $90–100 a day all-in** over the 71 days, inside the $80–120/day target.
 
-It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
-- **Living, +$0.4k:** 5 more nights, and 20 of the 70 in Chile in its summer peak (≈ $69 a day there with the bed).
+It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
+- **Living, +$0.3k:** 5 more nights, and 20 of the 70 in Chile in its summer peak (≈ $67 a day there with the bed).
 - **Transport, +$0.3k:** five short-flight tickets, two of them into and out of Patagonia, and the dear Balmaceda → Calama flight.
 - **Day trips, +$0.5–0.7k:** the plan now pays for its big days out (the Exploradores glacier, Pico Austria, Tiwanaku, the El Hoyo overnight), where the 10 Dec plan had fewer.
 
 | Item | Amount | Notes |
 |---|---:|---|
-| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.21k** (≈ $46/night) | table (b) |
-| 10% cushion on living | ≈ $0.32k | |
+| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.15k** (≈ $45/night) | table (b) |
+| 10% cushion on living | ≈ $0.31k | |
 | **Intercity transport** (buses, boats, shuttles, five short-flight tickets, border fees, the award taxes both ways) | ≈ $1.15–1.29k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the jeep tour San Pedro → Uyuni (US$260 + ≈ $18–21 park fees and border tax), the 3-day Colca trek ($125) | ≈ $0.40k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $0.97–1.27k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade, one closed border or one missed connection |
-| **Expected spend** | **≈ $6.5–7.2k** | |
+| **Expected spend** | **≈ $6.4–7.1k** | |
 | Optional extras | + ≈ $0.3–0.5k | the Villarrica climb ($145–150), the Osorno tour and chairlift (≈ $51), El Puesto's Lagunas Altas trek (CLP 80,000 ≈ $77), Cerro Toco ($72–82), Gravity instead of Barracuda on the Death Road (+$64), the La Fortuna waterfall ($20), the Uros islands ($12) |
 | **Private-room buffer** | + ≈ $0.8k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Puerto Río Tranquilo, Uyuni, Potosí, Isla del Sol, Puno and the Managua airport night |
 
@@ -43,15 +43,15 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Chile | Day 1 → 21 | 20 | ≈ $555 | $24 | $9.5 | $7.5 | **≈ $1,375** | Ventana Sur, Santiago, $64.41 (3 nights × $21.47, breakfast included) · Lucky's, Pucón, $90.20 (4 × $22.55) · MaPatagonia, Puerto Varas, $39.20 (2 × $19.60) · Carretera Austral $280.89 (Quelen, Villa Cerro Castillo, $76.89 for 3 × $25.63; Hostal Los Álamos, Puerto Río Tranquilo, a private double, $177 for 3 × $59, because the village has no dorm beds; Patagon Backpackers, Coyhaique, $27 for 1) · Lackuntur, San Pedro, $80 (4 × $20): **≈ $28 a night**. Chile is in its summer holiday peak |
-| Bolivia | Day 21 → 37 | 16 | ≈ $202 | $9 | $3.7 | $3 | **≈ $432** | Hostal Cáceres, Uyuni, $30 (1 night) · Hostal Eucalyptus, Potosí, private, $72 (2 × $36) · Villa Oropeza, Sucre, $22.04 (4 × $5.51) · Raven, La Paz, $40 (5 × $8) · Don Pancho, Isla del Sol, $38 (2 × $19): **≈ $14 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
-| Peru | Day 37 → 44 | 7 | ≈ $65 | $10.5 | $5.2 | $4 | **≈ $174** | Gran Puno Inn, $19 (1 night) · Way Kap, Arequipa, $46 for 4 nights (4 × $11.50), booked as two stays around the Colca trek, whose 2 nights are in the trek price: **≈ $13 a night** over the 5 bed nights |
-| Panama | Day 44 → 51 | 7 | ≈ $212 | $17 | $5.0 | $5.5 | **≈ $405** | El Machico, Panama City, $69.30 (3 × $23.10) · ONDA, Boquete, $143.19 (4 × $35.80, Agoda), 10% tax included: **≈ $30 a night**, the dearest dorms on the route |
-| Costa Rica | Day 51 → 59 | 8 | ≈ $136 | $22 | $7.5 | $7 | **≈ $428** | Chillout Hostel, San José, $19.21 (1 night) · Alpha Arenal, La Fortuna, $33.90 (3 × $11.30) · OutBox Inn, Monteverde, $50.85 (2 × $25.43) · Pura Vida, Liberia, $31.64 (2 × $15.82), 13% VAT included: **≈ $17 a night** |
-| Nicaragua | Day 59 → 71 | 12 | ≈ $200 | $10 | $3.1 | $3 | **≈ $393** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, $50.60 (4 × $12.65) · Runway 108 by Managua airport, $55 (1), 15% VAT included: **≈ $17 a night** |
-| **Total** | | **70** | **≈ $1,370** (≈ $20/night) | | | | **≈ $3,206** (≈ $46/night) | |
+| Chile | Day 1 → 21 | 20 | ≈ $530 | $24 | $9.5 | $7.5 | **≈ $1,350** | Ventana Sur, Santiago, $64.41 (3 nights × $21.47, breakfast included) · Lucky's, Pucón, $83 (4 × $20.75) · MaPatagonia, Puerto Varas, $39.20 (2 × $19.60) · Carretera Austral $271 (Quelen, Villa Cerro Castillo, $70 for 3 × $23.33; Hostal Los Álamos, Puerto Río Tranquilo, a private double, $177 for 3 × $59, because the village has no dorm beds; Patagon Backpackers, Coyhaique, $24 for 1) · Lackuntur, San Pedro, $72 (4 × $18): **≈ $26 a night**. Chile is in its summer holiday peak |
+| Bolivia | Day 21 → 37 | 16 | ≈ $189 | $9 | $3.7 | $3 | **≈ $419** | Hostal Cáceres, Uyuni, $24 (1 night) · Hostal Eucalyptus, Potosí, private, $65 (2 × $32.50) · Villa Oropeza, Sucre, $22.04 (4 × $5.51) · Raven, La Paz, $40 (5 × $8) · Don Pancho, Isla del Sol, $38 (2 × $19): **≈ $13.50 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
+| Peru | Day 37 → 44 | 7 | ≈ $59 | $10.5 | $5.2 | $4 | **≈ $168** | Gran Puno Inn, $19 (1 night) · Way Kap, Arequipa, $40 for 4 nights (4 × $10), booked as two stays around the Colca trek, whose 2 nights are in the trek price: **≈ $12 a night** over the 5 bed nights |
+| Panama | Day 44 → 51 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | El Machico, Panama City, $62.70 (3 × $20.90) · ONDA, Boquete, $143.19 (4 × $35.80, Agoda), 10% tax included: **≈ $29 a night**, the dearest dorms on the route |
+| Costa Rica | Day 51 → 59 | 8 | ≈ $131 | $22 | $7.5 | $7 | **≈ $423** | Chillout Hostel, San José, $14.69 (1 night) · Alpha Arenal, La Fortuna, $33.90 (3 × $11.30) · OutBox Inn, Monteverde, $50.85 (2 × $25.43) · Pura Vida, Liberia, $31.64 (2 × $15.82), 13% VAT included: **≈ $16 a night** |
+| Nicaragua | Day 59 → 71 | 12 | ≈ $195 | $10 | $3.1 | $3 | **≈ $388** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, $50.60 (4 × $12.65) · Runway 108 by Managua airport, $50 (1), 15% VAT included: **≈ $16 a night** |
+| **Total** | | **70** | **≈ $1,310** (≈ $19/night) | | | | **≈ $3,146** (≈ $45/night) | |
 
-- **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 14 Dec for these nights. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
+- **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 14 Dec for these nights. Booking prices are the Genius (Level 3) price when signed in, which saved ≈ $60 over the signed-out prices. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking). They are leads, not quotes, and match the dish prices in the guides. The table assumes two bar beers a day; a third is about +$0.2k.
 
 ## (c) Transport and fees
@@ -115,9 +115,9 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
   - Drinks: a third drink a day costs +$0.2k; a dry week saves about $0.05k.
   - Self-cater where the picks have kitchens (Lackuntur, Chillout, most Chile hostels): worth about $5–8/day in Chile and Costa Rica.
   - **Cheaper beds:**
-    - Soley instead of Lucky's in Pucón: −$9.
+    - Soley instead of Lucky's in Pucón: −$1.40 (Soley's $81.60 on Hostelworld).
     - The Airbnb shared room instead of Los Álamos in Río Tranquilo: −$89 (only 3 reviews).
-    - Econunay instead of Way Kap in Arequipa: −$10 (location exactly 9.2, water cut at night).
+    - Econunay instead of Way Kap in Arequipa: −$4 (location exactly 9.2, water cut at night).
     - Doña Cata instead of ONDA in Boquete: −$82, but no curtains and bar noise.
     - ViaVia instead of Casa Lula in León: −$11.
   - **Cheaper days out:** Chacaltaya instead of Pico Austria, ≈ −$80–90; the Exploradores viewpoints tour instead of Valle Glaciares, −$63 (if 3 sign up).
@@ -134,7 +134,7 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 Recent reports put Central and South America at **$50–70/day** in hostels (r/backpacking), and Central America alone at **$25–60/day**.
 
-Here, living comes to ≈ $46 a night before transport. With intercity transport, tours, fees and admin it's ≈ $91–101 a day. That's above the pure-backpacker figure because the route covers 6 countries in 10 weeks, with five short-flight tickets, two tours, several paid days out and three weeks of Chile in its peak season.
+Here, living comes to ≈ $45 a night before transport. With intercity transport, tours, fees and admin it's ≈ $90–100 a day. That's above the pure-backpacker figure because the route covers 6 countries in 10 weeks, with five short-flight tickets, two tours, several paid days out and three weeks of Chile in its peak season.
 
 ## (f) Open issues
 - **Not confirmed with the operators:**
