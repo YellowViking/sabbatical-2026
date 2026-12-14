@@ -151,12 +151,13 @@ Dates and 1 adult are pre-filled where the site allows it. Prices move, so compa
 - Booking **9.3** (361, 3.0% below 7), location **9.4**. Full kitchen, free lockers; cramped rooms, no curtains, thin walls. Cash only; ages 18–55. Not on Hostelworld.
 - ⚠️ **Check-in ends at 22:00**: fine off the 17:40 bus, tight off the 19:35 (in 21:35 + 🚶 6 min), so message ahead.
 
-### Others checked
-- **[El Patagónico](https://www.google.com/maps?ftid=0xbdafe81e07d2bc1f:0x9c185568056d6a95)**: the best all-rounder on quality (Booking 9.3 from 734, location 9.6, breakfast included, check-in to midnight), but no dorm bed on 21 or 25 Jan in the first sweep; its own site is $26 a night tax included, against $30.94 elsewhere.
-- **[Yagan House](https://www.google.com/maps?ftid=0xbdafe81cc254ed87:0xc9859d710e0953f5)**: Booking 9.4, location 9.7; a dorm bed on 21 Jan only in the first sweep ($28 + VAT); thin walls.
-- **[Hostel Chuman-Go](https://www.google.com/maps?ftid=0xbdafe81cebd569bd:0xd5379c1be75bf80d)**: top reviews and bed curtains, but **no kitchen** (microwave and kettle only).
-- **[Kiooshtem](https://www.google.com/maps?ftid=0xbdafe802ed24fa0d:0x6cad65501b6aa798)**: Hostelworld only, $17.23 a night, but location 89 on Hostelworld, cash only, cleanliness complaints (2026).
-- **Rejected:** Hostel Last Hope (**bed bugs** in four Hostelworld reviews, Oct–Dec 2026), Red Point (cold unheated domes, no locks), Hostal Lili-Patagonico's (no beds at all), Corner Hostel (location 8.8), Hostel 53 Sur (8.6), Hostel Kuntur (8.4), Isla yu (7.5). Private rooms cost far more: Wild Hostel $70–90 a night, Hostal Rufus ≈ $78, Hostal Baquedano $85; Treehouse Patagonia was sold out.
+### Others checked (the popular and better-reviewed ones)
+Re-checked 14 Dec on Hostelworld's API and Booking (signed in) for these nights. Erratic Rock has fewer reviews only because it's a small house sold mostly on Booking (183 reviews there, 6 on Hostelworld); its score holds against the big names.
+- **[El Patagónico](https://www.google.com/maps?ftid=0xbdafe81e07d2bc1f:0x9c185568056d6a95)**: the most popular well-reviewed hostel in town (Hostelworld 97% from 1,335; Booking 9.3 from 734, location 9.6; breakfast, full kitchen, check-in to midnight), ≈ 800 m from the terminal. $26 a night on Hostelworld and its own site ($6.48 more). Dorm beds are free on Days 11, 13 and 15 but **not on Day 14 → 15** ✅, so it can't hold the second stay without a move. It works for Day 11 → 12 alone, but then the city bag changes hostel on Day 13.
+- **[Yagan House](https://www.google.com/maps?ftid=0xbdafe81cc254ed87:0xc9859d710e0953f5)**: Booking 9.4 (88), location 9.7; **no dorm bed for Day 13 → 16** on Booking ✅; not on Hostelworld; thin walls.
+- **[Hostel Chuman-Go](https://www.google.com/maps?ftid=0xbdafe81cebd569bd:0xd5379c1be75bf80d)**: the best-rated (Hostelworld 98% from 304), bed curtains, same $19.52, free for both stays ✅; but **no kitchen** (microwave and kettle only), 8-bed dorms, ≈ 900 m from the terminal, not on Booking.
+- **[Kiooshtem](https://www.google.com/maps?ftid=0xbdafe802ed24fa0d:0x6cad65501b6aa798)**: Hostelworld only (91% from 651), $17.23 a night, but location 89 on Hostelworld, cash only, cleanliness complaints (2026).
+- **Rejected:** Hostel Last Hope (the most reviewed: Hostelworld 91% from 2,020, but **bed bugs** in four reviews, Oct–Dec 2026), Red Point (88% from 558; cold unheated domes, no locks), Hostal Lili-Patagonico's (no beds at all), Corner Hostel (Booking 7.9 from 629, location 8.8), Hostel 53 Sur (8.5 from 1,019, location 8.6), Hostel Kuntur (8.4), Isla yu (7.5). Private rooms cost far more: Wild Hostel $70–90 a night, Hostal Rufus ≈ $78, Hostal Baquedano $85; Treehouse Patagonia was sold out.
 
 ## 🥾 The park in three days: one night at Paine Grande, Base Torres by day
 
