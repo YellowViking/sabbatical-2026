@@ -1,26 +1,34 @@
-# Latin America itinerary (Day 1 → 59)
+# Latin America itinerary (Day −1 → 59)
 
-<sub>Prices last checked: 10 Dec 2026. Re-check before booking.</sub>
+<sub>Prices last checked: 10 Dec 2026 (the flight in, the airport night and León: 14 Dec). Re-check when you book, not after every plan change.</sub>
 
 **Status:** route decided on 10 Dec 2026 for a **mid-January start** ([start-mid-january.md](start-mid-january.md)). It keeps [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live)'s hubs, the ones guidebooks, blogs and the hostel market agree on, but runs them the other way, in a new order:
 - **Central America first**, in its dry season.
 - **Guatemala is dropped**: it would be a third visit.
 - Then **the Andes north to south**, and home from Santiago.
 
-It's 58 nights. **Nothing is booked yet**: the old Seattle → Santiago award was cancelled.
+It's 60 nights: a night by Managua airport, León's buffer night, then the 58 nights of the route. **Nothing is booked yet**: the old Seattle → Santiago award was cancelled.
+
+**Changed 14 Dec: the flight in lands a day early, and León absorbs it.** The 25,000-mile award had gone from the planned flight, but it's open a day earlier. You land in Managua at 21:05 on Day −1, sleep by the airport and take the bus to León on Day 0. León gets a third night as a buffer. **Nothing after León moved:** every later stop keeps the dates checked on 10 Dec, and you still fly home on Day 59.
 
 **Changed later on 10 Dec ("just add more days"):** a 3-night stop in **Liberia** (Rincón de la Vieja) now splits the Ometepe → Monteverde border day, which was ≈ 11 h on one rural bus change. Everything after it moved 3 days later. The last Santiago stay is 2 nights, because the award home has no 30k seats on 19–21 Mar: you fly on Day 59 at 23:15.
 
 **How to read it:**
-- **Trip days, never dates.** Day 1 is the day the Alaska award lands in Managua at 13:03; it leaves Seattle the evening before. That date is `start` in [schedule.json](schedule.json).
+- **Trip days, never dates.** Day 1 is the first full day in León (`trip_day_1` in [schedule.json](schedule.json)). The award leaves Seattle on the evening of Day −2 and lands in Managua at 21:05 on Day −1; you reach León on Day 0 (`start`).
   - Every table, guide and map counts trip days ("Day 36 → 40" = arrive → leave), so the plan can be shared and shifted without rewriting it.
   - Real dates live only in schedule.json, inside the booking links, and for fixed-calendar events such as Panama's Carnaval.
 - **Weather:**
-  - **Central America (Days 1–26)** is dry: no rain in Nicaragua or around Liberia, and rain on 13–29 % of days in Costa Rica's highlands and Boquete. **La Fortuna is the wet one.**
+  - **Central America (Days 0–26)** is dry: no rain in Nicaragua or around Liberia, and rain on 13–29 % of days in Costa Rica's highlands and Boquete. **La Fortuna is the wet one.**
   - **The Andes (Days 26–48)** are in their wet season, with rain on about half the days, mostly afternoon storms. Colca and Titicaca are the wettest, at 47–71 %.
   - **The Uyuni tour and Chile (Days 46–59)** are dry.
   - Day-by-day numbers are in [start-mid-january.md](start-mid-january.md).
-- **To move things:** change `start` (the whole trip) or a stay's `nights` in schedule.json and run `python tools/latam/reschedule.py --apply`.
+- **Buffers, so a change doesn't move the whole plan** (user, 14 Dec: "try not fix dates so we don't have to keep shifting and add buffer days"). Only the flights, the Carnaval-week beds in Panama and the tours are tied to dates; everything else is booked 1–2 weeks ahead on the road. When something moves, use the nearest buffer instead of shifting every stop:
+  - **León's third night (Day 0 → 1)** absorbs a change to the flight in. If the award goes and you fly the original flight in cash (landing on Day 1 at 13:03), León is 2 nights again and nothing else changes.
+  - **Arequipa's 3 spare days (Days 30 → 33)** absorb a missed connection in Lima, a closed Colca road, or a Bolivian blockade further on.
+  - **San Pedro's third night (Day 50 → 51)** absorbs a jeep tour held up at the Hito Cajón border, before the fixed Calama → Santiago flight.
+  - **The last Santiago stay (Days 57 → 59)** absorbs anything late in Chile before the flight home; the Cajón del Maipo day can go.
+  - In Central America, any 3-night stop can give up a night before the fixed Carnaval beds in Boquete (Day 19).
+- **To move things (only if a buffer can't take it):** change `start` (the whole trip) or a stay's `nights` in schedule.json and run `python tools/latam/reschedule.py --apply`.
   - It renumbers the later trip days, moves every booking-link date and redraws both maps. Then re-check the weekday-only services it lists.
   - ⚠️ It mis-maps a guide with two separate stays (Santiago, Arequipa) and the day you leave a stop (that token moves with the next stay), and it can't reverse a route's direction: check those by hand after a run.
 - **How prices were read:** beds, buses and flights were read live for 1 adult, in **USD**, on 10 Dec 2026 for these exact nights, unless marked otherwise.
@@ -37,8 +45,8 @@ Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabb
 
 | Days | Stop (nights) | Bed pick: **total for the stay** (per night), channel | Backup / private alt (stay total, per night) | Getting there | Guide |
 |---|---|---|---|---|---|
-| Day 0 → 1 | ✈ Seattle → Miami → Managua | — | — | ⚠️ **Re-checked 14 Dec: the 25,000 award on this flight is gone** (50,000 now). **Plan: the same flight in cash**, AA 21:44 → Miami → **AA327 → Managua 13:03 on Day 1, $529**; keep the miles for the flight home. Flying into Liberia is cheaper but adds a night, a bus day and backtracking ([why](start-mid-january.md#re-checked-14-dec-where-to-fly-in)) | [→](guides/leon.md) |
-| Day 1 → 3 | **León** (2): Cerro Negro volcano boarding | Casa Lula, mixed dorm (location 9.7), **$22 for 2 nights ($11/night)**, Booking ✅ | Poco a Poco Junior (curtains), $23 ($11.50/night) · private: Hostal el Sol, double, $29 ($14.50/night) | From MGA: city buses 169 (or 266) + 111 to Managua's microbus terminal, then the León interlocal, ≈ 4 h door to door, ≈ $2.30 🟡. Bigfoot's private car, $80, is the fallback. **Cerro Negro on Day 2**, $39.90 + $10 | [→](guides/leon.md) |
+| Day −1 → 0 | ✈ Seattle → Miami → **Managua** (1): a night by the airport | [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774), double with its own bathroom (location 9.3, 8.7 from 226), **$50**, Booking ✅; 10 min on foot from the terminal on a gated street | [Best Western Las Mercedes](https://www.google.com/maps?ftid=0x8f7156088534de4d:0x90f94d8ca6f839dd), across the road from the terminal (location 9.4), $117 ✅ | ✈ Alaska award, 25,000 + $36.20: AS744 Seattle 18:30 → Phoenix 22:20 on Day −2, the AA1408 red-eye 00:24 → Miami 06:35, ≈ 12 h in Miami (Metrobus 150 to Miami Beach, $2.25 🟡, makes it a free beach day), then AA1369 19:12 → **Managua 21:05** on Day −1. Walk to the bed; tell Runway 108 about the late landing | [→](guides/leon.md) |
+| Day 0 → 3 | **León** (3, one of them a buffer): Cerro Negro volcano boarding | Casa Lula, mixed dorm (location 9.7), **$33 for 3 nights ($11/night)**, Booking ✅ | Poco a Poco Junior (curtains), $39 ($13/night) · private: Hostal el Sol, double, $43 ($14.33/night) | From the airport on Day 0: city buses 169 (or 266) + 111 to Managua's microbus terminal, then the León interlocal; leave ≈ 08:30, in León ≈ 12:30, ≈ $2.30 🟡. Or Bigfoot's shared shuttle from the hotel, 06:30 ($19.90) or 13:00 from the airport ($24.90) ✅. **Cerro Negro on Day 1**, $39.90 + $10; Day 2 is free | [→](guides/leon.md) |
 | Day 3 → 6 | **Granada** (3): Mombacho, Masaya at night, Laguna de Apoyo | De Boca en Boca, curtained dorm with breakfast (location 9.8), **$42 for 3 nights ($14/night)**, Booking ✅ | Casa Gallo Pinto, $34 ($11.30/night) · on the lake: Paradiso, $13–15 a night | **Bigfoot shuttle León 09:00 → Granada ≈ 12:30**, $19.90 ✅ (15 seats free) | [→](guides/granada.md) |
 | Day 6 → 9 | **Ometepe** (3): the Concepción climb, San Ramón falls | Hospedaje Soma, 5-bed mixed dorm, pool (location 9.2), **$34.50 for 3 nights with VAT ($11.50/night)**, Booking ✅ | Hospedaje Central: dorm $30 ($10/night), or a single with A/C $45 ($15/night) · Guest House Nena, double, $45 ($15/night) | Sunday: the 08:05 bus to Rivas, then the 12:00 San Jorge ferry (≈ $5.70 🟡), or Bigfoot 12:30 → San Jorge, $19.90 ✅, and the 14:30 ferry | [→](guides/ometepe.md) |
 | Day 9 → 12 | **Liberia** (3): 🌋 Rincón de la Vieja's mud pots and La Cangreja waterfall (Day 10), the Llanos de Cortés waterfall (Day 11) | Hostel Pura Vida, curtained mixed dorm (location 9.6), **$45 for 3 nights ($15/night)**, Booking ✅ | Hospedaje Dodero, $45 ($15/night; location 9.0 ⚠️) · private: Pura Vida's double, $132 ($44/night) | 🛂 **Border day, ≈ 6 h:** the 06:45 ferry, buses to Peñas Blancas, then **Tranbasa's border bus** to Liberia (every 45 min, ≈ 1 h 30 ✅), ≈ $12 in all; Nicaragua exit ≈ $3–4, cash. Park ticket ≈ $16.95 online + shuttle ≈ $20–40 🟡 | [→](guides/rincon-de-la-vieja.md) |
@@ -83,7 +91,7 @@ No taxis unless nothing else runs (user rule). Most picks are a short walk from 
 
 | Stop | Pick | How |
 |---|---|---|
-| [León](guides/leon.md) | Casa Lula | From Managua airport: city buses 169 (or 266) and 111 to the microbus terminal (Casimiro Sotelo, UCA's stand since July 2026), the León interlocal (C$78, 2 h, until ≈ 20:00), then 🚌 a white city bus from León's terminal or 🚶 28 min 🟡 |
+| [León](guides/leon.md) | Casa Lula | On Day 0, from the airport night: city buses 169 (or 266) and 111 to the microbus terminal (Casimiro Sotelo, UCA's stand since July 2026), the León interlocal (C$78, 2 h, until ≈ 20:00), then 🚌 a white city bus from León's terminal or 🚶 28 min 🟡 |
 | [Ometepe](guides/ometepe.md) | Hospedaje Soma | From Moyogalpa port: 🚶 14 min |
 | [Liberia](guides/rincon-de-la-vieja.md) | Hostel Pura Vida | From the border bus at the Terminal Municipal: 🚶 3 min. To the Pulmitán terminal on Day 12: 🚶 5 min |
 | [San José](guides/la-fortuna.md) | Chillout Hostel | From Atlántico Norte: 🚶 38 min, or 🚌 ≈ 30 min. To the Tracopa terminal on Day 19: 🚶 38 min (leave ≈ 06:15; light from ≈ 05:45) |
@@ -103,8 +111,8 @@ Every guide also has a **Book (one click)** table at the top, with dates and 1 a
 
 | # | What | Why now | One click |
 |---|---|---|---|
-| 0 | 🛂 **Entry paperwork** | **Yellow fever:** Bolivia asks every arrival for the certificate (CDC), so get the shot ≥ 10 days before Day 34; in practice, before you leave. **Nicaragua:** the free advance registration, ≥ 7 days before Day 1; the $10 tourist card on arrival, cash. **Costa Rica (Day 9, by land):** a ticket out of Costa Rica. Tracopa only sells at its window, so buy the Tica Bus San José → Managua ticket online ($33) as the proof. **Panama (Day 19):** the Day 26 flight to Lima, and proof of funds ($500). **Bolivia:** visa-free for US passports (confirm for the passport you use) | [Nicaragua registration](https://solicitudes.migob.gob.ni/) · [Tica Bus](https://ticabus.com/) · [CDC: Bolivia](https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia) |
-| 1 | ✈ **Flight in** (Day 0 → 1) | ⚠️ **14 Dec: the 25,000 Managua award on this flight is gone** (50,000 now; 25,000 only two days earlier or 5–6 days later). **Buy it in cash: $529** (AA 21:44 → Miami → AA327 → Managua 13:03; no plan change). Miles here are worth ≈ 1 ¢ at 50,000; the award home is worth ≈ 1.8 ¢. If the 25,000 seat reappears before you buy, take it ([options](start-mid-january.md#re-checked-14-dec-where-to-fly-in)) | [Alaska award, Managua](https://www.alaskaair.com/search/results?A=1&O=SEA&D=MGA&OD=2027-01-18&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) · [Google Flights, Managua](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMThqBRIDU0VBcgUSA01HQUABSAGYAQI&curr=USD&hl=en) |
+| 0 | 🛂 **Entry paperwork** | **Yellow fever:** Bolivia asks every arrival for the certificate (CDC), so get the shot ≥ 10 days before Day 34; in practice, before you leave. **Nicaragua:** the free advance registration, ≥ 7 days before you land (Day −1); the $10 tourist card on arrival, cash. **Costa Rica (Day 9, by land):** a ticket out of Costa Rica. Tracopa only sells at its window, so buy the Tica Bus San José → Managua ticket online ($33) as the proof. **Panama (Day 19):** the Day 26 flight to Lima, and proof of funds ($500). **Bolivia:** visa-free for US passports (confirm for the passport you use) | [Nicaragua registration](https://solicitudes.migob.gob.ni/) · [Tica Bus](https://ticabus.com/) · [CDC: Bolivia](https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia) |
+| 1 | ✈ **Flight in**, Alaska award (Day −2 → −1), and the airport night | **25,000 miles + $36.20**, 8 seats on 14 Dec; the planned flight two days later now costs 50,000. Take AS744 → Phoenix, the AA1408 red-eye → Miami and AA1369 → Managua 21:05: ≈ 25 h door to door, 12 of them in Miami. AS1541 via Salt Lake City is the same shape for $30.60 (5 seats). It's a refundable main-cabin award. Against the $529 cash ticket, after the airport night and León's extra night, the miles are worth ≈ 1.7 ¢ each, about the same as on the award home. A watch checks the seat twice a day until you book. If it goes, the original flight in cash ($529, landing on Day 1 at 13:03) fits the plan with no changes ([why](start-mid-january.md#re-checked-14-dec-where-to-fly-in)) | [Alaska award, Managua](https://www.alaskaair.com/search/results?A=1&O=SEA&D=MGA&OD=2027-01-16&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) · [Runway 108 (Booking)](https://www.booking.com/hotel/ni/casa-108.html?checkin=2027-01-17&checkout=2027-01-18&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Google Flights, Managua](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTZqBRIDU0VBcgUSA01HQUABSAGYAQI&curr=USD&hl=en) |
 | 2 | ✈ **Alaska award home**, Santiago → Seattle, AA940 23:15 on Day 59 (30,000 + $69.19) | 9 seats; a refundable main-cabin award. AA717 gives a longer Dallas connection | [Alaska award search](https://www.alaskaair.com/search/results?A=1&O=SCL&D=SEA&OD=2027-03-18&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
 | 3 | ✈ **Panama City → Lima → Arequipa**, Day 26: Copa CM761 08:43 ($261) + LATAM LA2115 16:55 ($72.78 Basic / $125.88 Light) | Two tickets (one ticket is $1,511); 4 h 30 to change in Lima. The earlier LA2330 now costs $149.48 that day. The Copa ticket is also Panama's proof of onward travel | [Copa (Google Flights)](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTNqBRIDUFRZcgUSA0xJTUABSAGYAQI&curr=USD&hl=en) · [LATAM](https://www.latamairlines.com/us/en/flight-offers?origin=LIM&destination=AQP&outbound=2027-02-13T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 | 4 | 🛏️ **The Panama beds**: ONDA Boquete, Day 19 → 23 ($144.32); Bodhi El Valle, Day 23 → 25 ($40.70); El Machico, Day 25 → 26 ($20.90) | Boquete holds the whole Carnaval: still normal prices, but only 7 places were listed in Boquete for those nights; Bouvá in El Valle is already full | [ONDA (Agoda)](https://www.agoda.com/partners/partnersearch.aspx?hid=35353686&checkin=2027-02-06&checkout=2027-02-10&NumberofAdults=1&Rooms=1) · [Bodhi (Booking)](https://www.booking.com/hotel/pa/bodhi-hostel-amp-lounge.html?checkin=2027-02-10&checkout=2027-02-12&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [El Machico (Booking)](https://www.booking.com/hotel/pa/el-machico-hostel.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
@@ -152,9 +160,9 @@ Puno's Candelaria fiesta is over by Day 33 (Puno had 12 places free that night a
 - **The flight home** connects in Dallas in 1 h 30, including US immigration; a missed connection means a later flight to Seattle.
 
 ## Money
-**Expected spend ≈ $4.7–5.3k** (≈ $80–90 a day all-in, 58 nights). **Carry ≈ $6.0k**, which includes a ≈ $0.7k private-room buffer.
-- **Living ≈ $2.41k** (≈ $41.50 a night), plus a 10 % cushion. Beds at the picks come to ≈ $0.94k.
-- **Transport ≈ $0.88–0.98k**, including four short flights and both award taxes.
+**Expected spend ≈ $4.8–5.4k** (≈ $80–90 a day all-in, 60 nights). **Carry ≈ $6.1k**, which includes a ≈ $0.7k private-room buffer.
+- **Living ≈ $2.50k** (≈ $41.70 a night), plus a 10 % cushion. Beds at the picks come to ≈ $1.00k, with the airport night.
+- **Transport ≈ $0.89–0.99k**, including four short flights and both award taxes.
 - **Tours that include beds and meals ≈ $0.39–0.42k:** the Uyuni jeep tour and the Colca trek.
 - **Sights, fees, admin and a route-change reserve ≈ $0.81–1.20k.**
 

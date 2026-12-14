@@ -1,13 +1,13 @@
 {
  "_doc": "Single source of truth for the v7 trip days (route M reversed for a mid-January start, Central America first, Guatemala dropped: decided 10 Dec 2026; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
- "start": "2027-01-19",
+ "start": "2027-01-18",
  "trip_day_1": "2027-01-19",
  "stays": [
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 2,
-   "kind": "✈ Seattle → Miami → Managua (Alaska award, AA flights) lands 13:03; on to León the same afternoon"
+   "nights": 3,
+   "kind": "✈ Seattle → Miami → Managua (Alaska award 25k, AA flights): leaves Sat 16 Jan, lands Sun 17 Jan 21:05 (Day −1, a night by the airport); bus to León on Day 0, a buffer night (added 14 Dec instead of shifting the plan)"
   },
   {
    "id": "granada",

@@ -4,11 +4,11 @@ Part of the [LatAm itinerary](../itinerary.md). Stops, in trip order: [León](le
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
-**Nicaragua + Costa Rica (stops 1–6, Day 1 → 19), then Panama**
+**Nicaragua + Costa Rica (stops 1–6, Day −1 → 19), then Panama**
 
 **Route:**
-- **Day 1:** fly in. Alaska SEA → Orlando or Phoenix, American to Miami, then **AA327 Miami → Managua (MGA), landing 13:03**. Two city buses to Managua's Casimiro Sotelo microbus terminal, then the León interlocal: in León ≈ 17:30–18:00 for ≈ $2.30.
-- **[León](leon.md), Day 1 → 3 (2 nights):** Cerro Negro volcano boarding on Day 2.
+- **Day −1:** fly in on the Alaska award (25,000 + $36.20): AS744 Seattle → Phoenix, the AA1408 red-eye to Miami, ≈ 12 h there, then **AA1369 Miami → Managua (MGA), landing 21:05**. A night at [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774), 10 min on foot from the terminal ($50). **Day 0:** two city buses to Managua's Casimiro Sotelo microbus terminal, then the León interlocal: leave ≈ 08:30, in León ≈ 12:30 for ≈ $2.30 (or Bigfoot's 06:30 shared shuttle, $19.90).
+- **[León](leon.md), Day 0 → 3 (3 nights; the third is a buffer for the flight in):** Cerro Negro volcano boarding on Day 1; Day 2 free.
 - **[Granada](granada.md), Day 3 → 6 (3 nights):** Bigfoot's shuttle from León on Day 3. Then Mombacho, Masaya at night and Laguna de Apoyo (an optional night by the lake).
 - **[Ometepe](ometepe.md), Day 6 → 9 (3 nights):** on Day 6 (a Sunday), the bus to Rivas and the San Jorge ferry. The lanchas don't run on Sundays, only the ferries. Volcán Concepción on Day 7.
 - **[Liberia / Rincón de la Vieja](rincon-de-la-vieja.md), Day 9 → 12 (3 nights):** the border day (Day 9): the early ferry, the [Peñas Blancas](https://www.google.com/maps?ftid=0x8f75a9000063196b:0x9be47de621d0fe8f) border and a bus to Liberia. Rincón de la Vieja National Park on Day 10, the Llanos de Cortés waterfall on Day 11. Dry Guanacaste. Details in the Liberia guide.
@@ -34,13 +34,13 @@ Live checks Nov 2026, with every bed, shuttle and the Tracopa bus re-checked on 
 
 ## Open issues: Costa Rica + Nicaragua
 
-1. **Day 1 from the airport:** no shared shuttle leaves MGA after a 13:03 landing (Bigfoot's shared run is 06:30; Gekko Trails' last is 13:00). The plan is the city buses 169 (or 266) and 111 to the Casimiro Sotelo terminal, then the León interlocal. Those stops and fares are from NicaBuses 🟡, and the León microbus was traveller-verified on 27 Nov 2026. The fallbacks are the airport taxi to the terminal ($20–25) or Bigfoot's private car ($80).
+1. **Day −1 → 0 from the airport:** the award lands at 21:05, so you sleep at Runway 108 by the airport and go on to León on Day 0. The plan is the city buses 169 (or 266) and 111 to the Casimiro Sotelo terminal, then the León interlocal (≈ 4 h, ≈ $2.30). Those stops and fares are from NicaBuses 🟡, and the León microbus was traveller-verified on 27 Nov 2026. Bigfoot's shared shuttles now fit: 06:30 from the hotel ($19.90) or 13:00 from the airport ($24.90), both ✅ 14 Dec. The fallbacks are the airport taxi to the terminal ($20–25) or Bigfoot's private car ($80).
 2. **Nicaragua pre-registration:** sources conflict on who needs it:
    - State Dept: "recommended" for non-tourists.
    - A SJdS hotel: required ≥ 7 days ahead.
    - Residents: rarely checked.
 
-   It's free, so file it ≥ 7 days before Day 1. mint.gob.ni wasn't readable from here. Entry by air costs the $10 tourist card in cash.
+   It's free, so file it ≥ 7 days before you land. mint.gob.ni wasn't readable from here. Entry by air costs the $10 tourist card in cash.
 3. **Costa Rica entry on Day 9 (Peñas Blancas):**
    - Officers can ask for **proof of onward travel out of Costa Rica**. Tracopa sells its Day 19 San José → David ticket only at its windows (✅ tracopacr.com FAQ: no online sales, cash only). So buy a **Tica Bus San José → Managua ticket online ($33)** as the proof.
    - The Nicaraguan exit and municipal fees come to ≈ $3–4 in cash (a shuttle operator's figure 🟡). Entry to Costa Rica is free.
@@ -65,9 +65,9 @@ Live checks Nov 2026, with every bed, shuttle and the Tracopa bus re-checked on 
    - Argdivan (the La Fortuna backup) didn't show in Booking's search for these dates, so it's priced on Hostelworld.
    - Google Maps sellers and Agoda weren't compared for dorms.
 8. **Sold out or gone for these nights:** Hostal Azul's dorm (Granada), Casa Geranios #2 (Monteverde) and Casa Paraíso (La Fortuna). Cowboy Hostel (Monteverde) is free again for the new nights ($97, location 9.1). The guides name other backups.
-9. **Volcano closures:** Telica is closed "until further notice" (Bigfoot), and Quetzaltrekkers León looks inactive. Re-check both a week before Day 1. Cerro Chato at Arenal is still closed, and so is Rincón de la Vieja's crater trail (the Liberia guide plans around it).
+9. **Volcano closures:** Telica is closed "until further notice" (Bigfoot), and Quetzaltrekkers León looks inactive. Re-check both a week before you fly. Cerro Chato at Arenal is still closed, and so is Rincón de la Vieja's crater trail (the Liberia guide plans around it).
 10. **The longest days:**
-    - Day 1: three flights, then ≈ 4 h by bus to León.
+    - Days −2 → 0: three flights (≈ 25 h with the Miami layover), the airport night, then ≈ 4 h by bus to León.
     - Day 9: Ometepe → Liberia with the border (the Liberia guide).
     - Day 19: San José → David, ≈ 8–9 h with the border, then Boquete, on Panama's Carnaval Saturday.
 11. **Not priced:**

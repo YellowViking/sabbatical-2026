@@ -10,28 +10,48 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
 
 ## Re-checked 14 Dec: where to fly in
 
-**The planned award is gone.** Seattle → Managua on Mon 18 Jan now costs 50,000 miles; the 25,000 seats are left only on 16, 23 and 24 January. Below is every way into the route's Central American end, priced on 14 Dec for 1 adult, one way. The return award from Santiago (Day 59, AA940, 30,000 + $69.19, 9 seats) is unchanged.
+**Decided 14 Dec: fly on the 16 Jan award; a buffer night in León absorbs the early landing, and nothing else moves.** The original award, Seattle → Managua on Mon 18 Jan, now costs 50,000 miles; the 25,000 seats are left only on 16, 23 and 24 January. Below is every way into the route's Central American end, priced on 14 Dec for 1 adult, one way. The return award from Santiago (Day 59, AA940, 30,000 + $69.19, 9 seats) is unchanged.
 
 | Fly into | Points (Alaska) | Cash (Google Flights) | Lands | What it changes |
 |---|---|---|---|---|
 | **Liberia (LIR)**, leave **Sun 17 Jan** | **25,000 + $44.36**, 9 seats: AA2142 21:44 → Miami → AA1377 | $362 (American, same flights) | **Mon 18 Jan 12:39** | A night in Liberia (Hostel Pura Vida ≈ $15), then on Tue 19 Jan the buses north to León: Tranbasa to Peñas Blancas, the border, Rivas, Managua, the León interlocal, ≈ 8–9 h, ≈ $12 in fares + ≈ $20 in border fees (Costa Rica's $7–8 land exit tax, Nicaragua's ≈ $12–13 land entry) 🟡. From León on, every date stays as planned. You leave home a day earlier and cross Peñas Blancas twice |
 | Liberia, leave Mon 18 Jan | 25,000 + $44.36 (9 seats) | $362; $292 on Air Canada (2 stops, 21 h) | Tue 19 Jan 12:39 | As above, but every later stop moves a day; the home flight is fixed, so one spare Arequipa night goes |
-| ⭐ **Managua (MGA), the planned flight, Mon 18 Jan** | 50,000 + $30.60 | **$529**: AA 21:44 → Miami → AA327 | Tue 19 Jan 13:03 | Nothing (Day 1 = León as planned) |
-| Managua, Sat 16 Jan | 25,000 + $36.20 | $529 | Sun 17 Jan **21:05** (a 5–11 h wait in Miami) | Two more days away; a night arrival in Managua (taxi to a bed) and León the next day |
+| Managua (MGA), the original flight, Mon 18 Jan | 50,000 + $30.60 | $529: AA 21:44 → Miami → AA327 | Tue 19 Jan 13:03 | Nothing (Day 1 = León as planned); the cash pick for a few hours on 14 Dec |
+| ⭐ **Managua, Sat 16 Jan (the pick)** | **25,000 + $36.20**, 8 seats: AS744 18:30 → Phoenix, AA1408 red-eye → Miami 06:35, AA1369 19:12 → | $529 | **Sun 17 Jan 21:05** (≈ 12 h in Miami) | A night by Managua airport (Day −1), the morning bus to León on Day 0, and a third León night as a buffer. Every later stop and the flight home keep their dates |
 | Managua, Sat 23 / Sun 24 Jan | 25,000 + $30.60 | $529 | 24 / 25 Jan | The whole trip moves 5–6 days later, past the fixed home flight and into the China start: ✗ |
 | San José (SJO) | 25,000 + $44.68 from 17 Jan | $294 | 19 Jan 14:00 | The wrong end of Costa Rica: ≈ 10 h by bus to Nicaragua ✗ |
 | Panama City (PTY) | 25,000 + $26.85 only on 21–22 Jan | $452 | — | The far end of the route ✗ |
 
-**The pick: ⭐ Managua on the planned flight, paid in cash ($529).** (Liberia was the first pick on 14 Dec, on cost alone.)
-- **Liberia breaks your routing rules.** It adds a night and an ≈ 8–9 h bus day with a border crossing at the start. You'd also ride Liberia → Peñas Blancas → Rivas north on arrival, then the same road south on Day 9: backtracking. Ease and no backtracking rank above cost, and the saving is only ≈ $120 in cash ($362 + ≈ $15 bed + ≈ $32 bus and border fees, against $529).
+**The pick (user, 14 Dec: "one day earlier makes sense", then "try not fix dates so we don't have to keep shifting and add buffer days"): ⭐ Managua on the 16 Jan award, with a buffer night in León.** Earlier on 14 Dec the pick was the original flight in cash ($529), and before that Liberia, on cost alone.
+- **It keeps the routing rules.** No extra bus day and no backtracking: you still land in Managua, a day early, sleep by the airport and take the bus to León the next day (Day 0). León's extra night is a buffer: from Granada on, every stop keeps the trip days, dates and prices checked on 10 Dec, and the flight home stays on Day 59. (A first version moved the whole plan a day earlier; that would have meant re-checking every stop, so it was dropped.)
+- **The cost:** two more days away (Sat 16 Jan → Fri 19 Mar, against Mon 18 Jan → Fri 19 Mar), a ≈ 25 h journey with 12 h in Miami, and the airport night. Against $529 cash it saves ≈ $450 after the airport night and the extra León night.
+- **Liberia breaks the routing rules.** It adds a night and an ≈ 8–9 h bus day with a border crossing at the start. You'd also ride Liberia → Peñas Blancas → Rivas north on arrival, then the same road south on Day 9: backtracking. Ease and no backtracking rank above cost, and the saving is only ≈ $120 in cash ($362 + ≈ $15 bed + ≈ $32 bus and border fees, against $529).
 - **Miles into Central America are now poor value.** Value per mile (cash fare minus award taxes, divided by the miles):
-  - Managua at 25,000 (the seat that's gone): ≈ 2.0 ¢.
+  - Managua at 25,000 on 16 Jan (the pick): ≈ 2.0 ¢, or ≈ 1.8 ¢ after the airport night.
   - Managua at 50,000 now: ≈ 1.0 ¢.
   - Liberia at 25,000: ≈ 1.3 ¢.
   - **The award home from Santiago, 30,000 + $69.19 against $611 cash: ≈ 1.8 ¢.** That one stays on miles.
-  - Short awards against cheap cash fares are the weak use of points: pay cash in, keep the 25,000 for the long flights.
-- **If the 25,000 seat to Managua comes back**, take it (≈ 2 ¢ a mile). AA's cash fare was $529 on most days from 12 to 24 Jan on both checks (10 and 14 Dec), so watching for the seat costs little, but don't wait into January.
+  - Short awards against cheap cash fares are usually a weak use of points; Managua at 25,000 is the exception, worth about as much as the award home.
+- **Book the 16 Jan seat soon.** It had 8–9 seats on 14 Dec, and the same flight two days later went from 25,000 to 50,000 within four days. A watch checks it (and the home award) twice a day until you book. If 25,000 opens on 17 Jan (landing on Day 0), that saves the airport night. If the 16 Jan seat goes before you book, the original flight in cash ($529, landing on Day 1) fits the plan with no changes: León is 2 nights again. AA's cash fare was $529 on most days from 12 to 24 Jan on both checks (10 and 14 Dec), so cash stays the fallback.
 - **Leads not checked:** United to Managua (via Houston; Chase points move to United 1:1) needs a sign-in on united.com. seats.aero shows **AAdvantage 9,500 + $24** to Liberia (American miles don't come from Chase or Amex).
+
+**Also checked 14 Dec (user: "what about other central america cities? or we start with south america first and travel south to north?"):**
+
+| Option | Flight in (Alaska award, 17 Jan) | Cash | Verdict |
+|---|---|---|---|
+| San Salvador | 25,000 + $27.10, 14.7 h (red-eye via Atlanta and Miami, lands 14:19) | $420 | Visited in 2024, and ≈ 10 h by bus with two borders (Honduras, Nicaragua) to León ✗ |
+| Palmerola, Honduras (XPL) | 25,000 + $25.60, 13.6 h (red-eye via Chicago and Miami, lands 15:30) | $514 | A night near Comayagua, then ≈ 7 h with a border to León ✗ |
+| Belize City | 17,500 + $7 (seats.aero) | — | The far north; Guatemala or Mexico in between ✗ |
+| **South America first, north** (option C below, without Guatemala) | **Seattle → Dallas → Santiago, 30,000 + $25.60, 14.7 h**, AA2370 12:55 + AA945 19:50 → 08:35, 9 seats (any January day) | $441 | The best flight in, but the worst order: see below |
+| …and home from Central America on Day 59 | Managua → Miami → Seattle 25,000 + $94.42, 17.4 h; Liberia → Los Angeles → Seattle 25,000 + $61.96 | $417 (Managua) | Same 55,000 miles as now |
+
+**South to north keeps losing on the trip itself.** Option C below scored worst of the three orders on the things that matter more than the flight:
+- Bolivian Carnaval (6–9 Feb) and Puno's Candelaria fall in its Andes weeks.
+- Chile comes in its January peak.
+- Nicaragua comes in its March heat (5 hot days against 2), and the Central American end in US spring break.
+- The jeep tour climbs from San Pedro (2,400 m) to 4,900 m on its first day.
+
+It would also redo every date in every guide. **Recommendation: keep Central America first, flying into Managua.**
 
 Other flights on the route, re-checked 14 Dec, are unchanged: Panama City → Lima $261, Lima → Arequipa $67, Calama → Santiago $44–49. Google shows La Paz → Sucre at $55 on Day 40; BoA's own site said $109.20 on 10 Dec, so re-check there before booking.
 

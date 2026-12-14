@@ -2,7 +2,7 @@
 
 <sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 2026 for a mid-January start ([start-mid-january.md](start-mid-january.md)): Central America first, then the Andes north to south, home from Santiago. This page holds the fallbacks and options that can still be chosen on the road, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 1 is the landing day in Managua.
+Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 2026 for a mid-January start ([start-mid-january.md](start-mid-january.md)): Central America first, then the Andes north to south, home from Santiago. This page holds the fallbacks and options that can still be chosen on the road, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 0 is the landing day in Managua.
 
 [![Map of the alternatives: the route faded; option C via Huacachina and the Caribbean crossing in colour; the dropped stops (Guatemala, Honduras, Mendoza and more) as grey pins](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg)
 
@@ -12,8 +12,8 @@ Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 202
 
 | When | Option | What changes | Decide by | Guide |
 |---|---|---|---|---|
-| Day 1 | **The Miami connection misses** | AA rebooks you on the next Miami → Managua flight; León loses its first afternoon (or a night, spent near Managua airport) | On the day | [León](guides/leon.md) |
-| Days 1 → 3 | **Cerro Negro with fewer than 4** | Bigfoot moves you to its afternoon sunset tour | The day before | [León](guides/leon.md) |
+| Day −1 | **The flight in runs late** | With 12 h in Miami a missed connection is unlikely. If AA1369 is cancelled, AA rebooks you on its morning Miami → Managua flight (AA327, lands 13:03 on Day 0): skip the airport night and take the afternoon buses to León. The León buffer night absorbs it | On the day | [León](guides/leon.md) |
+| Days 0 → 3 | **Cerro Negro with fewer than 4** | Bigfoot moves you to its afternoon sunset tour | The day before | [León](guides/leon.md) |
 | Day 9 | **The border is slow** (Ometepe → Peñas Blancas → Liberia) | Tranbasa's border bus to Liberia runs every 45 min until 18:30. After that, a guesthouse in La Cruz (30 min from the border) and Liberia in the morning; a taxi only as the last resort | On the day | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
 | Day 12 | **The 08:30 Transmonteverde bus is missed at La Irma** | The 14:30 from Puntarenas takes the same road (La Irma ≈ 15:20); the daily 15:45 goes via the Lagartos turn-off. Or Transmonteverde's direct bus from San José (06:30, 14:30) if you stay on to the capital | On the day | [Liberia](guides/rincon-de-la-vieja.md) · [Monteverde](guides/monteverde.md) |
 | Day 15 | **The jeep-boat-jeep doesn't fill** | It runs with 4 passengers (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
@@ -69,8 +69,8 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 
 | Before | Re-check | Guide |
 |---|---|---|
-| Day 1 | The flight in (the 25,000 award is gone as of 14 Dec: buy the same AA flight in cash, $529, unless the seat reappears); Nicaragua's free advance registration, ≥ 7 days before Day 1; the airport → León connection | [León](guides/leon.md) |
-| Days 1 → 3 | Cerro Negro's group size | [León](guides/leon.md) |
+| Days −2 → 0 | The flight in (the Day −2 award, 25,000 + $36.20: book it soon; cash $529 on the original flight is the fallback and fits the plan), the airport night; Nicaragua's free advance registration, ≥ 7 days before you land; the airport → León connection | [León](guides/leon.md) |
+| Days 0 → 3 | Cerro Negro's group size | [León](guides/leon.md) |
 | Day 6 | The Granada → San Jorge shuttle or bus, and the last ferry to Ometepe | [Granada](guides/granada.md) · [Ometepe](guides/ometepe.md) |
 | Day 9 | The border day's bus times; proof of a ticket out of Costa Rica (Tracopa sells only at its window, so the Tica Bus San José → Managua ticket, $33) | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
 | Day 10 | The Rincón de la Vieja ticket (SINAC, online only; the park is closed on Mondays) and the hostel's park shuttle | [Liberia](guides/rincon-de-la-vieja.md) |
