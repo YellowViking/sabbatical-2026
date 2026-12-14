@@ -13,25 +13,25 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $4.7–5.3k for the trip, and carry about $6.0k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $80–90 a day all-in**, at the low end of the $80–120/day target.
+**Plan on about $5.2–5.8k for the trip, and carry about $6.5k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $88–98 a day all-in**, inside the $80–120/day target. (It was ≈ $0.5k lower while the flight in was a 25,000-mile award; see the flights below.)
 
 | Item | Amount | Notes |
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.41k** (≈ $41.50/night) | table (b) |
 | 10% cushion on living | ≈ $0.24k | |
-| **Intercity transport** (buses, boats, shuttles, four short flights, border fees, the award taxes) | ≈ $0.88–0.98k | list (c) and each guide's Book table |
+| **Intercity transport** (buses, boats, shuttles, the cash flight in, four short flights, border fees, the award taxes home) | ≈ $1.38–1.48k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the Uyuni jeep tour (≈ $220–240 + the border bus and ≈ $20–30 park fees), the 3-day Colca trek (≈ $125) | ≈ $0.39–0.42k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $0.45–0.60k | list (c); the upper end includes the Volcán San José hike instead of the El Yeso tour |
 | Admin: travel insurance, eSIMs | ≈ $0.21–0.35k | |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade or one missed connection |
-| **Expected spend** | **≈ $4.7–5.3k** | |
+| **Expected spend** | **≈ $5.2–5.8k** | |
 | Optional extras | + ≈ $0.1–0.3k | Cerro Toco (≈ $83; a 4th San Pedro night taken from Santiago), Gravity instead of Barracuda on the Death Road (+$64), Pico Austria ≈ $80–115 |
 | **Private-room buffer** | + ≈ $0.7k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Puno, Copacabana, Isla del Sol, Potosí, Uyuni and Valparaíso |
 
-**Flights on points (Alaska):**
-- **In:** ⚠️ re-checked 14 Dec: the 25,000 award to Managua on Mon 18 Jan is gone (50,000 now). The cheapest like-for-like replacement is **Seattle → Miami → Liberia on Sun 17 Jan, 25,000 miles + $44.36** (9 seats), plus ≈ $50 for a night in Liberia and the buses and border fees north to León: ≈ $64 more in all, inside the ranges above ([options](start-mid-january.md#re-checked-14-dec-where-to-fly-in)). Cash to Managua on the planned flight is $529. **Not booked yet.**
+**The two long flights:**
+- **In:** ⚠️ re-checked 14 Dec: the 25,000 award to Managua is gone (50,000 now). **Budgeted in cash: $529**, AA 21:44 Mon 18 Jan → Miami → AA327 → Managua 13:03 on Day 1. At 50,000 the miles would be worth ≈ 1 ¢ each; Liberia (25,000 + $44.36) was cheaper but adds a night, a bus day and backtracking ([options](start-mid-january.md#re-checked-14-dec-where-to-fly-in)). If the 25,000 seat reappears, take it and the budget drops ≈ $500. **Not booked yet.**
 - **Home:** Santiago → Dallas → Seattle, AA940 at 23:15 on Day 59: **30,000 miles + $69.19**, 9 seats. Not booked yet; it's a refundable main-cabin award.
-- Both sets of taxes ($99.79) are in transport.
+- The cash fare in ($529) and the award taxes home ($69.19) are in transport.
 
 ## (b) Living cost by country (picks, Day 1 → 59)
 
@@ -50,13 +50,14 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $0.88–0.98k** (each leg is in its guide's Book table):
-- **Flights, ≈ $0.57–0.67k:**
+**Intercity transport, ≈ $1.38–1.48k** (each leg is in its guide's Book table):
+- **Flights, ≈ $1.07–1.17k:**
+  - Seattle → Miami → Managua, AA, Day 0 → 1: $529 cash (the 25,000 award is gone).
   - Panama City → Lima, Copa CM761, Day 26: $261.
   - Lima → Arequipa, LATAM LA2115, Day 26: $72.78 Basic, or $125.88 Light with a cabin bag (LATAM's own site, 10 Dec). These are two separate tickets.
   - BoA La Paz → Sucre via Cochabamba, Day 40: $89–110 (BoA's own site $109.20, Booking.com $89; the earlier $60 is gone). The Day 39 overnight bus, $31–32, would save ≈ $70 more with the Raven night.
   - JetSMART Calama → Santiago, Day 51, 10:28: $43, plus a bag if the fare is basic.
-  - Award taxes, in and home: $99.79.
+  - Award taxes home: $69.19.
 - **Nicaragua, ≈ $0.05k:**
   - Managua airport → León by city buses and a minibus, ≈ $2.30.
   - Bigfoot's shuttle León → Granada, $19.90.
