@@ -69,7 +69,7 @@ The trip starts in Chile: Santiago, then south through the lakes (Pucón, Puerto
 5. **Carnaval (6–9 Feb 2027):** the Potosí → Sucre bus runs on Carnaval Saturday (Day 26); Sucre's big parade that day and the Maragua minibuses over the holiday are 🟡 (the 2027 programme isn't out), and museums close on the holiday Monday and Tuesday (Days 28–29). See the [Sucre guide](sucre.md).
 6. **Isla del Sol north end (Day 36):** access was still inconsistent in late 2026 (LakeTiticaca.com, La Paz Life ≈). The plan's default is the south half from Yumani, which suits the afternoon storms anyway; ask at the Copacabana and Yumani piers on Day 35 whether the north is open.
 7. **Beds that changed on 14 Dec** (each stop's pick and backup are in its own guide):
-   - Isla del Sol (now 2 nights, Days 35 → 37): Wara Uta's cheaper twin is gone (only a US$81 double left for the 2 nights), so the pick is Las Cabañas de Don Pancho (US$38 for the 2 nights, location 9.4, but only 9 reviews). La Paz (now 5 nights): Raven US$40 ✅.
+   - Isla del Sol (now 2 nights, Days 35 → 37): Wara Uta's cheaper twin is gone (a lake-view double is left: US$73 for the 2 nights as Booking's mobile-only price, US$81 on a computer), so the pick is Las Cabañas de Don Pancho (US$38 for the 2 nights, location 9.4, but only 9 reviews). La Paz (now 5 nights): Raven US$40 ✅.
    - Potosí: Los Faroles is full; Hostal Eucalyptus is the pick.
    - Uyuni: Hostal Cáceres (32 Booking reviews) stays the pick; Kory Wasy is the new backup.
    - Google Maps showed no seller prices for the 11 properties tried in Nov 2026, so the Maps index check added nothing in this region.
