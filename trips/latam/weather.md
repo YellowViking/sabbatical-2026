@@ -1,10 +1,50 @@
-# LatAm weather study: is the mountain route in the right season?
+# LatAm weather study: is the route in the right season?
 
 <sub>Built Dec 2026 from 10 summers of data (2016–25) and the Dec 2026 seasonal outlooks. Re-run the tools before a big change.</sub>
 
 Part of the [LatAm itinerary](itinerary.md). The question: does the [mountain route](route-v7-options.md) put each region in its best weeks, or would a different order, or different stops, give clearer summit mornings, fewer rain days, cooler days and fewer closed roads?
 
-**Short answer: keep the order.**
+## 0. The current plan (South America first, 14 Dec), on its own days
+
+<sub>Checked 14 Dec 2026. Rain days = share of days with ≥ 1 mm over each stop's nights ± 7 days. Sources: CHIRPS satellite rain 2011–26 (via ClimateSERV), NOAA GHCN gauges 1991–2025 where one is near, and the hourly airport reports (METAR, 2012–26, from the Iowa Environmental Mesonet) for *when* in the day it rains. Sections 1–7 below are the earlier study of the superseded mountain route; its conclusions about the altiplano still hold.</sub>
+
+| Days | Stop | Rain days | Soakers (≥ 10 mm) | When it rains |
+|---|---|---:|---:|---|
+| 1 → 4 | Santiago | 0 % | 0 % | It doesn't |
+| 4 → 9 | Pucón | 12 % | 4 % | Night and early morning (Temuco airport) |
+| 9 → 10 | Puerto Varas | 30 % | 4 % | Any hour: fronts off the Pacific (Puerto Montt) |
+| 10 → 17 | Carretera Austral | 8–25 % | 1–5 % | Evening and night (Balmaceda); the Coyhaique gauge logs 25 %, Balmaceda 11 % |
+| 17 → 21 | San Pedro de Atacama | 8–17 % | 2 % | Evening showers, 20:00–24:00 (Calama) |
+| 21 → 24 | Uyuni + the jeep tour | 38–39 % | 2–5 % | No station; brief storms |
+| 24 → 30 | Sucre and the Maragua trek | 50–53 % | 15–17 % | Mostly afternoon, but about 1 morning in 4 is wet too |
+| 30 → 35 | La Paz | 53–60 % | 12–15 % | 14:00–17:00 and overnight. On 65 % of rainy days the morning (06–12) stays dry; thunder on 60 % of days |
+| 35 → 37 | Isla del Sol | 58 % | 16 % | Mostly night and early morning over the lake |
+| 37 → 38 | Puno | 63–65 % | 18–19 % | Evening and night, 20:00–24:00 (Juliaca) |
+| 38 → 44 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle |
+| 40 → 42 | Colca (Chivay, Sangalle) | 76–77 % | 6–12 % | No station; mostly light showers |
+| 44 → 51 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
+| 51 → 59 | Costa Rica | 3–22 % | 0–10 % | Afternoon; La Fortuna (Caribbean side) is the wettest at 22 % |
+| 59 → 71 | Nicaragua | 0–12 % | 0–2 % | Dry season |
+
+**The pattern:** Chile and Central America are dry on these dates. The altiplano block (Day 21 → 44) is in its rainy season. Rain falls on about every other day in Sucre and La Paz, 3 days in 5 at Titicaca and 3 in 4 in the Colca, but it comes as afternoon and night storms. Mornings mostly work, and about 1 day in 6–8 is a real soaker.
+
+**This summer:** NOAA's 11 Dec update gives a strong to very strong El Niño through January–March (> 81 %). In past El Niño Februaries the altiplano was drier: La Paz's gauge logged 53 % rain days against 61 % in other years, Juliaca 50 % against 69 %, Uyuni (satellite) 16–24 % against 38–39 %, Sucre 42 % against 50 %. It isn't guaranteed: La Paz had 76 % in February 2024, and Colca and Arequipa weren't drier in 2016 or 2024.
+
+**Moving it doesn't help much.** All 27 Andes nights moved to the end of the trip, with Central America in February instead (dry either way: 0–25 %), gives:
+
+| Stop | Now | Andes last, north → south | Andes last, south → north |
+|---|---:|---:|---:|
+| Uyuni + the jeep tour | 38–39 % | 6–17 % | 25 % |
+| Sucre | 50 % | 40 % | 46 % |
+| La Paz | 53 % | 53 % | 50 % |
+| Isla del Sol, Puno | 58–63 % | 48–56 % | 48–54 % |
+| Colca | 76–77 % | 71–75 % | 58–60 % |
+
+It needs new flights, ≈ +$400–750 (Santiago → Panama $503, Managua → Lima $570 on 14 Dec), and a different award home (Santiago → Seattle, cash fallback $658 against $417 from Managua). The 10 Dec study found the same: the Andes are 42–49 % wet in every order.
+
+**The only real way out is to cut.** For example, fly La Paz → Panama City on Day 35 (Avianca via Bogotá, $347–495 on 14 Dec, against $310 now for Arequipa → Lima → Panama), dropping Titicaca, Arequipa and the Colca and giving their 9 nights to dry Central America. That gives up most of southern Peru, a new region.
+
+**Short answer of the earlier study (the mountain route): keep the order.**
 - 10 alternative orders were scored. None is clearly better. The best ones drop a region rather than reorder it, and the gain is small (§4).
 - The plan's one weak stretch is the altiplano, Day 35 → 53, in its wettest weeks. No order fixes that: the trip starts in Santiago on Day 1 and has to be done within ~88 days.
 - This summer is a strong **El Niño**. Every official outlook leans **dry** for Bolivia and southern Peru. That makes the weak stretch less weak (§2).
