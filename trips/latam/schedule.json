@@ -1,31 +1,37 @@
 {
- "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026: Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
- "start": "2027-01-19",
- "trip_day_1": "2027-01-19",
+ "_doc": "Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) (14 Dec): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "start": "2027-01-12",
+ "trip_day_1": "2027-01-12",
  "stays": [
   {
    "id": "santiago",
    "guide": "santiago",
    "nights": 3,
-   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 18 Jan 12:55, lands Tue 19 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026"
+   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026; a week earlier, same day"
   },
   {
-   "id": "valparaiso",
-   "guide": "valparaiso",
-   "nights": 3,
-   "kind": "🚌 Santiago → Valparaíso on arrival"
+   "id": "pucon",
+   "guide": "pucon",
+   "nights": 4,
+   "kind": "🚌✈ Santiago → Pucón: Villarrica, Huerquehue, El Cañi (4 nights: one is the weather buffer for the Villarrica climb)"
   },
   {
-   "id": "santiago-2",
-   "guide": "santiago",
-   "nights": 3,
-   "kind": "🚌 back in Santiago; the Cajón del Maipo (+1 night on 14 Dec for a full hiking day)"
+   "id": "puerto-varas",
+   "guide": "puerto-varas",
+   "nights": 2,
+   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno"
+  },
+  {
+   "id": "carretera-austral",
+   "guide": "carretera-austral",
+   "nights": 7,
+   "kind": "✈ Puerto Montt → Balmaceda: Coyhaique, Villa Cerro Castillo, Puerto Río Tranquilo (Marble Caves); added 14 Dec; 7 nights since the 14 Dec rebalance (3 in Río Tranquilo: Marble Caves wind spare)"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
    "nights": 4,
-   "kind": "✈ Santiago → Calama, then the transfer to San Pedro, on arrival (+1 night on 14 Dec: time at 2,400 m before the jeep tour climbs to 4,900 m)"
+   "kind": "✈ Balmaceda → Santiago → Calama, then the transfer to San Pedro (4 nights: time at 2,400 m before the jeep tour climbs to 4,900 m)"
   },
   {
    "id": "uyuni-tour",
@@ -54,20 +60,14 @@
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 4,
-   "kind": "✈ BoA Sucre → La Paz on arrival (Ash Wednesday, after Carnaval)"
-  },
-  {
-   "id": "copacabana",
-   "guide": "copacabana-isla-del-sol",
-   "nights": 1,
-   "kind": "🚌 La Paz → Copacabana on arrival"
+   "nights": 5,
+   "kind": "✈ BoA Sucre → La Paz on arrival (Ash Wednesday, after Carnaval) (5 nights since the 14 Dec rebalance: weather-swap days for the mountain day)"
   },
   {
    "id": "isla-del-sol",
    "guide": "copacabana-isla-del-sol",
-   "nights": 1,
-   "kind": "⛴ boat Copacabana → Isla del Sol on arrival"
+   "nights": 2,
+   "kind": "🚌 La Paz → Copacabana, then the 13:30 boat to Isla del Sol on arrival (2 nights on the island; the Copacabana night dropped 14 Dec)"
   },
   {
    "id": "puno",
@@ -96,26 +96,20 @@
   {
    "id": "arequipa-2",
    "guide": "arequipa",
-   "nights": 3,
+   "nights": 2,
    "kind": "spare days: blockade buffer before the fixed flight to Panama"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
-   "nights": 1,
-   "kind": "✈ Arequipa → Lima → Panama City on arrival"
-  },
-  {
-   "id": "el-valle",
-   "guide": "el-valle-de-anton",
-   "nights": 2,
-   "kind": "🚌 Albrook → El Valle on arrival"
+   "nights": 3,
+   "kind": "✈ Arequipa → Lima → Panama City on arrival (3 nights: El Valle's 2 nights moved here on 14 Dec; a rainforest day at Soberanía and a city/Canal day)"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "🚌 El Valle → David → Boquete on arrival"
+   "kind": "🚌 Albrook → David → Boquete on arrival"
   },
   {
    "id": "san-jose",
@@ -132,20 +126,20 @@
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 3,
+   "nights": 2,
    "kind": "jeep-boat-jeep from La Fortuna on arrival"
   },
   {
    "id": "liberia",
    "guide": "rincon-de-la-vieja",
-   "nights": 3,
+   "nights": 2,
    "kind": "🚌 Santa Elena → La Irma → Liberia on arrival (base for Rincón de la Vieja)"
   },
   {
    "id": "ometepe",
    "guide": "ometepe",
-   "nights": 3,
-   "kind": "🛂 bus to Peñas Blancas, the border into Nicaragua, Rivas, then the ferry San Jorge → Moyogalpa, on arrival"
+   "nights": 4,
+   "kind": "🛂 bus to Peñas Blancas, the border into Nicaragua, Rivas, then the ferry San Jorge → Moyogalpa, on arrival (4 nights since the 14 Dec rebalance: a Concepción backup day)"
   },
   {
    "id": "granada",
@@ -156,14 +150,14 @@
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 3,
+   "nights": 4,
    "kind": "🚐 Granada → León on arrival (the last night is a buffer)"
   },
   {
    "id": "managua-airport",
    "guide": "leon",
    "nights": 1,
-   "kind": "🚌 León → Managua, a night by the airport for the 06:00 flight home: ✈ Alaska award 25k + $94.42 (AA1318 → Miami → AA1717 → New York → AS17), Seattle 22:00 on Day 64"
+   "kind": "🚌 León → Managua, a night by the airport for the 06:00 flight home: ✈ Alaska award 25k + $94.42 (AA1318 → Miami → AA1717 → New York → AS17), Seattle 22:00 on Day 71"
   }
  ],
  "optional": [
@@ -293,24 +287,9 @@
    "note": "v7 candidate, not on the route"
   },
   {
-   "guide": "altos-de-lircay",
-   "anchor": null,
-   "note": "v7 option 1 only"
-  },
-  {
-   "guide": "la-serena-elqui",
-   "anchor": null,
-   "note": "v7 option 1 only"
-  },
-  {
    "guide": "mendoza",
    "anchor": null,
    "note": "Overland alternative OM (Christmas base); Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "pucon",
-   "anchor": null,
-   "note": "v7 candidate, rejected (wet)"
   },
   {
    "guide": "copan-ruinas",
@@ -326,11 +305,6 @@
    "guide": "utila",
    "anchor": null,
    "note": "Honduras, strictly optional"
-  },
-  {
-   "guide": "cajon-del-maipo",
-   "anchor": null,
-   "note": "Dropped 8 Dec 2026 (mainstream route M): kept as an alternative with its old-plan days"
   },
   {
    "guide": "uspallata-aconcagua",
@@ -391,6 +365,31 @@
    "guide": "lake-atitlan",
    "anchor": null,
    "note": "Dropped 10 Dec 2026 (mid-January start): Guatemala is a revisit (Antigua twice); kept as an alternative with its old-plan days"
+  },
+  {
+   "guide": "la-serena-elqui",
+   "anchor": null
+  },
+  {
+   "guide": "cajon-del-maipo",
+   "anchor": null
+  },
+  {
+   "guide": "valparaiso",
+   "anchor": null
+  },
+  {
+   "guide": "nevados-de-chillan",
+   "anchor": null
+  },
+  {
+   "guide": "altos-de-lircay",
+   "anchor": null
+  },
+  {
+   "guide": "el-valle-de-anton",
+   "anchor": null,
+   "note": "dropped 14 Dec 2026: India Dormida, Piedra Pintada and Chorro de los Enamorados closed since the 9 Oct 2026 earthquake; its 2 nights moved to Panama City"
   }
  ],
  "fixed_events": [

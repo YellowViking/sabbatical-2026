@@ -1,30 +1,36 @@
 {
- "start": "2027-01-19",
- "trip_day_1": "2027-01-19",
+ "start": "2027-01-12",
+ "trip_day_1": "2027-01-12",
  "stays": [
   {
    "id": "santiago",
    "guide": "santiago",
    "nights": 3,
-   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 18 Jan 12:55, lands Tue 19 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026"
+   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026; a week earlier, same day"
   },
   {
-   "id": "valparaiso",
-   "guide": "valparaiso",
-   "nights": 3,
-   "kind": "🚌 Santiago → Valparaíso on arrival"
+   "id": "pucon",
+   "guide": "pucon",
+   "nights": 4,
+   "kind": "🚌✈ Santiago → Pucón: Villarrica, Huerquehue, El Cañi (4 nights: one is the weather buffer for the Villarrica climb)"
   },
   {
-   "id": "santiago-2",
-   "guide": "santiago",
-   "nights": 3,
-   "kind": "🚌 back in Santiago; the Cajón del Maipo (+1 night on 14 Dec for a full hiking day)"
+   "id": "puerto-varas",
+   "guide": "puerto-varas",
+   "nights": 2,
+   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno"
+  },
+  {
+   "id": "carretera-austral",
+   "guide": "carretera-austral",
+   "nights": 7,
+   "kind": "✈ Puerto Montt → Balmaceda: Coyhaique, Villa Cerro Castillo, Puerto Río Tranquilo (Marble Caves); added 14 Dec; 7 nights since the 14 Dec rebalance (3 in Río Tranquilo: Marble Caves wind spare)"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
    "nights": 4,
-   "kind": "✈ Santiago → Calama, then the transfer to San Pedro, on arrival (+1 night on 14 Dec: time at 2,400 m before the jeep tour climbs to 4,900 m)"
+   "kind": "✈ Balmaceda → Santiago → Calama, then the transfer to San Pedro (4 nights: time at 2,400 m before the jeep tour climbs to 4,900 m)"
   },
   {
    "id": "uyuni-tour",
@@ -53,20 +59,14 @@
   {
    "id": "la-paz",
    "guide": "la-paz",
-   "nights": 4,
-   "kind": "✈ BoA Sucre → La Paz on arrival (Ash Wednesday, after Carnaval)"
-  },
-  {
-   "id": "copacabana",
-   "guide": "copacabana-isla-del-sol",
-   "nights": 1,
-   "kind": "🚌 La Paz → Copacabana on arrival"
+   "nights": 5,
+   "kind": "✈ BoA Sucre → La Paz on arrival (Ash Wednesday, after Carnaval) (5 nights since the 14 Dec rebalance: weather-swap days for the mountain day)"
   },
   {
    "id": "isla-del-sol",
    "guide": "copacabana-isla-del-sol",
-   "nights": 1,
-   "kind": "⛴ boat Copacabana → Isla del Sol on arrival"
+   "nights": 2,
+   "kind": "🚌 La Paz → Copacabana, then the 13:30 boat to Isla del Sol on arrival (2 nights on the island; the Copacabana night dropped 14 Dec)"
   },
   {
    "id": "puno",
@@ -95,26 +95,20 @@
   {
    "id": "arequipa-2",
    "guide": "arequipa",
-   "nights": 3,
+   "nights": 2,
    "kind": "spare days: blockade buffer before the fixed flight to Panama"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
-   "nights": 1,
-   "kind": "✈ Arequipa → Lima → Panama City on arrival"
-  },
-  {
-   "id": "el-valle",
-   "guide": "el-valle-de-anton",
-   "nights": 2,
-   "kind": "🚌 Albrook → El Valle on arrival"
+   "nights": 3,
+   "kind": "✈ Arequipa → Lima → Panama City on arrival (3 nights: El Valle's 2 nights moved here on 14 Dec; a rainforest day at Soberanía and a city/Canal day)"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "🚌 El Valle → David → Boquete on arrival"
+   "kind": "🚌 Albrook → David → Boquete on arrival"
   },
   {
    "id": "san-jose",
@@ -131,20 +125,20 @@
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 3,
+   "nights": 2,
    "kind": "jeep-boat-jeep from La Fortuna on arrival"
   },
   {
    "id": "liberia",
    "guide": "rincon-de-la-vieja",
-   "nights": 3,
+   "nights": 2,
    "kind": "🚌 Santa Elena → La Irma → Liberia on arrival (base for Rincón de la Vieja)"
   },
   {
    "id": "ometepe",
    "guide": "ometepe",
-   "nights": 3,
-   "kind": "🛂 bus to Peñas Blancas, the border into Nicaragua, Rivas, then the ferry San Jorge → Moyogalpa, on arrival"
+   "nights": 4,
+   "kind": "🛂 bus to Peñas Blancas, the border into Nicaragua, Rivas, then the ferry San Jorge → Moyogalpa, on arrival (4 nights since the 14 Dec rebalance: a Concepción backup day)"
   },
   {
    "id": "granada",
@@ -155,14 +149,14 @@
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 3,
+   "nights": 4,
    "kind": "🚐 Granada → León on arrival (the last night is a buffer)"
   },
   {
    "id": "managua-airport",
    "guide": "leon",
    "nights": 1,
-   "kind": "🚌 León → Managua, a night by the airport for the 06:00 flight home: ✈ Alaska award 25k + $94.42 (AA1318 → Miami → AA1717 → New York → AS17), Seattle 22:00 on Day 64"
+   "kind": "🚌 León → Managua, a night by the airport for the 06:00 flight home: ✈ Alaska award 25k + $94.42 (AA1318 → Miami → AA1717 → New York → AS17), Seattle 22:00 on Day 71"
   }
  ]
 }

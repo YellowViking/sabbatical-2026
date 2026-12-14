@@ -4,13 +4,13 @@
 
 Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them.
 
-> **✅ Changed 14 Dec 2026: South America first** (user: "lets aim for south america first unless something better comes up"). The flights decided it: in on Alaska **30,000 + $25.60**, Seattle → Dallas → **Santiago 08:35 on Day 1 (Tue 19 Jan)**, 14.7 h; home on Alaska **25,000 + $94.42**, **Managua 06:00 → Miami → New York → Seattle 22:00 on Day 64 (Tue 23 Mar)**, after a night by the airport. Both are Alaska awards, so both can be changed for free. The order: Santiago, Valparaíso and the Cajón del Maipo → San Pedro (4 nights, to adapt to the altitude) → the jeep tour to Uyuni → Potosí → **Sucre over Bolivia's Carnaval** (4 nights) → ✈ La Paz on Ash Wednesday → Titicaca → Puno → Arequipa and the Colca → ✈ Panama City (Day 37) → El Valle → Boquete → Costa Rica → Nicaragua → León → home. The 5 spare days went into those extra nights, the Managua airport night, and León's buffer night; Arequipa keeps its 3. What it costs (below): the Andes in their wettest weeks, Costa Rica in US spring break, and León at the start of Semana Santa. Everything below this box is the comparison that led here.
+> **✅ Decided 14 Dec 2026: South America first, a week earlier** (user: "lets aim for south america first unless something better comes up"). In on Alaska **30,000 + $25.60**, Seattle → Dallas → **Santiago 08:35 on Day 1 = Tue 12 Jan**. Home on Alaska **25,000 + $94.42**, **Managua 06:00 → Miami → New York → Seattle 22:00 on Day 71 = Tue 23 Mar**, after a night by the airport. Both are Alaska awards, so both can be changed for free; neither is booked. Starting a week earlier buys the **Lake District (Pucón, Puerto Varas) and the Carretera Austral**. They replace La Serena + Elqui and the Cajón del Maipo (El Morado is closed); Valparaíso is cut. The order: Santiago → Pucón → Puerto Varas → ✈ Balmaceda and the Carretera Austral → ✈ Calama → San Pedro → the jeep tour to Uyuni → Potosí → **Sucre over Bolivia's Carnaval** → ✈ La Paz on Ash Wednesday → Titicaca → Puno → Arequipa and the Colca → ✈ Panama City (Day 44) → Boquete → Costa Rica → Nicaragua → León → home. 70 nights. The cost: the Andes in their wettest weeks, Costa Rica in US spring break, and León at the start of Semana Santa. The [itinerary](itinerary.md) and schedule.json are current.
 >
-> **✅ Decided 10 Dec 2026: A without Guatemala.** The December award to Santiago is cancelled. schedule.json, the guides, the [itinerary](itinerary.md) and the [map](latam-route-draft.svg) now follow this order, with **Day 1 = Tue 19 Jan**: the Alaska award leaves Seattle on the evening of 18 Jan and lands in Managua at 13:03. 56 nights, home on Day 57 (16 Mar), a week before the China start.
->
-> **Later the same day: +2 days.** A 3-night stop in **Liberia** (Rincón de la Vieja) now splits the Ometepe → Monteverde border day, and every stop after it moved 3 days later. The last Santiago stay drops to 2 nights because Alaska's award calendar has no 30k seats home on 19–21 Mar. **58 nights; home on Day 59 (Thu 18 Mar, AA940 at 23:15, in Seattle on the 19th).** The tables below are from before that change; the [itinerary](itinerary.md) and schedule.json are current.
+> **History, short:** on 10 Dec the pick was Central America first without Guatemala (landing in Managua), and the same day a Liberia stop was added. Earlier on 14 Dec the flight in moved and 5 spare days went on the end. Later on 14 Dec the order flipped to South America first, then the start moved a week earlier. **Everything below this box is the comparison that led here,** in the trip-day numbering of its own day.
 
 ## Re-checked 14 Dec: where to fly in
+
+<sub>Central America first: superseded later on 14 Dec (see the box at the top).</sub>
 
 **Decided 14 Dec: fly on the 16 Jan award; a buffer night in León absorbs the early landing, and nothing else moves.** The original award, Seattle → Managua on Mon 18 Jan, now costs 50,000 miles; the 25,000 seats are left only on 16, 23 and 24 January. Below is every way into the route's Central American end, priced on 14 Dec for 1 adult, one way. The return award from Santiago (Day 59, AA940, 30,000 + $69.19, 9 seats) is unchanged.
 
@@ -128,6 +128,8 @@ User, 14 Dec: "still explore where to start, because overall cost also indicates
 **Verdict: keep Managua first with Day 1 = 19 Jan and the 16 Jan award.** The Sun 24 Jan award is a better flight (13 h in one day against ≈ 22 h with a red-eye), but it has 2 seats, still lands at 21:05 (the airport night stays), and moves the whole trip a week later. That uses up the 5 spare days and the León buffer and changes every booking link.
 
 ## The pick: A without Guatemala (fly into Managua), then the Andes north to south, home from Santiago
+
+<sub>The 10 Dec pick, superseded on 14 Dec by South America first (see the box at the top).</sub>
 
 **Updated 10 Dec: Guatemala comes out.** It would be your third visit: Guatemala City, Antigua (twice) and Tikal are already on the [visited list](README.md#already-visited-skip-these), so Guatemala only fills gaps. What it would add:
 - **Atitlán** looks like two stops already on the route: Ometepe (volcanoes in a lake) and Titicaca.
@@ -262,7 +264,7 @@ Rain = share of days with ≥ 2 mm. Temperatures are average highs and lows.
 
 ## Length and the China start
 
-- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start. *Then Liberia was added: 58 nights, flying home on 18 March and in Seattle on the 19th, 4 days before the China start.* **14 Dec:** the China start isn't strict, but you need to be back in Seattle towards the end of March. So 5 spare days were added at the end, and the flight home is on 23 March (Day 64), landing on the 24th.
+- **Now (14 Dec): 70 nights, Day 1 = Tue 12 Jan, home on Day 71 = Tue 23 Mar**, in Seattle at 22:00 the same day. The China start isn't strict, but you need to be back in Seattle towards the end of March. *Earlier: without Guatemala, 56 nights home on 16 March; with Liberia, 58 nights home on 18 March; then 5 spare days to 23 March.*
 - **With Guatemala, 65 nights from a 13 January start brings you home on 19 March.** That leaves 4 days before the China draft starts on 23 March (branch `china-2027`).
 - **To get a week at home, drop the 3 spare Arequipa nights** (62 nights, home 16 March). In A, the 9 Chile nights at the end act as the buffer instead: a Bolivian blockade just shortens Santiago.
 - **Starting on 18–19 January saves 5,000 miles** (17,500 against 22,500), but brings you home on 24–25 March unless the trip is shortened.

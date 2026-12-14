@@ -1,10 +1,10 @@
 # Latin America: alternatives and fallbacks
 
-<sub>Prices last checked: Dec 2026 (earlier stops Nov 2026). Re-check before booking.</sub>
+<sub>Prices last checked: 14 Dec 2026 (older stops Nov–Dec 2026). Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 2026 for a mid-January start ([start-mid-january.md](start-mid-january.md)): Central America first, then the Andes north to south, home from Santiago. This page holds the fallbacks and options that can still be chosen on the road, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 60 is the landing day in Managua.
+Part of the [LatAm itinerary](itinerary.md). The route was decided on 14 Dec 2026 ([start-mid-january.md](start-mid-january.md)): South America first, from Santiago down to the Carretera Austral, then the Andes north, Panama, Costa Rica and Nicaragua, and home from Managua. This page holds the fallbacks you can still choose on the road, the optional stops, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 1 is the landing day in Santiago.
 
-[![Map of the alternatives: the route faded; option C via Huacachina and the Caribbean crossing in colour; the dropped stops (Guatemala, Honduras, Mendoza and more) as grey pins](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg)
+[![Map of the alternatives: the route faded; the optional stops (Valparaíso, the Cajón del Maipo, Altos de Lircay, La Serena + Elqui, Nevados de Chillán, El Valle de Antón) as lettered pins; option C along the Peruvian coast and the Caribbean crossing via Bocas del Toro in colour; the stops dropped from earlier routes, Guatemala included, as grey pins](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg)
 
 <sub>🖱️ Click the map to open the interactive version: every stop, line and pin there opens its guide.</sub>
 
@@ -12,51 +12,77 @@ Part of the [LatAm itinerary](itinerary.md). The route was decided on 10 Dec 202
 
 | When | Option | What changes | Decide by | Guide |
 |---|---|---|---|---|
-| Day −1 | **The flight in runs late** | With 12 h in Miami a missed connection is unlikely. If AA1369 is cancelled, AA rebooks you on its morning Miami → Managua flight (AA327, lands 13:03 on Day 60): skip the airport night and take the afternoon buses to León. The León buffer night absorbs it | On the day | [León](guides/leon.md) |
-| Days 60 → 63 | **Cerro Negro with fewer than 4** | Bigfoot moves you to its afternoon sunset tour | The day before | [León](guides/leon.md) |
-| Day 51 | **The border is slow** (Ometepe → Peñas Blancas → Liberia) | Tranbasa's border bus to Liberia runs every 45 min until 18:30. After that, a guesthouse in La Cruz (30 min from the border) and Liberia in the morning; a taxi only as the last resort | On the day | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
-| Day 48 | **The 08:30 Transmonteverde bus is missed at La Irma** | The 14:30 from Puntarenas takes the same road (La Irma ≈ 15:20); the daily 15:45 goes via the Lagartos turn-off. Or Transmonteverde's direct bus from San José (06:30, 14:30) if you stay on to the capital | On the day | [Liberia](guides/rincon-de-la-vieja.md) · [Monteverde](guides/monteverde.md) |
-| Day 45 | **The jeep-boat-jeep doesn't fill** | It runs with 4 passengers (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
-| Days 45 → 48 | **La Fortuna under rain** | It's the wettest stop in Central America (rain on ≈ 3 days in 10, heavy on ≈ 1 in 6). Move a night to Monteverde, or to San José for the Poás or Irazú crater | Watch the forecast from Day 48 | [La Fortuna](guides/la-fortuna.md) |
-| Days 40 → 44 | **The Caribbean crossing** (not checked) | La Fortuna → Puerto Viejo → Sixaola → [Bocas del Toro](guides/bocas-del-toro.md) → Almirante → Boquete instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days. Both are Caribbean beach stops | Before Day 44 | [Bocas del Toro](guides/bocas-del-toro.md) |
-| Day 38 | 🎭 **Carnaval Sunday buses** (Boquete → David → El Valle) | Panama's buses fill over Carnaval weekend. Leave early; if a leg is full, a night at Penny House in David (location 9.4) and El Valle the next morning | Day 43 | [Boquete](guides/boquete.md) · [El Valle](guides/el-valle-de-anton.md) |
-| Days 38 → 40 | **San Blas instead of El Valle** (the old plan; tour only) | A 2-day tour from Panama City (4×4 + boat, ≈ $193 + $25 cash), with Panama City nights either side; no public transport, and the islands are busiest at Carnaval | Before Day 40 | [San Blas](guides/san-blas.md) |
-| Day 30 | **The Copa flight is late into Lima** | The two tickets are separate. Later LATAM flights to Arequipa leave at 18:40 and 19:50 (≈ $72–85); buy a new one if you miss yours | On the day | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
-| Days 30 → 37 | **Option C: Huacachina + Paracas**, overland from Lima | Fly only Panama City → Lima, then bus south: Paracas, the Huacachina oasis, Nazca, Arequipa. It uses the 3 spare Arequipa days (the guide's day numbers are from an earlier plan) | Before booking the Day 30 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
-| Days 32 → 34 | **The 2-day Colca tour instead of the 3-day trek** | From $50, with an extra night back in Arequipa. It's the wet season: rain can make the switchbacks muddy, and slides can close the road | A few days before | [Colca](guides/colca-canyon.md) |
-| Days 27 → 29 | **Isla del Sol's north stays closed** | The south (Yumani) is open: the night there, the Inca steps and the southern ridge. Ask in Copacabana before walking north | On the island | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
-| Days 27 → 16 | **Bolivian road blockades** | Fly round a blocked road (BoA links La Paz, Sucre and Uyuni), and take the lost days out of the 9 Chile nights at the end. Storms can also shut the Hito Cajón border on the jeep tour for 1–3 days | Re-check the week before Day 27, then before each bus | [La Paz](guides/la-paz.md) · [Potosí](guides/potosi.md) · [Uyuni](guides/uyuni-jeep-tour.md) |
-| Day 19 | **No BoA seat to Sucre** | The overnight bus La Paz → Sucre (≈ 11 h, ≈ $31–32, cama) on the evening of Day 26 | When booking | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
-| Days 10 → 13 | **Cerro Toco** (5,600 m) | Needs a 4th San Pedro night: take it from the last Santiago stay | When booking the jeep tour | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
-| Day 1 | **The Calama flight is cancelled** | The next JetSMART, Sky or LATAM flight to Santiago; a lost night comes out of Santiago | On the day | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) · [Santiago](guides/santiago.md) |
-| Days 4 → 7 | **Iguazú instead of Valparaíso** (added 14 Dec; not checked beyond flights) | The one "must-stop" on [Indie Traveller's Gringo Trail list](https://www.indietraveller.co/latin-america-gringo-trail/) that is neither visited nor on this route. 3 nights in Puerto Iguazú, the Argentine side (the walkways and the Garganta del Diablo): ✈ Santiago → Iguazú (IGR) on Day 4, **$147**, and back on Day 7, **$154** (Google Flights, 14 Dec), so ≈ $300 in flights plus the park ticket and beds. Valparaíso drops out; Santiago keeps its days. ⚠️ It's an out-and-back flight to a side region, which your routing rule counts as backtracking. The Brazilian side (the panorama) needs a **Brazil visa** for a US passport ([State Department](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html), read 14 Dec) | Before booking the Chile beds | [Foz do Iguaçu](guides/foz-do-iguacu.md) (written for an older route; Brazilian side) |
-| Day 1 | **Overland instead of flying to Santiago (OM, not taken)** | San Pedro → Salta by the Jama bus, then Mendoza and over the Andes to Santiago: ≈ +5 days, and it repeats Argentina 2026 | Not taken | [Salta](guides/salta.md) · [Mendoza](guides/mendoza.md) |
+| Day 0 → 1 | **The flight in runs late** (Dallas → Santiago) | AA rebooks you on the next flight. Santiago gives up its free day (Day 3, the Doble Cascada walk) and nothing else moves | On the day | [Santiago](guides/santiago.md) |
+| Day 4 | **Fly to Temuco instead of the all-day bus** | LATAM 07:53 → Temuco ($63 Basic) + TransAraucanía's van (CLP 16,000 ≈ $15.46): in Pucón ≈ 11:15 instead of 21:25, for ≈ $50–70 more. The van runs only with a minimum of passengers, so get it confirmed in writing first. No night bus: it would waste a paid Pucón night | Before booking the Turbus seat | [Santiago](guides/santiago.md) · [Pucón](guides/pucon.md) |
+| Days 4 → 8 | **The Villarrica climb doesn't reach the rim** (alert level 1) | Ask Politur and Aguaventura whether groups reach the crater rim that week. If not, skip it: El Cañi's Melidekiñ viewpoint is the free view of the volcano | Before Day 4 | [Pucón](guides/pucon.md) |
+| Day 7 | **Huerquehue is shut on Mondays** | Keep it on Day 5 (Saturday); passes for your dates go on sale later, so buy the day they open | When your dates open on Pases Parques | [Pucón](guides/pucon.md) |
+| Days 8 → 10 | **Rain in Puerto Varas** (one day in three) | Day 9 is the only full day. If it looks wet, do the Saltos del Petrohué on the Day 8 afternoon (last entry 17:00) and keep Day 9 for Frutillar and the town. The Osorno tour isn't planned; it takes Day 9 only if the Villarrica climb didn't run | The forecast on Day 8 | [Puerto Varas](guides/puerto-varas.md) |
+| Day 10 | **The Ruta 7 Tour bus can't take you from Balmaceda airport** | The airport minibus to Coyhaique (≈ CLP 6,000–8,000), a night at Patagon Backpackers ($28), the 08:00 Buses Sao Paulo to Villa Cerro Castillo on Day 11, and the hike on Day 12 (its spare day). Book Quelen only once the bus confirms | When the bus answers on WhatsApp | [Carretera Austral](guides/carretera-austral.md) |
+| Days 11 → 12 | **Cloud or strong wind on the Cerro Castillo hike** | Day 12 is its weather spare. If both days are bad, the Paredón de las Manos and the Río Ibáñez viewpoint by the village | The evening before | [Carretera Austral](guides/carretera-austral.md) |
+| Days 13 → 15 | **The Marble Caves boat is cancelled by wind** | Mármol Expediciones rebooks the next day or refunds. Day 15 is the wind spare, and the Day 14 glacier day can swap with it; take the 09:00 boat (mornings are calmer) | On the day | [Carretera Austral](guides/carretera-austral.md) |
+| Day 14 | **The glacier day doesn't run** | El Puesto's Valle Glaciares (CLP 130,000 ≈ $125.60) needs 2 people; with 3, its viewpoints tour (CLP 65,000 ≈ $62.80); otherwise the free Roca Negra lookout. The ice walk is closed for good (CONAF), and ❌ nobody sells the Lago Leones trek this season (CONAF: the sector isn't open to the public) | When booking El Puesto | [Carretera Austral](guides/carretera-austral.md) |
+| Day 17 | **The Balmaceda → Calama connection** | One Sky ticket via Santiago ($144.97 Light) protects the 2 h 06 connection. If the first flight is late, Sky puts you on a later Calama flight; San Pedro's 4 nights absorb a lost evening | When booking | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Days 17 → 21 | **Cerro Toco** (5,600 m) or **Laguna Cejar** | Day 20 is the free day: Cerro Toco ($72–82) if you feel acclimatised, else Laguna Cejar. It is also the backup if storms cancel the Day 19 lagoons | Day 19 | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Day 21 | **Hito Cajón is shut by snow or storms** (it closed for days in Aug and Oct 2026) | The tour waits a day; San Pedro keeps your bed (a 5th night) and Bolivia gives up a night (Potosí or Uyuni) | On the day | [Uyuni jeep tour](guides/uyuni-jeep-tour.md) |
+| Days 21 → 37 | **Bolivian road blockades** | Fly round a blocked road (BoA links Uyuni, Sucre and La Paz) and drop Potosí if needed. Arequipa's spare Day 43 (then Day 39) takes the lost time | Re-check before Day 21, then before each bus | [Potosí](guides/potosi.md) · [Sucre](guides/sucre.md) · [La Paz](guides/la-paz.md) |
+| Day 29 → 30 | **Overnight bus Sucre → La Paz instead of the BoA flight** | ≈ $27–32, 9–10 h, leaving on the evening of Day 29: ≈ $60 cheaper, but the last Carnaval night is on the bus | When booking | [Sucre](guides/sucre.md) |
+| Days 31 → 33 | **The mountain day's weather** | Pico Austria ($120) needs a clear morning, about 1 day in 4 here: put it on the clearest of the three swap days, and take Chacaltaya (≈ $30–38) if all three look cloudy | The 48-h mountain forecast | [La Paz](guides/la-paz.md) |
+| Day 35 | **The La Paz bus is late, or no afternoon boat runs** | A night in Copacabana at Mia Posada ($22), then the 08:30 boat on Day 36: one island night instead of two | On the day | [Isla del Sol](guides/copacabana-isla-del-sol.md) |
+| Day 36 | **Isla del Sol's north stays closed** | The south (Yumani) is open: the ridge walk out and back to Challa is the plan. The whole ridge north to the Chincana ruins isn't confirmed; ask in Yumani before walking north | On the island | [Isla del Sol](guides/copacabana-isla-del-sol.md) |
+| Day 38 | **No Transzela seat** (Puno → Arequipa) | Transzela's own shop sells ≈ 2 weeks ahead; Cruz del Sur 14:45 (S/65) is the backup | When sales open | [Puno](guides/puno.md) |
+| Days 38 → 44 | **Option C: Huacachina + Paracas**, overland to Lima | Bus north from Arequipa via Nazca, Huacachina and Paracas, and fly from Lima: ≈ +3 days (Arequipa now has one spare day). ⚠️ An extraordinary coastal El Niño runs to Feb 2027 (ENFEN), with the Ica and Pisco rivers above normal, so this is the riskiest year for that coast | Before booking the Day 44 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
+| Days 40 → 42 | **The 2-day Colca trek instead of the 3-day** | $84 (or a $50 tour), with an extra night back in Arequipa (book it: the Way Kap bed starts again on Day 42). Slides can close the road in the wet season | A few days before | [Colca](guides/colca-canyon.md) |
+| Day 44 | **A missed connection in Lima** | The Arequipa → Lima and Lima → Panama City tickets are separate; the 4 h 45 gap covers a normal delay. If the first flight is cancelled, take the next one to Lima and rebuy the Copa leg if you have to | On the day | [Arequipa](guides/arequipa.md) · [Panama City](guides/panama-city.md) |
+| Days 47 → 51 | **Volcán Barú is shut** | The summit route reopened in July 2026 (register at the Camiseta post). If it closes again, walk the Los Quetzales trail instead | The day before | [Boquete](guides/boquete.md) |
+| Days 47 → 51 | **The Caribbean crossing** (not checked) | Boquete → Almirante → [Bocas del Toro](guides/bocas-del-toro.md) → Sixaola → Puerto Viejo → La Fortuna instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days | Before Day 51 | [Bocas del Toro](guides/bocas-del-toro.md) |
+| Days 52 → 55 | **La Fortuna under rain** | The wettest stop in Central America (rain on ≈ 1 day in 4). Day 54 is the spare; or move a night to Monteverde | The forecast from Day 51 | [La Fortuna](guides/la-fortuna.md) |
+| Day 55 | **The jeep-boat-jeep doesn't fill** | It runs with 4 (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
+| Day 57 | **Monteverde → Liberia by the morning bus** | The 15:00 Transmonteverde to La Irma leaves a free morning but reaches Liberia ≈ 17:45–18:30; the 07:45 via Lagartos is there by ≈ 10:30–11:00 | The day before | [Monteverde](guides/monteverde.md) |
+| Day 59 | **The border is slow** (Peñas Blancas → Ometepe) | The plan makes the 12:00 ferry from San Jorge; the last one (17:45) leaves ≈ 5¾ h of slack. If you miss it, a night in Rivas or San Jorge | On the day | [Liberia](guides/rincon-de-la-vieja.md) · [Ometepe](guides/ometepe.md) |
+| Day 60 | **No guide for Concepción** | A guide is mandatory; message Soma or Casa Moreno a week ahead. Day 61 is the spare; if no guide is free, Maderas' San Ramón falls or the island day | A week before | [Ometepe](guides/ometepe.md) |
+| Days 64 → 65 | **Masaya at night** | Tours are priced for 2 ($45–55 a person, ≈ $90–110 alone): ask De Boca en Boca for a group. Day 65 is the backup evening | On arrival | [Granada](guides/granada.md) |
+| Day 67 | **Cerro Negro with fewer than 4** | Bigfoot moves you to its sunset tour; Volcano Day ($25) is the other operator | The day before | [León](guides/leon.md) |
+| Day 68 | **The El Hoyo overnight with fewer than 2** | Bigfoot runs it with 2 or more; otherwise its sunset tour ($45, 13:00 → ≈ 20:00) on Day 68 or 69 | The day before | [León](guides/leon.md) |
+| Day 70 | **León → Managua airport: shuttle or city buses** | Bigfoot's 09:00 door-to-door shuttle ($19.90) or interlocal + city buses 111 and 266 (≈ $2.30–2.90, ≈ 4 h, with the full pack). See *Open decisions* in the itinerary | Before Day 66 | [León](guides/leon.md) |
+| Day 71 | **The award home goes** | LifeMiles 25,000 + $60.49 on United, Managua → Houston, the same day | Before booking | [León](guides/leon.md) |
+
+## Optional stops (their guides are kept)
+
+Each was in a draft of this route and came out, or is a side trip you can still add:
+
+| Stop | Status | Why | Guide |
+|---|---|---|---|
+| **Valparaíso** | Cut 14 Dec | User: "we can potentially cut Valparaíso". It works as a day trip from Santiago (Pullman, 1 h 40, ≈ CLP 5,770–6,800 each way) | [Valparaíso](guides/valparaiso.md) |
+| **Cajón del Maipo** (El Morado) | Dropped 14 Dec | El Morado has been closed since early December (CONAF), and no permits for your dates are on sale. The Doble Cascada walk, by Metro and bus 72, stays in the Santiago plan | [Cajón del Maipo](guides/cajon-del-maipo.md) |
+| **Altos de Lircay** | Optional side trip | User: "this seems too local". Its nights went to Puerto Varas. It still fits as a 3-night detour by train to Talca and a rural bus | [Altos de Lircay](guides/altos-de-lircay.md) |
+| **La Serena + Elqui** | Swapped for the lakes, 14 Dec | User: "save some beach days since ill be back from hawaii" | [La Serena + Elqui](guides/la-serena-elqui.md) |
+| **Nevados de Chillán** | Not chosen (no guide) | The volcano has been at alert level 3, with a minor eruption, since late Oct 2026. It dropped out when the Carretera Austral was chosen | — |
+| **Torres del Paine** | Not chosen | The user picked the Carretera Austral instead. The W trek needs campsites booked months ahead and two more flights | [Torres del Paine](guides/torres-del-paine.md) |
+| **El Valle de Antón** | Dropped 14 Dec | Its main hikes (La India Dormida, Piedra Pintada, Chorro de los Enamorados) have been closed since the earthquake of 9 Oct 2026. Its 2 nights went to Panama City. Cerro Gaital is still open | [El Valle de Antón](guides/el-valle-de-anton.md) |
+| **Huacachina + Paracas** (option C) | Optional | See the table above: +3 days, and the coast's El Niño risk this year | [Huacachina + Paracas](guides/huacachina-paracas.md) |
 
 ## Honduras (optional, not in the plan)
 
-Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be long buses on Level 3 roads ("Reconsider travel"). With Guatemala dropped, Copán (by the Guatemalan border) is now far off the route. The guides were written for an older route, so their days don't match this plan:
+Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be long buses on Level 3 roads ("Reconsider travel"), and Copán (by the Guatemalan border) is far off the route. The guides were written for an older route, so their days don't match this plan:
 - [Copán Ruinas](guides/copan-ruinas.md): the Maya site, the Sculpture Museum and the macaws; Iguana Azul, ≈ $23.60 for 2 nights with tax.
 - [Lago de Yojoa](guides/lago-de-yojoa.md): Pulhapanzak waterfall, the PANACAM trails, beer brewed where you sleep; D&D, $19.98 for 2 nights.
 - [Utila](guides/utila.md): the Bay Islands; MAZAPAN, $51 for 3 nights.
 
 ## Dropped stops (their guides are kept)
 
-**Dropped with the mid-January start** (10 Dec 2026): **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights and the three-border shuttle from León bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/acatenango.md), [Lake Atitlán](guides/lake-atitlan.md), and the M extras [Xela + the trek](guides/xela-atitlan-trek.md) and Semuc Champey (no guide).
+**Dropped with the mid-January start** (10 Dec 2026): **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/acatenango.md), [Lake Atitlán](guides/lake-atitlan.md), and the M extras [Xela + the trek](guides/xela-atitlan-trek.md) and Semuc Champey (no guide).
 
-**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/san-blas.md), which only tours reach (El Valle de Antón took its nights).
+**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/san-blas.md), which only tours reach.
 
 **Dropped when the mainstream route (M) was chosen** (8 Dec 2026: remote villages and off-trail stops):
-- **Chile and Argentina:** the [Cajón del Maipo](guides/cajon-del-maipo.md) overnight (now a day tour from Santiago), [Uspallata + Aconcagua](guides/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/potrerillos.md), [Mendoza](guides/mendoza.md), [Cafayate](guides/cafayate.md), [Salta](guides/salta.md) and the [Quebrada de Humahuaca](guides/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
+- **Argentina:** [Uspallata + Aconcagua](guides/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/potrerillos.md), [Mendoza](guides/mendoza.md), [Cafayate](guides/cafayate.md), [Salta](guides/salta.md) and the [Quebrada de Humahuaca](guides/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
 - **Costa Rica:** [San Gerardo de Rivas and Chirripó](guides/san-gerardo-de-rivas.md) and [San Gerardo de Dota](guides/san-gerardo-de-dota.md).
 - **Nicaragua:** [Miraflor](guides/miraflor.md) and [Estelí](guides/esteli.md) with [Somoto Canyon](guides/somoto.md).
 
 **Dropped when the mountain route was chosen:**
-- **Patagonia:** [Torres del Paine](guides/torres-del-paine.md) (the W trek; three flights, and it repeats the Patagonia already seen).
-- **The east:** [Foz do Iguaçu](guides/foz-do-iguacu.md), [Asunción](guides/asuncion.md), [Montevideo](guides/montevideo.md), [Colonia](guides/colonia.md) and [Córdoba + Los Gigantes](guides/cordoba.md): hot and humid, with El Niño floods forecast and the Iguaçu walkway shut by high water.
-- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md) and [San Juan del Sur](guides/san-juan-del-sur.md), cut for the cooler highlands (San Gerardo de Dota, Miraflor) and Guatemala.
-- **The old ending:** the [flight home from Managua](guides/flight-home.md) (25,000 + $94); the route now flies **into** Managua and home from Santiago.
-
-**Considered for the decision but not used:** [Altos de Lircay](guides/altos-de-lircay.md) and [La Serena + Elqui](guides/la-serena-elqui.md) (option 1), [Olmué / La Campana](guides/olmue-la-campana.md) (the Darwin summit needs 2 people with passes) and [Pucón](guides/pucon.md) (wet: 38 % rainy days).
+- **The east:** [Foz do Iguaçu](guides/foz-do-iguacu.md), [Asunción](guides/asuncion.md), [Montevideo](guides/montevideo.md), [Colonia](guides/colonia.md) and [Córdoba + Los Gigantes](guides/cordoba.md): hot and humid, with El Niño floods forecast. Iguazú came up again on 14 Dec as the one Gringo Trail "must-stop" not yet visited; it's an out-and-back flight from Santiago (≈ $300), so it stays out.
+- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md) and [San Juan del Sur](guides/san-juan-del-sur.md).
+- [Olmué / La Campana](guides/olmue-la-campana.md): the Darwin summit needs 2 people with passes.
 
 **Dropped earlier:**
 - The Rio–São Paulo corridor: [Teresópolis](guides/teresopolis.md), [Rio de Janeiro](guides/rio-de-janeiro.md), [Ilha Grande](guides/ilha-grande.md), [Paraty](guides/paraty.md), [São Paulo](guides/sao-paulo.md) (when the trip switched to a Santiago entry).
@@ -69,22 +95,23 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 
 | Before | Re-check | Guide |
 |---|---|---|
-| Days −2 → 0 | The flight in (the Day −2 award, 25,000 + $36.20: book it soon; cash $529 on the original flight is the fallback and fits the plan), the airport night; Nicaragua's free advance registration, ≥ 7 days before you land; the airport → León connection | [León](guides/leon.md) |
-| Days 60 → 63 | Cerro Negro's group size | [León](guides/leon.md) |
-| Day 54 | The Granada → San Jorge shuttle or bus, and the last ferry to Ometepe | [Granada](guides/granada.md) · [Ometepe](guides/ometepe.md) |
-| Day 51 | The border day's bus times; proof of a ticket out of Costa Rica (Tracopa sells only at its window, so the Tica Bus San José → Managua ticket, $33) | [Ometepe](guides/ometepe.md) · [Liberia](guides/rincon-de-la-vieja.md) |
-| Day 52 | The Rincón de la Vieja ticket (SINAC, online only; the park is closed on Mondays) and the hostel's park shuttle | [Liberia](guides/rincon-de-la-vieja.md) |
-| Day 48 | Pulmitán's morning times from Liberia and Transmonteverde's 08:30 passing La Irma | [Liberia](guides/rincon-de-la-vieja.md) · [Monteverde](guides/monteverde.md) |
-| Day 45 | The jeep-boat-jeep has 4 passengers | [La Fortuna](guides/la-fortuna.md) |
-| Day 40 | Tracopa's San José → David ticket (one direct run, 07:30); proof of onward travel out of Panama (the Day 30 flight) | [La Fortuna](guides/la-fortuna.md) · [Boquete](guides/boquete.md) |
-| Days 40 → 44 | Volcán Barú's summit road (closed by a landslide earlier) | [Boquete](guides/boquete.md) |
-| Days 38 → 40 | 🎭 Carnaval bus times; which El Valle trails are open after the earthquake (La India Dormida is closed); cash for 2 nights (one ATM) | [El Valle de Antón](guides/el-valle-de-anton.md) |
-| Day 30 | The Panama City → Lima and Lima → Arequipa tickets (separate; a cabin bag needs LATAM's Light fare) | [Panama City](guides/panama-city.md) · [Arequipa](guides/arequipa.md) |
-| Day 32 | The Colca trek's pickup; the road after rain | [Colca](guides/colca-canyon.md) |
-| Day 29 | The Puno → Copacabana bus | [Puno](guides/puno.md) |
-| Day 27 | 🛂 The yellow-fever certificate (Bolivia asks every arrival; get the shot ≥ 10 days before); blockades; the Isla del Sol boats and the north's status | [Copacabana + Isla del Sol](guides/copacabana-isla-del-sol.md) |
-| Day 19 | BoA's La Paz → Sucre flight | [La Paz](guides/la-paz.md) · [Sucre](guides/sucre.md) |
-| Day 14 | Reserve the jeep tour 1–2 weeks ahead by WhatsApp; blockades on the Potosí → Uyuni road | [Uyuni](guides/uyuni-jeep-tour.md) |
-| Day 1 | The Calama → Santiago flight; add a bag if the fare is basic | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
-| Days 7 → 9 | Book the Cajón del Maipo day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
-| Days 64 → 65 | The spare days: decide where they go (the buffer, or Santiago-area hikes); the award flight home leaves at 22:15 on Day 64, so keep the bed or a bag store that day | [Santiago](guides/santiago.md) |
+| Day 0 | The award in (Alaska 30,000 + $25.60, not booked); the yellow-fever shot (≥ 10 days before Day 21) | [Santiago](guides/santiago.md) |
+| Day 4 | The Turbus seat to Pucón (or the Temuco flight + van); the Villarrica climb's status at the rim; Huerquehue and El Cañi passes | [Santiago](guides/santiago.md) · [Pucón](guides/pucon.md) |
+| Day 8 | The Saltos del Petrohué pass (your dates go on sale later) | [Puerto Varas](guides/puerto-varas.md) |
+| Day 10 | The flight to Balmaceda; the Ruta 7 Tour seat from the airport (WhatsApp); the beds and the Buses Sao Paulo seats; the Cerro Castillo pass; El Puesto's Day 14 departure; ≈ CLP 100,000 cash from Puerto Varas (the village ATMs run dry); your arrival time to Quelen | [Carretera Austral](guides/carretera-austral.md) |
+| Day 17 | The Balmaceda → Santiago → Calama ticket; the Transvip van to San Pedro | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
+| Day 21 | The jeep tour seat; the Hito Cajón border; blockades on the Bolivian roads; US dollars for park fees | [Uyuni jeep tour](guides/uyuni-jeep-tour.md) |
+| Day 26 | The Potosí → Sucre bus on Carnaval Saturday; the Sucre bed | [Potosí](guides/potosi.md) · [Sucre](guides/sucre.md) |
+| Day 30 | BoA's Sucre → La Paz flight on Ash Wednesday | [Sucre](guides/sucre.md) · [La Paz](guides/la-paz.md) |
+| Day 35 | Cash from La Paz (no ATMs on the island, and Copacabana's run dry after a weekend); the 13:30 boat; the north's status | [Isla del Sol](guides/copacabana-isla-del-sol.md) |
+| Day 37 | The Copacabana → Puno bus; the Kasani border; protests around Puno | [Puno](guides/puno.md) |
+| Day 40 | The Colca trek's pickup; the road after rain | [Colca](guides/colca-canyon.md) |
+| Day 44 | The Arequipa → Lima and Lima → Panama City tickets (separate; Sky's Basic fare has no cabin bag); proof of funds for Panama ($1,000 or a credit card) | [Arequipa](guides/arequipa.md) · [Panama City](guides/panama-city.md) |
+| Day 47 | The bus to David and Boquete; protests on the Interamericana (the Cobre Panamá mine) | [Panama City](guides/panama-city.md) · [Boquete](guides/boquete.md) |
+| Days 47 → 51 | Volcán Barú's summit route; the Day 51 Tracopa seat (cash, at the window in David) and the Tica Bus ticket out of Costa Rica ($33) | [Boquete](guides/boquete.md) |
+| Day 55 | The jeep-boat-jeep has 4 passengers | [La Fortuna](guides/la-fortuna.md) |
+| Day 57 | Transmonteverde's 15:00 to La Irma; the Rincón de la Vieja ticket (SINAC, online only; closed on Mondays) | [Monteverde](guides/monteverde.md) · [Liberia](guides/rincon-de-la-vieja.md) |
+| Day 59 | Nicaragua's MINT registration (by Day 52); Costa Rica's $8 exit tax (online); cash dollars for Nicaraguan entry; the last San Jorge ferry | [Liberia](guides/rincon-de-la-vieja.md) · [Ometepe](guides/ometepe.md) |
+| Day 60 | A guide for Concepción | [Ometepe](guides/ometepe.md) |
+| Day 66 | The Bigfoot shuttle to León (Holy Week traffic is likely from Day 67); Cerro Negro's group size; a second person for the El Hoyo overnight | [Granada](guides/granada.md) · [León](guides/leon.md) |
+| Day 70 | The airport night and the León → Managua leg | [León](guides/leon.md) |

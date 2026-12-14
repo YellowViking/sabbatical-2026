@@ -2,6 +2,8 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Valparaíso](valparaiso.md) · [Uspallata](uspallata-aconcagua.md) →
 
+> ⚠️ **Not on the current route, and El Morado is closed.** CONAF shut [El Morado](https://www.google.com/maps?ftid=0x967cc28a9b230789:0x586d57f524f39892) to visitors "until further notice" because of damage to its access (from 6 Dec 2026). Pases Parques adds a sinkhole at the access footbridge (closed from 11 Dec, no end date), and it sells **no January permits at all** (checked 14 Dec). Without the glacier hike this stop lost its main day, so the route goes to [Altos de Lircay](altos-de-lircay.md) instead. The day numbers and prices below are from the earlier plan; Valle de las Arenas and El Yeso were still open when checked.
+
 > **Stop 3 · Day 7 → 10 · 3 nights**<br>
 > 🏔️ **Day 8** [El Morado](https://www.google.com/maps?ftid=0x967cc28a9b230789:0x586d57f524f39892) to the Panimávida meadow under the 4,490 m peak, then the [Baños Morales hot pools](https://www.google.com/maps?ftid=0x967cc1fee96bb1bb:0x5cc6b85b35e40fc9) · 🧊 **Day 9** [Valle de las Arenas](https://www.google.com/maps?ftid=0x967ce901ad519f09:0x60b8c045ef0f02d2) to the [lagoon under El Morado's hanging glacier](https://www.google.com/maps?ftid=0x967cd50070e4c035:0x9f6e9f2f7a12a1bc) · sleeping at the end of the road gives the 07:00–08:30 starts that a day trip from Santiago can't make<br>
 > 🛏️ **[Hostel Refugio Chacaya](https://www.google.com/maps?ftid=0x967cc10e49011689:0xdbd7dd8d871d0573)**, a bed in a shared dorm, **$73 for 3 nights on Expedia** (non-refundable), shared kitchen, Google 5.0 (11), 🚶 2 min from the bus stop and 4 min from El Morado's CONAF gate (✅)<br>

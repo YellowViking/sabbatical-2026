@@ -1,3 +1,5 @@
+> ⚠️ **Cut from the route on 14 Dec 2026** (the user: "we can potentially cut Valparaíso"); kept as an alternative. Its day numbers are from an earlier draft.
+
 # 🇨🇱 Valparaíso (with Viña del Mar)
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Santiago](santiago.md) · [Santiago again](santiago.md) (Day 7 → 9) →
