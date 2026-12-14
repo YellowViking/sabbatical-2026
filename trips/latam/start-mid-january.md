@@ -60,6 +60,19 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
 - Neither is worth it just to save points: Guatemala City saves 7,500 points but costs ≈ $60–100 more in cash, a 01:17 landing, and an 18-hour, three-border shuttle; Belize is the best flight but the furthest from León.
 - **The one reason to start in Guatemala City:** **Honduras**, which is new (only a connection so far). Antigua → Copán Ruinas (≈ 6–7 h shuttle, $46–55 ≈) → [Lago de Yojoa](guides/lago-de-yojoa.md) (Pulhapanzak falls, Cerro Azul Meámbar, D&D's brewery) → a night in Comayagua → Tegucigalpa → León. ≈ 7–8 extra days at the front, so you'd leave about 11–12 Jan (25,000 + $5.60, landing 01:17), and nothing from León on moves. Against it: the [route notes](route-v7-options.md) count 4 of the ≈ 8 days as long buses on Level 3 roads, and the [Copán](guides/copan-ruinas.md) and Yojoa guides list bus robberies on these routes; and it leaves only ≈ 5 days at home after the Big Island.
 
+**Or Honduras (checked 14 Dec; user: "or honduras").** Honduras is new (only a connection so far). Alaska awards, 1 adult, one way:
+
+| Fly into | Alaska award | Cash (Google Flights) | Lands |
+|---|---|---|---|
+| **Roatán (RTB)** | **25,000 + $25.60 every day 5–20 Jan** (9 seats): AA2142 21:44 → Miami → AA329 | $339 (8, 14, 15 Jan), else $486 | **13:29** the next day (13.8 h) |
+| Palmerola (XPL), for Comayagua and Tegucigalpa | 25,000 + $25.60 only on 16, 17, 18, 20 Jan. 17 Jan: AA2379 23:55 → Chicago → Miami → AA3307 → **15:30 on 18 Jan** (13.6 h, 9 seats); 16 Jan lands 20:30 (21 h) | $514–584 | 15:30 / 20:30 |
+| San Pedro Sula (SAP) | none in January | $409–500 | — |
+
+Two ways to use it:
+- **Palmerola instead of Managua (no new days):** a night in Comayagua (15 min from the airport), then one long bus day to León: Comayagua ≈ 05:00 → Tegucigalpa → Choluteca → the Guasaule border → Chinandega → León, ≈ 10–11 h on four buses (Google's summary of travellers' reports, ≈). Same 25,000 points and $10 less tax than Managua, a better flight on 17 Jan, but León is reached on Day 1 instead of Day 0 (its buffer night goes), and Day 0 or 1 is a hard border day instead of a 2-hour bus ✗.
+- **A Honduras section before León (all new, same points):** ✈ Roatán (2 nights: the reef from the shore at West End; Roatan Backpackers' Hostel dorm $18.87 a night on Hostelworld, the island's only real hostel) → Galaxy Wave ferry 07:00 → La Ceiba, $30–35, 1 h 15 (≈) → Pico Bonito and the Cangrejal river (2 nights; Jungle River Lodge dorm $19.33, Trebol House $20 with a kitchen) → San Pedro Sula → [Lago de Yojoa](guides/lago-de-yojoa.md) (2 nights at D&D: Pulhapanzak falls, Cerro Azul Meámbar) → Comayagua (1 night; nothing on Hostelworld) → the bus day to León. **7 nights, so you'd fly about 10 Jan** (3–4 days at home after the Big Island), and nothing from León on moves. Against it: the State Department rates Honduras **Level 3, "Reconsider travel"** (crime; its staff may not travel between cities after dark; walking isn't advised in Tegucigalpa or San Pedro Sula), and four of the seven days are bus or ferry days. Copán is left out: it's a 4-hour dead end west of San Pedro Sula, and you've seen Tikal.
+
+
 **Also checked 14 Dec (user: "what about other central america cities? or we start with south america first and travel south to north?"):**
 
 | Option | Flight in (Alaska award, 17 Jan) | Cash | Verdict |
