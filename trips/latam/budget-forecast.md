@@ -25,7 +25,7 @@ It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.15k** (≈ $45/night) | table (b) |
 | 10% cushion on living | ≈ $0.31k | |
-| **Intercity transport** (buses, boats, shuttles, five short-flight tickets, border fees, the award taxes both ways) | ≈ $1.15–1.29k | list (c) and each guide's Book table |
+| **Intercity transport** (buses, boats, shuttles, five short-flight tickets, border fees, the award taxes both ways) | ≈ $1.16–1.32k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the jeep tour San Pedro → Uyuni (US$260 + ≈ $18–21 park fees and border tax), the 3-day Colca trek ($125) | ≈ $0.40k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $0.97–1.27k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
@@ -56,7 +56,7 @@ It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $1.15–1.29k** (each leg is in its guide's Book table):
+**Intercity transport, ≈ $1.16–1.32k** (each leg is in its guide's Book table):
 - **Flights, ≈ $0.73–0.82k:**
   - Award taxes in (Seattle → Dallas → Santiago, Day 0): $25.60.
   - Sky Puerto Montt → Balmaceda, Day 10: $72.45 Light with a cabin bag (Basic $52.16, under-seat bag only, 1 seat left). LATAM's 13:17 is ≈ $103 Light.
@@ -65,12 +65,12 @@ It's ≈ $1.2–1.4k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
   - Arequipa → Lima, Day 44: Sky 06:50, $38 + ≈ $16 for a cabin bag; or LATAM 08:00, $109.11 Light.
   - Lima → Panama City, Copa CM760, Day 44: $256, cabin bag included. Two separate tickets.
   - Award taxes home: $94.42.
-- **Chile, ≈ $0.14k:**
+- **Chile, ≈ $0.15–0.17k:**
   - Santiago airport → Santa Isabel by the Centropuerto bus + Metro, CLP 2,500 ≈ $2.42.
   - Turbus Santiago → Pucón, $45.31. (Flying to Temuco + the van: ≈ $92–117.)
   - JAC Pucón → Puerto Varas, $25.60.
   - The shared transfer to El Tepual airport, CLP 6,000 ≈ $5.80.
-  - The Carretera Austral: the Ruta 7 Tour bus from Balmaceda airport, ≈ CLP 8,000 ≈ $7.73 🟡; Buses Sao Paulo to Río Tranquilo on Day 13, $12.37, and on to Coyhaique on Day 16, $17.58; the airport minibus on Day 17, ≈ $6–8 🟡.
+  - The Carretera Austral: the VALVAN van from Balmaceda airport on Day 10, fare not published (its airport → Río Tranquilo fare is CLP 35,000 ≈ $33.82, the top of the range), or the Ruta 7 Tour backup, ≈ CLP 8,000 ≈ $7.73 🟡, so ≈ $7.73–33.82; Buses Sao Paulo to Río Tranquilo on Day 13, $12.37, and on to Coyhaique on Day 16, $17.58; the door-to-door airport minibus on Day 17, at most CLP 12,000 ≈ $11.59 (the airport's maximum fare ✅). A rental car instead would cost ≈ $435–690 for the week (the guide's *🚗 Car?*).
   - Transvip Calama airport → San Pedro, CLP 17,900 ≈ $17.29.
 - **Bolivia, ≈ $0.05k:**
   - Uyuni → Potosí, $13; Potosí → Sucre, $7; micros and the airport minibuses, ≈ $3.
@@ -138,7 +138,7 @@ Here, living comes to ≈ $45 a night before transport. With intercity transport
 
 ## (f) Open issues
 - **Not confirmed with the operators:**
-  - the Ruta 7 Tour's stop at Balmaceda airport and its fare (Day 10), El Puesto's Day 14 departure (it needs 2), and the airport minibus on Day 17;
+  - VALVAN's airport → Cerro Castillo fare and bag rule (Day 10; the 15:45 run itself is on its own page), El Puesto's Day 14 departure (it needs 2: ask about a solo booking, a second seat or a private ride; Day 15 is the second date), and the airport minibus on Day 17 (booked the day before);
   - the change at La Irma on Day 57 (Transmonteverde sells only ≈ 6 weeks ahead) and the Rincón de la Vieja shuttle price;
   - the Concepción guide's solo price, Mombacho's fees (it has no official site), and whether a second person joins the El Hoyo overnight (Day 68);
   - the Nicaraguan ferry and bus times (published as reference times only), and Tranbasa's border timetable (a 2011 sheet).

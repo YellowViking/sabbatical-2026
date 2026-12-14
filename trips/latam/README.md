@@ -85,7 +85,7 @@ The v4 write-up is in git history. Models: [`tools/route-optimizer/`](../../tool
 - [x] Seasons and weather by region and month (10-year normals, corrected with station data for the Andes)
 - [x] Entry rules: yellow fever (Bolivia, Panama, Costa Rica), onward tickets and proof of funds (Panama, Costa Rica), Nicaragua's advance registration. See the [book-first list](itinerary.md#book-these-first-they-sell-out-or-need-you)
 - [x] Budget per day by country, and the cash/ATM/card situation: [budget-forecast.md](budget-forecast.md)
-- [x] Transport backbone: every leg priced and linked in the [guides](guides/); the Ruta 7 Tour bus from Balmaceda airport books only by WhatsApp
+- [x] Transport backbone: every leg priced and linked in the [guides](guides/); the VALVAN van from Balmaceda airport (Ruta 7 Tour as the backup) books only by WhatsApp
 - [ ] Safety by city and route, including night buses (Guatemala and Nicaragua are in their guides)
 - [ ] Health: vaccinations, altitude, water
 - [x] Hiking: adventure hubs and treks on the route ([brainstorm §10](route-v5-brainstorm.md), the guides)
