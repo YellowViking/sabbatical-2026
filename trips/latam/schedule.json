@@ -157,7 +157,13 @@
    "id": "santiago-2",
    "guide": "santiago",
    "nights": 2,
-   "kind": "back in Santiago; the Cajón del Maipo as a day tour; ✈ home at 23:15 on the last day (the Alaska award has no 30k seats 19–21 Mar, so the flight is on 18 Mar)"
+   "kind": "back in Santiago; the Cajón del Maipo as a day tour"
+  },
+  {
+   "id": "spare-end",
+   "guide": "santiago",
+   "nights": 5,
+   "kind": "🛟 spare days, a floating buffer (added 14 Dec; user: \"China ... is not strict. but i do need to get back to seattle towards end of march\"). If nothing slipped, Santiago-area hikes or a short trip; ✈ home at 22:15 on the last day (AA912 → Miami → Charlotte → Seattle, the Alaska award 30k + $69.19)"
   }
  ],
  "optional": [

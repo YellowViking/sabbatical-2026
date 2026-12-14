@@ -4,9 +4,9 @@ Part of the [LatAm itinerary](../itinerary.md). Stops, in route order: [Copacaba
 
 <sub>Prices last checked: Dec 2026 (earlier ones Nov 2026), USD, 1 adult.</sub>
 
-**3. Bolivia, then Chile: Titicaca → La Paz → Sucre → Potosí → Uyuni → San Pedro de Atacama → Santiago + Valparaíso (stops 13–20, Day 34 → 59, 25 nights; ✈️ home from Santiago on Day 59)**
+**3. Bolivia, then Chile: Titicaca → La Paz → Sucre → Potosí → Uyuni → San Pedro de Atacama → Santiago + Valparaíso (stops 13–20, Day 34 → 64, 25 nights plus 5 spare days; ✈️ home from Santiago on Day 64)**
 
-The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday), across the altiplano by bus and the Uyuni jeep tour, down into Chile at Hito Cajón on Day 48 (a Sunday), a short flight from Calama to Santiago on Day 51 (a Wednesday), and the night flight home on Day 59 (a Thursday).
+The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday), across the altiplano by bus and the Uyuni jeep tour, down into Chile at Hito Cajón on Day 48 (a Sunday), a short flight from Calama to Santiago on Day 51 (a Wednesday), then 5 spare days (Days 59 → 64) and the night flight home on Day 64 (a Tuesday).
 
 **Money for this section (checked Nov–Dec 2026).**
 - **Bolivia:** the boliviano **floated in June 2026**. ✅ Banco Central de Bolivia official rate in Nov 2026: **Bs 11.78 = US$1** (bcb.gob.bo home page; it moved between ≈ Bs 9.7 and 12.3 since June). Old 6.96 prices and the old "blue dollar" trick are gone: AI-summary leads (La Paz Life, Bus Hop, salardeuyuni.com, Sep–Nov 2026) say the parallel rate is now within ~1–2% of the official one and foreign cards/ATMs convert at the market rate. ATMs cap withdrawals at ≈ Bs 2,000–2,800 per go, some banks charge Bs 0–50, and **ATMs in Copacabana and Uyuni run dry at weekends; there are none on Isla del Sol or on the jeep tour.** Small shops add 5–10% for cards, and local QR payments don't work with foreign apps.
@@ -68,7 +68,7 @@ The last section runs north to south: into Bolivia from Puno on Day 34 (a Sunday
    - The Transvip van San Pedro → Calama airport on Day 51 (CLP 17,900 is the fare in the other direction).
    - The Santiago ⇄ Valparaíso buses on Day 54 (Saturday) and Day 57 (Tuesday): Pullman sells only ≈ 6 weeks ahead (to 23 Jan when checked, 10 Dec). Its January fares were CLP 7,830 on Saturdays and 6,800 back on Tuesdays.
 7. **Bookings and beds to re-check before paying:**
-   - The ✈️ home flight, if not yet booked: AA940 Santiago 23:15 → Dallas, then on to Seattle, 30,000 Alaska miles + $69.19 (✅ 10 Dec, 9 seats on that Thursday; see the [Santiago guide](santiago.md)). It's a red-eye, so the last bed night is Day 58 → 59.
+   - The ✈️ home flight, if not yet booked: AA912 Santiago 22:15 → Miami, then via Charlotte to Seattle, 30,000 Alaska miles + $69.19 (✅ 14 Dec, 7 seats on that Tuesday; see the [Santiago guide](santiago.md)). It's a red-eye, so keep a bed for the night before.
    - The ✈️ JetSMART Calama → Santiago flight on Day 51, now the 10:28 → 12:36 ($43, ✅ 10 Dec; the old 12:01 doesn't fly on that Wednesday).
    - Hostal Cáceres in Uyuni has only 30 Booking reviews; Hostal Lackuntur (San Pedro) is back as the pick after being full for the old dates; Hostal Licanantay (Valparaíso) is full, replaced by Destino Bellavista.
    - Each Bolivian stop's pick and backup are in its own guide.

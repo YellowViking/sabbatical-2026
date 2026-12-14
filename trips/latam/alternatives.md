@@ -87,4 +87,4 @@ The dropped stops' day numbers are from the routes they were written for. How ea
 | Day 46 | Reserve the jeep tour 1–2 weeks ahead by WhatsApp; blockades on the Potosí → Uyuni road | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Day 51 | The Calama → Santiago flight; add a bag if the fare is basic | [San Pedro de Atacama](guides/san-pedro-de-atacama.md) |
 | Days 57 → 59 | Book the Cajón del Maipo day tour and ask whether the El Yeso road is open | [Santiago](guides/santiago.md) |
-| Day 59 | The award flight home leaves late in the evening: keep the bed or a bag store for the day | [Santiago](guides/santiago.md) |
+| Days 59 → 64 | The spare days: decide where they go (the buffer, or Santiago-area hikes); the award flight home leaves at 22:15 on Day 64, so keep the bed or a bag store that day | [Santiago](guides/santiago.md) |

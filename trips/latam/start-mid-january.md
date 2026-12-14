@@ -192,7 +192,7 @@ Rain = share of days with ≥ 2 mm. Temperatures are average highs and lows.
 
 ## Length and the China start
 
-- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start. *Then Liberia was added: 58 nights, flying home on 18 March and in Seattle on the 19th, 4 days before the China start.*
+- **Without Guatemala (decided): 56 nights, home on 16 March** with Day 1 on 19 January, a week before the China start. *Then Liberia was added: 58 nights, flying home on 18 March and in Seattle on the 19th, 4 days before the China start.* **14 Dec:** the China start isn't strict, but you need to be back in Seattle towards the end of March. So 5 spare days were added at the end, and the flight home is on 23 March (Day 64), landing on the 24th.
 - **With Guatemala, 65 nights from a 13 January start brings you home on 19 March.** That leaves 4 days before the China draft starts on 23 March (branch `china-2027`).
 - **To get a week at home, drop the 3 spare Arequipa nights** (62 nights, home 16 March). In A, the 9 Chile nights at the end act as the buffer instead: a Bolivian blockade just shortens Santiago.
 - **Starting on 18–19 January saves 5,000 miles** (17,500 against 22,500), but brings you home on 24–25 March unless the trip is shortened.

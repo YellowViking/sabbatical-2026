@@ -1,8 +1,8 @@
-# Latin America (mid-January start): budget forecast, Day −1 → 59
+# Latin America (mid-January start): budget forecast, Day −1 → 64
 
 <sub>Prices last checked: 10 Dec 2026. Re-check before booking.</sub>
 
-This forecast is for the [itinerary](itinerary.md): 60 nights in 6 countries. It uses the same format as the [Europe forecast](../europe-2026/budget-forecast.md) and follows its lessons:
+This forecast is for the [itinerary](itinerary.md): 65 nights in 6 countries (5 of them spare days at the end). It uses the same format as the [Europe forecast](../europe-2026/budget-forecast.md) and follows its lessons:
 - Beds are budgeted at the **picks in the guides**, with private rooms as a separate buffer.
 - Transport is priced **per leg**, with a reserve for route changes.
 - The award flights are valued explicitly.
@@ -13,27 +13,27 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $4.8–5.4k for the trip, and carry about $6.1k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $80–90 a day all-in**, at the low end of the $80–120/day target. (For a few hours on 14 Dec it was ≈ $0.5k higher, while the flight in was budgeted in cash.)
+**Plan on about $5.2–5.7k for the trip, and carry about $6.4k.** That's the expected spend plus a ~$0.7k private-room buffer. It works out at **≈ $80–88 a day all-in**, at the low end of the $80–120/day target. (For a few hours on 14 Dec it was ≈ $0.5k higher, while the flight in was budgeted in cash.)
 
 | Item | Amount | Notes |
 |---|---:|---|
-| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.50k** (≈ $41.70/night) | table (b) |
-| 10% cushion on living | ≈ $0.25k | |
+| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $2.81k** (≈ $43/night) | table (b) |
+| 10% cushion on living | ≈ $0.28k | |
 | **Intercity transport** (buses, boats, shuttles, four short flights, border fees, the award taxes both ways) | ≈ $0.89–0.99k | list (c) and each guide's Book table |
 | **Tours with beds and meals:** the Uyuni jeep tour (≈ $220–240 + the border bus and ≈ $20–30 park fees), the 3-day Colca trek (≈ $125) | ≈ $0.39–0.42k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $0.45–0.60k | list (c); the upper end includes the Volcán San José hike instead of the El Yeso tour |
 | Admin: travel insurance, eSIMs | ≈ $0.21–0.35k | |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade or one missed connection |
-| **Expected spend** | **≈ $4.8–5.4k** | |
+| **Expected spend** | **≈ $5.2–5.7k** | |
 | Optional extras | + ≈ $0.1–0.3k | Cerro Toco (≈ $83; a 4th San Pedro night taken from Santiago), Gravity instead of Barracuda on the Death Road (+$64), Pico Austria ≈ $80–115 |
 | **Private-room buffer** | + ≈ $0.7k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Puno, Copacabana, Isla del Sol, Potosí, Uyuni and Valparaíso |
 
 **Flights on points (Alaska):**
 - **In:** Seattle → Phoenix → Miami → Managua, AS744 + AA1408 + AA1369, leaving on the evening of Day −2 and landing at 21:05 on Day −1: **25,000 miles + $36.20**, 8 seats on 14 Dec. The planned flight two days later now costs 50,000; landing early costs a night by the airport, and León's third night absorbs the rest, so nothing after León moved ([why](start-mid-january.md#re-checked-14-dec-where-to-fly-in)). Cash would be $529. **Not booked yet.**
-- **Home:** Santiago → Dallas → Seattle, AA940 at 23:15 on Day 59: **30,000 miles + $69.19**, 9 seats. Not booked yet; it's a refundable main-cabin award.
+- **Home:** Santiago → Miami → Charlotte → Seattle, AA912 at 22:15 on Day 64, after 5 spare days: **30,000 miles + $69.19**, 7 seats on 14 Dec. Not booked yet; it's a refundable main-cabin award.
 - Both sets of taxes ($105.39) are in transport; the airport night is in living (Nicaragua).
 
-## (b) Living cost by country (picks, Day −1 → 59)
+## (b) Living cost by country (picks, Day −1 → 64)
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -42,8 +42,8 @@ All prices are in **USD**. Earlier forecasts are in git history:
 | Panama | Day 19 → 26 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | Stay totals: ONDA $144.32 (4 nights, Agoda), Bodhi El Valle $40.70 (2), El Machico $20.90 (1), 10% tax included: **≈ $29 a night**, the dearest dorms on the route. Boquete's Carnaval nights at normal prices |
 | Peru | Day 26 → 34 | 8 | ≈ $87 | $10.5 | $5.2 | $4 | **≈ $215** | Lonko $73 for 7 nights (the bed is kept through the Colca trek, whose 2 nights are in the trek price), Milagros Inn $14 (1): **≈ $11 a night** |
 | Bolivia | Day 34 → 48 | 14 | ≈ $198 | $9 | $3.7 | $3 | **≈ $397** | Mia Posada $22 (1 night), Wara Uta $25 (1), Raven $46 for 4, Villa Oropeza $16.44 for 3, Eucalyptus private $65 for 2, Hostal Cáceres $24 (1): **≈ $17 a night** over the 12 bed nights; 2 nights on the jeep tour (beds and meals in the tour; ≈ $5/day for drinks) |
-| Chile | Day 48 → 59 | 11 | ≈ $208 | $24 | $9.5 | $7.5 | **≈ $659** | Stay totals: Lackuntur $55 (3 nights), Ventana Sur $64.35 (3) and $42.90 (2), breakfast included, Destino Bellavista single $45 (3): **≈ $19 a night**. San Pedro is a desert town with a markup |
-| **Total** | | **60** | **≈ $1,004** (≈ $17/night) | | | | **≈ $2,500** (≈ $41.70/night) | |
+| Chile | Day 48 → 64 | 16 | ≈ $315 | $24 | $9.5 | $7.5 | **≈ $971** | Stay totals: Lackuntur $55 (3 nights), Ventana Sur $64.35 (3) and $42.90 (2), breakfast included, Destino Bellavista single $45 (3), and the 5 spare days at Ventana Sur's rate (≈ $107): **≈ $20 a night**. San Pedro is a desert town with a markup |
+| **Total** | | **65** | **≈ $1,111** (≈ $17/night) | | | | **≈ $2,812** (≈ $43/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 10 Dec for these nights. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking). They are leads, not quotes, and match the dish prices in the guides. The table assumes two bar beers a day; a third is about +$0.2k.

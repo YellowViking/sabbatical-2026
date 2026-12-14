@@ -1,6 +1,6 @@
 # Latin America: next leg (planning)
 
-**Status:** route decided on 10 Dec 2026 for a **mid-January start**: route M's hubs in reverse, **Central America first, Guatemala dropped** (a revisit), then the Andes north to south and home from Santiago. 60 nights, home on Day 59. **14 Dec:** the 25,000-mile award into Managua lands a day early; a buffer night in León absorbs it, so nothing else moved. Plans now keep buffer days so a change doesn't ripple through every stop. Nothing is booked yet; the old Santiago award was cancelled. [Why: start-mid-january.md](start-mid-january.md).
+**Status:** route decided on 10 Dec 2026 for a **mid-January start**: route M's hubs in reverse, **Central America first, Guatemala dropped** (a revisit), then the Andes north to south and home from Santiago. 65 nights, home on Day 64 (5 of them spare days). **14 Dec:** the 25,000-mile award into Managua lands a day early; a buffer night in León absorbs it, so nothing else moved. Plans now keep buffer days so a change doesn't ripple through every stop. Nothing is booked yet; the old Santiago award was cancelled. [Why: start-mid-january.md](start-mid-january.md).
 
 **The route, in trip days** (Day −1 = landing in Managua at 21:05 on the 25,000-mile award, a night by the airport; Day 1 = the first full day in León; the [itinerary](itinerary.md) has every stay, bed and leg):
 - ✈ Seattle → Miami → Managua (Day −1 → 0) → **León** and Cerro Negro (Day 0 → 3; the third night is a buffer for the flight in) → **Granada** (Day 3 → 6) → **Ometepe** (Day 6 → 9).
@@ -8,7 +8,7 @@
 - 🚌 Tracopa to David → **Boquete**, over Panama's Carnaval (Day 19 → 23) → **El Valle de Antón** (Day 23 → 25) → **Panama City** (Day 25 → 26).
 - ✈ via Lima to **Arequipa**, with the Colca trek and 3 spare days (Day 26 → 33) → **Puno** (Day 33 → 34) → **Copacabana** and **Isla del Sol** (Day 34 → 36).
 - **La Paz**, with the Death Road (Day 36 → 40) → ✈ **Sucre** (Day 40 → 43) → **Potosí** (Day 43 → 45) → **Uyuni** and the jeep tour to **San Pedro de Atacama** (Day 45 → 48; San Pedro Day 48 → 51).
-- ✈ Calama → **Santiago** (Day 51 → 54) → **Valparaíso** (Day 54 → 57) → **Santiago** again, with the Cajón del Maipo as a day tour (Day 57 → 59) → ✈ home on Day 59 at 23:15.
+- ✈ Calama → **Santiago** (Day 51 → 54) → **Valparaíso** (Day 54 → 57) → **Santiago** again, with the Cajón del Maipo as a day tour (Day 57 → 59) → 🛟 5 spare days (Day 59 → 64) → ✈ home on Day 64 at 22:15.
 
 **[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](route-v7-options.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [weather study](weather.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/).
 
