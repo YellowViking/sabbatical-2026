@@ -1,6 +1,6 @@
 # LatAm starting in mid-January: Central America first or South America first?
 
-<sub>Checked 10 Dec 2026: weather, fares, award space and hostel availability. Flights into Central America re-checked 14 Dec. Re-check before booking.</sub>
+<sub>Checked 10 Dec 2026: weather, fares, award space and hostel availability. Flights into Central America re-checked 14 Dec, and every start date priced the same day. Re-check before booking.</sub>
 
 Part of the [LatAm itinerary](itinerary.md). The start has moved from early December to the second or third week of January, after the Big Island trip. This page compares three orders for the same stops and nights as [route M](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live): 65 nights, 21 stops. The guides carry over to any of them.
 
@@ -18,7 +18,7 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
 | Liberia, leave Mon 18 Jan | 25,000 + $44.36 (9 seats) | $362; $292 on Air Canada (2 stops, 21 h) | Tue 19 Jan 12:39 | As above, but every later stop moves a day; the home flight is fixed, so one spare Arequipa night goes |
 | Managua (MGA), the original flight, Mon 18 Jan | 50,000 + $30.60 | $529: AA 21:44 → Miami → AA327 | Tue 19 Jan 13:03 | Nothing (Day 1 = León as planned); the cash pick for a few hours on 14 Dec |
 | ⭐ **Managua, Sat 16 Jan (the pick)** | **25,000 + $36.20**, 8 seats: AS744 18:30 → Phoenix, AA1408 red-eye → Miami 06:35, AA1369 19:12 → | $529 | **Sun 17 Jan 21:05** (≈ 12 h in Miami) | A night by Managua airport (Day −1), the morning bus to León on Day 0, and a third León night as a buffer. Every later stop and the flight home keep their dates |
-| Managua, Sat 23 / Sun 24 Jan | 25,000 + $30.60 | $529 | 24 / 25 Jan | The whole trip moves 5–6 days later, past the fixed home flight and into the China start: ✗ |
+| Managua, Sat 23 / Sun 24 Jan | 25,000 + $30.60–36.20. Sun 24 Jan is the best flight of all: AA747 06:00 → Dallas → Miami → AA1369, **13.1 h in one day, but 2 seats** (re-checked 14 Dec). Sat 23 Jan is a 20–22 h red-eye like the 16th | $529 | 24 Jan 21:05 (both) | The whole trip moves a week later. Home on 23 Mar still fits, but the 5 spare days and the León buffer go, and every booking link changes: ✗ |
 | San José (SJO) | 25,000 + $44.68 from 17 Jan | $294 | 19 Jan 14:00 | The wrong end of Costa Rica: ≈ 10 h by bus to Nicaragua ✗ |
 | Panama City (PTY) | 25,000 + $26.85 only on 21–22 Jan | $452 | — | The far end of the route ✗ |
 
@@ -56,6 +56,36 @@ It would also redo every date in every guide. **Recommendation: keep Central Ame
 Other flights on the route, re-checked 14 Dec, are unchanged: Panama City → Lima $261, Lima → Arequipa $67, Calama → Santiago $44–49. Google shows La Paz → Sucre at $55 on Day 40; BoA's own site said $109.20 on 10 Dec, so re-check there before booking.
 
 Every option is scored with Day 1 = the landing day, which this study took as 13 January (the cheapest Seattle → Guatemala City day that week). A start of 12 or 14 January changes the scores by less than 0.5 rain days.
+
+## Cost by start date: where are the hot dates? (14 Dec)
+
+User, 14 Dec: "still explore where to start, because overall cost also indicates how popular those hot dates are". Four orders of the same 58 nights (the plan without the buffer and spare days) were priced for **Day 1 = 10, 13, 16, 19, 22, 25 and 28 January**:
+- **Beds:** each stay at its own dates, with the cheapest dorm bed rated ≥ 8.0 with ≥ 20 reviews (Hostelworld, 411 searches, female-only dorms dropped).
+- **Flights:** cash fares from the Google Flights calendar for every leg.
+- **Awards:** the Alaska award calendars for the long flights.
+- Isla del Sol, Potosí and Uyuni have no Hostelworld beds and are left out of all four orders alike.
+
+| Order | All cash | With Alaska awards (miles + what you pay) | Hot dates it runs into |
+|---|---|---|---|
+| ⭐ **Managua first, Andes north to south (the plan)** | $2,110–2,280 | 55,000 + ≈ $1,110–1,150. The 25,000 seats in are only on 16, 23 and 24 Jan | At Day 1 = 19 Jan, only Panama's Carnaval, which the plan chose (Boquete, Days 19–22) |
+| Santiago first, north to Managua | $1,880–2,280 | 55,000 + ≈ $1,140–1,180, on any day | Puno lands on Candelaria for Day 1 = 13–16 Jan |
+| Lima first, the Andes, then Central America north | $2,160–2,370 | 55,000 + ≈ $1,420–1,440 | Santiago → Panama City costs $503 |
+| Panama City first, north to Managua, then Lima | $2,330–2,680 | 55,000 + ≈ $1,400–1,640 | Managua → Lima costs $570; Boquete's mid-January sell-out for Day 1 = 10–13 Jan |
+
+**What the cost says:**
+- **There is no hot week between 10 and 28 January.** Beds come to $606–648 for every start date. Hostelworld dorms in Central America and the Andes hold flat high-season rates from January to March. Cash fares move by $50–150 on a few days only.
+- **The hot spots are single events, and the totals show them:**
+  - **Boquete, 13–16 Jan check-ins:** only 4 of its 7 listings have beds, and the cheapest decent dorm left is $57–67 a night, against $13 from 19 Jan on. That's probably the Flower and Coffee Fair, held in mid-January (2027 dates not confirmed).
+  - **Puno, 7–10 Feb:** no rated beds left (Candelaria). Only 1–2 hostels have beds until late February.
+  - **El Valle on the Carnaval weekend (6–9 Feb):** $23.60 a night against $16.80.
+  - **Seattle → Santiago, 9–15 Jan:** $482–789 on most days, against $441 on almost every day from the 16th.
+  - **Santiago → Seattle from 19 Mar:** $609–693, against $523–545 on 12–15 Mar (Semana Santa is 21–28 Mar, and US spring break). The award stays at 30,000 + $69.19.
+  - **Awards:** Seattle → Managua is at 25,000 only on 16, 23 and 24 Jan, and at 50,000 on 18 and 25 Jan. Seattle → Santiago and Seattle → Lima are at 30,000 almost every day.
+- **The plan misses all of them but one, on purpose.** Boquete comes after the fair, and Puno after Candelaria. Panama's Carnaval (Days 19–22) is spent in Boquete by choice: those are the plan's only date-fixed beds, with holiday backups in the itinerary. Hostelworld's cheapest Boquete dorm doesn't rise that week.
+- **Starting in Santiago saves about $200 only if you pay cash.** With the miles it costs the same as the plan, and it still loses on the trip itself (see "South to north keeps losing" above).
+- **Lima or Panama City cost $250–500 more**, because each needs a dear connecting flight between the two halves.
+
+**Verdict: keep Managua first with Day 1 = 19 Jan and the 16 Jan award.** The Sun 24 Jan award is a better flight (13 h in one day against ≈ 22 h with a red-eye), but it has 2 seats, still lands at 21:05 (the airport night stays), and moves the whole trip a week later. That uses up the 5 spare days and the León buffer and changes every booking link.
 
 ## The pick: A without Guatemala (fly into Managua), then the Andes north to south, home from Santiago
 
