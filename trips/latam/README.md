@@ -1,6 +1,6 @@
 # Latin America: next leg (planning)
 
-**Status:** route decided on 10 Dec 2026 for a **mid-January start**: route M's hubs in reverse, **Central America first, Guatemala dropped** (a revisit), then the Andes north to south and home from Santiago. 65 nights, home on Day 64 (5 of them spare days). **14 Dec:** the 25,000-mile award into Managua lands a day early; a buffer night in León absorbs it, so nothing else moved. Plans now keep buffer days so a change doesn't ripple through every stop. Nothing is booked yet; the old Santiago award was cancelled. [Why: start-mid-january.md](start-mid-january.md).
+**Status:** **South America first since 14 Dec 2026** (user: "lets aim for south america first unless something better comes up"): ✈ Seattle → Santiago on Day 1 (Tue 19 Jan, Alaska award 30k), the Andes north (Atacama, Uyuni, Sucre, La Paz, Titicaca, Arequipa), ✈ to Panama City on Day 37, north through Costa Rica and Nicaragua, ✈ home from Managua on Day 64 (Tue 23 Mar, Alaska award 25k). Guatemala stays dropped (a revisit). Nothing is booked yet. [Why: start-mid-january.md](start-mid-january.md). *(The Central-America-first plan of 10 Dec is history.)*
 
 **The route, in trip days** (Day −1 = landing in Managua at 21:05 on the 25,000-mile award, a night by the airport; Day 1 = the first full day in León; the [itinerary](itinerary.md) has every stay, bed and leg):
 - ✈ Seattle → Miami → Managua (Day −1 → 0) → **León** and Cerro Negro (Day 0 → 3; the third night is a buffer for the flight in) → **Granada** (Day 3 → 6) → **Ometepe** (Day 6 → 9).

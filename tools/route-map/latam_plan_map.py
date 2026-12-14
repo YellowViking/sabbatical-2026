@@ -1,4 +1,4 @@
-# LatAm route map (v8: mid-January start, Central America first, Guatemala dropped; decided 10 Dec 2026), same style as make_map.py. Usage:
+# LatAm route map (v9: mid-January start, SOUTH AMERICA FIRST, decided 14 Dec 2026; Guatemala dropped), same style as make_map.py. Usage:
 #   curl -sLo /tmp/countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
 # Edit S (stops), L / CHL / CAL (legs by mode) and the two insets (Central America, central Chile) to redraw the plan.
@@ -36,6 +36,8 @@ S = [
  (20,'Valparaíso','{}',-33.04,-71.62, -6,-13,'start'),
 ]
 SHORT = {4:'Liberia', 11:'Colca', 13:'Isla del Sol', 6:'La Fortuna'}
+# Internal ids above are the old (Central America first) numbers; DISP gives the stop number shown (South America first, 14 Dec).
+DISP = {19:1,20:2,18:3,17:4,16:5,15:6,14:7,13:8,12:9,10:10,11:11,9:12,8:13,7:14,6:15,5:16,4:17,3:18,2:19,1:20}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
 # A guide with two separate stays (e.g. Santiago, either side of Valparaíso) gets both ranges; the night bus Mendoza → Tucumán is nobody's stay.
@@ -74,7 +76,7 @@ S = from_schedule(S); st = {s[1]: s for s in S}; SN = {s[0]: s for s in S}
 TDN = lambda x: (x - DAY1).days + 1
 HOME = f"Day {TDN(TRIP_END)}"; SPARE = (_dt0.date(2027, 3, 15) - TRIP_END).days
 _dnum = lambda s, i: s[2].replace('Day ', '').replace('–', ' ').replace('·', ' ').split()[i] if 'Day' in s[2] else '?'
-CL_RANGE = f"Day {_dnum(SN[19], 0)} → {TDN(TRIP_END)}"; CA_RANGE = f"Day 1 → {_dnum(SN[10], 0)}"
+CL_RANGE = f"Day 1 → {_dnum(SN[18], 0)}"; CA_RANGE = f"Day {_dnum(SN[9], 0)} → {TDN(TRIP_END)}"
 def gurl(page): return GUIDE_BASE + page if page.endswith('.md') or '#' in page else GUIDE_BASE + 'guides/' + page + '.md'
 def alink(page, inner): return f'<a href="{gurl(page)}" xlink:href="{gurl(page)}" target="_top">{inner}</a>'
 CHI = {s[1] for s in S if s[0] >= 19}
@@ -171,8 +173,8 @@ def draw_legs(o, proj, legs, op=1.0):
         o.append(f'<path class="m-{mode}" d="{d}" fill="none" stroke-width="{c[3]}" stroke-linecap="round" stroke-linejoin="round" opacity="{op}"{dash}><title>{c[4]}</title></path>')
 def draw_stop(o, proj, s, label=True, dates=True, r=8.5):
     n,name,dt,la,lo,dx,dy,anc=s; x,y=proj(la,lo)
-    g=(f'<g><title>{n}. {name}: {dt} (click for the guide)</title><circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" class="dot ring" stroke-width="2"/>'
-             f'<text x="{x:.1f}" y="{y+3.3:.1f}" class="num t-num" text-anchor="middle">{n}</text>'
+    g=(f'<g><title>{DISP.get(n, n)}. {name}: {dt} (click for the guide)</title><circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" class="dot ring" stroke-width="2"/>'
+             f'<text x="{x:.1f}" y="{y+3.3:.1f}" class="num t-num" text-anchor="middle">{DISP.get(n, n)}</text>'
              + (f'<text x="{x+dx:.1f}" y="{y+dy:.1f}" class="ink t-stop halo" text-anchor="{anc}">{SHORT.get(n, name)}'
                 + (f' <tspan class="ink2 t-date">{dt}</tspan>' if dates else '') + '</text>' if label else '') + '</g>')
     o.append(alink(GUIDES[n], g) if n in GUIDES else g)
@@ -187,7 +189,7 @@ def inset_box(o, x0, y0, w, h, title, cid):
     o.append(f'<clipPath id="{cid}"><rect x="{x0:.0f}" y="{y0:.0f}" width="{w:.0f}" height="{h:.0f}"/></clipPath><g clip-path="url(#{cid})">')
 
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America route v8, mid-January start: ✈ Managua → León → Granada → Ometepe → Costa Rica → Panama → ✈ Arequipa and Colca → Puno → Titicaca → La Paz → Sucre → Potosí → Uyuni → San Pedro de Atacama → ✈ Santiago and Valparaíso → ✈ home</title>', f'<style>{CSS}</style>',
+   '<title>Latin America route v9, mid-January start, South America first: ✈ Santiago and Valparaíso → ✈ Calama → San Pedro de Atacama → Uyuni → Potosí → Sucre → ✈ La Paz → Titicaca → Puno → Arequipa and Colca → ✈ Panama → Costa Rica → Ometepe → Granada → León → ✈ home from Managua</title>', f'<style>{CSS}</style>',
    f'<rect width="{W}" height="{H}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
@@ -198,14 +200,14 @@ draw_legs(o, P, L)
 # Central Chile and Central America on the main map: dots only, framed, pointing to the insets
 for s_ in S:
     if s_[1] in CA or s_[1] in CHI:
-        x,y=P(*s_[3:5]); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{s_[0]}. {s_[1]}: {s_[2]}</title></circle>')
+        x,y=P(*s_[3:5]); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{DISP.get(s_[0], s_[0])}. {s_[1]}: {s_[2]}</title></circle>')
     else:
         draw_stop(o, P, s_, dates=False)
 waypoint(o, P, *LIMA, 'Lima (change planes)', -8, 4, 'end', 'Lima: change planes')
 waypoint(o, P, *CJC, 'Calama (fly out)', -8, 4, 'end', 'Calama airport: the van from San Pedro, then the flight to Santiago')
-# home arrow from Santiago
+# arrival arrow into Santiago
 x,y=P(*SN[19][3:5]); o.append(f'<path class="m-flight" d="M{x+6:.0f},{y-6:.0f} Q{x-120:.0f},{y-190:.0f} {x-230:.0f},{y-230:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
-o.append(f'<text x="{x-232:.0f}" y="{y-258:.0f}" class="ink2 t-date halo" text-anchor="start">✈ home to Seattle, {HOME}</text><text x="{x-232:.0f}" y="{y-243:.0f}" class="ink2 t-date halo" text-anchor="start">(Alaska award)</text>')
+o.append(f'<text x="{x-232:.0f}" y="{y-258:.0f}" class="ink2 t-date halo" text-anchor="start">✈ in from Seattle via Dallas,</text><text x="{x-232:.0f}" y="{y-243:.0f}" class="ink2 t-date halo" text-anchor="start">lands Day 1, 08:35 (Alaska award)</text>')
 
 # --- central Chile inset (Pacific, lower left)
 CLON0, CLON1, CLAT0, CLAT1 = -71.95, -69.85, -33.85, -32.85
@@ -235,7 +237,7 @@ o.append(f'<rect x="{bx0:.0f}" y="{by0:.0f}" width="{bx1-bx0:.0f}" height="{by1-
 o.append(f'<line x1="{bx1:.0f}" y1="{(by0+by1)/2:.0f}" x2="{IX0-1:.0f}" y2="{IY0+IH/2:.0f}" class="frame" stroke-width="1" stroke-dasharray="4 3"/>')
 inset_box(o, IX0, IY0, IW, IH, f'Central America, {CA_RANGE}', 'inset')
 for name,d in land_paths(PI,(ILON0,ILON1,ILAT0,ILAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
-for name,la,lo in [('HONDURAS',13.35,-85.2),('NICARAGUA',12.5,-84.4),('COSTA RICA',10.75,-83.95),('PANAMA',7.9,-80.6)]:
+for name,la,lo in [('HONDURAS',13.3,-84.2),('NICARAGUA',12.5,-84.4),('COSTA RICA',10.75,-83.95),('PANAMA',7.9,-80.6)]:
     x,y=PI(la,lo); o.append(f'<text x="{x:.0f}" y="{y:.0f}" class="ink3 t-date" text-anchor="middle" letter-spacing="1.5">{name}</text>')
 draw_legs(o, PI, CAL)
 draw_legs(o, PI, CAL_OPT, op=0.45)
@@ -244,30 +246,30 @@ for s_ in S:
     if s_[1] in CA: draw_stop(o, PI, s_, dates=False, r=7.5)
 x,y=PI(*MGA); ax,ay=IX0+40,IY0+48
 o.append(f'<path class="m-flight" d="M{ax:.0f},{ay:.0f} Q{(ax+x)/2-10:.0f},{ay-5:.0f} {x-4:.0f},{y-4:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
-o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>Managua airport: ✈ in from Seattle via Miami, lands Day 1 at 13:03</title></circle>')
-o.append(f'<text x="{IX0+8:.0f}" y="{IY0+18:.0f}" class="ink2 t-date halo">✈ from Seattle via Miami,</text><text x="{IX0+8:.0f}" y="{IY0+32:.0f}" class="ink2 t-date halo">lands in Managua Day 1, 13:03</text>')
+o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>Managua airport: a night by the terminal, then ✈ home on {HOME} at 06:00</title></circle>')
+o.append(f'<text x="{IX0+8:.0f}" y="{IY0+18:.0f}" class="ink2 t-date halo">✈ home from Managua, {HOME} 06:00,</text><text x="{IX0+8:.0f}" y="{IY0+32:.0f}" class="ink2 t-date halo">via Miami and New York (Alaska award)</text>')
 o.append('</g>')
 
 # title
-o.append(f'<text x="32" y="40" class="ink t-title" style="font-size:20px">Latin America, mid-January start: Central America → the Andes → Chile</text>')
-o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = landing in Managua, 13:03 · ✈ home from Santiago on {HOME} · 🎭 Panama Carnaval around El Valle · hubs only, Guatemala dropped (a revisit)</text>')
+o.append(f'<text x="32" y="40" class="ink t-title" style="font-size:20px">Latin America, mid-January start: Chile → the Andes → Central America</text>')
+o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = landing in Santiago, 08:35 · ✈ home from Managua on {HOME} · 🎭 Bolivia’s Carnaval in Sucre · hubs only, Guatemala dropped (a revisit)</text>')
 # legend + itinerary list
 ly=TOP+H_MAP+30; lx=32
 o.append(f'<text x="{lx}" y="{ly}" class="ink t-stop">How each leg is travelled</text>')
 for i,(k,v) in enumerate(MODES.items()):
     x0=lx+i*190; y0=ly+20; dash=f' stroke-dasharray="{v[2]}"' if v[2] else ''
     o.append(f'<line x1="{x0}" y1="{y0}" x2="{x0+44}" y2="{y0}" class="m-{k}" stroke-width="{v[3]+0.5}" stroke-linecap="round"{dash}/><text x="{x0+52}" y="{y0+4}" class="ink t-leg">{v[4]}</text>')
-ty=ly+56; cols=[S[:7],S[7:14],S[14:]]
+ty=ly+56; SD=sorted(S, key=lambda s_: DISP.get(s_[0], s_[0])); cols=[SD[:7],SD[7:14],SD[14:]]
 o.append(f'<text x="{lx}" y="{ty}" class="ink t-stop">Stops (trip days)</text>')
 for ci,col in enumerate(cols):
     for ri,s_ in enumerate(col):
         x0=lx+(0,290,590)[ci]; y0=ty+20+ri*17
-        o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
+        o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{DISP.get(s_[0], s_[0])}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
 ny=ty+20+7*17+10
 NOTES = [
- 'Flights: ✈ in to Managua, Panama City → Lima → Arequipa, La Paz → Sucre, Calama → Santiago, ✈ home from Santiago. The rest is overland or by boat.',
- 'Longest days: Ometepe → Liberia (ferry, the Peñas Blancas border, buses) and the 3-day jeep tour from Uyuni across the Lípez to San Pedro.',
- 'The altitude climbs step by step: Arequipa (2,300 m) → Colca → Puno (3,800 m) → La Paz. Click a stop for its guide; extras and fallbacks are in alternatives.md.',
+ 'Flights: ✈ in to Santiago, Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua. The rest is overland or by boat.',
+ 'Longest days: the 3-day jeep tour from San Pedro across the Lípez to Uyuni, Boquete → San José (Tracopa), and Liberia → Ometepe (the Peñas Blancas border).',
+ 'Altitude: 4 nights in San Pedro (2,400 m) before the jeep tour climbs to 4,900 m. Click a stop for its guide; extras and fallbacks are in alternatives.md.',
  'Beds, buses and flights re-checked in Dec 2026 for the new days (see itinerary.md). Nothing is booked yet.',
 ]
 for i,t in enumerate(NOTES): o.append(f'<text x="{lx}" y="{ny+i*18}" class="ink2 t-note">{t}</text>')
