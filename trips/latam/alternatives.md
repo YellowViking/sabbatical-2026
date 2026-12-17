@@ -2,7 +2,7 @@
 
 <sub>Prices last checked: 14 Dec 2026 (older stops Nov–Dec 2026). Re-check before booking.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). The route was decided on 14 Dec 2026 ([start-mid-january.md](start-mid-january.md)): South America first, from Santiago down to Torres del Paine, then the Andes north, Panama, Costa Rica and Nicaragua, and home from Managua. This page holds the fallbacks you can still choose on the road, the optional stops, the stops that were dropped (their guides are kept), and what to re-check before each stop. Trip days only: Day 1 is the landing day in Santiago.
+Part of the [LatAm itinerary](itinerary.md). The route was decided on 14 Dec 2026 ([start-mid-january.md](start-mid-january.md)): South America first, from Santiago down to Torres del Paine, then the Andes north, Panama, Costa Rica and Nicaragua, and home from Managua. This page holds the fallbacks you can still choose on the road, the optional stops, the stops that were dropped, and what to re-check before each stop. Their guides are kept in [`guides/alternatives/`](guides/alternatives/); the write-ups of earlier routes are in [`history/`](history/). Trip days only: Day 1 is the landing day in Santiago.
 
 [![Map of the alternatives: the route faded; the optional stops (Valparaíso, the Cajón del Maipo, Altos de Lircay, La Serena + Elqui, Nevados de Chillán, El Valle de Antón) as lettered pins; option C along the Peruvian coast and the Caribbean crossing via Bocas del Toro in colour; the stops dropped from earlier routes, Guatemala included, as grey pins](latam-alternatives-map.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg)
 
@@ -30,11 +30,11 @@ Part of the [LatAm itinerary](itinerary.md). The route was decided on 14 Dec 202
 | Day 35 | **The La Paz bus is late, or no afternoon boat runs** | A night in Copacabana at Mia Posada ($22), then the 08:30 boat on Day 36: one island night instead of two | On the day | [Isla del Sol](guides/copacabana-isla-del-sol.md) |
 | Day 36 | **Isla del Sol's north stays closed** | The south (Yumani) is open: the ridge walk out and back to Challa is the plan. The whole ridge north to the Chincana ruins isn't confirmed; ask in Yumani before walking north | On the island | [Isla del Sol](guides/copacabana-isla-del-sol.md) |
 | Day 38 | **No Transzela seat** (Puno → Arequipa) | Transzela's own shop sells ≈ 2 weeks ahead; Cruz del Sur 14:45 (S/65) is the backup | When sales open | [Puno](guides/puno.md) |
-| Days 38 → 44 | **Option C: Huacachina + Paracas**, overland to Lima | Bus north from Arequipa via Nazca, Huacachina and Paracas, and fly from Lima: ≈ +3 days (Arequipa now has one spare day). ⚠️ An extraordinary coastal El Niño runs to Feb 2027 (ENFEN), with the Ica and Pisco rivers above normal, so this is the riskiest year for that coast | Before booking the Day 44 flights | [Huacachina + Paracas](guides/huacachina-paracas.md) |
+| Days 38 → 44 | **Option C: Huacachina + Paracas**, overland to Lima | Bus north from Arequipa via Nazca, Huacachina and Paracas, and fly from Lima: ≈ +3 days (Arequipa now has one spare day). ⚠️ An extraordinary coastal El Niño runs to Feb 2027 (ENFEN), with the Ica and Pisco rivers above normal, so this is the riskiest year for that coast | Before booking the Day 44 flights | [Huacachina + Paracas](guides/alternatives/huacachina-paracas.md) |
 | Days 40 → 42 | **The 2-day Colca trek instead of the 3-day** | $84 (or a $50 tour), with an extra night back in Arequipa (book it: the Way Kap bed starts again on Day 42). Slides can close the road in the wet season | A few days before | [Colca](guides/colca-canyon.md) |
 | Day 44 | **A missed connection in Lima** | The Arequipa → Lima and Lima → Panama City tickets are separate; the 4 h 45 gap covers a normal delay. If the first flight is cancelled, take the next one to Lima and rebuy the Copa leg if you have to | On the day | [Arequipa](guides/arequipa.md) · [Panama City](guides/panama-city.md) |
 | Days 47 → 51 | **Volcán Barú is shut** | The summit route reopened in July 2026 (register at the Camiseta post). If it closes again, walk the Los Quetzales trail instead | The day before | [Boquete](guides/boquete.md) |
-| Days 47 → 51 | **The Caribbean crossing** (not checked) | Boquete → Almirante → [Bocas del Toro](guides/bocas-del-toro.md) → Sixaola → Puerto Viejo → La Fortuna instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days | Before Day 51 | [Bocas del Toro](guides/bocas-del-toro.md) |
+| Days 47 → 51 | **The Caribbean crossing** (not checked) | Boquete → Almirante → [Bocas del Toro](guides/alternatives/bocas-del-toro.md) → Sixaola → Puerto Viejo → La Fortuna instead of Tracopa via San José: the usual backpacker crossing, ≈ +4 days | Before Day 51 | [Bocas del Toro](guides/alternatives/bocas-del-toro.md) |
 | Days 52 → 55 | **La Fortuna under rain** | The wettest stop in Central America (rain on ≈ 1 day in 4). Day 54 is the spare; or move a night to Monteverde | The forecast from Day 51 | [La Fortuna](guides/la-fortuna.md) |
 | Day 55 | **The jeep-boat-jeep doesn't fill** | It runs with 4 (or you pay the gap): Interbus's road van instead | The day before | [La Fortuna](guides/la-fortuna.md) |
 | Day 57 | **Monteverde → Liberia by the morning bus** | The 15:00 Transmonteverde to La Irma leaves a free morning but reaches Liberia ≈ 17:45–18:30; the 07:45 via Lagartos is there by ≈ 10:30–11:00 | The day before | [Monteverde](guides/monteverde.md) |
@@ -52,45 +52,45 @@ Each was in a draft of this route and came out, or is a side trip you can still 
 
 | Stop | Status | Why | Guide |
 |---|---|---|---|
-| **Valparaíso** | Cut 14 Dec | User: "we can potentially cut Valparaíso". It works as a day trip from Santiago (Pullman, 1 h 40, ≈ CLP 5,770–6,800 each way) | [Valparaíso](guides/valparaiso.md) |
-| **Cajón del Maipo** (El Morado) | Dropped 14 Dec | El Morado has been closed since early December (CONAF), and no permits for your dates are on sale. The Doble Cascada walk, by Metro and bus 72, stays in the Santiago plan | [Cajón del Maipo](guides/cajon-del-maipo.md) |
-| **Altos de Lircay** | Optional side trip | User: "this seems too local". Its nights went to Puerto Varas. It still fits as a 3-night detour by train to Talca and a rural bus | [Altos de Lircay](guides/altos-de-lircay.md) |
-| **La Serena + Elqui** | Swapped for the lakes, 14 Dec | User: "save some beach days since ill be back from hawaii" | [La Serena + Elqui](guides/la-serena-elqui.md) |
+| **Valparaíso** | Cut 14 Dec | User: "we can potentially cut Valparaíso". It works as a day trip from Santiago (Pullman, 1 h 40, ≈ CLP 5,770–6,800 each way) | [Valparaíso](guides/alternatives/valparaiso.md) |
+| **Cajón del Maipo** (El Morado) | Dropped 14 Dec | El Morado has been closed since early December (CONAF), and no permits for your dates are on sale. The Doble Cascada walk, by Metro and bus 72, stays in the Santiago plan | [Cajón del Maipo](guides/alternatives/cajon-del-maipo.md) |
+| **Altos de Lircay** | Optional side trip | User: "this seems too local". Its nights went to Puerto Varas. It still fits as a 3-night detour by train to Talca and a rural bus | [Altos de Lircay](guides/alternatives/altos-de-lircay.md) |
+| **La Serena + Elqui** | Swapped for the lakes, 14 Dec | User: "save some beach days since ill be back from hawaii" | [La Serena + Elqui](guides/alternatives/la-serena-elqui.md) |
 | **Nevados de Chillán** | Not chosen (no guide) | The volcano has been at alert level 3, with a minor eruption, since late Oct 2026. It dropped out when Patagonia (first the Carretera Austral, now Torres del Paine) was chosen | — |
-| **Carretera Austral** (Villa Cerro Castillo, Puerto Río Tranquilo, Coyhaique) | Dropped 14 Dec | User: "make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene". On the trip dates Villa Cerro Castillo had one hostel dorm and Río Tranquilo none, and the Day 10 van from Balmaceda books only by WhatsApp. Its 7 nights went to Torres del Paine (6) and San Pedro (+1) | [Carretera Austral](guides/carretera-austral.md) |
-| **El Valle de Antón** | Dropped 14 Dec | Its main hikes (La India Dormida, Piedra Pintada, Chorro de los Enamorados) have been closed since the earthquake of 9 Oct 2026. Its 2 nights went to Panama City. Cerro Gaital is still open | [El Valle de Antón](guides/el-valle-de-anton.md) |
-| **Potosí** | Cut 14 Dec | Lonely Planet gives it "a day or two", and its draws are the Cerro Rico mine tour, the mint and churches; the outdoor time is better spent in Sucre (the Maragua trek). Its 2 nights went to Sucre, now Day 24 → 30. The Day 24 buses from Uyuni stop there for ≈ 2 h (lunch and the plaza; the mint's 14:30 English tour with the 16:45 bus on is the option) | [Potosí](guides/potosi.md) |
-| **Huacachina + Paracas** (option C) | Optional | See the table above: +3 days, and the coast's El Niño risk this year | [Huacachina + Paracas](guides/huacachina-paracas.md) |
+| **Carretera Austral** (Villa Cerro Castillo, Puerto Río Tranquilo, Coyhaique) | Dropped 14 Dec | User: "make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene". On the trip dates Villa Cerro Castillo had one hostel dorm and Río Tranquilo none, and the Day 10 van from Balmaceda books only by WhatsApp. Its 7 nights went to Torres del Paine (6) and San Pedro (+1) | [Carretera Austral](guides/alternatives/carretera-austral.md) |
+| **El Valle de Antón** | Dropped 14 Dec | Its main hikes (La India Dormida, Piedra Pintada, Chorro de los Enamorados) have been closed since the earthquake of 9 Oct 2026. Its 2 nights went to Panama City. Cerro Gaital is still open | [El Valle de Antón](guides/alternatives/el-valle-de-anton.md) |
+| **Potosí** | Cut 14 Dec | Lonely Planet gives it "a day or two", and its draws are the Cerro Rico mine tour, the mint and churches; the outdoor time is better spent in Sucre (the Maragua trek). Its 2 nights went to Sucre, now Day 24 → 30. The Day 24 buses from Uyuni stop there for ≈ 2 h (lunch and the plaza; the mint's 14:30 English tour with the 16:45 bus on is the option) | [Potosí](guides/alternatives/potosi.md) |
+| **Huacachina + Paracas** (option C) | Optional | See the table above: +3 days, and the coast's El Niño risk this year | [Huacachina + Paracas](guides/alternatives/huacachina-paracas.md) |
 
 ## Honduras (optional, not in the plan)
 
 Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be long buses on Level 3 roads ("Reconsider travel"), and Copán (by the Guatemalan border) is far off the route. The guides were written for an older route, so their days don't match this plan:
-- [Copán Ruinas](guides/copan-ruinas.md): the Maya site, the Sculpture Museum and the macaws; Iguana Azul, ≈ $23.60 for 2 nights with tax.
-- [Lago de Yojoa](guides/lago-de-yojoa.md): Pulhapanzak waterfall, the PANACAM trails, beer brewed where you sleep; D&D, $19.98 for 2 nights.
-- [Utila](guides/utila.md): the Bay Islands; MAZAPAN, $51 for 3 nights.
+- [Copán Ruinas](guides/alternatives/copan-ruinas.md): the Maya site, the Sculpture Museum and the macaws; Iguana Azul, ≈ $23.60 for 2 nights with tax.
+- [Lago de Yojoa](guides/alternatives/lago-de-yojoa.md): Pulhapanzak waterfall, the PANACAM trails, beer brewed where you sleep; D&D, $19.98 for 2 nights.
+- [Utila](guides/alternatives/utila.md): the Bay Islands; MAZAPAN, $51 for 3 nights.
 
 ## Dropped stops (their guides are kept)
 
-**Dropped with the mid-January start** (10 Dec 2026): **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/acatenango.md), [Lake Atitlán](guides/lake-atitlan.md), and the M extras [Xela + the trek](guides/xela-atitlan-trek.md) and Semuc Champey (no guide).
+**Dropped with the mid-January start** (10 Dec 2026): **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/alternatives/acatenango.md), [Lake Atitlán](guides/alternatives/lake-atitlan.md), and the M extras [Xela + the trek](guides/alternatives/xela-atitlan-trek.md) and Semuc Champey (no guide).
 
-**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/san-blas.md), which only tours reach.
+**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/alternatives/san-blas.md), which only tours reach.
 
 **Dropped when the mainstream route (M) was chosen** (8 Dec 2026: remote villages and off-trail stops):
-- **Argentina:** [Uspallata + Aconcagua](guides/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/potrerillos.md), [Mendoza](guides/mendoza.md), [Cafayate](guides/cafayate.md), [Salta](guides/salta.md) and the [Quebrada de Humahuaca](guides/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
-- **Costa Rica:** [San Gerardo de Rivas and Chirripó](guides/san-gerardo-de-rivas.md) and [San Gerardo de Dota](guides/san-gerardo-de-dota.md).
-- **Nicaragua:** [Miraflor](guides/miraflor.md) and [Estelí](guides/esteli.md) with [Somoto Canyon](guides/somoto.md).
+- **Argentina:** [Uspallata + Aconcagua](guides/alternatives/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/alternatives/potrerillos.md), [Mendoza](guides/alternatives/mendoza.md), [Cafayate](guides/alternatives/cafayate.md), [Salta](guides/alternatives/salta.md) and the [Quebrada de Humahuaca](guides/alternatives/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
+- **Costa Rica:** [San Gerardo de Rivas and Chirripó](guides/alternatives/san-gerardo-de-rivas.md) and [San Gerardo de Dota](guides/alternatives/san-gerardo-de-dota.md).
+- **Nicaragua:** [Miraflor](guides/alternatives/miraflor.md) and [Estelí](guides/alternatives/esteli.md) with [Somoto Canyon](guides/alternatives/somoto.md).
 
 **Dropped when the mountain route was chosen:**
-- **The east:** [Foz do Iguaçu](guides/foz-do-iguacu.md), [Asunción](guides/asuncion.md), [Montevideo](guides/montevideo.md), [Colonia](guides/colonia.md) and [Córdoba + Los Gigantes](guides/cordoba.md): hot and humid, with El Niño floods forecast. Iguazú came up again on 14 Dec as the one Gringo Trail "must-stop" not yet visited; it's an out-and-back flight from Santiago (≈ $300), so it stays out.
-- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/uvita.md) and [San Juan del Sur](guides/san-juan-del-sur.md).
-- [Olmué / La Campana](guides/olmue-la-campana.md): the Darwin summit needs 2 people with passes.
+- **The east:** [Foz do Iguaçu](guides/alternatives/foz-do-iguacu.md), [Asunción](guides/alternatives/asuncion.md), [Montevideo](guides/alternatives/montevideo.md), [Colonia](guides/alternatives/colonia.md) and [Córdoba + Los Gigantes](guides/alternatives/cordoba.md): hot and humid, with El Niño floods forecast. Iguazú came up again on 14 Dec as the one Gringo Trail "must-stop" not yet visited; it's an out-and-back flight from Santiago (≈ $300), so it stays out.
+- **Costa Rica's lowlands and Nicaragua's beach:** [Uvita](guides/alternatives/uvita.md) and [San Juan del Sur](guides/alternatives/san-juan-del-sur.md).
+- [Olmué / La Campana](guides/alternatives/olmue-la-campana.md): the Darwin summit needs 2 people with passes.
 
 **Dropped earlier:**
-- The Rio–São Paulo corridor: [Teresópolis](guides/teresopolis.md), [Rio de Janeiro](guides/rio-de-janeiro.md), [Ilha Grande](guides/ilha-grande.md), [Paraty](guides/paraty.md), [São Paulo](guides/sao-paulo.md) (when the trip switched to a Santiago entry).
-- The south Brazil and Uruguay coast: [Curitiba](guides/curitiba.md), [Florianópolis](guides/florianopolis.md), [Porto Alegre](guides/porto-alegre.md), [Punta del Diablo](guides/punta-del-diablo.md), [Cabo Polonio](guides/cabo-polonio.md) (the holiday-lodging rule: holidays go where beds are easy).
-- [Encarnación](guides/encarnacion.md).
+- The Rio–São Paulo corridor: [Teresópolis](guides/alternatives/teresopolis.md), [Rio de Janeiro](guides/alternatives/rio-de-janeiro.md), [Ilha Grande](guides/alternatives/ilha-grande.md), [Paraty](guides/alternatives/paraty.md), [São Paulo](guides/alternatives/sao-paulo.md) (when the trip switched to a Santiago entry).
+- The south Brazil and Uruguay coast: [Curitiba](guides/alternatives/curitiba.md), [Florianópolis](guides/alternatives/florianopolis.md), [Porto Alegre](guides/alternatives/porto-alegre.md), [Punta del Diablo](guides/alternatives/punta-del-diablo.md), [Cabo Polonio](guides/alternatives/cabo-polonio.md) (the holiday-lodging rule: holidays go where beds are easy).
+- [Encarnación](guides/alternatives/encarnacion.md).
 
-The dropped stops' day numbers are from the routes they were written for. How each route was chosen and dropped: [route-v7-options.md](route-v7-options.md), [route-v7.md](route-v7.md), [route-v7-chile-first.md](route-v7-chile-first.md), [route-v5-brainstorm.md](route-v5-brainstorm.md); the older versions of this page are in git history.
+The dropped stops' day numbers are from the routes they were written for. Region notes for the countries that left the route: [Argentina](guides/alternatives/argentina.md), [Brazil](guides/alternatives/brazil.md), [Paraguay + Uruguay](guides/alternatives/paraguay-uruguay.md); the earlier routes' [flight home](guides/alternatives/flight-home.md). How each route was chosen and dropped: [route-v7-options.md](history/route-v7-options.md), [route-v7.md](history/route-v7.md), [route-v7-chile-first.md](history/route-v7-chile-first.md), [route-v5-brainstorm.md](history/route-v5-brainstorm.md); the older versions of this page are in git history.
 
 ## Re-check before each stop
 

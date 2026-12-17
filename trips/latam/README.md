@@ -12,7 +12,7 @@
 - 🚌 Tracopa to **San José** (Day 51 → 52) → **La Fortuna** (Day 52 → 55) → jeep-boat-jeep to **Monteverde** (Day 55 → 57) → **Liberia** and Rincón de la Vieja (Day 57 → 59).
 - 🛂 Peñas Blancas into Nicaragua → **Ometepe** (Day 59 → 63) → **Granada** (Day 63 → 66) → **León**, Cerro Negro and El Hoyo (Day 66 → 70) → a night by Managua airport → ✈ home on Day 71 at 06:00.
 
-**[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](route-v7-options.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [weather study](weather.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/).
+**[Day-by-day itinerary](itinerary.md)** (the index, with the book-first list) · [why this route](start-mid-january.md) · [alternatives and fallbacks](alternatives.md) · [budget forecast](budget-forecast.md) · [weather study](weather.md) · [route map](latam-route-draft.svg) · one guide per stop in [`guides/`](guides/). Guides for optional and dropped stops are in [`guides/alternatives/`](guides/alternatives/), and the write-ups of earlier routes in [`history/`](history/).
 
 This page will become the trip's single source of truth, like [Europe 2026](../europe-2026/README.md): a route table, links to one guide per place in `guides/`, how the trip was planned, and the lessons.
 
@@ -52,9 +52,9 @@ From [blog.buyuchen.org](https://blog.buyuchen.org) plus trips the blog doesn't 
 
 - **South America first, decided 14 Dec 2026.** The award flights decided it: 30k into Santiago and 25k home from Managua, both on Alaska and changeable for free. The start also moved a week earlier, which buys the Lake District and Patagonia (first the Carretera Austral, then Torres del Paine for its transit and hostels). They replace La Serena + Elqui (user: "save some beach days since ill be back from hawaii") and the Cajón del Maipo (El Morado closed). The cost: the Andes in their wettest weeks, Costa Rica in US spring break, León at the start of Semana Santa ([start-mid-january.md](start-mid-january.md)).
 - **Mid-January start, decided 10 Dec 2026; its order was superseded on 14 Dec.** The trip moved to mid-January, after the Big Island. Three orders of M's stops were scored on 10 years of daily weather, festivals, fares and award space ([start-mid-january.md](start-mid-january.md)). Central America first wins: its dry season, no clash with Puno's Candelaria or Bolivia's Carnaval, a gradual climb in altitude, and Chile in March after its holidays. Guatemala came out as a revisit (Antigua twice; Atitlán repeats Ometepe and Titicaca), which also leaves a week at home before China.
-- **Mainstream route (M), decided 8 Dec 2026.** The user asked for the route backpackers actually take, without remote side villages. M keeps only towns that Lonely Planet's itineraries, 33 travel blogs plus 185 Reddit threads, and Hostelworld's hostel counts all treat as hubs. It flies north on Day 10 and puts the Andes in December and Central America in its January–February dry season. Every bed and leg was checked live. [route-v7-options.md](route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live) has the comparison with the mountain route (D) and an overland version (OM).
+- **Mainstream route (M), decided 8 Dec 2026.** The user asked for the route backpackers actually take, without remote side villages. M keeps only towns that Lonely Planet's itineraries, 33 travel blogs plus 185 Reddit threads, and Hostelworld's hostel counts all treat as hubs. It flies north on Day 10 and puts the Andes in December and Central America in its January–February dry season. Every bed and leg was checked live. [route-v7-options.md](history/route-v7-options.md#the-mainstream-route-m-hubs-only-checked-live) has the comparison with the mountain route (D) and an overland version (OM).
 - **Mountain route, decided 7 Dec 2026, superseded.** Option 2's crossing of the Andes (Uspallata, Christmas above Potrerillos, Cafayate, Salta, the Quebrada villages), then Central America's highlands (Chirripó, Dota, Miraflor, Xela). It came home on Day 88. Its guides are kept as alternatives.
-- **Earlier drafts (Nov–Dec 2026), superseded:** [route-v7.md](route-v7.md) (the switch to a Santiago entry, with a Torres del Paine start), [route-v7-chile-first.md](route-v7-chile-first.md) (the first Chile-first options) and [route-v5-brainstorm.md](route-v5-brainstorm.md), which records how v4 (full Brazil, incl. the north-east and Bahia) became v5, section by section:
+- **Earlier drafts (Nov–Dec 2026), superseded:** [route-v7.md](history/route-v7.md) (the switch to a Santiago entry, with a Torres del Paine start), [route-v7-chile-first.md](history/route-v7-chile-first.md) (the first Chile-first options) and [route-v5-brainstorm.md](history/route-v5-brainstorm.md), which records how v4 (full Brazil, incl. the north-east and Bahia) became v5, section by section:
   - the route models and weather data;
   - South America first vs Central America first;
   - Rio vs Santiago entry;
@@ -81,12 +81,12 @@ The v4 write-up is in git history. Models: [`tools/route-optimizer/archive/`](..
 
 ## To research
 
-- [x] Countries and the overall direction of the route: the [mountain route](route-v7-options.md) (earlier: v5 [brainstorm](route-v5-brainstorm.md), [v7](route-v7.md))
+- [x] Countries and the overall direction of the route: [South America first](start-mid-january.md) (earlier routes: [the options and route M](history/route-v7-options.md), v5 [brainstorm](history/route-v5-brainstorm.md), [v7](history/route-v7.md))
 - [x] Seasons and weather by region and month (10-year normals, corrected with station data for the Andes)
 - [x] Entry rules: yellow fever (Bolivia, Panama, Costa Rica), onward tickets and proof of funds (Panama, Costa Rica), Nicaragua's advance registration. See the [book-first list](itinerary.md#book-these-first-they-sell-out-or-need-you)
 - [x] Budget per day by country, and the cash/ATM/card situation: [budget-forecast.md](budget-forecast.md)
 - [x] Transport backbone: every leg priced and linked in the [guides](guides/); Puerto Natales airport flies only Friday–Sunday in January, so the Day 11 flight goes there nonstop and the Day 16 one leaves from Punta Arenas (2 h 30 by bus)
 - [ ] Safety by city and route, including night buses (Guatemala and Nicaragua are in their guides)
 - [ ] Health: vaccinations, altitude, water
-- [x] Hiking: adventure hubs and treks on the route ([brainstorm §10](route-v5-brainstorm.md), the guides)
+- [x] Hiking: adventure hubs and treks on the route ([brainstorm §10](history/route-v5-brainstorm.md), the guides)
 - [ ] Gear changes compared with the [Europe packing list](../../research/packing-list.md)

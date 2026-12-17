@@ -2,7 +2,7 @@
 
 <sub>Built Dec 2026 from 10 summers of data (2016–25) and the Dec 2026 seasonal outlooks. Re-run the tools before a big change.</sub>
 
-Part of the [LatAm itinerary](itinerary.md). The question: does the [mountain route](route-v7-options.md) put each region in its best weeks, or would a different order, or different stops, give clearer summit mornings, fewer rain days, cooler days and fewer closed roads?
+Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [mountain route](history/route-v7-options.md) and re-run for the current plan in section 0: does the route put each region in its best weeks, or would a different order, or different stops, give clearer summit mornings, fewer rain days, cooler days and fewer closed roads?
 
 ## 0. The current plan (South America first, 14 Dec), on its own days
 
