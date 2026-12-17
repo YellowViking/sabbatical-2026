@@ -46,7 +46,7 @@ Each file holds one `## ` section per site or task (endpoint, payload, parsing, 
 | [`recipes/ground-latam.md`](recipes/ground-latam.md) | Plataforma10 · Flecha Bus timetables + fares · COT buses · Colonia Express ferries · Brazil buses: Guanabara / Rápido Federal · Ilha Grande crossings |
 | [`recipes/activities.md`](recipes/activities.md) | AllTrails trails in a park/area · Free walking tours · G Adventures tours + sale prices · FareHarbor tours · Viator · US national parks: alerts, closures, hours, trail notes · Tides · Weather normals · Libby ebooks |
 | [`recipes/money.md`](recipes/money.md) | Chase statement CSV · Chase Offers · Agoda past bookings · Hostelworld bookings · Google Shopping product panel |
-| [`recipes/browser.md`](recipes/browser.md) | Agent Chrome on the Mac and the Windows PC · sign-ins · parallel runs (`par.sh`, `pwlock.sh`) · one tab per site · Bot shields (Kasada, Akamai) |
+| [`recipes/browser.md`](recipes/browser.md) | Agent Chrome on the Mac and the Windows PC · sign-ins · parallel runs (`par.sh`, `pwlock.sh`) · scheduled jobs on the laptop · one tab per site · Bot shields (Kasada, Akamai) |
 
 ### Guardrails
 
