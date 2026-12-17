@@ -201,7 +201,8 @@ def collisions(pairs):
 
 def day_row(n, tags, rest, date, events, wd=False):
     """a day-table row for trip day n on `date`: holiday tags recomputed; a "(Fri)" label, if the row had one, too"""
-    keep = [x.strip() for x in tags.split(' · ') if x.strip() and not TAG_DROP.match(x.strip())]
+    labels = {e['label'] for e in events}        # every event tag is dropped and added back, so a second run changes nothing
+    keep = [x.strip() for x in tags.split(' · ') if x.strip() and not TAG_DROP.match(x.strip()) and x.strip() not in labels]
     ev = [e['label'] for e in events if e['date'] == date.isoformat()]
     return f"| **Day {n}**{' (' + WD[date.weekday()] + ')' if wd else ''}{''.join(' · ' + x for x in keep + ev)} |{rest}"
 
