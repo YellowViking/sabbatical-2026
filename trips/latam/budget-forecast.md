@@ -36,8 +36,8 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 **Flights on points (Alaska), neither booked:**
 - **In:** Seattle → Dallas → Santiago, AA2370 + AA945, leaving on Day 0 and landing at 08:35 on Day 1: **30,000 miles + $25.60**.
-- **Home:** Managua → Miami → New York → Seattle, AA1318 at 06:00 on Day 71, in Seattle at 22:00: **25,000 miles + $94.42**, 6 seats on 14 Dec. Fallback: LifeMiles 25,000 + $60.49 on United.
-- Both are Alaska awards, so both can be changed for free. The taxes ($120.02) are in transport; the airport night is in living (Nicaragua).
+- **Home (open since 17 Dec; the options are in the itinerary's [Open decisions](itinerary.md#open-decisions)):** the 25,000-mile Alaska seat on AA1318 → Miami → New York → Seattle 22:00 is gone (50,000 + $94.42 now). Lead: **LifeMiles 25,000 + $60.49** (+ a $25 fee) on United via Houston, in Seattle at 19:20 on Day 71. Alaska still sells **25,000 + $100.02** with a night in a US airport (Seattle on the morning of Day 72).
+- An Alaska award can be changed for free; a LifeMiles ticket costs $150 to change. The taxes in transport ($120.02) assume $94.42 home; the options cost $85.49 (LifeMiles with its fee) to $100.02; the airport night is in living (Nicaragua).
 
 ## (b) Living cost by country (picks, Day 1 → 71)
 
@@ -64,7 +64,7 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
   - BoA Sucre → Cochabamba → La Paz, Day 30: ≈ $86–121 (online agencies to BoA's own site). The overnight bus on Day 29, $27–32, saves ≈ $60.
   - Arequipa → Lima, Day 44: Sky 06:50, $38 + ≈ $16 for a cabin bag; or LATAM 08:00, $109.11 Light.
   - Lima → Panama City, Copa CM760, Day 44: $256, cabin bag included. Two separate tickets.
-  - Award taxes home: $94.42.
+  - Award taxes home: $94.42 budgeted ($85.49–100.02, by the option picked).
 - **Chile, ≈ $0.11k:**
   - Santiago airport → Santa Isabel by the Centropuerto bus + Metro, CLP 2,500 ≈ $2.42.
   - Turbus Santiago → Pucón, $45.31. (Flying to Temuco + the van: ≈ $92–117.)
