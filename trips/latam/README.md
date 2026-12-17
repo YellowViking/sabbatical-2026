@@ -65,7 +65,7 @@ From [blog.buyuchen.org](https://blog.buyuchen.org) plus trips the blog doesn't 
   - how other travellers route it;
   - the leg-by-leg transport table and the award flights.
 
-The v4 write-up is in git history. Models: [`tools/route-optimizer/`](../../tools/route-optimizer/) (`brainstorm_v5.py`, `brainstorm_v7.py`).
+The v4 write-up is in git history. Models: [`tools/route-optimizer/archive/`](../../tools/route-optimizer/archive/) (`brainstorm_v5.py`, `brainstorm_v7.py`).
 
 ## What carries over from Europe 2026
 

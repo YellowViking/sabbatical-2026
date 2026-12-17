@@ -39,7 +39,7 @@ Part of the [LatAm itinerary](itinerary.md). v5's reasoning is in [route-v5-brai
 - Santiago is dry all summer, so it can go anywhere. Torres del Paine is as wet in every month, so timing can't fix the weather there; what December does fix is **crowds and space**. Chile's holiday peak is January–February, and when checked the W still had pitches for the second week (Chileno was full on Days 2–14).
 - The Andes (Atacama, Uyuni, Bolivia) stay where v5 had them, in January, ahead of the February rain peak; Central America stays in February, its driest month.
 
-**The route model** (`tools/route-optimizer/brainstorm_v7.py`, window Day 1 → 93 with a 12-day buffer; score = value of new places − expected wet days − peak-season days − distance):
+**The route model** (`tools/route-optimizer/archive/brainstorm_v7.py`, window Day 1 → 93 with a 12-day buffer; score = value of new places − expected wet days − peak-season days − distance):
 
 | Santiago-entry variant | Score | Notes |
 |---|---:|---|

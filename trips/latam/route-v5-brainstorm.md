@@ -6,7 +6,7 @@ Superseded: the route was decided on the mountain route, see [route-v7-options.m
 
 v5 cuts Brazil to the **Rio–São Paulo corridor**. The trip then heads south and west, up into the Andes, and finishes in Central America. Brazil's north-east and Bahia move to a separate Sep–Nov trip, when they're dry and uncrowded and the Pantanal, Bonito and Lençóis Maranhenses are also in season. v4 (the full Brazil plan) stays on branch `latam-route-v4`.
 
-Model: [`tools/route-optimizer/brainstorm_v5.py`](../../tools/route-optimizer/brainstorm_v5.py). It uses typical (consensus) days only and keeps a 14-day floating buffer. It scores:
+Model: [`tools/route-optimizer/archive/brainstorm_v5.py`](../../tools/route-optimizer/archive/brainstorm_v5.py). It uses typical (consensus) days only and keeps a 14-day floating buffer. It scores:
 - the value of each new country;
 - expected wet days, from 10-year normals (Open-Meteo 2016–25);
 - crowd and price peaks: Brazil's school holidays and Carnival (Days 11–63), Uruguay's high season (Days 15–68), and Central America's Christmas–New Year (Days 11–27);

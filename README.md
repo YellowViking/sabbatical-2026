@@ -7,6 +7,7 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 | Trip | Dates | Countries | Status |
 |---|---|---|---|
 | [**Europe 2026**](trips/europe-2026/README.md) · [budget forecast](trips/europe-2026/budget-forecast.md) · [actual spend](trips/europe-2026/budget-actual.md): Scandinavia → Baltics → Central Europe → Slovenia/Croatia → Italy → Sicily | 24 Aug – 20 Nov 2026 (89 days, one Schengen stint) | Denmark, Sweden, Norway, Finland, Estonia, Latvia, Lithuania, Poland, Czechia, Austria, Croatia, Slovenia, Italy | ✅ Done |
+| [**Big Island, Hawaiʻi**](trips/big-island-2026/README.md) ([中文](trips/big-island-2026/README.zh.md)): Christmas and New Year, a week in Puna then a week in South Kona, by rental car | 23 Dec 2026 – 6 Jan 2027 (2 weeks) | United States (Hawaiʻi) | 🧳 Next: flights, car, both beds and the manta snorkel booked |
 | [**Latin America**](trips/latam/README.md) · [itinerary](trips/latam/itinerary.md) · [budget forecast](trips/latam/budget-forecast.md): Santiago → the Andes → north-west Argentina → Atacama → Bolivia → Titicaca → Colca → ✈ Panama → Costa Rica → Nicaragua → Guatemala | December → mid-March (Day 1 → 88, trip days only) | Chile, Argentina, Bolivia, Peru, Panama, Costa Rica, Nicaragua, Guatemala | 🧭 Route decided; only the flight in is booked |
 
 [![Europe 2026 route map](trips/europe-2026/europe-route.svg)](trips/europe-2026/README.md)
@@ -52,7 +53,8 @@ In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, D
 
 | Path | What it does |
 |---|---|
-| [`AGENTS.md`](AGENTS.md) | Rules for the AI agents doing the planning: **API first** (replay each site's own requests instead of clicking), a table of working recipes (Google Flights, airline award searches, Booking/Agoda/Hostelworld prices and reviews, rail operators across Europe, ferries, buses, Google Maps), throttling guardrails, and the traveller's preferences |
+| [`AGENTS.md`](AGENTS.md) | Rules for the AI agents doing the planning: **API first** (replay each site's own requests instead of clicking), the index of recipes, throttling guardrails, browser rules, and the traveller's preferences |
+| [`recipes/`](recipes/) | The working recipes, one file per topic and read on demand: Google Flights, airline award searches, Booking/Agoda/Hostelworld prices and reviews, properties' own booking engines, rail operators across Europe, buses and ferries, Google Maps lists and directions, hikes and tours |
 | [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | How trip files and guides are laid out and kept up to date |
 | [`skills/google-maps-saved-places`](skills/google-maps-saved-places/) | Bulk-save places to Google Maps lists, with visible notes, through Maps' own web endpoints |
 | [`skills/google-maps-labels`](skills/google-maps-labels/) | Add personal labels to map pins that have no business listing (apartments, private rooms) |
@@ -60,8 +62,8 @@ In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, D
 | [`skills/google-sheets-edit`](skills/google-sheets-edit/) | Read and write a Google Sheet from a signed-in browser, with no OAuth setup |
 | [`skills/card-expense-sync`](skills/card-expense-sync/) | Pull card transactions, sort them into food, lodging, transport and other, and spread hotel costs per night. Personal data stays outside the repo |
 | [`tools/route-optimizer`](tools/route-optimizer/opt.py) | Tries every order of a trip's regions and picks the one with the fewest expected wet days (Open-Meteo 10-year normals) and the least flying, inside the date window |
-| [`tools/route-map`](tools/route-map/make_map.py) | Draws a trip's route map as an SVG (stops numbered, legs coloured by mode, light and dark mode, optional zoomed inset) from Natural Earth outlines |
-| [`or-cost-monitor/`](or-cost-monitor/) | A VS Code extension showing real-time OpenRouter API spend |
+| [`tools/route-map`](tools/route-map/) | `make_map.py` draws a trip's route map as an SVG (stops numbered, legs coloured by mode, light and dark mode, optional zoomed inset) from Natural Earth outlines; `stop_map.py` and `day_routes_map.py` draw a guide's numbered stop map and its day-by-day driving loops on a Google Maps base |
+| [`tools/latam`](tools/latam/) | `reschedule.py` keeps a plan written in trip days ("Day 41") in step with one schedule file: it renumbers the days and moves every booking-link date when a stay changes. `weather_study.py` and `weather_route_score.py` build per-day climate for every stop and score route orders on it |
 
 ## How a trip is planned
 

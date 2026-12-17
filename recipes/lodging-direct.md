@@ -1,0 +1,27 @@
+# Recipes: lodging: properties' own booking engines, and camping
+
+Site-by-site recipes for [AGENTS.md](../AGENTS.md)'s **API first** rule: endpoint, payload, parsing, gotchas and the tool that runs it. Paths that start with `tpl/` are under `~/.local/share/cdp-tools/` (a private repo). Add a recipe as a new `## ` section, list it in the AGENTS.md index, and commit on `main`.
+
+## Cloudbeds booking engines (hostel own-site prices, e.g. Pineapple Park Kona `oeWeBJ`)
+
+The hosted page `hotels.cloudbeds.com/en/reservation/<code>` posts `POST /booking/rooms` (form `checkin`, `checkout`, `currency_code=USD`, `widget_property=<numeric id>`, `lang`) → `room_types[].{rate_basic (stay total, before tax), rate_min, rate_max, max_guests, is_private}`. curl gets a non-JSON answer, so fetch from the page. Tool: `~/.local/share/cdp-tools/tpl/cloudbeds-rooms.mjs` (`J='[[code,ci,co],…]'`; it reads `widget_property` from the page's first call). Sites with the "Immersive" widget (`booking-engine/latest/loader.js`, e.g. Howzit Hilo) don't show the code in the HTML; not solved yet (9 Dec 2026)
+
+## Mews booking engines (hotel/hostel own-site prices, e.g. Ostello Bello)
+
+The Google Maps seller link (`cheapestLink`) for the property's own site is `api.mews.com/distributor/<id>?mewsStart=…&mewsEnd=…&mewsAdultCount=1`. Loading it fires `POST api.mews.com/api/bookingEngine/v1/services/getPricing` (plus `resourceCategories/getAll` for names). The 1-person total per category and rate group is `categoryPrices[].occupancyPrices[].rateGroupPrices[].minPrice.totalAmount.grossValue` (VAT incl., city tax excl.). Tool: `~/.local/share/cdp-tools/tpl/mews-prices.mjs` (`URL=…`). The Maps seller label can show the wrong chain member ("Ostello Bello Firenze" for Napoli), so check the enterprise name on the page
+
+## Frontdesk Master booking engines (own-site prices of many Chilean hostels, e.g. Hostal Forestal, Merced 88)
+
+The hostel's "Reservar" link is `new-booking.frontdeskmaster.com/?hostelId=<token>` (on Merced 88 the token sits in a hidden form field). `curl` works, no browser: `GET https://api-bookingengine.frontdeskmaster.com/HSOPService.svc/bookingengine/pricing?startDate=YYYY-MM-DD&endDate=YYYY-MM-DD&hostelId=<url-encoded token>` (endDate = the **last night**, not check-out) → `[{RoomUseId, Rates:[{RateName, Prices:[{Date, Price}]}]}]` per night in CLP; `…/roomuses?language=EN&hostelId=` → room names (`RoomClass` 1 = mixed dorm, 3 = female dorm); `…/availability?…` → beds free per night; `…/exchange?from=USD&to=CLP` → the engine's rate. Rate names tell you the terms: "NRF" non-refundable, "Standard"/"Flexible" refundable, "19% … Chile" the VAT-inclusive rate for residents. 7 Dec 2026: Forestal's own NRF dorm rate with breakfast was $48.71 for 3 nights against $60 on Booking
+
+## MEININGER own-site rates
+
+Deep link `book.meininger-hotels.com/deep-links?step=stay&hotel=<CODE>&lang=en&arrival=YYYY-MM-DD&departure=YYYY-MM-DD&adults=1`; hotel codes are in the homepage links (Rome Termini = `ROM-VP`). The page shows a per-night "from" calendar. Then click the last `SELECT` → guests (`CONFIRM`; optional "Do you have a code?") → rooms. The **SHARED** tab lists dorm beds "€X incl. VAT / €Y incl. city tax". Tool: `~/.local/share/cdp-tools/tpl/meininger-rates.mjs`. On 6 Nov 2026 it beat Hostelworld by €4.50; Gemini's `FRIEND5`/`EARLYBIRDS15` were rejected
+
+## Torres del Paine campsites + refugios (W / O trek, per night)
+
+**Las Torres** (Central, Chileno, Cuernos, Francés, Serón): load `book.lastorres.com/Booking/Night/?f_inicio=YYYY-MM-DD&f_fin=YYYY-MM-DD&idioma=EN` in a tab (pick USD), then call the page's own `NightIframe` per sector × night with `$.ajax`. **A plain curl gets a page that marks every option "Unavailable" (even March), so curl results are false.** Foreign-rate prices (Dec 2026): own-tent pitch $90, rented tent $220–290, bunk $230 + meals. **Vertice** (Paine Grande, Grey, Dickson, Perros): `POST api.booking.vertice.travel/api/v1/fns/availability`, sent from `booking.vertice.travel/circuitoW?seniorsNumber=1&childrenNumber=0&residents=false` with the page's Firebase ID token (sessionStorage) and a **fresh Turnstile token per call** (`turnstile.reset()`); one call = consecutive nights at one site. Own-tent pitch $11–13, bunk $46–66. Tools: `~/.local/share/cdp-tools/tpl/tdp-lt-avail.mjs`, `tdp-lt-price.mjs`, `tdp-vt-api2.mjs`. CONAF's free sites (Italiano, Torres, Paso) are closed for 2026-27; park pass CLP 48,500 at pasesparques.cl (buy online). The O circuit needs the BPSP safety-passport registration until 31 Mar 2027. 6 Dec 2026: mid-December wasn't sold out, but Chileno was full 11–23 Dec and Central/Paine Grande pitches were down to 1 on some nights
+
+## Hawaiʻi camping availability
+
+State parks + forest reserves: `POST https://hawaiirdr.usedirect.com/hawaiirdr/rdr/search/grid` (curl, ≤7 nights per call) and the camping.ehawaii.gov fragment `GET /camping/all,sites,0,100,1,<locId>,,,,YYYYMMDD,5,,,1,<ts>.html`. Hoʻokena (community-run): Peek `GET book.peek.com/services/api/availability-dates?activity-id=…`. HVNP backcountry: recreation.gov `GET /api/permititinerary/4675341/division/<id>/availability/month`; Nāmakanipaio/Kulanaokuaiki are first come, first served; Volcano House cabins `POST /booking/availability_calendar`. Hipcamp: `POST hipcamp.com/graphql/search`. Notes: `~/.local/share/cdp-tools/tpl/hi-camp/camp-notes.md`. Sleeping in a car is illegal on public land statewide 6 pm–6 am (HRS §291C-112)

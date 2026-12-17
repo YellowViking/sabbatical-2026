@@ -1,6 +1,6 @@
 # Agent instructions: travel-planning repo
 
-This repo holds trip logs, city guides and research for long, solo, budget, train-first trips, plus the automation that plans them. **It isn't a software app: the markdown is the product.** Read [`AGENTS.md`](../AGENTS.md) too, for the API-first browser rules, known booking/fare endpoints and traveller preferences.
+This repo holds trip logs, city guides and research for long, solo, budget, train-first trips, plus the automation that plans them. **It isn't a software app: the markdown is the product.** Read [`AGENTS.md`](../AGENTS.md) too, for the API-first browser rules, the index of site recipes in [`recipes/`](../recipes/) and the traveller's preferences.
 
 ## Layout
 
@@ -10,8 +10,11 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 | `trips/<trip>/README.md` | One trip: route table, how it was planned, lessons. A finished trip records **what happened**; a trip being planned records the current plan |
 | `trips/<trip>/guides/<place>.md` | One city or region guide per file (food, drinks, sights, hikes, getting around, where to sleep, money) |
 | [`research/`](../research/) | Reusable notes not tied to one place: packing, points, visas, long-stay bases, hiking routes |
+| [`recipes/`](../recipes/) | Site-by-site recipes (endpoint, payload, parsing, tool), one file per topic. `AGENTS.md` has the index; read only the file you need |
 | [`skills/`](../skills/) | Playwright/CDP how-tos and scripts (Maps lists, AI Mode research, Sheets, card expense sync) |
-| [`or-cost-monitor/`](../or-cost-monitor/) | Separate cost-monitoring tool |
+| [`tools/`](../tools/) | Trip tools: route optimiser, route and stop maps, and each trip's reschedule and weather scripts (`tools/<trip>/`) |
+
+`AGENTS.md`, `recipes/`, `skills/`, `tools/` and this file are shared by every trip branch: change them on `main` and merge `main` into the trip branch (`AGENTS.md` → Shared files change on `main`). The OpenRouter cost monitor that used to sit in this folder is its own repo, [or-cost-monitor](https://github.com/YellowViking/or-cost-monitor).
 
 ## Rules for trip files
 
@@ -36,6 +39,6 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 
 ## Live web research / booking automation
 
-Start from an API, not from clicks (see `AGENTS.md`). The default browser path is Playwright over CDP on `:9222` (`~/.local/share/cdp-tools/pw.mjs`). Use Google AI Mode (`skills/google-ai-mode-research/`) only for leads, and confirm facts on official sites.
+Start from an API, not from clicks (see `AGENTS.md`). The default browser path is Playwright over CDP (`~/.local/share/cdp-tools/pw.mjs`) in the separate agent Chrome, in background tabs (`AGENTS.md` → Browser automation). Use Google AI Mode (`skills/google-ai-mode-research/`) and Google Maps' Ask Maps (`recipes/google-maps.md`) only for leads, and confirm facts on official sites.
 - **Flights:** scan every practical gateway for both cash and award fares. Rank on onward cost and time, self-transfer risk, backtracking and season before live-confirming the finalist.
 - Follow the repo's Maps, AI Mode and Sheets skills before inventing a new browser workflow. Stop any booking flow before passenger or payment details unless the traveller says to go ahead.

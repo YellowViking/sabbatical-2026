@@ -51,3 +51,7 @@ memory/restaurant-previews/run.log
 # local-only
 pompeii-3d/
 .mcp.json
+
+# Python bytecode (tests under tools/)
+__pycache__/
+*.pyc
