@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Reschedule the LatAm v5 plan from trips/latam/schedule.json, in TRIP DAYS.
+"""Reschedule the LatAm plan from trips/latam/schedule.json, in TRIP DAYS.
 
 Since 27 Nov 2026 the guides, itinerary, alternatives and budget show no calendar dates for the plan: every plan day
-is a trip day, "Day 41" (Day 1 = `start` in schedule.json = arrival in Rio; Day 0 = the flight there). Ranges read
+is a trip day, "Day 41" (Day 1 = `trip_day_1` in schedule.json, the arrival day; Day 0 = the flight there). Ranges read
 "Day 41 → 45" (arrive → leave) or "Days 41–45". Only three kinds of real date stay in the text:
   * fixed-calendar facts (Christmas, Carnaval, holidays, festivals, a race, the full moon, spring breaks);
   * check dates ("✅ 27 Nov", "checked 26 Nov"), which lie outside the trip window;
@@ -18,14 +18,24 @@ Moving the trip:
   python3 tools/latam/reschedule.py --apply      # rewrite the files, update schedule.lock.json, redraw both maps
   python3 tools/latam/reschedule.py --to-relative [--apply]   # one-off: turn calendar dates in the text into trip days
 
-After a shift, re-check the lines it prints: weekday-only services and closures may now fall on other days.
+After a shift, re-check the lines it prints: weekday-only services and closures may now fall on other days, and when a
+stay gets shorter two of its old days land on one new day (the tool lists those rows; merge them by hand).
+
+How a day moves (tests: tools/latam/test_reschedule.py):
+  * a day inside a stay keeps its place in that stay (first night → first night);
+  * the end of a range that is the day a stay ends ("Day 38 → 40") follows that stay's new leaving day, so the
+    range grows or shrinks with the stay;
+  * in a guide's own file, the day its stay ends is "the day I leave" and stays with that stay, even when a
+    different stop follows it now (a stop inserted behind it, or the route reordered);
+  * a stay split in two for the same guide (a side trip put in the middle) carries its later days into the new
+    second stay, and two stays of one guide merged into one carry the second stay's days into the added nights.
 """
 import argparse, base64, datetime as dt, glob, json, os, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 LATAM = os.path.join(ROOT, 'trips', 'latam'); GUIDES = os.path.join(LATAM, 'guides')
 SCHED = os.path.join(LATAM, 'schedule.json'); LOCK = os.path.join(LATAM, 'schedule.lock.json')
-FILES = lambda: sorted(glob.glob(os.path.join(GUIDES, '*.md'))) + [os.path.join(LATAM, f) for f in ('itinerary.md', 'alternatives.md', 'budget-forecast.md')]
+FILES = lambda: sorted(glob.glob(os.path.join(GUIDES, '**', '*.md'), recursive=True)) + [os.path.join(LATAM, f) for f in ('itinerary.md', 'alternatives.md', 'budget-forecast.md')]
 MON = {'Jan': 1, 'Feb': 2, 'Mar': 3, 'Dec': 12}; MNAME = {v: k for k, v in MON.items()}
 WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 D = dt.date; TD = dt.timedelta
@@ -47,25 +57,88 @@ def compute(S):
         stays.append(dict(s, arr=d, dep=d + TD(days=s['nights']))); d += TD(days=s['nights'])
     return stays
 
-def mapper(old_stays, new_stays):
-    """old calendar date → new calendar date, following the stay each date belongs to"""
-    new_by = {s['id']: s for s in new_stays}
+def mapper(old_stays, new_stays, guide=None):
+    """old calendar date → new calendar date, following the stay each date belongs to.
+
+    m(d)      a day inside a stay keeps its place in that stay.
+    m.end(d)  d as the END of a range: when d is the day a stay ends, it follows that stay's new leaving day.
+    m.base(d) the plain mapping with no guide (what a range START uses: "Day 40 → 41" in the Arequipa guide is
+              about the next stop, so it follows that stop).
+    With `guide`, m is the mapping for that guide's own file: the day one of its stays ends means "the day I leave"
+    and stays with that stay, unless the guide's next stay starts that same day.
+    """
+    new_by = {s['id']: s for s in new_stays}; old_ids = {s['id'] for s in old_stays}
     start_old, end_old = old_stays[0]['arr'], old_stays[-1]['dep']
     start_new, end_new = new_stays[0]['arr'], new_stays[-1]['dep']
-    def m(d):
+    last_night = lambda n: n['arr'] + TD(days=max(n['nights'] - 1, 0))
+    def cont(n):
+        """later new stays of the same guide that did not exist before: the stay was split in two"""
+        i = new_stays.index(n)
+        return [t for t in new_stays[i + 1:] if t.get('guide') == n.get('guide') and t['id'] not in old_ids]
+    def inside(s, off):
+        """night `off` (0 = the arrival day) of old stay s, in the new plan"""
+        n = new_by[s['id']]
+        if off < n['nights']: return n['arr'] + TD(days=off)
+        off -= n['nights']; last = n
+        for c in cont(n):
+            if off < c['nights']: return c['arr'] + TD(days=off)
+            off -= c['nights']; last = c
+        return last_night(last)                                   # the stay got shorter: its extra days share the last one
+    def dropped(i, off):
+        """a stay that is gone: into the added nights of an earlier stay of the same guide (two stays merged),
+        else the arrival day of the next stay that survives"""
+        s = old_stays[i]
+        for j in range(i - 1, -1, -1):
+            p = old_stays[j]
+            if p.get('guide') != s.get('guide'): continue
+            if p['id'] in new_by:
+                n = new_by[p['id']]
+                if n['nights'] > p['nights']:
+                    gone = sum(t['nights'] for t in old_stays[j + 1:i] if t.get('guide') == s.get('guide') and t['id'] not in new_by)
+                    return n['arr'] + TD(days=min(p['nights'] + gone + off, n['nights'] - 1))
+                break
+        for t in old_stays[i + 1:]:
+            if t['id'] in new_by: return new_by[t['id']]['arr']
+        return end_new
+    def base(d):
         if d < start_old - TD(days=1) or d > end_old + TD(days=2): return d          # outside the trip: a fixed date
         if d < start_old: return start_new - (start_old - d)
         if d >= end_old: return end_new + (d - end_old)
         for i, s in enumerate(old_stays):
             if s['arr'] <= d < s['dep']:
-                n = new_by.get(s['id'])
-                if not n:
-                    for t in old_stays[i + 1:]:
-                        if t['id'] in new_by: return new_by[t['id']]['arr']
-                    return end_new
-                return n['arr'] + TD(days=min((d - s['arr']).days, max(n['nights'] - 1, 0)))
+                off = (d - s['arr']).days
+                return inside(s, off) if s['id'] in new_by else dropped(i, off)
         return d
+    def leave(s):
+        """the new leaving day of old stay s: the day after the night its last old night landed on, or the end of
+        the new stay when that one is longer"""
+        x = inside(s, s['nights'] - 1) if s['nights'] else new_by[s['id']]['arr']
+        for n in new_stays:
+            if n['arr'] <= x < n['dep']: return n['dep']
+        return x + TD(days=1)
+    def end(d):
+        p = d - TD(days=1)
+        for s in old_stays:
+            if s['arr'] <= p < s['dep']:
+                if d == s['dep'] and s['id'] in new_by: return leave(s)
+                break
+        return base(p) + TD(days=1)
+    def m(d):
+        if guide:
+            for s in old_stays:
+                if s.get('guide') == guide and d == s['dep'] and s['id'] in new_by and s['nights'] \
+                   and not any(t.get('guide') == guide and t['arr'] <= d < t['dep'] for t in old_stays):
+                    return leave(s)
+        return base(d)
+    m.end = end; m.base = base
     return m
+
+def day_mapper(f, start_old, Tn):
+    """the same mapping in trip days: g(n), g.start(n) and g.end(n) for the two ends of a range"""
+    conv = lambda fn: (lambda t: Tn(fn(start_old + TD(days=t - 1))))
+    g = conv(f); g.start = conv(getattr(f, 'base', f))
+    g.end = conv(f.end) if hasattr(f, 'end') else (lambda t: g(t - 1) + 1)
+    return g
 
 # ---------- booking links: real dates inside URLs ----------
 ISO = re.compile(r'\b(2026-1[12]-\d\d|2027-0[1-3]-\d\d)\b'); DMY = re.compile(r'\b(\d\d)-(\d\d)-(2026|2027)\b')
@@ -80,7 +153,7 @@ def _pair_url(mm, f):
     (Needed when stays are reordered: the old check-out date belongs to the old next stay.)"""
     u = mm.group(0); ds = _dates(u)
     if len(ds) != 2 or not (0 < (ds[1][2] - ds[0][2]).days <= 31): return u
-    a = f(ds[0][2]); b = f(ds[1][2] - TD(days=1)) + TD(days=1)
+    a = getattr(f, 'base', f)(ds[0][2]); b = f.end(ds[1][2]) if hasattr(f, 'end') else f(ds[1][2] - TD(days=1)) + TD(days=1)
     for (st, en, _, kind), new in sorted(zip(ds, (a, b)), reverse=True):
         txt = new.isoformat() if kind == 'iso' else f'{new.day:02d}-{new.month:02d}-{new.year}'
         u = u[:st] + txt + u[en:]
@@ -103,16 +176,26 @@ def map_urls(s, f):
 
 # ---------- trip-day tokens ----------
 DAYTOK = re.compile(r'\b(?P<w>Days?) (?P<a>\d{1,3})(?:(?P<sep> → |–)(?P<b>\d{1,3}))?\b(?! of the)')
-DAYROW = re.compile(r'^\| \*\*Day (?P<n>\d{1,3})\*\*(?P<tags>(?: · [^|]*)?)\|(?P<rest>.*)$')
+DAYROW = re.compile(r'^\| \*\*Day (?P<n>\d{1,3})\*\*(?P<tags>(?: · [^|]*)?) ?\|(?P<rest>.*)$')   # with or without tags
 
 def map_days(s, g):
+    """g: old trip day → new trip day; a day_mapper also gives the two ends of a range their own rules"""
+    start = getattr(g, 'start', g); end = getattr(g, 'end', lambda b: g(b - 1) + 1)
     def rep(mm):
-        a = g(int(mm.group('a')))
-        if mm.group('b') is None: return f"{mm.group('w')} {a}"
+        a = int(mm.group('a'))
+        if mm.group('b') is None: return f"{mm.group('w')} {g(a)}"
         b = int(mm.group('b'))
-        nb = g(b - 1) + 1 if b > int(mm.group('a')) else g(b)   # the leaving day follows its stay (reorders)
-        return f"{mm.group('w')} {a}{mm.group('sep')}{nb}"
+        if b > a: return f"{mm.group('w')} {start(a)}{mm.group('sep')}{end(b)}"   # the leaving day follows its stay
+        return f"{mm.group('w')} {g(a)}{mm.group('sep')}{g(b)}"
     return DAYTOK.sub(rep, s)
+
+def collisions(pairs):
+    """[(old day, new day)] of one file's day-table rows → [(new day, [old days])] where different old days now share a day"""
+    by = {}
+    for o, n in pairs: by.setdefault(n, [])
+    for o, n in pairs:
+        if o not in by[n]: by[n].append(o)
+    return [(n, olds) for n, olds in sorted(by.items()) if len(olds) > 1]
 
 def day_row(n, tags, rest, date, events):
     keep = [x.strip() for x in tags.split(' · ') if x.strip() and not TAG_DROP.match(x.strip())]
@@ -234,7 +317,7 @@ def main():
     old_S = dict(S, start=L['start'], stays=L['stays']); old_stays = compute(old_S)
     start_old = D.fromisoformat(L.get('trip_day_1', L['start']))
     f = mapper(old_stays, new_stays)
-    g = lambda t: Tn(f(start_old + TD(days=t - 1)))            # old trip day → new trip day
+    g = day_mapper(f, start_old, Tn)                           # old trip day → new trip day
     old_by = {s['id']: s for s in old_stays}; shifts = {}
     for s in new_stays:
         o = old_by.get(s['id']); delta = (Tn(s['arr']) - ((o['arr'] - start_old).days + 1)) if o else None
@@ -248,11 +331,13 @@ def main():
     old_guides = {s['guide'] for s in old_stays}
     fresh = {s['guide'] for s in new_stays} - old_guides
     frozen = {k for k, o in opt.items() if not o.get('anchor')}
-    report = []
+    report = []; clash = []
     for p in FILES():
         gname = os.path.basename(p)[:-3]; ff, gg = f, g
         if gname in skip | fresh | frozen:
             continue
+        if gname in old_guides:   # a stop's own guide: the day its stay ends is its leaving day
+            ff = mapper(old_stays, new_stays, guide=gname); gg = day_mapper(ff, start_old, Tn)
         if gname in opt:   # optional guides move with their anchor
             anc = opt[gname]['anchor']; nw = next(s for s in new_stays if s['id'] == anc)
             # an anchor that is itself new has no old position: the guide was written for the new days
@@ -260,11 +345,12 @@ def main():
             nd = nw['arr'] - old_by[anc]['arr']
             ff = (lambda dlt: (lambda d: d + dlt if D(2026, 12, 1) <= d <= D(2027, 3, 31) else d))(nd)
             gg = lambda t, ff=ff: Tn(ff(start_old + TD(days=t - 1)))
-        old = open(p).read(); out = []
+        old = open(p).read(); out = []; rows = []
         for line in old.split('\n'):
             m = DAYROW.match(line)
             if m:
-                n = gg(int(m.group('n'))); line = day_row(n, m.group('tags'), m.group('rest'), start_new + TD(days=n - 1), events)
+                n = gg(int(m.group('n'))); rows.append((int(m.group('n')), n))
+                line = day_row(n, m.group('tags'), m.group('rest'), start_new + TD(days=n - 1), events)
             else:
                 line = map_days(line, gg)
             out.append(map_urls(line, ff))
@@ -273,9 +359,14 @@ def main():
             n = sum(1 for x, y in zip(old.split('\n'), new.split('\n')) if x != y)
             print(f'  {os.path.relpath(p, LATAM)}: {n} lines change')
             if a.apply: open(p, 'w').write(new)
+        for n, olds in collisions(rows):
+            clash.append(f"{os.path.relpath(p, LATAM)}: old Days {', '.join(map(str, olds))} are all Day {n} now")
         if shifts.get(gname) or gname in opt:
             for i, l in enumerate(new.split('\n')):
                 if WEEKDAY_SENSITIVE.search(l): report.append(f'{gname}.md:{i+1}: {l.strip()[:150]}')
+    if clash:
+        print('\n⚠ A stay got shorter: these day-table rows now share a day. Merge them by hand:')
+        for c in clash: print('  ' + c)
     if report and any(shifts.values()):
         print('\nRe-check these (weekday-only services, closures, events) in the guides that moved:')
         for r in report[:200]: print('  ' + r)

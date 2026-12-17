@@ -76,7 +76,11 @@ TDN = lambda x: (x - DAY1).days + 1
 HOME = f"Day {TDN(TRIP_END)}"
 _dnum = lambda s, i: s[2].replace('Day ', '').replace('–', ' ').replace('·', ' ').split()[i] if 'Day' in s[2] else '?'
 CL_RANGE = f"Day 1 → {_dnum(SN[5], 0)}"; CA_RANGE = f"Day {_dnum(SN[13], 0)} → {TDN(TRIP_END)}"
-def gurl(page): return GUIDE_BASE + page if page.endswith('.md') or '#' in page else GUIDE_BASE + 'guides/' + page + '.md'
+_GDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'trips', 'latam', 'guides')
+def gurl(page):   # a bare name is a guide; guides of stops that left the route are in guides/alternatives/
+    if page.endswith('.md') or '#' in page: return GUIDE_BASE + page
+    sub = 'guides/alternatives/' if os.path.exists(os.path.join(_GDIR, 'alternatives', page + '.md')) else 'guides/'
+    return GUIDE_BASE + sub + page + '.md'
 def alink(page, inner): return f'<a href="{gurl(page)}" xlink:href="{gurl(page)}" target="_top">{inner}</a>'
 CHI = {s[1] for s in S if s[0] <= 4}
 CA = {s[1] for s in S if s[0] >= 13}
