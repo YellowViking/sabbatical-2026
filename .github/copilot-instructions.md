@@ -9,6 +9,7 @@ This repo holds trip logs, city guides and research for long, solo, budget, trai
 | [`README.md`](../README.md) | Landing page and index. Keep it in sync whenever a trip, guide or research note is added or renamed |
 | `trips/<trip>/README.md` | One trip: route table, how it was planned, lessons. A finished trip records **what happened**; a trip being planned records the current plan |
 | `trips/<trip>/guides/<place>.md` | One city or region guide per file (food, drinks, sights, hikes, getting around, where to sleep, money) |
+| `trips/<trip>/guides/alternatives/`, `trips/<trip>/history/` | Guides for optional and dropped stops, and the write-ups of earlier routes. Move a guide to `alternatives/` when its stop leaves the route, so `guides/` holds only the stops on it |
 | [`research/`](../research/) | Reusable notes not tied to one place: packing, points, visas, long-stay bases, hiking routes |
 | [`recipes/`](../recipes/) | Site-by-site recipes (endpoint, payload, parsing, tool), one file per topic. `AGENTS.md` has the index; read only the file you need |
 | [`skills/`](../skills/) | Playwright/CDP how-tos and scripts (Maps lists, AI Mode research, Sheets, card expense sync) |

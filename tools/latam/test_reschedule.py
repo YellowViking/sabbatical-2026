@@ -198,6 +198,19 @@ class TextRules(unittest.TestCase):
             self.assertEqual(rs.day_row(n, m.group('tags'), m.group('rest'), day(n), events), want)
         self.assertIsNone(rs.DAYROW.match('| **Day 5 (optional)** | Walk |'))
 
+    def test_weekday_label_on_a_day_row_follows_the_new_date(self):
+        m = rs.DAYROW.match('| **Day 5** (Sat) · market day | Walk |')            # Day 5 = Sat 16 Jan 2027
+        self.assertEqual((m.group('n'), m.group('wd'), m.group('tags').strip()), ('5', 'Sat', '· market day'))
+        self.assertEqual(rs.day_row(6, m.group('tags'), m.group('rest'), day(6), [], wd=True), '| **Day 6** (Sun) · market day | Walk |')
+        self.assertEqual(rs.day_row(5, '', ' Walk |', day(5), [], wd=True), '| **Day 5** (Sat) | Walk |')
+        self.assertIsNone(rs.DAYROW.match('| **Day 5** | Walk |').group('wd'))
+
+    def test_lines_to_recheck_after_a_shift(self):
+        for line in ('closed on Mondays', 'Day 13 (Monday): museums shut', 'the feria runs Thursdays', 'no bus Sat'):
+            self.assertTrue(rs.WEEKDAY_SENSITIVE.search(line), line)
+        self.assertTrue(rs.EVENT.search('Carnaval (Days 26–29)') and rs.DAYTOK.search('Carnaval (Days 26–29)'))
+        self.assertFalse(rs.WEEKDAY_SENSITIVE.search('Day 13: walk to the mirador'))
+
     def test_to_relative_turns_trip_dates_into_days(self):
         inwin = lambda d: day(0) <= d <= day(11)
         self.assertEqual(rs.to_rel_text('arrive Tue 12 Jan, leave 15 Jan', Tn, inwin), 'arrive Day 1, leave Day 4')

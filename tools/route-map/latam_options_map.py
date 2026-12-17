@@ -1,6 +1,6 @@
 # LatAm v7 route OPTIONS map (7 Dec 2026): the parts every option shares in grey, each option's own legs in colour,
 # Honduras as a dotted optional extension. Reuses land + CSS from latam_plan_map.py. Usage:
-#   python3 tools/route-map/latam_options_map.py /tmp/countries.geojson trips/latam/latam-options-map.svg
+#   python3 tools/route-map/latam_options_map.py /tmp/countries.geojson trips/latam/history/latam-options-map.svg
 import sys, os, math
 SRC = open(os.path.join(os.path.dirname(__file__), 'latam_plan_map.py')).read()
 exec(SRC[:SRC.index("o=[f'<svg")])            # g (geojson), land_paths, ring_path, CSS, …
