@@ -1,6 +1,6 @@
 # Latin America (mid-January start): budget forecast, Day 0 → 71
 
-<sub>Prices last checked: 14 Dec 2026. Re-check before booking.</sub>
+<sub>Prices last checked: Dec 2026. Re-check before booking.</sub>
 
 This forecast is for the [itinerary](itinerary.md): 70 nights in 6 countries, South America first, home from Managua. It uses the same format as the [Europe forecast](../europe-2026/budget-forecast.md) and follows its lessons:
 - Beds are budgeted at the **picks in the guides**, with private rooms as a separate buffer.

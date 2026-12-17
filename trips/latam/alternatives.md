@@ -1,6 +1,6 @@
 # Latin America: alternatives and fallbacks
 
-<sub>Prices last checked: 14 Dec 2026 (older stops Nov–Dec 2026). Re-check before booking.</sub>
+<sub>Prices last checked: Dec 2026 (older stops Nov–Dec 2026). Re-check before booking.</sub>
 
 Part of the [LatAm itinerary](itinerary.md). The route was decided on 14 Dec 2026 ([start-mid-january.md](start-mid-january.md)): South America first, from Santiago down to Torres del Paine, then the Andes north, Panama, Costa Rica and Nicaragua, and home from Managua. This page holds the fallbacks you can still choose on the road, the optional stops, the stops that were dropped, and what to re-check before each stop. Their guides are kept in [`guides/alternatives/`](guides/alternatives/); the write-ups of earlier routes are in [`history/`](history/). Trip days only: Day 1 is the landing day in Santiago.
 
@@ -71,11 +71,11 @@ Copán's Maya site and Utila were left out: about 4 of the ≈ 8 days would be l
 
 ## Dropped stops (their guides are kept)
 
-**Dropped with the mid-January start** (10 Dec 2026): **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/alternatives/acatenango.md), [Lake Atitlán](guides/alternatives/lake-atitlan.md), and the M extras [Xela + the trek](guides/alternatives/xela-atitlan-trek.md) and Semuc Champey (no guide).
+**Dropped with the mid-January start**: **Guatemala**, a third visit (Antigua twice, Tikal in 2024). Its 9 nights bought one unique night on Acatenango, and Atitlán's volcano-ringed lake looks too much like Ometepe and Titicaca. [Antigua + Acatenango](guides/alternatives/acatenango.md), [Lake Atitlán](guides/alternatives/lake-atitlan.md), and the M extras [Xela + the trek](guides/alternatives/xela-atitlan-trek.md) and Semuc Champey (no guide).
 
-**Dropped for public transport** (8 Dec 2026: every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/alternatives/san-blas.md), which only tours reach.
+**Dropped for public transport** (every stop must have backpacker beds and be reachable by public bus): [San Blas](guides/alternatives/san-blas.md), which only tours reach.
 
-**Dropped when the mainstream route (M) was chosen** (8 Dec 2026: remote villages and off-trail stops):
+**Dropped when the mainstream route (M) was chosen** (remote villages and off-trail stops):
 - **Argentina:** [Uspallata + Aconcagua](guides/alternatives/uspallata-aconcagua.md), [Las Vegas / Potrerillos](guides/alternatives/potrerillos.md), [Mendoza](guides/alternatives/mendoza.md), [Cafayate](guides/alternatives/cafayate.md), [Salta](guides/alternatives/salta.md) and the [Quebrada de Humahuaca](guides/alternatives/quebrada-de-humahuaca.md) (Tilcara, Iruya, Purmamarca).
 - **Costa Rica:** [San Gerardo de Rivas and Chirripó](guides/alternatives/san-gerardo-de-rivas.md) and [San Gerardo de Dota](guides/alternatives/san-gerardo-de-dota.md).
 - **Nicaragua:** [Miraflor](guides/alternatives/miraflor.md) and [Estelí](guides/alternatives/esteli.md) with [Somoto Canyon](guides/alternatives/somoto.md).

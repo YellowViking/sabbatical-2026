@@ -1,12 +1,12 @@
 # Latin America itinerary (Day 1 → 71)
 
-<sub>Prices last checked: 14 Dec 2026, for these exact nights, 1 adult, in USD. Re-check when you book, not after every plan change.</sub>
+<sub>Prices last checked: Dec 2026, for these exact nights, 1 adult, in USD. Re-check when you book, not after every plan change.</sub>
 
 **Status:** route decided on 14 Dec 2026 ([start-mid-january.md](start-mid-january.md)): **South America first, a week earlier** than the 10 Dec plan.
 - ✈ Into **Santiago** on Day 1 (a Tuesday), then the **Lake District** (Pucón, Puerto Varas) and ✈ **Torres del Paine** (a night in the Paine Grande refugio and Base Torres by day, from Puerto Natales). They replace La Serena + Elqui and the Cajón del Maipo; Valparaíso is cut, and the Carretera Austral was dropped on 14 Dec (on the trip dates its two villages had one hostel dorm between them).
 - ✈ To Calama, then **the Andes north**: Atacama, the Uyuni jeep tour, Sucre over Bolivia's Carnaval (by bus via Potosí, a lunch stop), La Paz, Titicaca, Puno, Arequipa and the Colca.
 - ✈ To **Panama City** on Day 44, then north through **Boquete, Costa Rica and Nicaragua**, and ✈ home from **Managua** on Day 71 (a Tuesday).
-- **El Valle de Antón is dropped** (14 Dec): its main hikes have been closed since the earthquake of 9 Oct 2026, so its 2 nights went to Panama City. Guatemala stays out (a revisit).
+- **El Valle de Antón is dropped**: its main hikes have been closed since the earthquake of 9 Oct 2026, so its 2 nights went to Panama City. Guatemala stays out (a revisit).
 
 70 nights, 20 stops. **Nothing is booked yet**, the two award flights included.
 
@@ -165,7 +165,7 @@ Puno's Candelaria fiesta is over by Day 37, and Panama's Carnaval (Days 26–29)
   - **CONAF's hours:** start for Base Torres from Laguna Amarga by 10:00 and leave the lookout by 16:00; Británico last entry 14:00; Grey lookout last entry 15:00.
   - **Cash:** pesos for the shuttle, the catamaran and Erratic Rock's desk.
   - **Food:** carry no-cook Day 12 → 13 meals from Unimarc (a refugio bed has no stove), or buy the refugio's dinner ($53).
-- **Protests.** Peru: FCDO lists Puno and Arequipa for recent protests and roadblocks; a miners' blockade on the Panamericana Sur ended on 12 Dec. Panama: the US Embassy warned of large protests over the Cobre Panamá mine (17 Nov); in 2023 they blocked the Interamericana for weeks, and FCDO says protests can close the Paso Canoas border.
+- **Protests.** Peru: FCDO lists Puno and Arequipa for recent protests and roadblocks; a miners' blockade on the Panamericana Sur ended on 12 Dec. Panama: the US Embassy warned of large protests over the Cobre Panamá mine; in 2023 they blocked the Interamericana for weeks, and FCDO says protests can close the Paso Canoas border.
 - **Volcán Barú** (Day 49): the summit route reopened in July 2026 after a landslide; register at the Camiseta post. There have been muggings on the trail, so climb with others.
 - **Rincón de la Vieja** (Day 58) is at OVSICORI's yellow ("Advertencia"), with small exhalations each week; the Las Pailas sector is open (closed on Mondays). The park shuttle's price isn't published (≈ $20–40 🟡).
 - **Nicaragua** is at US Level 3 ("Reconsider travel"): US citizens may be refused entry without explanation, and phones may be checked. Cross as a plain tourist with the MINT confirmation and the onward flight. Don't fly a drone or photograph police or government buildings.
