@@ -32,6 +32,16 @@ How the agent browser is set up on each machine, and how to run things in it. Th
 
 (User, 14 Dec 2026: "we should always do parallel search on everything when possible".) `~/.local/share/cdp-tools/par.sh N VAR 'JOBS' TOOL.mjs [URL]` splits any one-page-per-query pw.mjs tool into N background tabs, one process each, under pwlock, and merges the JSON. New scripts open one tab per query (`ctx.newPage()` + `Promise.all`). Rate-limited sites get fewer lanes: Alaska ≤ 2, LifeMiles 2, Google Maps sequential. When several agents share Chrome, wrap every `pw.mjs` run in `~/.local/share/cdp-tools/pwlock.sh` (3 slots, waits up to 900 s).
 
+## Scheduled jobs on the laptop
+
+A launchd job that drives the browser can't trust its start time. The Mac is usually asleep at a fixed hour. launchd then fires the job in a dark wake that lasts about two seconds, macOS sleeps again, and the browser freezes mid-run. The award watch lost 4 of its 6 scheduled runs this way on 14–17 Dec 2026 (`TIMEOUT`, or "Execution context was destroyed" at the next wake), and nothing reported it. What works now (`~/.local/share/cdp-tools/award-watch/watch.py`, with tests):
+
+- launchd ticks every 30 minutes and the script decides whether a run is due (one per slot, 08:15 and 20:15).
+- A tick in a dark wake waits: `pmset -g systemstate` lists `Graphics` when the Mac is fully awake. The dark-wake reading is taken from the wake codes in `pmset -g log` (`[CDNP]` against `[CDNVA]`) and hasn't been seen live yet; the script logs the capabilities it read each time it waits.
+- The run holds `caffeinate -i -w <pid>`: on battery this Mac sleeps after one idle minute.
+- A run counts only when it got data. Otherwise the slot stays due, the next try backs off (30 → 240 min), and 24 hours without data sends a notification.
+- To see what happened to a run, put `pmset -g log | grep -E ' (Sleep|Wake|DarkWake) '` next to the job's log times. `par.sh` leaves each lane's raw output in `/tmp/par.*/`.
+
 ## One tab per site
 
 Keep one tab per site instead of a new tab per call: set `TAB=<url substring>` (e.g. `TAB=viator.com`). The first call opens the tab and leaves it open, and later calls reuse it. In the script, use `await page.ensure(url)`, which navigates only when the tab isn't already on that origin, then call the site's API with `fetch`. A repeat call then takes ~2 s instead of a full page load.
