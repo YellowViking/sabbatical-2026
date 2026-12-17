@@ -18,11 +18,13 @@ Moving the trip:
   python3 tools/latam/reschedule.py --apply      # rewrite the files, update schedule.lock.json, redraw both maps
   python3 tools/latam/reschedule.py --to-relative [--apply]   # one-off: turn calendar dates in the text into trip days
 
-After a shift, re-check the lines it prints: weekday-only services and closures may now fall on other days, and when a
+After a shift, re-check the lines it prints: weekday-only services and closures may now fall on other days, a festival
+written as a trip day ("Carnaval, Days 26–29") keeps its calendar date and so may need a new day number, and when a
 stay gets shorter two of its old days land on one new day (the tool lists those rows; merge them by hand).
 
 How a day moves (tests: tools/latam/test_reschedule.py):
-  * a day inside a stay keeps its place in that stay (first night → first night);
+  * a day inside a stay keeps its place in that stay (first night → first night); a day-table row's "(Fri)" label
+    and holiday tags are recomputed for its new date;
   * the end of a range that is the day a stay ends ("Day 38 → 40") follows that stay's new leaving day, so the
     range grows or shrinks with the stay;
   * in a guide's own file, the day its stay ends is "the day I leave" and stays with that stay, even when a
@@ -176,7 +178,7 @@ def map_urls(s, f):
 
 # ---------- trip-day tokens ----------
 DAYTOK = re.compile(r'\b(?P<w>Days?) (?P<a>\d{1,3})(?:(?P<sep> → |–)(?P<b>\d{1,3}))?\b(?! of the)')
-DAYROW = re.compile(r'^\| \*\*Day (?P<n>\d{1,3})\*\*(?P<tags>(?: · [^|]*)?) ?\|(?P<rest>.*)$')   # with or without tags
+DAYROW = re.compile(rf'^\| \*\*Day (?P<n>\d{{1,3}})\*\*(?: \((?P<wd>{WDR})\))?(?P<tags>(?: · [^|]*)?) ?\|(?P<rest>.*)$')   # tags and a weekday label are optional
 
 def map_days(s, g):
     """g: old trip day → new trip day; a day_mapper also gives the two ends of a range their own rules"""
@@ -197,10 +199,11 @@ def collisions(pairs):
         if o not in by[n]: by[n].append(o)
     return [(n, olds) for n, olds in sorted(by.items()) if len(olds) > 1]
 
-def day_row(n, tags, rest, date, events):
+def day_row(n, tags, rest, date, events, wd=False):
+    """a day-table row for trip day n on `date`: holiday tags recomputed; a "(Fri)" label, if the row had one, too"""
     keep = [x.strip() for x in tags.split(' · ') if x.strip() and not TAG_DROP.match(x.strip())]
     ev = [e['label'] for e in events if e['date'] == date.isoformat()]
-    return f"| **Day {n}**{''.join(' · ' + x for x in keep + ev)} |{rest}"
+    return f"| **Day {n}**{' (' + WD[date.weekday()] + ')' if wd else ''}{''.join(' · ' + x for x in keep + ev)} |{rest}"
 
 # ---------- one-off conversion: calendar dates in the text → trip days ----------
 _D1 = rf'(?:(?P<wd1>{WDR}) )?(?P<d1>\d{{1,2}})(?: (?P<m1>{MR}))?(?: (?P<y1>2026|2027))?'
@@ -283,7 +286,7 @@ def to_relative(text, T, inwin, events, window=()):
     return '\n'.join(out)
 
 WEEKDAY_SENSITIVE = re.compile(r'\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)(?:day)?s? only|Mon–Fri|Mon–Sat|Tue–Sun|Wed–Sun|weekdays|weekend|'
-                               r'Sundays?|Saturdays?|\b(?:Wed|Sat)/(?:Wed|Sat)\b|closed (?:on )?(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)|no Sunday|no bus Sat', re.I)
+                               r'Sundays?|Saturdays?|\b(?:Mon|Tues|Wednes|Thurs|Fri)days?\b|\b(?:Wed|Sat)/(?:Wed|Sat)\b|closed (?:on )?(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)|no Sunday|no bus Sat', re.I)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--apply', action='store_true'); ap.add_argument('--to-relative', action='store_true')
@@ -350,7 +353,7 @@ def main():
             m = DAYROW.match(line)
             if m:
                 n = gg(int(m.group('n'))); rows.append((int(m.group('n')), n))
-                line = day_row(n, m.group('tags'), m.group('rest'), start_new + TD(days=n - 1), events)
+                line = day_row(n, m.group('tags'), m.group('rest'), start_new + TD(days=n - 1), events, wd=bool(m.group('wd')))
             else:
                 line = map_days(line, gg)
             out.append(map_urls(line, ff))
@@ -363,7 +366,8 @@ def main():
             clash.append(f"{os.path.relpath(p, LATAM)}: old Days {', '.join(map(str, olds))} are all Day {n} now")
         if shifts.get(gname) or gname in opt:
             for i, l in enumerate(new.split('\n')):
-                if WEEKDAY_SENSITIVE.search(l): report.append(f'{gname}.md:{i+1}: {l.strip()[:150]}')
+                # a weekday rule, or a fixed-calendar event written as a trip day (its day did not move with the stay)
+                if WEEKDAY_SENSITIVE.search(l) or (EVENT.search(l) and DAYTOK.search(l)): report.append(f'{gname}.md:{i+1}: {l.strip()[:150]}')
     if clash:
         print('\n⚠ A stay got shorter: these day-table rows now share a day. Merge them by hand:')
         for c in clash: print('  ' + c)
