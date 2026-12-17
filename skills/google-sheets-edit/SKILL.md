@@ -166,6 +166,19 @@ node skills/google-sheets-edit/cdp.mjs shot <tab> /tmp/x.png
 It is also a module (`import { attach } from './cdp.mjs'`) — `../card-expense-sync/cdp-sync.mjs`
 is built on it. Its `type` sends real key events, so everything below about typing applies.
 
+⚠️ **`cdp.mjs paste`/`type`/`key` call `Page.bringToFront`, which breaks the never-take-focus
+rule.** The same paste works from a **background** `pw.mjs` tab (10 Dec 2026, packing list):
+`page.context().grantPermissions(['clipboard-read','clipboard-write'], {origin:'https://docs.google.com'})`,
+select the anchor through the name box, `navigator.clipboard.writeText(tsv)` in the page, then on a
+`page.context().newCDPSession(page)` send `Input.dispatchKeyEvent` `rawKeyDown` with
+`{key:'v', code:'KeyV', windowsVirtualKeyCode:86, modifiers:4, commands:['paste']}` plus a `keyUp`.
+`page.keyboard.press('Meta+b')` bolds a selection, and a `page.mouse.dblclick` on a column-header border
+auto-fits that column. In a sheet others are editing, gviz-read the target range first and abort if it
+isn't empty: a collaborator filled the rows below the list between two reads that day. When you compare
+a gviz CSV with expected rows, note that **gviz drops fully empty rows** from the CSV, so filter the
+empty ones out of the expectation first or every row after a blank one reads as "changed". A plain-text
+paste keeps the target cells' bold and other formatting.
+
 ⚠️ **In a shared browser, paste — don't type.** `cdp.mjs paste` writes a whole TSV grid as one
 action (clipboard + the `paste` editing command; a bare Meta+V key event is ignored). On 25 Oct,
 typing a 28-cell block while another agent drove the same Chrome lost keystrokes and shifted
