@@ -198,6 +198,13 @@ class TextRules(unittest.TestCase):
             self.assertEqual(rs.day_row(n, m.group('tags'), m.group('rest'), day(n), events), want)
         self.assertIsNone(rs.DAYROW.match('| **Day 5 (optional)** | Walk |'))
 
+    def test_event_tags_are_not_added_twice(self):
+        events = [{'date': day(5).isoformat(), 'label': '🌴 Palm Sunday: Semana Santa starts'}]
+        row = rs.day_row(5, '', ' Buffer |', day(5), events)
+        m = rs.DAYROW.match(row)
+        self.assertEqual(rs.day_row(5, m.group('tags'), m.group('rest'), day(5), events), row)
+        self.assertEqual(rs.day_row(6, m.group('tags'), m.group('rest'), day(6), events), '| **Day 6** | Buffer |')   # moved off the event
+
     def test_weekday_label_on_a_day_row_follows_the_new_date(self):
         m = rs.DAYROW.match('| **Day 5** (Sat) · market day | Walk |')            # Day 5 = Sat 16 Jan 2027
         self.assertEqual((m.group('n'), m.group('wd'), m.group('tags').strip()), ('5', 'Sat', '· market day'))
