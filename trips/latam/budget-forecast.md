@@ -67,7 +67,7 @@ It's ≈ $1.0–1.1k less than the 14 Dec plan ($6.5–7.2k), and 15 days shorte
   - Award taxes home: $94.42.
 - **Chile, ≈ $0.11k:**
   - Santiago airport → Santa Isabel by the Centropuerto bus + Metro, CLP 2,500 ≈ $2.42.
-  - The night bus Santiago → Pucón on the Day 3 evening: JAC Premium 180° (lie-flat), CLP 59,600 ≈ $57.58 on jac.cl; JAC salón cama is CLP 45,300 ≈ $43.77 on turbus.cl. It replaces a Santiago bed night (≈ $21). (Flying to Temuco + the van: ≈ $85 and a taxi before dawn.)
+  - The night bus Santiago → Pucón on the Day 3 evening: JAC Premium 180° (lie-flat), CLP 59,600 ≈ $57.58 on jac.cl; JAC salón cama is CLP 45,300 ≈ $43.77 on turbus.cl. It replaces a Santiago bed night (≈ $21). (Flying to Temuco on the Day 3 morning + the van: ≈ $83, plus a Pucón bed that night.)
   - JAC Pucón → Puerto Varas, CLP 27,900 ≈ $26.96 on turbus.cl.
   - The shared transfer to El Tepual airport, CLP 6,000 ≈ $5.80.
   - The shared minibus from Puerto Natales airport to town, Day 11, ≈ CLP 4,000 ≈ $3.86; Buses Fernández Puerto Natales → Punta Arenas airport, Day 16, CLP 10,500 ≈ $10.14. (The park buses and the catamaran are with the sights.)
@@ -123,6 +123,7 @@ It's ≈ $1.0–1.1k less than the 14 Dec plan ($6.5–7.2k), and 15 days shorte
   - **Sky Zero instead of Light** on the two Patagonia flights: −$69.57, but only an under-seat bag.
   - **City buses** instead of the two Bigfoot shuttles in Nicaragua: ≈ −$34.
 - **Up:**
+  - **Flying to Temuco on the Day 3 morning** instead of the night bus (≈ $83 with the van, + a Pucón bed that night, ≈ $21): ≈ +$46.
   - Private rooms everywhere: about +$1.0–1.2k.
   - **Putting the Andes north of Sucre back** (La Paz, Titicaca, Arequipa, the Colca): ≈ 14 nights and ≈ +$1.0–1.1k ([alternatives](alternatives.md#the-andes-north-of-sucre-dropped-18-dec-2026)).
   - The Caribbean crossing via Bocas del Toro instead of Tracopa: ≈ +4 days. Each day adds ≈ $40–60 living.
