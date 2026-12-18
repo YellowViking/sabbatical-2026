@@ -72,7 +72,7 @@ Prices are from each operator's or property's own page. ⚠️ = time-sensitive.
 
 - The agency's minibus collects you at the San Pedro hostel at **≈ 06:30** (Estrella del Sur's programme; the office confirms the time the evening before).
 - **Chilean exit stamp** at the PDI and customs [post at the edge of town](https://www.google.com/maps?ftid=0x96a97598d3a10b17:0xbe3becc299021b42). The pass is open 08:00–18:00 (Chile's Pasos Fronterizos), so the jeeps queue there early.
-- **[Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f):** the Bolivian migración hut at ≈ 4,500 m, 45 km and 2,000 m above San Pedro. Bolivian entry stamp; a US passport is visa-free (see the [region notes](chile-bolivia.md)). Border tax **Bs 15** (WWT's page; LP saw Bs 15–30). Keep the entry paper: you leave Bolivia at Kasani on Day 37.
+- **[Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f):** the Bolivian migración hut at ≈ 4,500 m, 45 km and 2,000 m above San Pedro. Bolivian entry stamp; a US passport is visa-free (see the [region notes](chile-bolivia.md)). Border tax **Bs 15** (WWT's page; LP saw Bs 15–30). Keep the entry paper: you leave Bolivia at Kasani on Day 30.
 - ⏰ **Clocks: back 1 h.** Chile is on summer time (UTC−3) and Bolivia is UTC−4; every time from here on is Bolivian.
 - Then you change into a **6-seat Land Cruiser** with the driver-guide, and the Bolivian part of the tour starts.
 

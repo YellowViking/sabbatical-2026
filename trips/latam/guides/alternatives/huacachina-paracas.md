@@ -1,8 +1,8 @@
 # 🇵🇪 Huacachina + Paracas (optional route C: Arequipa → Lima overland)
 
-> ⚠️ **Option C from [Arequipa](../arequipa.md): +3 days.** Not the plan (see [alternatives](../../alternatives.md)); its day numbers are from the earlier route it was planned for.
+> ⚠️ **Option C from [Arequipa](arequipa.md): +3 days.** Not the plan (see [alternatives](../../alternatives.md)); its day numbers are from the earlier route it was planned for.
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Panama + southern Peru](../peru-panama.md) · ← [Arequipa](../arequipa.md) · [Panama City](../panama-city.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Panama + southern Peru](../peru-panama.md) · ← [Arequipa](arequipa.md) · [Panama City](../panama-city.md) →
 
 > **Optional route C · Day 39 → 43 · night bus + 3 nights · an open option, not yet the plan**<br>
 > 🏞️ Overland up the coast: the desert oasis at Huacachina, then the [Ballestas islands](https://www.google.com/maps?ftid=0x911079c545bac155:0xcb277dbb79b2baf3) and the [Paracas reserve](https://www.google.com/maps?ftid=0x9110c62aa911b86b:0xa54d42ae23a98439)<br>

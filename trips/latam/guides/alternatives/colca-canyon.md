@@ -1,6 +1,6 @@
 # 🇵🇪 Colca Canyon
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then ✈ [Panama City](panama-city.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Southern Peru + Panama](../peru-panama.md) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then ✈ [Panama City](../panama-city.md) →
 
 > **Stop 12 · Day 40 → 42 · 2 nights in the canyon (Saturday to Monday) · a guided trek from Arequipa**<br>
 > 🏞️ [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) at dawn, then down into one of the world's deepest canyons, a night in a canyon village, a night at the [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) oasis and a 05:00 climb out<br>
@@ -155,7 +155,7 @@ All ≈ (not checked).
 
 - **On the trek or a tour:** the return drive is included, with a drop-off at your hostel in the late afternoon (≈ 17:00–18:00).
 - **Do-it-yourself:** the 09:30 Turismo Transandino (or Andalucía, 06:30–22:00) from Cabanaconde's plaza, ≈ 5 h 45 min, S/35 (≈ $9.50), into Arequipa's [Terminal Terrestre](https://www.google.com/maps?ftid=0x91424aeb95cb3be1:0x362ceaa0b20a26e5) or the [Terrapuerto](https://www.google.com/maps?ftid=0x91424beb3c50b273:0x88eb2f761bda19fb) next door, ≈ 3 km south of the [Plaza](https://www.google.com/maps?ftid=0x91424a59ffae2999:0xc419f49d1f9cd270). By day, the Transcayma "Embajada" combi (S/1–1.30) runs from outside the terminal to San Juan de Dios / Calle Jerusalén, a short walk from the hostel; after ≈ 21:00 take a taxi from the rank inside (≈ S/8–15; LP warns against street cabs).
-- Next: Days 42 → 44 in the [Arequipa guide](arequipa.md), then ✈ to [Panama City](panama-city.md) on Day 44.
+- Next: Days 42 → 44 in the [Arequipa guide](arequipa.md), then ✈ to [Panama City](../panama-city.md) on Day 44.
 
 ---
 <sub>Photos: Google Maps contributors (Sangalle, Cruz del Cóndor, Mirador San Miguel, Mirador de Patapampa, La Calera). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colca-condor-c03.jpg">Colca condor</a> (Colegota, CC BY-SA 2.5 es), <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_traditional_alpaca_chicharr%C3%B3n_in_Santa_Luc%C3%ADa,_Puno,_Peru.jpg">Alpaca chicharrón in Santa Lucía</a> (H.dav.are, CC BY-SA 4.0).</sub>

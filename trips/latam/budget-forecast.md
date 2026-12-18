@@ -1,4 +1,4 @@
-# Latin America (mid-January start): budget forecast, Day 0 → 71
+# Latin America (mid-January start): budget forecast, Day 0 → 56
 
 <sub>Prices last checked: Dec 2026. Re-check before booking.</sub>
 
@@ -26,7 +26,7 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.05k** (≈ $44/night) | table (b) |
 | 10% cushion on living | ≈ $0.31k | |
 | **Intercity transport** (buses, boats, shuttles, five short-flight tickets, border fees, the award taxes both ways) | ≈ $1.29–1.42k | list (c) and each guide's Book table |
-| **Tours with beds and meals:** the jeep tour San Pedro → Uyuni (US$260 + ≈ $18–21 park fees and border tax), the 3-day Colca trek ($125) | ≈ $0.40k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/colca-canyon.md) |
+| **Tours with beds and meals:** the jeep tour San Pedro → Uyuni (US$260 + ≈ $18–21 park fees and border tax), the 3-day Colca trek ($125) | ≈ $0.40k | [Uyuni](guides/uyuni-jeep-tour.md) · [Colca](guides/alternatives/colca-canyon.md) |
 | Sights, park fees and day tours (core) | ≈ $1.08–1.38k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade, one closed border or one missed connection |
@@ -36,19 +36,19 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 
 **Flights on points (Alaska), neither booked:**
 - **In:** Seattle → Dallas → Santiago, AA2370 + AA945, leaving on Day 0 and landing at 08:35 on Day 1: **30,000 miles + $25.60**.
-- **Home (open since 17 Dec; the options are in the itinerary's [Open decisions](itinerary.md#open-decisions)):** the 25,000-mile Alaska seat on AA1318 → Miami → New York → Seattle 22:00 is gone (50,000 + $94.42 now). Lead: **LifeMiles 25,000 + $60.49** (+ a $25 fee) on United via Houston, in Seattle at 19:20 on Day 71. Alaska still sells **25,000 + $100.02** with a night in a US airport (Seattle on the morning of Day 72).
+- **Home (open since 17 Dec; the options are in the itinerary's [Open decisions](itinerary.md#open-decisions)):** the 25,000-mile Alaska seat on AA1318 → Miami → New York → Seattle 22:00 is gone (50,000 + $94.42 now). Lead: **LifeMiles 25,000 + $60.49** (+ a $25 fee) on United via Houston, in Seattle at 19:20 on Day 56. Alaska still sells **25,000 + $100.02** with a night in a US airport (Seattle on the morning of Day 57).
 - An Alaska award can be changed for free; a LifeMiles ticket costs $150 to change. The taxes in transport ($120.02) assume $94.42 home; the options cost $85.49 (LifeMiles with its fee) to $100.02; the airport night is in living (Nicaragua).
 
-## (b) Living cost by country (picks, Day 1 → 71)
+## (b) Living cost by country (picks, Day 1 → 56)
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | Chile | Day 1 → 21 | 20 | ≈ $488 | $24 | $9.5 | $7.5 | **≈ $1,308** | Ventana Sur, Santiago, $64.41 (3 nights × $21.47, breakfast included) · Lucky's, Pucón, $104 (4 × $20.75, + the floating Day 8 night, $21, booked separately) · MaPatagonia, Puerto Varas, $37.94 (2 nights on Booking; if the floating night goes there instead, its 3 nights on Hostelworld, $58.80, replace Lucky's $21 + the $37.94) · Torres del Paine $192.08 (Erratic Rock, Puerto Natales, $78.08 for 4 × $19.52; a bunk with sheets in the Paine Grande refugio, $114) · Lackuntur, San Pedro, $90 (5 × $18): **≈ $24 a night**. Chile is in its summer holiday peak |
-| Bolivia | Day 21 → 37 | 16 | ≈ $135 | $9 | $3.7 | $3 | **≈ $365** | Hostal Cáceres, Uyuni, $24 (1 night) · Villa Oropeza, Sucre, $33.06 (6 × $5.51; Potosí was cut on 14 Dec and its 2 nights moved here) · Raven, La Paz, $40 (5 × $8) · Don Pancho, Isla del Sol, $38 (2 × $19): **≈ $9.65 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
-| Peru | Day 37 → 44 | 7 | ≈ $59 | $10.5 | $5.2 | $4 | **≈ $168** | Gran Puno Inn, $19 (1 night) · Way Kap, Arequipa, $40 for 4 nights (4 × $10), booked as two stays around the Colca trek, whose 2 nights are in the trek price: **≈ $12 a night** over the 5 bed nights |
-| Panama | Day 44 → 51 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | El Machico, Panama City, $62.70 (3 × $20.90) · ONDA, Boquete, $143.19 (4 × $35.80, Agoda), 10% tax included: **≈ $29 a night**, the dearest dorms on the route |
-| Costa Rica | Day 51 → 59 | 8 | ≈ $131 | $22 | $7.5 | $7 | **≈ $423** | Chillout Hostel, San José, $14.69 (1 night) · Alpha Arenal, La Fortuna, $33.90 (3 × $11.30) · OutBox Inn, Monteverde, $50.85 (2 × $25.43) · Pura Vida, Liberia, $31.64 (2 × $15.82), 13% VAT included: **≈ $16 a night** |
-| Nicaragua | Day 59 → 71 | 12 | ≈ $195 | $10 | $3.1 | $3 | **≈ $388** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, $50.60 (4 × $12.65) · Runway 108 by Managua airport, $50 (1), 15% VAT included: **≈ $16 a night** |
+| Bolivia | Day 21 → 31 | 16 | ≈ $135 | $9 | $3.7 | $3 | **≈ $365** | Hostal Cáceres, Uyuni, $24 (1 night) · Villa Oropeza, Sucre, $33.06 (6 × $5.51; Potosí was cut on 14 Dec and its 2 nights moved here) · Raven, La Paz, $40 (5 × $8) · Don Pancho, Isla del Sol, $38 (2 × $19): **≈ $9.65 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
+| Peru | Day 30 → 31 | 7 | ≈ $59 | $10.5 | $5.2 | $4 | **≈ $168** | Gran Puno Inn, $19 (1 night) · Way Kap, Arequipa, $40 for 4 nights (4 × $10), booked as two stays around the Colca trek, whose 2 nights are in the trek price: **≈ $12 a night** over the 5 bed nights |
+| Panama | Day 30 → 36 | 7 | ≈ $206 | $17 | $5.0 | $5.5 | **≈ $398** | El Machico, Panama City, $62.70 (3 × $20.90) · ONDA, Boquete, $143.19 (4 × $35.80, Agoda), 10% tax included: **≈ $29 a night**, the dearest dorms on the route |
+| Costa Rica | Day 36 → 44 | 8 | ≈ $131 | $22 | $7.5 | $7 | **≈ $423** | Chillout Hostel, San José, $14.69 (1 night) · Alpha Arenal, La Fortuna, $33.90 (3 × $11.30) · OutBox Inn, Monteverde, $50.85 (2 × $25.43) · Pura Vida, Liberia, $31.64 (2 × $15.82), 13% VAT included: **≈ $16 a night** |
+| Nicaragua | Day 44 → 56 | 12 | ≈ $195 | $10 | $3.1 | $3 | **≈ $388** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, $50.60 (4 × $12.65) · Runway 108 by Managua airport, $50 (1), 15% VAT included: **≈ $16 a night** |
 | **Total** | | **70** | **≈ $1,214** (≈ $17/night) | | | | **≈ $3,050** (≈ $44/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult, all checked live on 14 Dec for these nights. Booking prices are the Genius (Level 3) price when signed in, which saved ≈ $60 over the signed-out prices. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
@@ -61,9 +61,9 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
   - Award taxes in (Seattle → Dallas → Santiago, Day 0): $25.60.
   - Sky Puerto Montt → Puerto Natales, nonstop, Day 11 (a Friday): $109.17 Light with a cabin bag (Basic $87.91, under-seat bag only); 2 seats at the Light price on 14 Dec. LATAM's LA67 at 11:49 is ≈ $91 Basic (Google Flights).
   - Sky Punta Arenas → Santiago → Calama, Day 16, one ticket: $268.58 Light (Basic $222.20). Puerto Natales airport is shut Monday–Thursday in January for runway works, so this one leaves from Punta Arenas.
-  - BoA Sucre → Cochabamba → La Paz, Day 30: ≈ $86–121 (online agencies to BoA's own site). The overnight bus on Day 29, $27–32, saves ≈ $60.
-  - Arequipa → Lima, Day 44: Sky 06:50, $38 + ≈ $16 for a cabin bag; or LATAM 08:00, $109.11 Light.
-  - Lima → Panama City, Copa CM760, Day 44: $256, cabin bag included. Two separate tickets.
+  - BoA Sucre → Cochabamba → La Paz, Day 30: ≈ $86–121 (online agencies to BoA's own site). The overnight bus on Day 28, $27–32, saves ≈ $60.
+  - Arequipa → Lima, Day 30: Sky 06:50, $38 + ≈ $16 for a cabin bag; or LATAM 08:00, $109.11 Light.
+  - Lima → Panama City, Copa CM760, Day 30: $256, cabin bag included. Two separate tickets.
   - Award taxes home: $94.42 budgeted ($85.49–100.02, by the option picked).
 - **Chile, ≈ $0.11k:**
   - Santiago airport → Santa Isabel by the Centropuerto bus + Metro, CLP 2,500 ≈ $2.42.
@@ -75,11 +75,11 @@ It's ≈ $1.3–1.5k more than the 10 Dec plan ($5.2–5.7k, carry $6.4k):
 - **Bolivia, ≈ $0.05k:**
   - Uyuni → Sucre by day via Potosí (a lunch stop), Day 24: $22.55 as one ticket (or two, $13 + $7); micros and the airport minibuses, ≈ $3.
   - La Paz → Copacabana, $7.27, with the cable cars to the terminal.
-  - The Isla del Sol boats, Days 35 and 37, ≈ $4–7.
+  - The Isla del Sol boats, Days 30 and 37, ≈ $4–7.
   - Copacabana → Puno, $10.
   - The jeep tour's border tax is in the tour line.
 - **Peru, ≈ $0.03k:** Transzela Puno → Arequipa, $21 (S/30–50 if its own shop opens in time); the 05:00 taxi to Arequipa airport, ≈ S/25–35 (≈ $8–10); combis.
-- **Panama, ≈ $0.02–0.03k:** the Metro from Tocumen, ≈ $2; Panama City → David → Boquete on Day 47: Metro Line 1 to Albrook, the coach (≈ $15–22 🟡) and the Boquete bus ($1.75–2.00); Boquete → David on Day 51, ≈ $2.
+- **Panama, ≈ $0.02–0.03k:** the Metro from Tocumen, ≈ $2; Panama City → David → Boquete on Day 32: Metro Line 1 to Albrook, the coach (≈ $15–22 🟡) and the Boquete bus ($1.75–2.00); Boquete → David on Day 36, ≈ $2.
 - **Costa Rica, ≈ $0.13k:**
   - Tracopa David → San José, $21, cash at the window.
   - A $33 Tica Bus ticket out of Costa Rica, bought online as proof of onward travel at Paso Canoas (Tracopa only sells at the window).
@@ -139,12 +139,12 @@ Here, living comes to ≈ $44 a night before transport. With intercity transport
 ## (f) Open issues
 - **Not confirmed with the operators:**
   - Erratic Rock's bag storage while you're at Paine Grande (its listing says yes);
-  - the change at La Irma on Day 57 (Transmonteverde sells only ≈ 6 weeks ahead) and the Rincón de la Vieja shuttle price;
-  - the Concepción guide's solo price, Mombacho's fees (it has no official site), and whether a second person joins the El Hoyo overnight (Day 68);
+  - the change at La Irma on Day 42 (Transmonteverde sells only ≈ 6 weeks ahead) and the Rincón de la Vieja shuttle price;
+  - the Concepción guide's solo price, Mombacho's fees (it has no official site), and whether a second person joins the El Hoyo overnight (Day 53);
   - the Nicaraguan ferry and bus times (published as reference times only), and Tranbasa's border timetable (a 2011 sheet).
 - **Not on sale yet:**
   - Chile's park passes for your dates (Huerquehue, the Saltos del Petrohué, Torres del Paine: Pases Parques had not opened 2027 yet on 14 Dec) and the Puno → Arequipa bus on Transzela's own shop (≈ 2 weeks ahead).
-  - The Day 55 jeep-boat-jeep needs 4 people, or you pay the gap.
+  - The Day 40 jeep-boat-jeep needs 4 people, or you pay the gap.
 - **Fares and rates:**
-  - Bolivian fares may rise after the late-2026 diesel price rise. A three-month price freeze from early December outlasts your Bolivian days, but blockades are the main risk to Days 21 → 37.
+  - Bolivian fares may rise after the late-2026 diesel price rise. A three-month price freeze from early December outlasts your Bolivian days, but blockades are the main risk to Days 21 → 31.
   - Exchange rates move: CLP ≈ 1,035, BOB ≈ 11.9 (the official rate), PEN ≈ 3.5, CRC ≈ 447, NIO ≈ 36.7 per USD. Cards give roughly the market rate.

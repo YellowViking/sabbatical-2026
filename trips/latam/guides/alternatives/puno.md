@@ -1,6 +1,6 @@
 # 🇵🇪 Puno
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru + Panama](peru-panama.md) · ← [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) · [Arequipa](arequipa.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Southern Peru + Panama](../peru-panama.md) · ← [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) · [Arequipa](arequipa.md) →
 
 > **Stop 10 · Day 37 → 38 · 1 night · transit (Candelaria ended a week before)**<br>
 > 🏞️ An evening and a morning on Lake Titicaca's Peruvian shore at 3,830 m: the Plaza, Jr. Lima and a hill viewpoint, with the Uros floating islands as an option<br>

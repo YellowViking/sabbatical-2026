@@ -47,56 +47,20 @@
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 6,
-   "kind": "🚌 Uyuni → Potosí → Sucre on arrival (day buses via Potosí with a ≈ 2 h lunch stop; Potosí was cut on 14 Dec and its 2 nights moved here; Sucre covers Carnaval, so La Paz still comes after it)"
-  },
-  {
-   "id": "la-paz",
-   "guide": "la-paz",
    "nights": 5,
-   "kind": "✈ BoA Sucre → La Paz on arrival (Ash Wednesday, after Carnaval) (5 nights since the 14 Dec rebalance: weather-swap days for the mountain day)"
+   "kind": "🚌 Uyuni → Potosí → Sucre on arrival (day buses via Potosí with a ≈ 2 h lunch stop; Potosí was cut on 14 Dec). Sucre covers Carnaval. 5 nights since 18 Dec: the stay ends with the evening flight to Santa Cruz"
   },
   {
-   "id": "isla-del-sol",
-   "guide": "copacabana-isla-del-sol",
-   "nights": 2,
-   "kind": "🚌 La Paz → Copacabana, then the 13:30 boat to Isla del Sol on arrival (2 nights on the island; the Copacabana night dropped 14 Dec)"
-  },
-  {
-   "id": "puno",
-   "guide": "puno",
+   "id": "santa-cruz",
+   "guide": "santa-cruz",
    "nights": 1,
-   "kind": "⛴ boat back to Copacabana, then 🚌 across the border to Puno on arrival (after Candelaria)"
-  },
-  {
-   "id": "arequipa",
-   "guide": "arequipa",
-   "nights": 2,
-   "kind": "🚌 Puno → Arequipa on arrival"
-  },
-  {
-   "id": "chivay",
-   "guide": "colca-canyon",
-   "nights": 1,
-   "kind": "Colca trek from Arequipa, night 1"
-  },
-  {
-   "id": "sangalle",
-   "guide": "colca-canyon",
-   "nights": 1,
-   "kind": "Colca trek, night 2: the Sangalle oasis"
-  },
-  {
-   "id": "arequipa-2",
-   "guide": "arequipa",
-   "nights": 2,
-   "kind": "spare days: blockade buffer before the fixed flight to Panama"
+   "kind": "✈ BoA Sucre → Santa Cruz on the evening of arrival (18:30 → 19:15): one night in town before the Copa flight to Panama (added 18 Dec: Bolivia is left by air from Santa Cruz, and La Paz, Titicaca and southern Peru are dropped)"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
-   "nights": 3,
-   "kind": "✈ Arequipa → Lima → Panama City on arrival (3 nights: El Valle's 2 nights moved here on 14 Dec; a rainforest day at Soberanía and a city/Canal day)"
+   "nights": 2,
+   "kind": "✈ Copa Santa Cruz → Panama City on arrival (11:55 → 15:47; Ash Wednesday, the day after Panama's Carnaval). 2 nights since 18 Dec: one city and canal day; the Soberanía rainforest day was cut (La Fortuna and Monteverde cover rainforest later)"
   },
   {
    "id": "boquete",
@@ -150,7 +114,7 @@
    "id": "managua-airport",
    "guide": "leon",
    "nights": 1,
-   "kind": "🚌 León → Managua, a night by the airport for the early flight home on Day 71. The flight is open since 17 Dec 2026: the 25k Alaska seat on AA1318 06:00 → Miami → AA1717 → New York → AS17 (Seattle 22:00) went to 50k; the lead is LifeMiles 25k + $60.49, United UA1531 05:45 → Houston → Seattle 19:20"
+   "kind": "🚌 León → Managua, a night by the airport for the 07:00 flight home on Day 56: Alaska award 25,000 points + $94.42, AA1318 07:00 → Miami → AA1717 → New York → AS17 (Seattle 22:06); 9 seats on 18 Dec 2026"
   }
  ]
 }

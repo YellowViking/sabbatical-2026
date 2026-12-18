@@ -1,6 +1,6 @@
 # 🇧🇴 Copacabana + Isla del Sol
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [La Paz](la-paz.md) · [Puno](puno.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Chile + Bolivia](../chile-bolivia.md) · ← [La Paz](la-paz.md) · [Puno](puno.md) →
 
 > **Stop 9 · Day 35 → 37 · 2 nights on Isla del Sol · no night in Copacabana: off the La Paz bus and onto the 13:30 boat; into Peru on Day 37**<br>
 > 🏞️ Lake Titicaca: two nights on Isla del Sol, a whole day for the Inca ridge walk across it (up to 4,050 m) and a sunrise over the lake · 🌔 a waxing moon (≈ 70–80% lit, high at sunset)<br>
