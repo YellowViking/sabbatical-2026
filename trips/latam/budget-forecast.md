@@ -103,7 +103,7 @@ It's ≈ $0.9–1.1k less than the 14 Dec plan ($6.5–7.2k), and 15 days shorte
 **Admin, ≈ $0.21–0.34k:**
 - Travel insurance ≈ $150–250 for 8 weeks, and eSIMs ≈ $60–90.
 - No visa fees on this route for a US passport. Bolivia is visa-free, and Nicaragua's MINT registration is free. The Costa Rica exit tax and the Nicaraguan entry fee are in transport.
-- **The yellow-fever vaccine:** the certificate is needed for Bolivia, and again at the Costa Rican and Nicaraguan borders after Bolivia (the itinerary's entry-paperwork row). If you don't have it, the shot costs ≈ $200–350 in the US; that isn't included above.
+- **The yellow-fever vaccine:** the certificate is needed for Bolivia, and again at the Costa Rican and Nicaraguan borders after Bolivia (the itinerary's entry-paperwork row). If you don't have it, the plan is to get the shot in Santiago on Day 1 (≈ $90–105 with the medical order; ≈ $330 in Seattle); that isn't included above.
 
 ## (d) Levers
 
