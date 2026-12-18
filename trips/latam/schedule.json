@@ -6,14 +6,20 @@
   {
    "id": "santiago",
    "guide": "santiago",
-   "nights": 3,
-   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026; a week earlier, same day"
+   "nights": 2,
+   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026; a week earlier, same day (2 nights since 18 Dec: the third night is the night bus to Pucón)"
+  },
+  {
+   "id": "bus-santiago-pucon",
+   "guide": "santiago",
+   "nights": 1,
+   "kind": "night bus Santiago → Pucón (JAC, leaves the evening of Santiago's last day, in Pucón ≈ 07:15 on arrival day; replaces the day bus since 18 Dec 2026: the Turbus 10:00 was withdrawn, and the user asked for transport that wastes no day)"
   },
   {
    "id": "pucon",
    "guide": "pucon",
    "nights": 5,
-   "kind": "🚌✈ Santiago → Pucón: Villarrica, Huerquehue, El Cañi (4 fixed nights: one is the weather buffer for the Villarrica climb) (the Day 8 night floats between Pucón and Puerto Varas by weather)"
+   "kind": "🚌 night bus from Santiago, in ≈ 07:15 on arrival: Villarrica, Huerquehue, El Cañi, Ojos del Caburgua (four full days for four outings, then the Day 8 night, which floats between Pucón and Puerto Varas by weather)"
   },
   {
    "id": "puerto-varas",
@@ -49,7 +55,7 @@
    "id": "sucre",
    "guide": "sucre",
    "nights": 5,
-   "kind": "🚌 Uyuni → Potosí → Sucre on arrival (day buses via Potosí with a ≈ 2 h lunch stop; Potosí was cut on 14 Dec). Sucre covers Carnaval. 5 nights since 18 Dec: the stay ends with the evening flight to Santa Cruz"
+   "kind": "🚌 Uyuni → Potosí by the 07:00 bus, then a shared car or the 12:30 bus to Sucre on arrival (≈ 14:00–16:30; Potosí was cut on 14 Dec). Sucre covers Carnaval. 5 nights since 18 Dec: the stay ends with the evening flight to Santa Cruz"
   },
   {
    "id": "santa-cruz",
@@ -61,13 +67,13 @@
    "id": "panama-city",
    "guide": "panama-city",
    "nights": 2,
-   "kind": "✈ Copa Santa Cruz → Panama City on arrival (11:55 → 15:47; Ash Wednesday, the day after Panama's Carnaval). 2 nights since 18 Dec: one city and canal day; the Soberanía rainforest day was cut (La Fortuna and Monteverde cover rainforest later)"
+   "kind": "✈ Copa Santa Cruz → Panama City on arrival (CM220 11:45 → 15:37; Ash Wednesday, the day after Panama's Carnaval), the first flight of a Santa Cruz → David ticket with a 2-night Panama Stopover. 2 nights since 18 Dec: one city and canal day plus the morning of the leaving day; the Soberanía rainforest day was cut (La Fortuna and Monteverde cover rainforest)"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "🚌 Albrook → David → Boquete on arrival"
+   "kind": "✈ Copa Panama City → David on arrival (CM28 17:50 → 18:58, the second flight of the Santa Cruz ticket), then the bus up to Boquete (≈ 20:45)"
   },
   {
    "id": "san-jose",
