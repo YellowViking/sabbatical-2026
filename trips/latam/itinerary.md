@@ -29,9 +29,9 @@
 - **Marks:** ✅ = read on the operator's or property's own site, or the booking site's room table. ≈ = an estimate, or from an aggregator or AI summary. 🟡 = not confirmed with the operator. ⚠️ = below the location floor, or time-sensitive.
 - **Other pages:** why this route: [start-mid-january.md](start-mid-january.md). Fallbacks, optional and dropped stops: [alternatives.md](alternatives.md). Money: [budget-forecast.md](budget-forecast.md).
 
-Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-route-draft.svg) (click a stop for its guide) · [alternatives map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-alternatives-map.svg).
+Map: [interactive route map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v8/trips/latam/latam-route-draft.svg) (click a stop for its guide) · [alternatives map](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v8/trips/latam/latam-alternatives-map.svg).
 
-[![Route map: ✈ Santiago → Pucón → Puerto Varas → ✈ Puerto Natales and Torres del Paine → ✈ Calama → San Pedro de Atacama → Uyuni and the jeep tour → Sucre (by bus via Potosí) → ✈ Santa Cruz → ✈ Panama City → ✈ David → Boquete → San José → La Fortuna → Monteverde → Liberia → Ometepe → Granada → León → ✈ home from Managua](latam-route-draft.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v7-options/trips/latam/latam-route-draft.svg)
+[![Route map: ✈ Santiago → Pucón → Puerto Varas → ✈ Puerto Natales and Torres del Paine → ✈ Calama → San Pedro de Atacama → Uyuni and the jeep tour → Sucre (by bus via Potosí) → ✈ Santa Cruz → ✈ Panama City → ✈ David → Boquete → San José → La Fortuna → Monteverde → Liberia → Ometepe → Granada → León → ✈ home from Managua](latam-route-draft.svg)](https://raw.githubusercontent.com/YellowViking/sabbatical-2026/latam-route-v8/trips/latam/latam-route-draft.svg)
 
 <sub>🖱️ Click the map to open the interactive version, where each stop opens its guide.</sub>
 
