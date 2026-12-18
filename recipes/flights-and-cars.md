@@ -87,6 +87,15 @@ Tool: `tpl/jetsmart-fares.mjs` (`J='[["SCL","ZCO","2027-02-10"],…]' BUNDLES=1`
 - `SearchBundles` without `&withTax=false` answers "Internal server error". The page's own "Tarifa desde" price is before taxes.
 - The page's destination list shows where JetSMART does not fly (no Pucón, no Punta Arenas).
 
+## SANSA fares (Costa Rica domestic; also Managua and Bocas del Toro)
+
+SANSA's site (`flysansa.com`) is an AeroCRS booking engine behind Incapsula: `curl` gets a block page for the results path, the agent Chrome loads it. The whole search is in the path, which is also the link to give the user: `https://www.flysansa.com/flight-results/<FROM>-<TO>/<YYYY-MM-DD>/NA/1/0/0` (`NA` = no return date, then adults / children / infants). The flights are rendered into the page, one block per flight (times, "Non stop" or "Via Liberia", `FLIGHT RZ1114`, `PRICE FROM $ 107`), under a two-week "Price from" strip. `GET /controllers/general/destinations.php` from the same tab lists the airports. Tool: `tpl/sansa-fares.mjs` (`J='[["SJO","FON","2027-02-17"],…]'`, `DEST=1` adds the destination list; one page load a search).
+
+- Airports on 18 Dec 2026: San José (SJO), Liberia, La Fortuna (FON), Tamarindo, Nosara, Cóbano, Quepos, Drake Bay, Puerto Jiménez, Golfito, Limón, Tortuguero, plus Managua and Bocas del Toro. Kiwi and Google Flights list none of these flights.
+- Fares are flat: San José → La Fortuna was "from $107" on every day of a two-week strip in February 2027, and still $107 on two of six flights four days ahead in Christmas week (the others $137). So a SANSA flight can be decided a few days ahead.
+- A route it does not fly returns no flights and an empty strip (Liberia → Managua, La Fortuna → Liberia). San José → Managua was one flight a day, 07:00 → 08:20, $219.
+- Not read: the checkout (taxes, the bag allowance). The price is the page's "price from".
+
 ## Ryanair fares from one airport
 
 `services-api.ryanair.com/farfnd/v4/oneWayFares` — one call, every route
