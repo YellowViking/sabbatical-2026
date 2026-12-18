@@ -1,5 +1,7 @@
 # Latin America: next leg (planning)
 
+> 🚧 **WIP: the current plan is route v8, on the [`latam-route-v8`](https://github.com/YellowViking/sabbatical-2026/tree/latam-route-v8) branch:** [overview](https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/README.md) · [itinerary](https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/itinerary.md) · [budget forecast](https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/budget-forecast.md). This page on `main` is the first draft from November 2026 and is out of date; the trip's pages come to `main` when the plan is final.
+
 **Status:** planning. Window: **December → mid-March**. No route or dates are fixed yet.
 
 This page will become the trip's single source of truth, like [Europe 2026](../europe-2026/README.md): a route table, links to one guide per place in `guides/`, how the trip was planned, and the lessons.

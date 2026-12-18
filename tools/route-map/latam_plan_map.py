@@ -5,7 +5,7 @@
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
 # Edit S (stops), L / CHL / CAL (legs by mode) and the two insets (Chile, Central America) to redraw the plan.
 # Trip days come from trips/latam/schedule.json. The map prints trip days only, never calendar dates.
-# Each stop links to its guide on the latam-route-v7-options branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
+# Each stop links to its guide on the latam-route-v8 branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
 import json, math, sys, os
 GEO = sys.argv[1]; OUT = sys.argv[2]
 LON0, LON1, LAT0, LAT1 = -96.0, -40.0, -48.3, 19.5
@@ -62,7 +62,7 @@ def from_schedule(S_):
     return out
 
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
-GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7-options/trips/latam/')
+GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/')
 GUIDES = dict(enumerate(['santiago','pucon','puerto-varas','torres-del-paine','san-pedro-de-atacama','uyuni-jeep-tour','sucre',
   'santa-cruz','panama-city','boquete','la-fortuna','monteverde','rincon-de-la-vieja','ometepe','granada','leon'], 1))
 import datetime as _dt0
