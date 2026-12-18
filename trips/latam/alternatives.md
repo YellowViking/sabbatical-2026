@@ -63,7 +63,7 @@ Each was in a draft of this route and came out, or is a side trip you can still 
 Until 18 Dec the route went on from Sucre to La Paz, Lake Titicaca, Puno, Arequipa and the Colca, and flew Arequipa → Lima → Panama City. Those 14 nights came out, and the route now leaves Bolivia by air from Santa Cruz.
 
 **Why it was dropped:**
-- **The rainy season.** The trip crosses the altiplano in February, its wettest month: rain on 53–60 % of days in La Paz and El Alto, 145 mm in the month in Puno and 117 mm in Chivay, above the Colca ([weather.md](weather.md)). The mountain day in La Paz needed a clear morning, about one day in four.
+- **The rainy season, which turned out to be a weak reason.** The trip crosses the altiplano in February: rain on 53–60 % of days in La Paz and El Alto, 145 mm in the month in Puno and 117 mm in Chivay, above the Colca. A second check on 18 Dec, against gauges and hourly airport reports, found it workable: the morning is dry on about four days in five, a washout is about one day in ten, and none of these stops is wetter than Sucre, which stays ([weather.md](weather.md#0-the-current-plan-18-dec-through-bolivia-to-santa-cruz-on-its-own-days)). Only the mountain day in La Paz, which needs a clear morning and not just a dry one, stays a gamble.
 - **Less that is new.** Peru has been visited twice (Cusco and Machu Picchu; the north and Lima). Bolivia is new, and US passports now enter visa-free, so Bolivia stays: the jeep tour, Uyuni and Sucre.
 - **The dates at the other end.** Home moves from Day 71 to Day 56. Costa Rica is then before US spring break, and León two weeks before Semana Santa.
 
@@ -79,6 +79,8 @@ Until 18 Dec the route went on from Sucre to La Paz, Lake Titicaca, Puno, Arequi
 | **Huacachina + Paracas** | + 3 | Option C: by bus up the coast from Arequipa to Lima instead of flying | [Huacachina + Paracas](guides/alternatives/huacachina-paracas.md) |
 
 **To put it back:** from Sucre fly to La Paz (BoA, ≈ $89–121 on the old dates) instead of Santa Cruz, follow the five guides, and fly Arequipa → Lima → Panama City (Sky + Copa, ≈ $310 as two tickets on the old dates). Every stop from Panama City on then moves ≈ 14 days later: Costa Rica lands in US spring break and León at the start of Semana Santa. Change the stays in [schedule.json](schedule.json) and run the reschedule tool. The best season for these stops is May to September.
+
+**To put back only the Bolivian part (La Paz and Lake Titicaca, ≈ 6 nights):** from Sucre fly to La Paz on BoA by way of Cochabamba, 09:05 → 11:25, US$96.70–120.80 on the days after Carnaval ✅ (boa.bo, 18 Dec; there is no nonstop). Follow the [La Paz](guides/alternatives/la-paz.md) and [Copacabana + Isla del Sol](guides/alternatives/copacabana-isla-del-sol.md) guides, come back to La Paz by bus, and fly La Paz → Santa Cruz on BoA, nonstop, 1 h 05, US$132.30 on every day of that week ✅ (07:30, 10:50 or 23:05). The Copa ticket Santa Cruz → David costs the same US$425.55 a week later ✅. That is ≈ US$150–175 more in flights than the plan's Sucre → Santa Cruz, and ≈ +US$0.45–0.5k in all with six days' living and the day trips 🟡 (an estimate). Home moves from Day 56 to Day 62: Costa Rica is then Day 42 → 50 and León Day 57 → 61, both still ahead of the mid-March spring breaks and more than a week before Semana Santa.
 
 ## Honduras (optional, not in the plan)
 

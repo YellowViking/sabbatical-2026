@@ -125,6 +125,7 @@ It's ≈ $1.0–1.1k less than the 14 Dec plan ($6.5–7.2k), and 15 days shorte
 - **Up:**
   - **Flying to Temuco on the Day 3 morning** instead of the night bus (≈ $83 with the van, + a Pucón bed that night, ≈ $21): ≈ +$46.
   - Private rooms everywhere: about +$1.0–1.2k.
+  - **Putting only La Paz and Lake Titicaca back** (≈ 6 nights, BoA by way of La Paz): ≈ +$0.45–0.5k ([alternatives](alternatives.md#the-andes-north-of-sucre-dropped-18-dec-2026)).
   - **Putting the Andes north of Sucre back** (La Paz, Titicaca, Arequipa, the Colca): ≈ 14 nights and ≈ +$1.0–1.1k ([alternatives](alternatives.md#the-andes-north-of-sucre-dropped-18-dec-2026)).
   - The Caribbean crossing via Bocas del Toro instead of Tracopa: ≈ +4 days. Each day adds ≈ $40–60 living.
   - Bolivian blockades: an extra night or a flight, +$0.1–0.3k (the route-change reserve and Sucre's spare days cover one event).
