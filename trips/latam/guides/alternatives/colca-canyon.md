@@ -1,6 +1,6 @@
 # 🇵🇪 Colca Canyon
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Southern Peru + Panama](../peru-panama.md) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then ✈ [Panama City](../panama-city.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [southern Peru](../peru-panama.md#reference-southern-peru-dropped-on-18-dec-2026) · ← [Arequipa](arequipa.md) · back to [Arequipa](arequipa.md), then ✈ [Panama City](../panama-city.md) →
 
 > **Stop 12 · Day 40 → 42 · 2 nights in the canyon (Saturday to Monday) · a guided trek from Arequipa**<br>
 > 🏞️ [Cruz del Cóndor](https://www.google.com/maps?ftid=0x9169f84d6722127b:0x8ed55932080011de) at dawn, then down into one of the world's deepest canyons, a night in a canyon village, a night at the [Sangalle](https://www.google.com/maps?ftid=0x916a02c7f1768b3f:0x4fe13d24d02b9222) oasis and a 05:00 climb out<br>

@@ -2,7 +2,7 @@
 
 > ⚠️ **Plan B if there's no Chirripó permit: replaces [San Gerardo de Rivas](san-gerardo-de-rivas.md).** Its day numbers and onward legs are from the earlier route it was planned for.
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Peru + Panama](../peru-panama.md) · ← [Boquete](../boquete.md) · [Uvita](uvita.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Panama](../peru-panama.md) · ← [Boquete](../boquete.md) · [Uvita](uvita.md) →
 
 > **Optional · Chirripó fallback · Day 60 → 63 · 3 nights**, then one long day to Uvita (Uvita gains a night: Day 63 → 66)<br>
 > 🏝️ Caribbean archipelago of stilt-house towns, jungle islands and reefs: [Starfish Beach](https://www.google.com/maps?ftid=0x8fa61917926da04d:0x8556d422e352436f), the Bastimentos jungle walk, poison frogs in a different colour on each island, and the [Zapatilla Cays](https://www.google.com/maps?ftid=0x8fa8afee5ea5228f:0x272f0e45ce2fe52c), with **[Filthy Friday](https://www.google.com/maps?ftid=0x8fa61df84862ffbf:0x4a32a6933520bc46)** on arrival day<br>

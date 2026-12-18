@@ -8,7 +8,7 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 |---|---|---|---|
 | [**Europe 2026**](trips/europe-2026/README.md) · [budget forecast](trips/europe-2026/budget-forecast.md) · [actual spend](trips/europe-2026/budget-actual.md): Scandinavia → Baltics → Central Europe → Slovenia/Croatia → Italy → Sicily | 24 Aug – 20 Nov 2026 (89 days, one Schengen stint) | Denmark, Sweden, Norway, Finland, Estonia, Latvia, Lithuania, Poland, Czechia, Austria, Croatia, Slovenia, Italy | ✅ Done |
 | [**Big Island, Hawaiʻi**](trips/big-island-2026/README.md) ([中文](trips/big-island-2026/README.zh.md)): Christmas and New Year, a week in Puna then a week in South Kona, by rental car | 23 Dec 2026 – 6 Jan 2027 (2 weeks) | United States (Hawaiʻi) | 🧳 Next: flights, car, both beds and the manta snorkel booked |
-| [**Latin America**](trips/latam/README.md) · [itinerary](trips/latam/itinerary.md) · [budget forecast](trips/latam/budget-forecast.md): Santiago → the Lake District → Torres del Paine → Atacama → Bolivia → Titicaca → Arequipa and the Colca → ✈ Panama → Costa Rica → Nicaragua | Mid-January → late March (Day 1 → 71, trip days only) | Chile, Bolivia, Peru, Panama, Costa Rica, Nicaragua | 🧭 Route decided; nothing booked yet |
+| [**Latin America**](trips/latam/README.md) · [itinerary](trips/latam/itinerary.md) · [budget forecast](trips/latam/budget-forecast.md): Santiago → the Lake District → Torres del Paine → Atacama → Uyuni and Sucre → ✈ Santa Cruz → ✈ Panama → Costa Rica → Nicaragua | Mid-January → early March (Day 1 → 56, trip days only) | Chile, Bolivia, Panama, Costa Rica, Nicaragua | 🧭 Route decided; nothing booked yet |
 
 [![Europe 2026 route map](trips/europe-2026/europe-route.svg)](trips/europe-2026/README.md)
 
@@ -25,19 +25,18 @@ Long, solo, budget, train-first trips, planned with AI agents and browser automa
 
 ## City and region guides (Latin America)
 
-In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, Day 1 → 71).
+In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, Day 1 → 56).
 
 | Region | Guides |
 |---|---|
 | Chile | [Santiago](trips/latam/guides/santiago.md) · [Pucón](trips/latam/guides/pucon.md) · [Puerto Varas](trips/latam/guides/puerto-varas.md) · [Torres del Paine (Puerto Natales)](trips/latam/guides/torres-del-paine.md) · [San Pedro de Atacama](trips/latam/guides/san-pedro-de-atacama.md) |
-| Bolivia | [Jeep tour to Uyuni](trips/latam/guides/uyuni-jeep-tour.md) · [Sucre](trips/latam/guides/sucre.md) · [La Paz](trips/latam/guides/alternatives/la-paz.md) · [Copacabana + Isla del Sol](trips/latam/guides/alternatives/copacabana-isla-del-sol.md) |
-| Southern Peru | [Puno](trips/latam/guides/alternatives/puno.md) · [Arequipa](trips/latam/guides/alternatives/arequipa.md) · [Colca Canyon](trips/latam/guides/alternatives/colca-canyon.md) |
+| Bolivia | [Jeep tour to Uyuni](trips/latam/guides/uyuni-jeep-tour.md) · [Sucre](trips/latam/guides/sucre.md) · [Santa Cruz (one night)](trips/latam/guides/santa-cruz.md) |
 | Panama | [Panama City](trips/latam/guides/panama-city.md) · [Boquete](trips/latam/guides/boquete.md) |
 | Costa Rica | [La Fortuna / Arenal, with a night in San José](trips/latam/guides/la-fortuna.md) · [Monteverde](trips/latam/guides/monteverde.md) · [Liberia + Rincón de la Vieja](trips/latam/guides/rincon-de-la-vieja.md) |
 | Nicaragua | [Ometepe](trips/latam/guides/ometepe.md) · [Granada](trips/latam/guides/granada.md) · [León](trips/latam/guides/leon.md) |
-| Region notes | [Chile + Bolivia](trips/latam/guides/chile-bolivia.md) · [Southern Peru + Panama](trips/latam/guides/peru-panama.md) · [Costa Rica + Nicaragua](trips/latam/guides/costa-rica-nicaragua.md) |
+| Region notes | [Chile + Bolivia](trips/latam/guides/chile-bolivia.md) · [Panama](trips/latam/guides/peru-panama.md) · [Costa Rica + Nicaragua](trips/latam/guides/costa-rica-nicaragua.md) |
 
-Optional stops, fallbacks and the stops dropped from earlier routes (50 guides, Brazil to Guatemala) are listed in [alternatives](trips/latam/alternatives.md); their guides are in [`guides/alternatives/`](trips/latam/guides/alternatives/). Earlier route write-ups: [`history/`](trips/latam/history/).
+Optional stops, fallbacks and the stops dropped from earlier routes (55 guides, Brazil to Guatemala) are listed in [alternatives](trips/latam/alternatives.md); their guides are in [`guides/alternatives/`](trips/latam/guides/alternatives/). Earlier route write-ups: [`history/`](trips/latam/history/).
 
 ## Research notes
 

@@ -1,6 +1,6 @@
 # 🇵🇪 Arequipa
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Southern Peru + Panama](../peru-panama.md) · ← [Puno](puno.md) · [Colca Canyon](colca-canyon.md) → and back · ✈ [Panama City](../panama-city.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [southern Peru](../peru-panama.md#reference-southern-peru-dropped-on-18-dec-2026) · ← [Puno](puno.md) · [Colca Canyon](colca-canyon.md) → and back · ✈ [Panama City](../panama-city.md) →
 
 > **Stop 11 · Day 38 → 40 and Day 42 → 44 · 4 nights in town (+ 2 in the Colca Canyon) · Day 43 is the spare day: the buffer before the fixed Day 44 flight**<br>
 > 🏞️ The white-stone city under [Misti](https://www.google.com/maps?ftid=0x91424fcc9f1394f9:0x319d57bcb502bf3c), [Chachani](https://www.google.com/maps?ftid=0x9142471da6e1009d:0x59c4208f7bef6af4) and [Pichu Pichu](https://www.google.com/maps?ftid=0x9143ab1520b12dc3:0x11ff7fc944a1ae7c), at 2,335 m: the first step down from the altiplano and the base for the Colca trek<br>

@@ -2,7 +2,7 @@
 
 > ⚠️ **Dropped from the route on 14 Dec 2026.** Its signature hikes, La India Dormida, Piedra Pintada and the Chorro de los Enamorados, have been closed since the 9 Oct 2026 earthquake, with no reopening date. Its 2 nights moved to [Panama City](../panama-city.md), which now has 3 nights before the bus to [Boquete](../boquete.md). It's still possible as a side trip from Panama City (the El Valle minibus from Albrook takes ≈ 2 h, and the Cara Iguana and Gaital trails are open). Its day numbers are from the old plan.
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Southern Peru + Panama](../peru-panama.md) · ← [Panama City](../panama-city.md) · [Boquete](../boquete.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Panama](../peru-panama.md) · ← [Panama City](../panama-city.md) · [Boquete](../boquete.md) →
 
 > **Stop 15 · Day 45 → 47 · 2 nights · in on a Thursday, out on Saturday morning**<br>
 > 🏞️ A cool mountain village inside an extinct volcano's crater, 600 m up and 2 h from Panama City: crater-rim ridge hikes, cloud forest, waterfalls and a market<br>
@@ -142,7 +142,7 @@ There's no direct bus; it's three or four local buses, ≈ 7–9 h door to door 
 1. **≈ 06:30 El Valle → the Interamericana:** any bus to San Carlos or Panama City from the main street by the market (≈ 45 min down the hill, ≈ $1–2 ≈). Get off at the **[Las Uvas](https://www.google.com/maps?ftid=0x8facfbe7d1cdb1b3:0x1d8138734ef7889c) junction** on the highway ("la entrada de El Valle", by San Carlos).
 2. **West to David:** flag a westbound Panama City → David coach (TDP, Padafront or Panachif; they pass at least hourly, ≈ 5–6 h, ≈ $15–18), or a bus to **Santiago de Veraguas** and change there for David (the route the Lost & Found blog describes). 🟡 Not confirmed whether the David coaches stop for passengers at Las Uvas or arrive full; Santiago is the safe change. If nothing westbound stops within ≈ 1 h, take any local bus west to Penonomé or Santiago and change there.
 3. **[David terminal](https://www.google.com/maps?ftid=0x8fa59dcd93e1f335:0xadc17abda8a41e11) → Boquete:** the **Boquete bus** (Coopsemautranchiri ≈), every 20–30 min until ≈ 19:45, ≈ 45–60 min, **$1.75–2.00**, paid when you get off. In Boquete ≈ 13:30–15:30.
-- **Buy the Day 51 Tracopa ticket while you're in the David terminal:** Tracopa's window (Local #3; Mon–Sat 07:00–15:00 🟡) sells the one direct bus a day to San José, which can fill. If you get there after 15:00, buy it on Day 51 itself (the window opens before the 08:30 bus), or call (details in the [Boquete guide](../boquete.md#-leaving-boquete--david--san-josé-day-51)).
+- **Buy the Day 51 Tracopa ticket while you're in the David terminal:** Tracopa's window (Local #3; Mon–Sat 07:00–15:00 🟡) sells the one direct bus a day to San José, which can fill. If you get there after 15:00, buy it on Day 51 itself (the window opens before the 08:30 bus), or call (details in the [Boquete guide](../boquete.md#-leaving-boquete--david--san-josé-day-36)).
 - 🎷 Boquete's **jazz festival** runs Days 46–48, so the David → Boquete buses may be fuller than usual on Day 47 (≈).
 - **Fallback:** if the connections fail, sleep in David at [Penny House](https://www.booking.com/hotel/pa/penny-house-hostal-david.html?checkin=2027-02-27&checkout=2027-02-28&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) (bed in a mixed dorm **$15 + 10% tax** ✅ Booking 14 Dec; location 9.4; 🚶 17 min from the terminal) and take the Boquete bus in the morning.
 
