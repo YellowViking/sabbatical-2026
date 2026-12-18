@@ -152,6 +152,7 @@ The Nicaraguan side (the border fees, Rivas, San Jorge and the ferry) is in the 
 2. **Costa Rican exit:** the **$8 land exit tax**, best paid online at [BCR](https://www.bancobcr.com/) on Day 42 or 43 (or at the BCR window at the border, ≈). Then walk to the Nicaraguan post.
 3. **On to Ometepe:** a bus to Rivas, the local bus to San Jorge and the **12:00 ferry** to Moyogalpa (≈ 6½ h from Liberia, ≈ $30 in all with both borders' fees; [Ometepe guide](ometepe.md#-getting-here-liberia--peñas-blancas--rivas--san-jorge--moyogalpa-day-44-wednesday)).
 - **Through buses instead:** Tica Bus and others run San José → Managua via Liberia (Tica Bus $33 from San José ✅ ticabus.com), but boarding in Liberia isn't checked (🟡); the local Tranbasa bus is the plan.
+- ✈ **By air: nothing.** No airline flies from Liberia to Nicaragua ✅ (SANSA's own site lists no Liberia → Managua flight; Kiwi 🟡 none). SANSA's one Nicaragua flight is San José → Managua, 07:00 → 08:20, US$219.
 
 ---
 <sub>Photos: Google Maps contributors (Parque Nacional Rincón de la Vieja ×2, La Cangreja waterfall, Mercado Municipal de Liberia, Soda Curubanda).</sub>
