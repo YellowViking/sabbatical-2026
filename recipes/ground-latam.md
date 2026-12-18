@@ -49,3 +49,55 @@ The company's own booking engine at `transmonteverde.com` shows which departures
 - Tool: `~/.local/share/cdp-tools/tpl/transmonteverde.sh <route> <city> <d/m/yyyy>`.
 
 Bigfoot's shuttles in Nicaragua (Ometepe / Granada / León / Managua airport) are a Wix Bookings calendar: see [activities.md](activities.md#wix-bookings-calendars-bigfoot-hostel-león-shuttles-cerro-negro-el-hoyo).
+
+## Tickets Bolivia (Bolivian long-distance buses, dated search by curl)
+
+`ticketsbolivia.com` sells most long-distance buses in Bolivia, and some into Peru, Chile and Argentina, in USD. Its dated search is a plain form POST with no browser and no key: `POST https://www.ticketsbolivia.com/buses_paso1.php` with `journey=0`, `origen_0=<city id>`, `origen_0_autocomplete=<name>`, `destino_0=<city id>`, `destino_0_autocomplete=<name>`, `fecha_0=4 Feb 2027` (day, short month, year), `fecha_1=`, `cantidad=1`, `cantidadfilas=0` and a browser User-Agent. City ids are printed in the home page, in the `places = [{idciudad, ciudad, codigopais}]` lists (Uyuni 17, Potosí 9, Sucre 10). The answer is HTML. Each itinerary is a block: company, seat type (`Lie-flat bus` = cama, 3 seats a row; `Semi lie-flat bus` = semi-cama; `Normal bus`), price, `Direct Trip` or `1 Transfer`, then `DEPARTURE` and `ARRIVAL` with place, date and time. Tool: `tpl/ticketsbolivia.py` (`J='[["Uyuni","Sucre","2027-02-04"],…]'`; `CITIES=1` lists the ids).
+
+- A pair with a change (Uyuni → Potosí → Sucre) is sold as one ticket with a fixed wait at the change. Search the two legs separately too: on 18 Dec 2026 the one-ticket pair waited 2 h in Potosí, and an earlier onward bus was on sale.
+- Prices are converted at Bs 11 per US$. The counter is cheaper (a lead, not checked).
+- The route pages (`/travel-by-bus/uyuni-sucre.php`) post to `buses_paso0.php`, which only auto-submits to `buses_paso1.php`. One of them had a typo in its text (9:30am for the 21:30 bus): trust the dated search.
+- Uyuni → Sucre has no direct daytime bus: the three direct buses leave at 21:30–22:00 and arrive at 05:30–06:00.
+- Other sellers were no help by `curl`: Busbud and Rome2Rio answer with a Cloudflare check, 12Go with nothing.
+
+## Chile buses: recorrido.cl, turbus.cl and jac.cl
+
+No single site sells every Chilean bus:
+
+- **turbus.cl** sells Turbus's own buses and JAC's. **jac.cl** sells JAC's and Turbus's.
+- **recorrido.cl** is a marketplace: JAC, TranSantin, Pullman Tur, Narbus, Jet Sur, Bus-Sur and others, but not Turbus. TranSantin uses it as its own sales channel.
+- **kupos.cl** sells smaller companies (Buses Fernández, Puerto Natales → Punta Arenas airport).
+
+**recorrido.cl has an API.** The search page `https://www.recorrido.cl/es/bus/<from>/<to>/DD-MM-YYYY` (city slugs: `santiago`, `pucon`, `puerto-varas`) creates a search on the server. Its id shows in the page's own requests to `/api/v2/es/bus_travels/<id>/directions/outbound/…`. With that id, `fetch` from the same tab: `…/bus_operators.json?page=1&per_page=50` (the operators that answered), then for each one `…/bus_operators/<op id>/search_results.json?page=1&per_page=100&bus_operator_ids[]=<op id>` → `search_results[].{bus_operator_name, departure_time, arrival_time, terminal_departure, terminal_arrival, available_seats, price, seat_klass_name, bookable}`. Tool: `tpl/recorrido-search.mjs` (`J='[["santiago","pucon","2027-02-10"],…]'`, about 20 s a search).
+
+**turbus.cl, jac.cl and kupos.cl are read from the page.** All three are built on Kupos. The results page is `https://www.turbus.cl/es/pasajes-bus/santiago,-chile/puc%C3%B3n,-chile?date_onward=DD-MM-YYYY` (the same path on jac.cl; kupos.cl writes `puerto-natales,chile`). The API behind it, `GET prod-turbus.kupos.cl/api/v3/scheduled_services?origin_id=1646&destination_id=1953&travel_date=YYYY-MM-DD…` (city ids in `/api/uniq_cities`), answers with an encrypted blob (`{"token": …}`) that the page decodes. So this one falls back to the rendered cards: operator, departure, arrival, hours, and a price for each seat class. turbus.cl also prints a 15-day strip of cheapest prices. Tool: `tpl/kupos-buses.mjs` (`J='[["turbus","Santiago","Pucón","2027-02-10"],["jac","Santiago","Pucón","2027-02-10"]]'`, or `[label, full URL]` for kupos.cl).
+
+- **The same JAC seat is priced differently on turbus.cl and jac.cl. Read both.** Santiago → Pucón, JAC 21:35 salón cama for 10 Feb 2027: CLP 45,300 on turbus.cl, CLP 89,900 on jac.cl and on recorrido.cl (read 18 Dec 2026). Neither site is always the cheaper one: for 14 Jan the 21:20 Premium was CLP 59,600 on jac.cl and CLP 68,500 on turbus.cl.
+- Seat classes: semi cama (reclining seat), salón cama (wide sleeper seat, about 12 a bus), Premium 180° (lie-flat).
+- A departure can leave the sale: the Turbus 10:00 Santiago → Pucón was not sold for 15 Jan 2027, though it was for 10 Feb. Re-read on the day of booking.
+- turbus.cl's own note: a ticket can be changed free up to 4 h before departure.
+- No airline sold Santiago → Pucón airport for January 2027 (Sky's fare API, JetSMART's destination list, LATAM, Kiwi). The night bus is the way in.
+
+## Transvip (Chile: airport vans in Santiago, Antofagasta and Calama → San Pedro de Atacama)
+
+`curl` works, with no key. The booking form at `reservas.transvip.cl/public/index.php/home/index/air` POSTs a plain form to `https://reservas.transvip.cl/public/calls/get_services_air.php`:
+
+- `convenio=379`: the web channel's contract id, printed in the form page as `var contract_id`.
+- `airport=cjc` (Calama; also `scl`, `anf`).
+- `address_georeference=<lat>,<lng>`: the place in town. The form's address box only turns an address into these coordinates.
+- `type_of_trip=Z` from the airport, `R` to it.
+- `pickup_date=YYYY-MM-DD`, `pickup_hour=HH:MM`, the same two values as `dropoff_date` and `dropoff_hour`, `round_trip=N`, `pax=1`.
+
+The JSON answer has `service[].{service_name, price, max_limit}` (Van Compartida = shared, Van Exclusiva = private), the pickup window (`pickup_lower_range_shared_hour` to `pickup_top_range_shared_hour`) and `shared_eta`, the seconds on the road. Tool: `tpl/transvip-quote.py` (`J='[["cjc","from","-22.9087,-68.1997","2027-02-10","20:30"]]'`).
+
+- Calama airport → San Pedro de Atacama on 18 Dec 2026: shared van CLP 17,900, private van CLP 120,000, pickup 20:15–20:45 for a 20:30 request, about 1 h 50 to town. The price was the same for January and February dates, so there is no gain in booking early.
+- The form offers airport pickups for San Pedro every 15 min from 07:00 to 22:45. A landing after about 22:00 is marginal.
+- Once that day the Mac could not resolve `reservas.transvip.cl` for a few minutes while `nslookup` answered. Retry before blaming the site.
+
+## TransAraucanía (Temuco airport vans to Temuco, Villarrica and Pucón)
+
+The booking form on `transaraucania.cl` reads its fares from an open API. `curl https://reservas-server.transaraucania.cl/api/place` → `data[].{name, city, price, active}`: the fare zones, in CLP per person (18 Dec 2026: Temuco 9,000, Villarrica 13,000, Pucón 16,000). `…/api/promotion` lists three cheaper pickup points in Temuco (CLP 8,000). No tool: it is one `curl`.
+
+- There is no timetable. The vans are "synchronised with each flight's arrival" (the airport's transport page), take about 1 h 30 to Pucón, and must be booked in the form at least 24 h ahead (*Desde: Aeropuerto*, *Hacia: Pucón*).
+- The company's services page still says the Pucón run goes "con un mínimo de pasajeros", so a van for one passenger is not certain.
+- The fallback without a taxi: the van to Temuco (CLP 9,000), then JAC Temuco → Pucón every 15–30 min (2 h 20, CLP 7,900).
