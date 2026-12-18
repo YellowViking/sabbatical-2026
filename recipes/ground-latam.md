@@ -25,3 +25,12 @@ curl gets a Cloudflare 403, so load the results page in the browser (pw.mjs): `f
 ## Ilha Grande crossings (all boats, all piers)
 
 `travessiailhagrande.com` (a reseller) lists every timetable on one page: Conceição de Jacareí (Cais Porto Real) → Abraão 09:30 / 12:30 / 14:00 / 17:00 (20 min); Angra Cais de Santa Luzia → Abraão 07:30 … 18:30 (35 min); Mangaratiba state ferry 08:00. `curl` it and strip the HTML. Porto Real's own fares are at `portorealilhagrande.com.br/travessias-flex-boat` (R$ 65 one way). Costa Verde buses: `costaverdetransportes.com.br/linhas-horarios`. ClickBus result URLs for this route 307-redirect to `/onibus` (Nov 2026), so don't rely on them
+
+## GuateGo and Roneey (Guatemala shuttles; vans to Honduras, El Salvador, Nicaragua)
+
+**GuateGo** sells most tourist shuttles and some coaches in Guatemala and across its borders. Its search is a plain form POST, no key: `https://guatego.com/api/data/controllers/trips/search.php` with `session-key=NULL&type=one&from=<id>&to=<id>&date_start=<unix time of the day, UTC>&tickets=1&sort-by=1&lang=en&request-type=SEARCH-ONE` and the headers `X-Requested-With: XMLHttpRequest`, `Referer: https://guatego.com/strip.php`. It returns `routes[]` with `name`, `class` (S shuttle, C coach, P private, B tour), `departure_time`, `arrival_time`, `price` in USD. Place ids come from `…/autocomplete/origins.php?request-type=SEARCH&session-key=NULL&search=<name>` (Antigua 4, Guatemala City 1, airport 3, Copán Ruinas 110, León 292; more in the tool's header). Tool: `tpl/guatego-search.py` (`J='[[label,fromId,toId,"YYYY-MM-DD"],…]'`). An empty list means GuateGo sells nothing on that pair, not that nothing runs. The link to give the user is `https://guatego.com/strip.php?from=<name>&fromId=<id>&to=<name>&toId=<id>&type=one&tickets=1&datestart=YYYY-MM-DD`.
+
+**Roneey Shuttle** (the cross-border vans: Antigua ↔ El Tunco ↔ León, Lago de Yojoa → León, Antigua → Honduras) is not on any API. Each route is a `curl`-able page, `https://roneeyshuttle.com/p_page.php?idp=<country>&idc=<from>&idr=<route>&idcd=<to>&idlang=EN&p=p_page.php`; take the link from the home page's route list. The page gives the running days, departure time, hours, fare, the border fees and the next seven departures.
+
+Seen on 18 Dec 2026: every shuttle from Antigua into Honduras leaves between 01:30 and 04:00. The daytime way to Copán is Litegua's coach from Guatemala City to the El Florido border (08:45, 12:00, 15:00; about 5 h), which GuateGo lists.
+
