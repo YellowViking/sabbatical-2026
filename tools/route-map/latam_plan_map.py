@@ -110,8 +110,9 @@ PENONOME, SANTIAGO_PA = (8.52,-80.36), (8.1,-80.98)
 CARTI, LIB, PBLANCAS, SJORGE, MGA = (9.45,-78.98), (10.63,-85.44), (11.21,-85.61), (11.43,-85.84), (12.14,-86.25)
 PUNTA, ARENAL, IRMA = (9.98,-84.83), (10.52,-84.86), (10.24,-84.99)
 SOMOTO, HN, SV, PANA, GUA = (13.48,-86.58), (13.3,-87.2), (13.7,-89.2), (14.76,-91.14), (14.62,-90.45)
-CAL = [                     # El Valle de Antón dropped (14 Dec 2026; its nights went to Panama City): Panama City → David → Boquete by bus
- ('bus',[9,PENONOME,SANTIAGO_PA,DAVID,10]),
+CAL = [                     # since 18 Dec 2026 the Copa ticket from Santa Cruz ends in David (a 2-night Panama Stopover): ✈ Panama City → David, then the bus up to Boquete
+ ('flight',[9,DAVID],'w'),
+ ('bus',[DAVID,10]),
  ('bus',[10,DAVID,PCANOAS,SISIDRO,SJO]),
  ('bus',[SJO,11]),
  ('boat',[11,ARENAL,12]),
