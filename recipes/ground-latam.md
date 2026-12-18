@@ -34,3 +34,18 @@ curl gets a Cloudflare 403, so load the results page in the browser (pw.mjs): `f
 
 Seen on 18 Dec 2026: every shuttle from Antigua into Honduras leaves between 01:30 and 04:00. The daytime way to Copán is Litegua's coach from Guatemala City to the El Florido border (08:45, 12:00, 15:00; about 5 h), which GuateGo lists.
 
+## Transmonteverde (Monteverde's public buses to Puntarenas, Las Juntas / La Irma, Lagarto)
+
+The company's own booking engine at `transmonteverde.com` shows which departures run on a given date. It keeps the search in a server session, so replay it with `curl` and a cookie jar, in this order (18 Dec 2026):
+
+1. `GET /` and `GET /Home/GetAvailableRoutes/?conn=TransMonteverdeEntities_Monteverde`.
+2. `GET /Model/SetCities/?OriginCity=Monteverde&BoardingCity=01&DestinationCity=<CITY>&Route=<NN>&Connection=TransMonteverdeEntities_Monteverde` → `true`.
+3. `GET /Model/SaveDate/?Date=<d/m/yyyy>` → `true`.
+4. `GET /Home/GetItinerarios/?conn=TransMonteverdeEntities_Monteverde` → HTML with the day's departures.
+
+- Route and city codes are the values in the search form's selects. Seen: route `02` with `LAS JUNTAS`, `LA IRMA` or `PUNTARENAS` (the 04:20 and 15:00 via Las Juntas), route `03` `PUNTARENAS` (via Guacimal), route `04` `LAGARTO` (the 07:45).
+- It sells only about six weeks ahead. For a later trip day, ask for the same weekday inside the window and say so in the guide.
+- For the La Irma change towards Liberia, the 15:00 ran on every Monday checked.
+- Tool: `~/.local/share/cdp-tools/tpl/transmonteverde.sh <route> <city> <d/m/yyyy>`.
+
+Bigfoot's shuttles in Nicaragua (Ometepe / Granada / León / Managua airport) are a Wix Bookings calendar: see [activities.md](activities.md#wix-bookings-calendars-bigfoot-hostel-león-shuttles-cerro-negro-el-hoyo).
