@@ -37,7 +37,7 @@ _gp = lambda slug: os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 _guide_or_alt = lambda slug: slug if os.path.exists(_gp(slug)) else 'alternatives.md'
 # lettered pins: (letter, colour key, guide, map label, legend text, (lat, lon), panel, label dx/dy/anchor, pin nudge, opacity)
 PINS = [
- ('A','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, using the spare Arequipa days: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
+ ('A','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, +3 days: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
  ('B','carib','bocas-del-toro','Bocas del Toro', 'The Caribbean crossing (an extra, ≈ +4 days): Boquete → Bocas del Toro → Sixaola → Puerto Viejo → La Fortuna, instead of Tracopa via San José', BOCAS,'ca',(11,4,'start'),(18,12),1),
  ('C','carib','alternatives.md','Puerto Viejo', 'The Caribbean crossing: Puerto Viejo de Talamanca, Costa Rica\'s Caribbean beach village (no guide yet)', PVIEJO,'ca',(-11,4,'end'),(0,0),1),
  # Chile, around Santiago (14 Dec 2026): cut or optional, so lettered alternatives here, never route stops
@@ -167,7 +167,7 @@ for k,st_,items,op,gd in ALEGS:
 for s_ in S:
     if 2 <= s_[0] <= 12: faded_stop(o, P, s_)
     else: tiny(o, P, *s_[3:5], tip=f'{s_[0]}. {s_[1]}: {s_[2]}', op=0.5)
-wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, on to Panama City; option C ends here')
+wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, a night, then ✈ to Panama City; option C ends here')
 tiny(o, P, *PARACAS, tip='Paracas (Ballestas islands)')
 wp_label(o, P, *NAZCA, 'Nazca', 0, 14, 'middle', 'Nazca (the Lines by plane, with option C)')
 for p in PINS:
