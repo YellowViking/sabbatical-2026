@@ -222,7 +222,7 @@ for s_ in S:
         x,y=P(*s_[3:5]); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{s_[0]}. {s_[1]}: {s_[2]}</title></circle>')
     else:
         draw_stop(o, P, s_, dates=False)
-waypoint(o, P, *LIMA, 'Lima (change planes)', -8, 4, 'end', 'Lima: change planes')
+waypoint(o, P, *LIMA, 'Lima (1 night)', -8, 4, 'end', 'Lima: ✈ in from Arequipa at midday, one night, then ✈ Copa to Panama City (Arequipa airport fogs in on some mornings and many evenings)')
 waypoint(o, P, *CJC, 'Calama (✈ in)', -8, 4, 'end', 'Calama airport: ✈ from Santiago, then the van to San Pedro')
 waypoint(o, P, *POTOSI, 'Potosí', 8, 13, 'start', 'Potosí: a lunch stop on the Day 24 buses Uyuni → Sucre (cut as a stop on 14 Dec 2026)')
 
@@ -295,7 +295,7 @@ for ci,col in enumerate(cols):
         o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
 ny=ty+20+ROWS*17+10
 NOTES = [
- 'Flights: ✈ in to Santiago, Puerto Montt → Puerto Natales, Punta Arenas → Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua.',
+ 'Flights: ✈ in to Santiago, Puerto Montt → Puerto Natales, Punta Arenas → Santiago → Calama, Sucre → La Paz, Arequipa → Lima (a night) → Panama City, ✈ home from Managua.',
  'The rest is overland or by boat (Santiago → Pucón: the bus, or ✈ to Temuco). Buses link Puerto Natales, the park and Punta Arenas airport.',
  'Longest days: Puerto Natales → Calama (a bus and two flights), the 3-day jeep tour across the Lípez to Uyuni, Boquete → San José (Tracopa), Liberia → Ometepe (Peñas Blancas).',
  'Altitude: 4 nights in San Pedro (2,400 m) before the jeep tour climbs to 4,900 m. Click a stop for its guide; extras and dropped stops are in alternatives.md.',
