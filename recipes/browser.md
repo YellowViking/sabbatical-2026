@@ -28,6 +28,44 @@ How the agent browser is set up on each machine, and how to run things in it. Th
 
 (User, 14 Dec 2026: "if you need me to sign in on anything, bring it to the foreground and let me know".) Stop the headless agent Chrome, relaunch it with `HEADED=1 agent-up.sh`, open the sign-in pages with `/json/new?<url>`, bring the first forward with `/json/activate/<id>`, and tell the user which tabs. Warn the user first, because a headed window takes focus. Afterwards minimise the window (CDP `Browser.setWindowBounds {windowState:'minimized'}`) or restart it headless. Save and restore logins around any restart with `MODE=save|load FILE=~/.local/share/cdp-tools/secrets/<name>.json DOM='<regex>' node ~/.local/share/cdp-tools/ckio.mjs` (values never printed).
 
+**`agent-restart.sh` does these steps without hurting the other agents** (19 Dec 2026):
+
+```sh
+cd ~/.local/share/cdp-tools
+./agent-restart.sh headed 'https://accounts.google.com/ServiceLogin?hl=en&continue=https%3A%2F%2Fgemini.google.com%2Fapp'   # the window comes forward: tell the user first
+./agent-restart.sh wait 'gemini\.google\.com/app'     # until the tab has reached the page that follows the sign-in (prints host and path only)
+./agent-restart.sh headless                            # back to normal
+```
+
+It waits for and holds all three `pwlock` slots while it restarts, so no other agent's run is cut off (their open tabs do close; tools open their own again). It carries the other sites' session cookies over, and closes Chrome with CDP `Browser.close` so the cookie store is written out. On 19 Dec Google asked the user for a passkey, then offered to save a selfie video (optional: "No thanks"), then went on to the page in `continue=`. The sign-in survived the restart to headless.
+
+## The Google sign-in is shared, and a fast batch can cost it
+
+The agent Chrome holds one Google sign-in. Booking and Agoda "Sign in with Google", Maps saved lists, AI Mode and the Gemini app all hang on it, for every agent, and only the user can restore it.
+
+⚠️ **19 Dec 2026.** One agent put questions to the Gemini app from three tabs that reloaded the app for each question (8 loads a minute, 17 questions in 134 s). After two minutes Google showed its "unusual traffic" page (HTTP 429) on gemini.google.com, and in the same minute it **signed the browser out of the account**. Search kept answering signed out, so nothing looked broken, and the `SID` cookies were still there but no longer honoured. The user had to sign in again in a headed window.
+
+- **Against a signed-in Google app, keep to one lane and a person's pace**, with no page reload per question. Tell the user before a batch and say what is at stake. This is the exception to "parallel by default".
+- **To check the sign-in, load `https://myaccount.google.com/`.** Signed in, it stays there; signed out, it lands on `www.google.com/account/about/`. Cookies being present proves nothing.
+- A captcha page on one Google app does not block the others: pass that page to the unblock script (`tpl/google-captcha-unblock.sh 'https://gemini.google.com/app?hl=en'`). Check the sign-in as well before you call the block gone.
+
+## Gemini web app: a question about a file, on the user's Google plan
+
+(User, 19 Dec 2026: "can we not use gemini app? (or just figure the web endpoint just like we've been using playwright for?)") The user's Google AI plan covers the Gemini app and no API, so a question a model must answer about a sound, picture, video or document can go through the app at no charge, a few at a time.
+
+```sh
+JOBS=jobs.json OUT=answers.jsonl node ~/.local/share/cdp-tools/pw.mjs tpl/gemini-app-ask.mjs     # jobs.json: [{id, q, file}, …]
+Q='Describe what you hear.' FILE=/path/clip.wav node ~/.local/share/cdp-tools/pw.mjs tpl/gemini-app-ask.mjs
+```
+
+- **One temporary chat per question** in one background tab: nothing is left in the account's history and no question hears of another. The app is loaded once; later questions click "New chat" in the page. Answered ids in `OUT` are skipped, so a stopped run is taken up by running it again.
+- **The pace is built in**, for every agent on the machine: one run at a time (`/tmp/gemini-app.lock`), about 45 s between questions (`PAUSE`, not under 30 s) and at most 40 in a rolling hour (`PERHOUR`). It idles most of the time, so it needs no `pwlock` slot. 40 questions went through at that pace in 31 minutes on 19 Dec, right after the sign-in was restored, with no block. The first refusal (a limit notice, the captcha page) ends the run and is never retried.
+- **Nothing is replayed.** The upload is plain (a resumable `POST` to `push.clients6.google.com/upload/`, then `BardFrontendService/ProcessFile`), but the answer comes over a WebChannel session (`geminiweb-pa.clients6.google.com/v1/processSession`) with a binary payload and a per-session attestation header, so the page sends it.
+- **A WAV goes into the picture-and-video file input.** The inputs' accept lists name no audio type; the app takes it all the same and files it as `audio/wav`. The model is shown the file's name, so name it neutrally.
+- **About one answer in twenty says no sound was attached** ("no playable audio stream", "only a still image"). The tool writes that down as an error, not as an answer, and the next run asks again. Two running end the run.
+- **How far its word goes** (model "Auto", tried on real ESC-50 recordings, six-way choice): 23 of 33 picks right. Dogs, footsteps, laughter, cocks and thunder 3 of 3, the sea 2 of 2, birds 2 of 3; crickets, low insect buzzes, wind and pouring water 1 of 3 each. Its "looped / spliced / cut off" remarks need measuring before use: of five checked, two held (a laugh repeated sample for sample, a hammer on an exact 2.9 s cycle) and three did not. It hears nothing above 8 kHz when clips are sent at 16 kHz, so high crickets come across as hiss.
+- `MODE=Pro` picks that entry of the model picker; `TEMP=0` keeps the chats in the history.
+
 ## Parallel runs
 
 (User, 14 Dec 2026: "we should always do parallel search on everything when possible".) `~/.local/share/cdp-tools/par.sh N VAR 'JOBS' TOOL.mjs [URL]` splits any one-page-per-query pw.mjs tool into N background tabs, one process each, under pwlock, and merges the JSON. New scripts open one tab per query (`ctx.newPage()` + `Promise.all`). Rate-limited sites get fewer lanes: Alaska ≤ 2, LifeMiles 2, Google Maps sequential. When several agents share Chrome, wrap every `pw.mjs` run in `~/.local/share/cdp-tools/pwlock.sh` (3 slots, waits up to 900 s).
