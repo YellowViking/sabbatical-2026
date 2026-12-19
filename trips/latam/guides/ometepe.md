@@ -1,6 +1,6 @@
 # 🇳🇮 Ometepe
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Liberia + Rincón de la Vieja](rincon-de-la-vieja.md) · [Granada](granada.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Nicaragua](costa-rica-nicaragua.md) · ← [Liberia](rincon-de-la-vieja.md) · [Granada](granada.md) →
 
 > **Stop 18 · Day 58 → 62 · 4 nights**<br>
 > 🏞️ Twin-volcano island in Lake Nicaragua; climb Volcán Concepción from Moyogalpa, with a spare day for its cloud cap and a day around the island. Dry season: 3 % rain days, 29/24 °C<br>

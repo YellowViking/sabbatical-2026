@@ -1,5 +1,5 @@
 {
- "_doc": "Route since 18 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Isla del Sol → Puno → the Colca Canyon (direct from Puno) → Arequipa → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → Costa Rica → Nicaragua → home from Managua on Day 71 (Tue 23 Mar 2027). History of 18 Dec: in the morning the stops north of Sucre were cut (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"), with a short way out by Santa Cruz and home on Day 56; in the afternoon they were put back after a weather re-check (user: \"south peru ive never been, its good to finish that part and fly out from lima\"). Changes against the 14 Dec plan: Puno → Chivay direct by tourist bus, so the Colca comes before a single 3-night Arequipa stay; Panama City 2 nights instead of 3; León 5 nights, because no award seat home is sold on Day 70 (drop the fifth night if one opens). Earlier history: South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake); a day-distribution study moved nights (La Paz +1 and Isla del Sol 2 instead of Copacabana; Monteverde and Liberia −1 → Ometepe and León +1); Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (one refugio night + a day trip, flown straight into Puerto Natales on a Friday); Guatemala dropped; see start-mid-january.md. Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Route since 19 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Copacabana (Isla del Sol by day) → Puno → Arequipa as the base, with the Colca Canyon as a guided 2-day trek from it → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → San José → La Fortuna → Monteverde → a transit night in Liberia → Ometepe → Granada → León → home from Managua on Day 71 (Tue 23 Mar 2027). Changes of 19 Dec, after a check of every stop against about 70 blog itineraries (the user: \"see if your chose stops make logic sense and it's typical as per gringo trail. in general, stay in one location is preferred as well\"): Copacabana replaced the two Isla del Sol nights; the Colca is done from Arequipa instead of direct from Puno by Chivay and Cabanaconde (three one-night beds gone); Rincón de la Vieja dropped and its night given to Monteverde. Before that, route since 18 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Isla del Sol → Puno → the Colca Canyon (direct from Puno) → Arequipa → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → Costa Rica → Nicaragua → home from Managua on Day 71 (Tue 23 Mar 2027). History of 18 Dec: in the morning the stops north of Sucre were cut (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"), with a short way out by Santa Cruz and home on Day 56; in the afternoon they were put back after a weather re-check (user: \"south peru ive never been, its good to finish that part and fly out from lima\"). Changes against the 14 Dec plan: Puno → Chivay direct by tourist bus, so the Colca comes before a single 3-night Arequipa stay; Panama City 2 nights instead of 3; León 5 nights, because no award seat home is sold on Day 70 (drop the fifth night if one opens). Earlier history: South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake); a day-distribution study moved nights (La Paz +1 and Isla del Sol 2 instead of Copacabana; Monteverde and Liberia −1 → Ometepe and León +1); Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (one refugio night + a day trip, flown straight into Puerto Natales on a Friday); Guatemala dropped; see start-mid-january.md. Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2027-01-12",
  "trip_day_1": "2027-01-12",
  "stays": [
@@ -64,40 +64,34 @@
    "kind": "✈ BoA Sucre → Cochabamba → La Paz on arrival (Ash Wednesday, after Carnaval; 09:05 → 11:25). 5 nights: weather-swap days for the mountain day. Back in the plan since 18 Dec 2026 (user: \"south peru ive never been, its good to finish that part and fly out from lima\")"
   },
   {
-   "id": "isla-del-sol",
+   "id": "copacabana",
    "guide": "copacabana-isla-del-sol",
    "nights": 2,
-   "kind": "🚌 La Paz → Copacabana, then the 13:30 boat to Isla del Sol on arrival (2 nights on the island)"
+   "kind": "🚌 La Paz → Copacabana on arrival. Copacabana is the base for 2 nights and Isla del Sol a day trip by the 08:30 boat on the middle day (since 19 Dec 2026, after the blog check: Copacabana is the usual bed, in 12 of 22 blog itineraries, and no blog slept two nights on the island with the full pack; the user chose one base, \"stay in one location is preferred\")"
   },
   {
    "id": "puno",
    "guide": "puno",
    "nights": 1,
-   "kind": "⛴ boat back to Copacabana, then 🚌 across the border to Puno on arrival (after Candelaria). One night: the tourist bus to Chivay leaves at 06:00"
+   "kind": "🚌 across the border from Copacabana to Puno on arrival (the 13:30 bus; after Candelaria). One night: a morning bus to Arequipa the next day"
   },
   {
-   "id": "cabanaconde",
-   "guide": "colca-canyon",
-   "nights": 1,
-   "kind": "🚌 Puno → Chivay direct on arrival (the 06:00 tourist bus, in ≈ 12:30), then a combi or the ≈ 15:20 bus on to Cabanaconde, instead of going down to Arequipa and back up at 03:00 (path chosen 18 Dec 2026). The Colca loop starts here the next morning, walked without a guide; the big pack stays at the homestay"
-  },
-  {
-   "id": "san-juan-de-chuccho",
-   "guide": "colca-canyon",
-   "nights": 1,
-   "kind": "Colca trek, night 1: San Juan de Chuccho, on the canyon floor"
+   "id": "arequipa-before-colca",
+   "guide": "arequipa",
+   "nights": 2,
+   "kind": "🚌 Puno → Arequipa by a morning bus on arrival (≈ 6 h, several a day). Arequipa is the base: four nights in one hostel around the Colca trek, with the big pack in the hostel's store (since 19 Dec 2026, after the blog check: 9 of 13 blogs do the Colca as an out-and-back from Arequipa; the user chose that over the direct road from Puno)"
   },
   {
    "id": "sangalle",
    "guide": "colca-canyon",
    "nights": 1,
-   "kind": "Colca trek, night 2: the Sangalle oasis"
+   "kind": "The Colca Canyon as the guided 2-day trek from Arequipa: hostel pickup ≈ 03:00 on arrival day, Cruz del Cóndor, the walk down by San Juan de Chuccho to the Sangalle oasis (the one canyon night)"
   },
   {
    "id": "arequipa",
    "guide": "arequipa",
    "nights": 2,
-   "kind": "🚌 up out of the canyon and back by the 09:30 public bus on arrival (≈ 15:15): the old town and Yanahuara (Day 42, also the buffer), then the midday flight to Lima on Day 43"
+   "kind": "🚌 back on the trek's bus on arrival (the climb out at dawn, the hot springs at Yanque, in Arequipa ≈ 17:30), to the same hostel: Day 42 is the rest day and the buffer, then the midday flight to Lima on Day 43"
   },
   {
    "id": "lima",
@@ -132,14 +126,14 @@
   {
    "id": "monteverde",
    "guide": "monteverde",
-   "nights": 2,
-   "kind": "jeep-boat-jeep from La Fortuna on arrival"
+   "nights": 3,
+   "kind": "jeep-boat-jeep from La Fortuna on arrival (3 nights since 19 Dec 2026: the night Liberia gave up)"
   },
   {
    "id": "liberia",
    "guide": "rincon-de-la-vieja",
-   "nights": 2,
-   "kind": "🚌 Santa Elena → La Irma → Liberia on arrival (base for Rincón de la Vieja)"
+   "nights": 1,
+   "kind": "🚌 Santa Elena → La Irma → Liberia on arrival: one transit night that splits the border day to Nicaragua (Rincón de la Vieja dropped on 19 Dec 2026: the park is in none of the 7 Costa Rica blog itineraries read, and blogs use Liberia only for this one night)"
   },
   {
    "id": "ometepe",

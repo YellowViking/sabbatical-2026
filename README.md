@@ -31,9 +31,9 @@ In route order, for the [itinerary](trips/latam/itinerary.md) (trip days only, D
 |---|---|
 | Chile | [Santiago](trips/latam/guides/santiago.md) · [Pucón](trips/latam/guides/pucon.md) · [Puerto Varas](trips/latam/guides/puerto-varas.md) · [Torres del Paine (Puerto Natales)](trips/latam/guides/torres-del-paine.md) · [San Pedro de Atacama](trips/latam/guides/san-pedro-de-atacama.md) |
 | Bolivia | [Jeep tour to Uyuni](trips/latam/guides/uyuni-jeep-tour.md) · [Sucre](trips/latam/guides/sucre.md) · [La Paz](trips/latam/guides/la-paz.md) · [Copacabana + Isla del Sol](trips/latam/guides/copacabana-isla-del-sol.md) |
-| Peru | [Puno](trips/latam/guides/puno.md) · [Colca Canyon](trips/latam/guides/colca-canyon.md) · [Arequipa](trips/latam/guides/arequipa.md) |
+| Peru | [Puno](trips/latam/guides/puno.md) · [Arequipa, with a night in Lima](trips/latam/guides/arequipa.md) · [Colca Canyon, a 2-day trek from Arequipa](trips/latam/guides/colca-canyon.md) |
 | Panama | [Panama City](trips/latam/guides/panama-city.md) · [Boquete](trips/latam/guides/boquete.md) |
-| Costa Rica | [La Fortuna / Arenal, with a night in San José](trips/latam/guides/la-fortuna.md) · [Monteverde](trips/latam/guides/monteverde.md) · [Liberia + Rincón de la Vieja](trips/latam/guides/rincon-de-la-vieja.md) |
+| Costa Rica | [La Fortuna / Arenal, with a night in San José](trips/latam/guides/la-fortuna.md) · [Monteverde](trips/latam/guides/monteverde.md) · [Liberia, a transit night](trips/latam/guides/rincon-de-la-vieja.md) |
 | Nicaragua | [Ometepe](trips/latam/guides/ometepe.md) · [Granada](trips/latam/guides/granada.md) · [León](trips/latam/guides/leon.md) |
 | Region notes | [Chile + Bolivia](trips/latam/guides/chile-bolivia.md) · [Peru + Panama](trips/latam/guides/peru-panama.md) · [Costa Rica + Nicaragua](trips/latam/guides/costa-rica-nicaragua.md) |
 

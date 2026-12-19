@@ -2,7 +2,7 @@
 
 > ⚠️ **Not on the decided route.** An alternative (see [alternatives](../../alternatives.md)); its day numbers are from the earlier route it was planned for.
 
-Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Costa Rica + Nicaragua](../costa-rica-nicaragua.md) · ← [Liberia / Rincón de la Vieja](../rincon-de-la-vieja.md) · [Ometepe](../ometepe.md) →
+Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Costa Rica + Nicaragua](../costa-rica-nicaragua.md) · ← [Liberia](../rincon-de-la-vieja.md) · [Ometepe](../ometepe.md) →
 
 > **Stop 27 · Day 78 → 80 · 2 nights · border crossing**<br>
 > 🏞️ Surf town on a horseshoe Pacific bay, with Playa Maderas 20 min north<br>
