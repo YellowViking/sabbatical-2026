@@ -1,5 +1,6 @@
 # LatAm route map (v12: mid-January start, SOUTH AMERICA FIRST; Chile rebuilt 14 Dec 2026 with the Lake District and Torres del Paine;
-# 18 Dec 2026: the Andes north of Sucre were cut for a few hours and put back: La Paz, Titicaca, Puno → the Colca → Arequipa, out by air from Lima),
+# 18 Dec 2026: the Andes north of Sucre were cut for a few hours and put back: La Paz, Titicaca, Puno, Arequipa and the Colca, out by air from Lima;
+# 19 Dec 2026, after the blog check: Copacabana is the bed (Isla del Sol by day), Arequipa is the base with the Colca as an out-and-back, Liberia is a transit night),
 # same style as make_map.py. Usage:
 #   curl -sLo /tmp/countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
@@ -24,20 +25,20 @@ S = [
  (6,'Uyuni','town + jeep tour {}',-20.46,-66.83, -12,8,'end'),
  (7,'Sucre','{}',-19.04,-65.26, 12,-2,'start'),
  (8,'La Paz','{}',-16.5,-68.15, 12,4,'start'),
- (9,'Copacabana + Isla del Sol','{}',-16.0,-69.1, 8,-13,'start'),
+ (9,'Copacabana (Isla del Sol by day)','{}',-16.0,-69.1, 8,-13,'start'),   # since 19 Dec 2026 Copacabana is the bed and the island a day trip
  (10,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
- (11,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),     # since 18 Dec 2026 reached from Puno direct (Chivay), before Arequipa
- (12,'Arequipa (+ a Lima night)','{}',-16.4,-71.54, -12,12,'end'),   # the Lima transit night (since 18 Dec 2026) lives in the Arequipa guide
+ (11,'Arequipa (+ a Lima night)','{}',-16.4,-71.54, -12,12,'end'),   # since 19 Dec 2026 the base: reached from Puno by bus, two stays around the Colca trek; the Lima transit night lives in its guide
+ (12,'Colca Canyon (2-day trek)','{}',-15.62,-71.95, -12,-4,'end'),     # since 19 Dec 2026 a guided out-and-back from Arequipa (it was reached from Puno by Chivay on 18 Dec)
  (13,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
  (14,'Boquete','{}',8.78,-82.43, 0,-12,'middle'),
  (15,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
  (16,'Monteverde','{}',10.28,-84.84, -11,8,'end'),     # nudged ≈ 3 km south-west so its pin clears La Fortuna's
- (17,'Liberia + Rincón de la Vieja','{}',10.63,-85.44, -10,4,'end'),
+ (17,'Liberia (a transit night)','{}',10.63,-85.44, -10,4,'end'),   # Rincón de la Vieja dropped on 19 Dec 2026
  (18,'Ometepe','{}',11.5,-85.55, 10,6,'start'),
  (19,'Granada','{}',11.93,-85.96, 10,2,'start'),
  (20,'León','{}',12.43,-86.88, -10,4,'end'),
 ]
-SHORT = {9:'Isla del Sol', 11:'Colca', 12:'Arequipa', 15:'La Fortuna', 17:'Liberia'}
+SHORT = {9:'Copacabana', 11:'Arequipa', 12:'Colca', 15:'La Fortuna', 17:'Liberia'}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
 # A guide with two separate stays gets both ranges; a night bus is nobody's stay.
@@ -68,7 +69,7 @@ def from_schedule(S_):
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
 GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/')
 GUIDES = dict(enumerate(['santiago','pucon','puerto-varas','torres-del-paine','san-pedro-de-atacama','uyuni-jeep-tour','sucre',
-  'la-paz','copacabana-isla-del-sol','puno','colca-canyon','arequipa','panama-city','boquete','la-fortuna',
+  'la-paz','copacabana-isla-del-sol','puno','arequipa','colca-canyon','panama-city','boquete','la-fortuna',
   'monteverde','rincon-de-la-vieja','ometepe','granada','leon'], 1))
 import datetime as _dt0
 TRIP_END = _dt0.date(2027, 3, 23); DAY1 = _dt0.date(2027, 1, 12)
@@ -99,8 +100,9 @@ L = [                       # main map (a leg tuple may end with 'e' / 'w': the 
  ('jeep',[5,LAG,SALAR,6]),
  ('bus',[6,POTOSI,7]),
  ('flight',[7,8]),
- ('bus',[8,9,10,11,12]),
- ('flight',[12,LIMA]),
+ ('bus',[8,9,10,11]),
+ ('bus',[11,12]),                 # the Colca: out and back from Arequipa on the trek's bus
+ ('flight',[11,LIMA]),
  ('flight',[LIMA,PTY]),
 ]
 CHL = [                     # Chile inset
