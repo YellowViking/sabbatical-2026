@@ -27,7 +27,7 @@ It's ≈ $1.1–1.2k more than the short route of that morning ($5.4–6.2k), fo
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.15k** (≈ $45/night) | table (b) |
 | 10% cushion on living | ≈ $0.31k | |
-| **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.36–1.49k | list (c) and each guide's Book table; the low end takes the coach to David instead of the flight |
+| **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.37–1.51k | list (c) and each guide's Book table; the low end takes the coach to David instead of the flight |
 | **The jeep tour San Pedro → Uyuni**, beds and meals included (US$260 + ≈ $18–21 park fees and border tax) | ≈ $0.28k | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Sights, park fees and day tours (core) | ≈ $1.08–1.38k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
@@ -58,7 +58,7 @@ It's ≈ $1.1–1.2k more than the short route of that morning ($5.4–6.2k), fo
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $1.36–1.49k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
+**Intercity transport, ≈ $1.37–1.51k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
 - **Flights, ≈ $0.93–1.03k** (the plan as picked: $1,015.01):
   - Award taxes in (Seattle → Dallas → Santiago, Day 0): $25.60.
   - Sky Puerto Montt → Puerto Natales, nonstop, Day 11 (a Friday): $109.17 Light with a cabin bag (Zero $87.91, under-seat bag only); 4 seats at the Light price on 18 Dec. LATAM's LA67 at 11:49 is US$121 Light (1 seat).
@@ -76,13 +76,13 @@ It's ≈ $1.1–1.2k more than the short route of that morning ($5.4–6.2k), fo
   - The shared minibus from Puerto Natales airport to town, Day 11, ≈ CLP 4,000 ≈ $3.86; Buses Fernández Puerto Natales → Punta Arenas airport, Day 16, CLP 10,500 ≈ $10.14. (The park buses and the catamaran are with the sights.)
   - Transvip Calama airport → San Pedro, CLP 17,900 ≈ $17.29.
 - **Bolivia, ≈ $0.05k:**
-  - Uyuni → Sucre by day via Potosí, Day 24: the 07:00 bus to Potosí, $14.55 online (less at the counter), then a shared car to Sucre, Bs 50–70 ≈ $4.20–5.90 🟡 (or the 12:30 bus, $7): ≈ $20.
-  - Local legs, ≈ $3 in all: the micro from Sucre's bus terminal, the airport minibus in Sucre on Day 30 (Bs 15 ≈ $1.28 ✅; the taxi fallback is Bs 80 ≈ $7 ✅), minibus 212 from El Alto airport (Bs 5–8) and the cable cars to the La Paz bus terminal (Bs 5).
+  - Uyuni → Sucre by day via Potosí, Day 24: the 07:00 bus to Potosí, $14.55 online (less at the counter), then the 12:30 bus to Sucre, $7 ✅ (a shared car, if one is filling, is Bs 50–70 ≈ $4.20–5.90 🟡): ≈ $22.
+  - Local legs, ≈ $9 in all: the micro from Sucre's bus terminal, the official airport taxi in Sucre on Day 30 (Bs 80 ≈ $7 ✅; the minibus is Bs 15 ≈ $1.28 ✅, but it has no timetable), minibus 212 from El Alto airport (Bs 5–8) and the cable cars to the La Paz bus terminal (Bs 5).
   - La Paz → Copacabana, Day 35: Vicuña Travel, $7.00 on Tickets Bolivia.
   - The Isla del Sol boats, Days 35 and 37: ≈ Bs 50 each way in 2026 🟡 and the Bs 20 landing fee, ≈ $10 in all.
   - Copacabana → Puno, Day 37: Trans Titicaca, $10.
   - The jeep tour's border tax is in the tour line.
-- **Peru, ≈ $0.06k:** the tourist bus Puno → Chivay on Day 38, S/100 ≈ $29 on redBus; Chivay → Cabanaconde by combi, S/15 ≈ $4 🟡 (by the bus, at most S/40); Cabanaconde → Arequipa on Day 41, Trasandino, S/35 ≈ $10; Arequipa's combis, the one towards the airport included, ≈ $1.50 (the hostel's taxi to the airport instead is ≈ S/25–35 ≈ $8–10 🟡); Lima's airport bus, S/20 ≈ $5.76 each way ✅.
+- **Peru, ≈ $0.06k:** the tourist bus Puno → Chivay on Day 38, S/100 ≈ $29 on redBus; Chivay → Cabanaconde on the Andalucía bus, S/15 ≈ $4 🟡 paid on board (at most S/40); Cabanaconde → Arequipa on Day 41, Trasandino, S/35 ≈ $10; Arequipa's combi from the bus terminal, ≈ $1, and Uber to the airport on Day 43, ≈ S/15–30 ≈ $4–9 🟡 (the hostel's taxi is ≈ S/25–35; the city bus, S/1.30, ends 1.6 km from the terminal); Lima's airport bus, S/20 ≈ $5.76 each way ✅.
 - **Panama, ≈ $0.01–0.03k:** the Metro from and back to Tocumen, ≈ $2; on Day 46, after the flight to David, a short taxi from David's airport to the bus terminal (≈ $5–10 🟡) and the Boquete bus ($1.75–2.00); Boquete → David on Day 50, ≈ $2. If the last Boquete bus has gone, the taxi from the airport is ≈ $25–40 🟡. (By coach instead of the flight: Albrook → David, ≈ $15–22 🟡.)
 - **Costa Rica, ≈ $0.13k:**
   - Tracopa David → San José, $21, cash at the window.
