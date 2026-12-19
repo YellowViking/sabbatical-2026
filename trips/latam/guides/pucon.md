@@ -145,14 +145,15 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 Live-checked for Day 4 → 8 (Friday to Tuesday, so a summer weekend), 1 adult, and Lucky's again for the floating Day 8 → 9 night.
 - **Hostelworld:** 15 listings. **Booking:** 308 properties in and around Pucón; sorted by price, its 16 cheapest include only 5 hostels.
 - **Willhouse**, the best-placed cheap hostel (by La Poza, ≈ $14 a night in December), showed **no beds** for these dates on Booking or Hostelworld.
-- **Rule:** the location must pass (Booking ≥ 9.2) and the reviews must be good. Then the fewest walking minutes to the plan and the lowest price win. Lucky's is on the quiet north side of the centre: 7 min from the agencies and 10–12 from the terminals, but 16 from La Poza.
+- **Rule:** the location must pass (Booking ≥ 9.2) and the reviews must be good. Then the fewest walking minutes to the plan, a crowd of foreign travellers (you don't speak Spanish) and the lowest price decide. Lucky's is on the quiet north side of the centre: 7 min from the agencies and 10–12 from the terminals, but 16 from La Poza.
 
 ### ⭐ Pick: Lucky's Hostel
 - **Unit:** a bed in the 4-bed **mixed** dorm. Colo Colo 111.
 - **Price:** **Booking $83 for 4 nights** ($20.75 a night), the Genius price when signed in (free cancellation, breakfast $8 extra; $98 without) ✅; Hostelworld $90.20 ($22.55 a night) for the same mixed bed.
 - **The floating night (Day 8 → 9):** **$21** on Booking as a separate booking (the Genius price; $24 without; breakfast $8 extra), free cancellation before Day 6 ✅. A single 5-night booking is $104, the same money, but its free cancellation ends before Day 2, so it can't float.
 - **Reviews:** Booking **9.5 (742)**, location **9.7**. Hostelworld 100% (86).
-- **Checks:** reviews call it quiet and spotless, with a big, well-equipped kitchen (a gas cooker). Booking lists privacy curtains. Creaky bunks.
+- **Checks:** reviews call it quiet and spotless, with a big, well-equipped kitchen (a gas cooker). Booking lists privacy curtains. Creaky bunks. Only 5 of its 742 Booking reviews are below 7 (0.7%).
+- **Who stays here** ✅ (read 19 Dec): the busier of the two, ≈ 12 Booking reviews a month. 53% of its written Booking reviews are not in Spanish (English 155, German 74, Portuguese 63, French 49), and 64% of its guests travel solo. Of the newest 100 reviewers, 39 are Chilean; then Germans, Brazilians and French. On Hostelworld, 23 reviews in two years, mostly from England, the USA and Australia. A host speaks English (a guest review). Quiet, not a meeting place.
 - **Arriving off the night bus** ✅ (its own Hostelworld listing): reception 08:00–22:00, check-in 14:00–22:00, check-out before 11:30, free luggage storage. So on Day 4 the bag waits at the hostel from 08:00 while you're at Caburgua.
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqoACmpbzC8mTVqrPwmzQt6UCgupV97jj-a6IjJnqUQg3pM5qZGL6pOLpfvJo-JwGm0tpkiKGt9E3olm10cBqpdk-75erbu2ezQk_WJr8iMzOrsntwKWhQGyNFRFBHhKWhSqR1=w640-h400-p-k-no" width="50%" alt="Lucky's Hostel's wooden kitchen with a gas cooker">
@@ -162,7 +163,8 @@ Live-checked for Day 4 → 8 (Friday to Tuesday, so a summer weekend), 1 adult, 
 - **Reviews:** Booking 8.7 (196), location **9.8**. Hostelworld 95% (133).
 - **Checks:**
   - Right on the lake at La Poza, with three kitchens and a cooker. Social.
-  - ⚠️ Cleanliness complaints: a November 2026 reviewer called it the "most dirty", and others mention cold showers. That's why it's $1.40 cheaper and still the backup.
+  - **Who stays here** ✅ (read 19 Dec): **the solo backpackers' hostel.** On Hostelworld it has 54 reviews in two years against Lucky's 23, 98% of them from outside the Spanish-speaking countries (England, Canada, the USA, Australia) and 91% solo. On Booking the foreign share is the same as Lucky's (53% of written reviews not in Spanish), with 81% solo. It has a bar inside, and guests call it a "great social place" and "a bit noisy at night" (Nov 2026).
+  - ⚠️ Cleanliness complaints: a November 2026 reviewer called it the "most dirty", and others mention cold showers. 15 of its 198 Booking reviews are below 7 (7.6%); cleanliness 8.6 against Lucky's 9.5. That's why it's $1.40 cheaper and still the backup. **Take it instead if meeting other travellers matters more to you than a spotless, quiet dorm.**
   - **Its cheapest private room:** a basic twin with shared bath, **$128.84 for 4 nights** on Hostelworld ($32.21 a night) ✅.
 
 ### Private room: Hostal Emalafquen
