@@ -73,6 +73,7 @@ IDs: `prod.apigee.hostelworld.com/legacy-hwapi-service/2.2/suggestions/?text=` (
 - Tool: `python3 ~/.local/share/cdp-tools/tpl/hw-mobile.py city <cityId> <YYYY-MM-DD> <nights>` (every property), `… prop <YYYY-MM-DD> <nights> <id> …` (room by room) or `… links <guide.md> …` (every Hostelworld link in the files; it reads the id and dates from the URL). It prints the desktop and mobile totals, the promotions and the tax note.
 - How common: of the 62 dated Hostelworld stays linked from the main LatAm route, 21 carried a Mobile Deal of 3–12 %. Pucón, 4 nights: Soley $74.32 against $82.58 and Lucky's $82.14 against $91.27, which put Hostelworld level with Booking's phone price at both.
 - This is the mobile **website**. The phone page also says "Save even more in the app. Discover exclusive deals."; the app's own prices are not read.
+- **Don't click through to checkout to read the fee.** "Book now" posts a pending reservation (`POST …/2.2/reservations/`) before any sign-in, and the room is off sale while it lasts. On 19 Dec 2026 one such read took Soley's last basic twin off sale for about 13 minutes; it came back by itself. Hostelworld's terms allow a flat booking fee that shows only at checkout, so leave that line for the real booking, and never do it on a hostel's last bed.
 
 ## Who stays there: reviewer nationalities, languages, solo share
 
