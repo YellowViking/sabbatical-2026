@@ -109,7 +109,7 @@ Dates and 1 adult are pre-filled where the site allows it. Prices move, so compa
 - **Location** is the guests' location score on Booking.com (floor 9.2, 9.4+ preferred).
 - **To the bus terminal** is the walk to the Rodoviario, where every park bus and every Punta Arenas bus leaves.
 - Campsite stock comes from the booking engines themselves (Las Torres and Vertice). "Left" is what the engine would still sell; the Las Torres prices were read by putting one unit in the cart and taking it out again.
-- **VAT:** when Booking says "Excluded: 19% VAT", 19% is added at the desk unless a foreigner pays in US dollars with a passport and the PDI tourist card, and the hostel agrees. Hostelworld's Erratic Rock price already includes it.
+- **VAT:** when Booking says "Excluded: 19% VAT", 19% is added at the desk unless a foreigner pays in US dollars with a passport and the PDI tourist card, and the hostel agrees. Hostelworld's Erratic Rock price already includes it. Erratic Rock states no waiver on either site ✅ (read 19 Dec), so Hostelworld's tax-included price is the one to book. Puma House leaves the VAT out of its rates and takes US dollars in cash (or Wise or PayPal); a card there is charged in pesos, with the VAT.
 - Symbols: 🚶 walk · 🥾 trail · ⛺ campsite · ⛴ boat · ⚠️ time-sensitive · ✅ checked live in mid-December · 🟡 a lead.
 - CLP 1,035 = US$1.
 

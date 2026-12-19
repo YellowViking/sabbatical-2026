@@ -93,14 +93,14 @@ Live-checked for Day 16 → 21 (Booking room tables and the Hostelworld API) ✅
 
 ### ⭐ Pick: Hostal Lackuntur
 - **Unit:** a bed in the 4-bed mixed dorm.
-- **Price:** **$90 for 5 nights on [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)** ✅ ($18 a night), the Genius price when signed in (free cancellation; $99.85 without). It isn't on Hostelworld.
+- **Price:** **$90 for 5 nights on [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)** ✅ ($18 a night), the Genius price when signed in (free cancellation; $99.85 without). It isn't on Hostelworld. The price is before Chile's 19% VAT, and **Lackuntur waives it** ✅ (its own Booking page, read 19 Dec) for foreign tourists who pay in US dollars and show the passport and the PDI record; Booking lists cards as its payment method, and a guest in March 2026 says it takes dollars or pesos. Paid in pesos it is ≈ $107.
 - **Reviews:** Booking 9.3 (1,219), **location 9.4**; a kitchen, a pool and a "perfectly chilled" mood (from the earlier vetting).
 - **Where:** 🚶 12 min (850 m) from the bus terminal, 100 m from Backpackers San Pedro, ≈ 10 min to the plaza and Caracoles.
 - **Checks:** no bunk curtains (no hostel at location 9.0+ here has them).
 
 ### Backup 1: Backpackers San Pedro
 - **Unit:** a bed in a 4-bed mixed dorm.
-- **Price:** **$105.40 for 5 nights on [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Backpackers-San-Pedro/San-Pedro-de-Atacama/47324?from=2027-01-27&to=2027-02-01&guests=1&currency=USD)** ✅ ($21.08 a night). Its separate Booking listing has only 8 reviews; Agoda was dearer when checked earlier.
+- **Price:** **$105.40 for 5 nights on [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Backpackers-San-Pedro/San-Pedro-de-Atacama/47324?from=2027-01-27&to=2027-02-01&guests=1&currency=USD)** ✅ ($21.08 a night), before the 19% VAT; its listing states no waiver, and card payments cost 3% more 🟡, so it could come to ≈ $125. Its separate Booking listing has only 8 reviews; Agoda was dearer when checked earlier.
 - **Reviews:** Hostelworld 97 (2,797; 5% below 7 in the last 12 months); **atmosphere 97**; location 96. Recent reviews: "small but social", "lovely shared outdoor space", "relaxing vibe"; staff help sort tours.
 - **Where:** 0.5 km to the plaza, the most central of the picks.
 - **Checks:** several kitchens with stoves ("great cooking facilities"). ✗ No bunk curtains (window curtains only). Not a party hostel, but garden music sometimes past 23:00. No pool.

@@ -110,7 +110,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 
 - **Location** is the guests' location score on Booking.com. The floor is 9.2 (9.4 or higher preferred). Tía Susy isn't on Booking, so its figure is Hostelworld's location rating (90%), which runs higher than Booking's; ⚠️ treat it as below the floor.
 - **From the bus** is the walk from JAC's stop, where the bus from Pucón arrives (OpenStreetMap). 🟡 recorrido.cl names a different arrival point, closer to MaPatagonia: see *Getting here*.
-- Prices are totals in USD for 1 adult. **Hostelworld** totals are its average nightly price × the nights, before its small booking fee; Booking's are its room-table totals. Booking's MaPatagonia and La Guapa prices leave out Chile's 19% VAT, which foreign tourists paying in USD don't owe.
+- Prices are totals in USD for 1 adult. **Hostelworld** totals are its average nightly price × the nights, before its small booking fee; Booking's are its room-table totals. Booking's MaPatagonia and La Guapa prices leave out Chile's 19% VAT. **Both hostels waive it, for dollars only** ✅ (their own listings, read 19 Dec). MaPatagonia: US dollars in cash or an international **credit** card (a debit card is charged in pesos, with the VAT), and the PDI record, which they ask to see (the owner's reply to a guest, May 2026; a guest, February 2026). La Guapa: US dollars in cash, with the passport and PDI record; a guest confirms pesos don't count. Compass del Sur waives it for dollars in cash or by card at check-in. Paid in pesos, MaPatagonia's two nights are ≈ $45, so pay by credit card in dollars, or bring ≈ $40 in dollar bills.
 - **MaPatagonia** has two houses. Hostelworld's listing is the Purísima 681 house (Booking's "Casa Histórica"); Booking sells both. Its own site, mapatagonia.cl, has no booking engine, only WhatsApp.
 - Bus fares are from turbus.cl, the airport's own list and transimperio.cl. The Petrohué minibuses have no published timetable or fare: their operators are from CONAF's park page, their times from Moovit (≈) and their fare from local posts and tourist sites (≈).
 - Symbols: 🚶 walk · 🚌 bus · 🚐 shared transfer · 🚗 by road · ⚠️ time-sensitive · ≈ not confirmed on an official page · 🟡 unconfirmed.
@@ -133,7 +133,7 @@ Live-checked, 1 adult, for Day 9 → 11 (Wednesday to Friday, the default 2 nigh
 
 ### ⭐ Pick: MaPatagonia Hostel (Day 9 → 11, or Day 8 → 11)
 - **Unit:** a bed in the 4-bed **mixed** dorm. Purísima 681, a historic wooden house.
-- **Price:** **Booking $37.94 for Day 9 → 11** (Genius, before VAT) or **Hostelworld $39.20** ($19.60 a night) ✅; **Hostelworld $58.80 for Day 8 → 11**. Booking's free-cancellation terms weren't read; Hostelworld takes a deposit.
+- **Price:** **Booking $37.94 for Day 9 → 11** (Genius, before VAT; pay in US dollars and it stays $37.94, see the notes under *Book*) or **Hostelworld $39.20** ($19.60 a night) ✅; **Hostelworld $58.80 for Day 8 → 11**. Booking's free-cancellation terms weren't read; Hostelworld takes a deposit.
 - **Reviews:** Booking **9.6 (1,315)**, location **9.8**. Hostelworld 99% (1,670), every sub-score 99–100. Google 4.8 (716).
 - **Checks:** a guest kitchen (Hostelworld), lockers. [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-41.3180496,-72.9882601&destination=-41.3164586,-72.9851527&travelmode=walking) from the Petrohué minibuses, [🚶 4 min](https://www.google.com/maps/dir/?api=1&origin=-41.3180496,-72.9882601&destination=-41.317836,-72.985706&travelmode=walking) from Santa Isabel.
 
