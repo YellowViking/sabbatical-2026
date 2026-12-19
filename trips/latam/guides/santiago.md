@@ -291,7 +291,7 @@ Skip this if you already hold the yellow-fever certificate. If not, Santiago is 
 <sub>Checked 18 Dec 2026: the ministry's pages, each clinic's own page, and the ministry's list of authorised centres (its site blocks foreign connections; read from a web-archive copy of October 2025).</sub>
 
 ## ℹ️ Good to know
-- **19% VAT (IVA) on lodging:** foreign tourists who pay in US dollars (card or cash) and show their passport and PDI entry record don't pay it. This matters wherever a price says "taxes not included" (Ventana Sur on Hostelworld, Forestal's own site).
+- **19% VAT (IVA) on lodging:** foreign tourists who pay in US dollars (card or cash) and show their passport and PDI entry record don't pay it, but only at a lodging registered with the tax office for that exemption ([SII](https://www.sii.cl/normativa_legislacion/jurisprudencia_administrativa/ley_impuesto_ventas/2009/ja3480.htm)); a hostel that isn't registered adds it whatever you show (a guest reports this at Soley in Pucón). This matters wherever a price says "taxes not included" (Ventana Sur on Hostelworld, Forestal's own site) or "Excluded: 19 % VAT" (Booking): ask at check-in, and where a channel's price says tax included, compare against that.
 - **Metro:** Mon–Fri 06:00–23:00 (Days 1–3 are all weekdays), so it still runs when you go to the night bus on the Day 3 evening. Tap a contactless bank card at the gate (≈ CLP 815 a ride, cheaper off-peak) or buy a bip! card.
 - **Safety:** phone snatching is the common crime in the centre. Keep the phone in a front pocket on the street, and see the *Hiking alone* table.
 - **Clocks:** UTC−3 (Chile's summer time), 5 h ahead of Seattle, so the jet lag is mild. Sunset ≈ 20:55 ✅ (USNO, Day 1).
