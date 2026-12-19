@@ -45,7 +45,9 @@ The company's own booking engine at `transmonteverde.com` shows which departures
 
 - Route and city codes are the values in the search form's selects. Seen: route `02` with `LAS JUNTAS`, `LA IRMA` or `PUNTARENAS` (the 04:20 and 15:00 via Las Juntas), route `03` `PUNTARENAS` (via Guacimal), route `04` `LAGARTO` (the 07:45).
 - It sells only about six weeks ahead. For a later trip day, ask for the same weekday inside the window and say so in the guide.
-- For the La Irma change towards Liberia, the 15:00 ran on every Monday checked.
+- For the La Irma change towards Liberia, the 15:00 ran on every Monday checked, and on every Tuesday checked on 19 Dec 2026 (with the 04:20).
+- The engine sells the 07:45 to both `LAGARTO` and `SARDINAL` on every day under the Lagartos route name. A note from the operator on a third-party timetable site says the bus goes by Lagartos on Mon/Wed/Fri/Sun and by Sardinal on Tue/Thu/Sat, so the engine doesn't tell you which junction it meets the highway at.
+- Its office and terminal are in the Centro Comercial Plaza Monteverde in Santa Elena (Mon–Sat 07:00–12:00 and 13:00–16:00), not at the Maps pin "Bus stop - Puntarenas & San José".
 - Tool: `~/.local/share/cdp-tools/tpl/transmonteverde.sh <route> <city> <d/m/yyyy>`.
 
 Bigfoot's shuttles in Nicaragua (Ometepe / Granada / León / Managua airport) are a Wix Bookings calendar: see [activities.md](activities.md#wix-bookings-calendars-bigfoot-hostel-león-shuttles-cerro-negro-el-hoyo).
