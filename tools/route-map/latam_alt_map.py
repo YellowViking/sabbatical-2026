@@ -1,5 +1,5 @@
-# LatAm alternatives map (v11: mid-January start, South America first, Chile rebuilt 14 Dec 2026, Guatemala dropped; 18 Dec 2026: the Andes north of Sucre
-# became an alternative, drawn in colour from Sucre to Lima): the main route faded, the open alternatives and fallbacks in colour,
+# LatAm alternatives map (v12: mid-January start, South America first, Chile rebuilt 14 Dec 2026, Guatemala dropped; 18 Dec 2026: the short way out of
+# Bolivia by air from Santa Cruz is a dropped alternative, a grey pin): the main route faded, the open alternatives and fallbacks in colour,
 # and the stops dropped from earlier routes as small grey pins. Reuses the base (projection, land, stops, legs, CSS)
 # from latam_plan_map.py, so trip days follow trips/latam/schedule.json. Trip days only, never calendar dates. Usage:
 #   python3 tools/route-map/latam_alt_map.py /tmp/countries.geojson trips/latam/latam-alternatives-map.svg
@@ -11,7 +11,7 @@ exec(SRC[:SRC.index("o=[f'<svg")])          # defines W, P, S, SN, L, CAL, MODES
 AC = {  # alternative colours: light, dark (legible on both page colours)
  'om':   ('#7b1fa2','#ce93d8'), 'optc': ('#2e7d32','#81c784'), 'carib':('#00838f','#4dd0e1'),
  'xela': ('#c98500','#eda100'), 'low':  ('#c2185b','#f06292'), 'hon':  ('#6d4c41','#bcaaa4'),
- 'chl':  ('#7b1fa2','#ce93d8'), 'andes':('#c2185b','#f06292'),
+ 'chl':  ('#7b1fa2','#ce93d8'),
 }
 CSS_ALT = (CSS + ''.join(f"  .a-{k} {{ stroke: {v[0]}; }} .af-{k} {{ fill: {v[0]}; }}\n" for k,v in AC.items())
            + "  @media (prefers-color-scheme: dark) {\n" + ''.join(f"    .a-{k} {{ stroke: {v[1]}; }} .af-{k} {{ fill: {v[1]}; }}\n" for k,v in AC.items()) + "  }\n")
@@ -20,8 +20,6 @@ MODES = dict(MODES, walk=('#e87ba4','#d55181','3 4',3,'On foot (3-day trek)'))
 TALCA, LIRCAY, VILOS, SERENA, VICUNA = (-35.43,-71.66), (-35.6,-71.07), (-31.91,-71.51), (-29.9,-71.25), (-30.03,-70.71)
 CHILLAN, TEMUCO, PUCON, OLMUE, SALTA = (-36.6,-72.1), (-38.74,-72.6), (-39.27,-71.98), (-32.99,-71.19), (-24.79,-65.41)
 CAMANA, CHALA, NAZCA, HUACA, PARACAS = (-16.62,-72.71), (-15.86,-74.25), (-14.83,-74.94), (-14.09,-75.76), (-13.83,-76.25)
-# the Andes north of Sucre (on the route until 18 Dec 2026)
-LPZ, COPA, PUNO, AQP, COLCA, LIMA = (-16.5,-68.15), (-16.0,-69.1), (-15.84,-70.02), (-16.4,-71.54), (-15.62,-71.95), (-12.02,-77.11)
 GUALACA, FORTUNA_RES, CHIRIQUI_G, ALMIRANTE, BOCAS = (8.53,-82.3), (8.75,-82.22), (8.94,-82.12), (9.3,-82.4), (9.34,-82.24)
 CHANGUI, SIXAOLA, PVIEJO, LIMON, GUAPILES = (9.43,-82.52), (9.52,-82.62), (9.66,-82.75), (9.99,-83.03), (10.21,-83.78)
 TEGUS, COMAYAGUA, YOJOA, SPS = (14.07,-87.19), (14.46,-87.64), (14.88,-88.0), (15.5,-88.03)
@@ -29,30 +27,27 @@ COPAN, CHIQUI, LACEIBA, UTILA = (14.84,-89.15), (14.8,-89.54), (15.77,-86.79), (
 XELA, COBAN, SEMUC, FLORES = (14.84,-91.52), (15.47,-90.37), (15.53,-89.96), (16.93,-89.89)
 # alternative legs: (colour key, drawn like this mode, stops/waypoints, opacity, guide)
 ALEGS = [
- ('andes','flight',[7,LPZ],1,'la-paz'), ('andes','bus',[LPZ,COPA,PUNO,AQP],1,'copacabana-isla-del-sol'), ('andes','bus',[AQP,COLCA],1,'colca-canyon'),
- ('andes','flight',[AQP,LIMA],1,'arequipa'), ('andes','flight',[LIMA,PTY],1,'arequipa'),
- ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,AQP],1,'huacachina-paracas'),
- ('carib','bus',[11,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
- ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,10],1,'bocas-del-toro'),
+ ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,12],1,'huacachina-paracas'),
+ ('carib','bus',[15,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
+ ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,14],1,'bocas-del-toro'),
 ]
-MAIN_KEYS = {'optc', 'andes'}            # drawn on the main map; the rest only in the Central America inset
+MAIN_KEYS = {'optc'}            # drawn on the main map; the rest only in the Central America inset
 _days = lambda n: SN[n][2]
 _gp = lambda slug: os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'trips', 'latam', 'guides', slug + '.md')
 _guide_or_alt = lambda slug: slug if os.path.exists(_gp(slug)) else 'alternatives.md'
 # lettered pins: (letter, colour key, guide, map label, legend text, (lat, lon), panel, label dx/dy/anchor, pin nudge, opacity)
 PINS = [
- ('A','andes','la-paz','La Paz', 'The Andes north of Sucre: dropped on 18 Dec 2026 (≈ 14 more nights). ✈ La Paz → Isla del Sol → Puno → Arequipa and the Colca trek → ✈ via Lima to Panama City', LPZ,'main',(12,-3,'start'),(0,0),1),
- ('B','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, with the Andes north of Sucre: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
- ('C','carib','bocas-del-toro','Bocas del Toro', 'The Caribbean crossing (an extra, ≈ +4 days): Boquete → Bocas del Toro → Sixaola → Puerto Viejo → La Fortuna, instead of Tracopa via San José', BOCAS,'ca',(11,4,'start'),(18,12),1),
- ('D','carib','alternatives.md','Puerto Viejo', 'The Caribbean crossing: Puerto Viejo de Talamanca, Costa Rica\'s Caribbean beach village (no guide yet)', PVIEJO,'ca',(-11,4,'end'),(0,0),1),
+ ('A','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, using the spare Arequipa days: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
+ ('B','carib','bocas-del-toro','Bocas del Toro', 'The Caribbean crossing (an extra, ≈ +4 days): Boquete → Bocas del Toro → Sixaola → Puerto Viejo → La Fortuna, instead of Tracopa via San José', BOCAS,'ca',(11,4,'start'),(18,12),1),
+ ('C','carib','alternatives.md','Puerto Viejo', 'The Caribbean crossing: Puerto Viejo de Talamanca, Costa Rica\'s Caribbean beach village (no guide yet)', PVIEJO,'ca',(-11,4,'end'),(0,0),1),
  # Chile, around Santiago (14 Dec 2026): cut or optional, so lettered alternatives here, never route stops
- ('E','chl','valparaiso','Valparaíso', 'Valparaíso (with Viña del Mar): cut from the route, kept as an alternative; 1 h 40 by bus from Santiago', (-33.04,-71.62),'chile',(0,-13,'middle'),(0,0),1),
- ('F','chl','cajon-del-maipo','Cajón del Maipo', 'Cajón del Maipo: dropped because CONAF has closed El Morado, its glacier hike, until further notice; kept as an alternative', (-33.83,-70.07),'chile',(11,4,'start'),(0,0),1),
- ('G','chl','altos-de-lircay','Altos de Lircay', 'Altos de Lircay: an optional side trip near Talca, on the way south to Pucón (its nights went to Puerto Varas)', (-35.6,-71.07),'chile',(11,4,'start'),(0,0),1),
- ('H','chl','la-serena-elqui','La Serena + Elqui', 'La Serena + the Elqui Valley: swapped for the Lake District (Pucón, Puerto Varas); the coast and the Elqui Valley’s dark skies', (-29.9,-71.25),'chile',(11,4,'start'),(0,0),1),
- ('I','chl',_guide_or_alt('nevados-de-chillan'),'Nevados de Chillán', 'Nevados de Chillán: the volcano and hot-spring valley above Chillán, between Santiago and Pucón; not on the route' + ('' if os.path.exists(_gp('nevados-de-chillan')) else ' (no guide yet)'), (-36.9,-71.45),'chile',(11,4,'start'),(0,0),1),
+ ('D','chl','valparaiso','Valparaíso', 'Valparaíso (with Viña del Mar): cut from the route, kept as an alternative; 1 h 40 by bus from Santiago', (-33.04,-71.62),'chile',(0,-13,'middle'),(0,0),1),
+ ('E','chl','cajon-del-maipo','Cajón del Maipo', 'Cajón del Maipo: dropped because CONAF has closed El Morado, its glacier hike, until further notice; kept as an alternative', (-33.83,-70.07),'chile',(11,4,'start'),(0,0),1),
+ ('F','chl','altos-de-lircay','Altos de Lircay', 'Altos de Lircay: an optional side trip near Talca, on the way south to Pucón (its nights went to Puerto Varas)', (-35.6,-71.07),'chile',(11,4,'start'),(0,0),1),
+ ('G','chl','la-serena-elqui','La Serena + Elqui', 'La Serena + the Elqui Valley: swapped for the Lake District (Pucón, Puerto Varas); the coast and the Elqui Valley’s dark skies', (-29.9,-71.25),'chile',(11,4,'start'),(0,0),1),
+ ('H','chl',_guide_or_alt('nevados-de-chillan'),'Nevados de Chillán', 'Nevados de Chillán: the volcano and hot-spring valley above Chillán, between Santiago and Pucón; not on the route' + ('' if os.path.exists(_gp('nevados-de-chillan')) else ' (no guide yet)'), (-36.9,-71.45),'chile',(11,4,'start'),(0,0),1),
  # Panama (14 Dec 2026): dropped, so a lettered alternative in the Central America inset
- ('J','chl','el-valle-de-anton','El Valle de Antón', 'El Valle de Antón: dropped, its main hikes closed after the Oct 2026 earthquake; Cerro Gaital is still open', (8.6,-80.13),'ca',(-9,-9,'end'),(0,0),1),
+ ('I','chl','el-valle-de-anton','El Valle de Antón', 'El Valle de Antón: dropped, its main hikes closed after the Oct 2026 earthquake; Cerro Gaital is still open', (8.6,-80.13),'ca',(-9,-9,'end'),(0,0),1),
 ]
 # stops dropped from earlier routes: (guide, map label, legend label, (lat, lon) or None = list only, panel)
 DROPPED = [
@@ -63,12 +58,11 @@ DROPPED = [
  ('potrerillos','Las Vegas','Las Vegas / Potrerillos',(-33.03,-69.27),'chile'), ('cafayate','Cafayate','Cafayate',(-26.07,-65.98),'main'),
  ('quebrada-de-humahuaca','Quebrada','Quebrada de Humahuaca',(-23.58,-65.4),'main'),
  ('potosi','Potosí','Potosí (now a lunch stop on the bus)',(-19.59,-65.75),'main'),
- ('copacabana-isla-del-sol','Isla del Sol','Copacabana + Isla del Sol',COPA,'main'), ('puno','Puno','Puno',PUNO,'main'),
- ('arequipa','Arequipa','Arequipa',AQP,'main'), ('colca-canyon','Colca','Colca Canyon (trek)',COLCA,'main'),
+ ('santa-cruz','Santa Cruz','Santa Cruz: the short way out of Bolivia, ✈ Sucre → Santa Cruz → Panama City (dropped 18 Dec 2026)',(-17.78,-63.18),'main'),
  ('san-gerardo-de-rivas','Chirripó','San Gerardo de Rivas (Chirripó)',(9.47,-83.58),'ca'), ('san-gerardo-de-dota','Dota','San Gerardo de Dota',(9.55,-83.8),'ca'),
  ('san-blas','San Blas','San Blas (tour only)',(9.57,-78.83),'ca'), ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
  ('olmue-la-campana','Olmué','Olmué / La Campana',(-32.99,-71.19),'chile'),
- ('carretera-austral','','Carretera Austral (far south)',None,None),
+ ('carretera-austral','','Carretera Austral (far south; dropped 14 Dec)',None,None),
  ('foz-do-iguacu','Foz do Iguaçu','Foz do Iguaçu',(-25.55,-54.58),'main'), ('asuncion','Asunción','Asunción',(-25.28,-57.63),'main'),
  ('encarnacion','Encarnación','Encarnación',(-27.33,-55.87),'main'), ('montevideo','Montevideo','Montevideo',(-34.9,-56.16),'main'),
  ('colonia','Colonia','Colonia',(-34.47,-57.84),'main'), ('cordoba','Córdoba','Córdoba',(-31.42,-64.18),'main'),
@@ -158,7 +152,7 @@ def PI(lat, lon): return (IX0 + (lon-ILON0)*IK*ISX, IY0 + (ILAT1-lat)*ISX)
 ly = TOP + H_MAP + 30; ROW = 18
 HH = int(ly + 22 + len(PINS)*ROW + 16 + 20 + DROP_ROWS*17 + 52)
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {HH}" width="{W}" height="{HH}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America, mid-January start: alternatives and extras (around Santiago: Valparaíso, the Cajón del Maipo, Altos de Lircay, La Serena + Elqui and Nevados de Chillán; the Andes north of Sucre, from La Paz to Arequipa, with option C by bus along the Peruvian coast; the Caribbean crossing via Bocas del Toro) and the stops dropped from earlier routes, Guatemala included</title>',
+   '<title>Latin America, mid-January start: alternatives and extras (around Santiago: Valparaíso, the Cajón del Maipo, Altos de Lircay, La Serena + Elqui and Nevados de Chillán; option C by bus along the Peruvian coast; the Caribbean crossing via Bocas del Toro) and the stops dropped from earlier routes, Guatemala included</title>',
    f'<style>{CSS_ALT}</style>',
    f'<rect width="{W}" height="{HH}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
@@ -171,9 +165,9 @@ draw_legs(o, P, L, op=0.22); draw_legs(o, P, CHL, op=0.22)   # the main route, f
 for k,st_,items,op,gd in ALEGS:
     if k in MAIN_KEYS: alt_leg(o, P, k, st_, items, op, gd)
 for s_ in S:
-    if 2 <= s_[0] <= 8: faded_stop(o, P, s_)
+    if 2 <= s_[0] <= 12: faded_stop(o, P, s_)
     else: tiny(o, P, *s_[3:5], tip=f'{s_[0]}. {s_[1]}: {s_[2]}', op=0.5)
-wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: the Andes plan changed planes here, Arequipa → Lima → Panama City; option C ends here')
+wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, on to Panama City; option C ends here')
 tiny(o, P, *PARACAS, tip='Paracas (Ballestas islands)')
 wp_label(o, P, *NAZCA, 'Nazca', 0, 14, 'middle', 'Nazca (the Lines by plane, with option C)')
 for p in PINS:
@@ -214,7 +208,7 @@ draw_legs(o, PI, CAL, op=0.22)
 for k,st_,items,op,gd in ALEGS:
     if k not in MAIN_KEYS: alt_leg(o, PI, k, st_, items, op, gd)
 for s_ in S:
-    if s_[0] >= 9: faded_stop(o, PI, s_)
+    if s_[0] >= 13: faded_stop(o, PI, s_)
 x,y = PI(*MGA); occ_dot(x, y, 3)
 o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2" opacity="0.5"><title>Managua airport: ✈ home on {HOME}</title></circle>')
 for p in PINS:
