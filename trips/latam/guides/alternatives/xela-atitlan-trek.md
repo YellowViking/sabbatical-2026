@@ -47,7 +47,7 @@ Quetzaltenango ("Xela") is Guatemala's second city, cool and high, with no sight
 | When | What | Time | Price | Link |
 |---|---|---|---|---|
 | ⚠️ now | 🥾 ⭐ **Quetzaltrekkers, Xela → Lago Atitlán (3 days)**, the Day 83 departure | Day 83, 06:00 → Day 85 ≈ 14:00; briefing Day 82, 18:00 | **GTQ 1,300** (≈ $170, the new-year price; Q1,250 before); + **Q110** bag transfer to San Pedro, poles Q20 each, tips. Pay the balance at the briefing, cash or card (+3 %) | [Quetzaltrekkers (Rezdy)](https://quetzaltrekkers.rezdy.com/150156/xela-lago-atitl-n-3-days) · 17 of 17 seats free; bookings are "on request", so wait for their confirmation |
-| ⚠️ now | 🛏️ ⭐ **Casa Seibel**, bed in a 4-bed mixed dorm | Day 81 → 83 | **$18.98** | [Hostelworld](https://www.hostelworld.com/hostels/p/86027/casa-seibel/?from=2027-02-28&to=2027-03-02&guests=1) |
+| ⚠️ now | 🛏️ ⭐ **Casa Seibel**, bed in a 4-bed mixed dorm | Day 81 → 83 | **$18.98** | [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Casa-Seibel/Quetzaltenango/86027?from=2027-02-28&to=2027-03-02&guests=1&currency=USD) |
 | in [Antigua](acatenango.md) | 🚐 Griscampo Antigua → Xela | Day 81, 14:00 → 18:00 | $28 | [GuateGo](https://guatego.com/strip.php?from=Antigua&fromId=4&to=Xela&toId=75&type=one&tickets=1&datestart=2027-02-28) |
 
 ## 🚌 Getting here
@@ -63,7 +63,7 @@ Live-checked for Day 81 → 83, 1 adult. Xela is small for backpackers: about fi
 
 **[Casa Seibel](https://www.google.com/maps?ftid=0x858ebd56e442d1c1:0x12b2100df797a695)** · 9a Avenida 8-10, Zona 1 · **$18.98 for 2 nights** on Hostelworld for a bed in a **4-bed mixed dorm** · an old colonial house round a courtyard · a **kitchen you can cook in** (Booking June 2026, Hostelworld April 2026; one December 2026 review calls it dated) · "very chill, quiet" · Booking **8.3 from 191, location 9.2**, 11.5 % of reviews under 7 · Hostelworld **91 from 694** · Google **4.5 from 253** · [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=14.8322832,-91.5175855&destination=14.8348709,-91.5215909&travelmode=walking) to Quetzaltrekkers, [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=14.8322832,-91.5175855&destination=14.8344623,-91.5182905&travelmode=walking) to the square.
 
-- [Hostelworld](https://www.hostelworld.com/hostels/p/86027/casa-seibel/?from=2027-02-28&to=2027-03-02&guests=1) $18.98 (dorm). Booking and Agoda only sell its double room with a shared bathroom (about $38 for 2 nights on another date; Booking lists it under its old name, Hostal El Colibrí).
+- [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Casa-Seibel/Quetzaltenango/86027?from=2027-02-28&to=2027-03-02&guests=1&currency=USD) $18.98 (dorm). Booking and Agoda only sell its double room with a shared bathroom (about $38 for 2 nights on another date; Booking lists it under its old name, Hostal El Colibrí).
 - **Against:** street-side rooms get traffic from ≈ 07:00 and a neighbour's karaoke, so ask for an interior room; no bed curtains mentioned; one review (December 2025) found no dorm lockers, so bring a padlock for your bag.
 
 ### Backup: Casa Elizabeth (private)

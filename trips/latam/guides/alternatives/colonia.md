@@ -61,7 +61,7 @@ Prices move, so compare the channels shown (first = cheapest when checked). ⚠�
 
 | | Where | Total | Location | From the airport | Book |
 |---|---|---:|:---:|---|---|
-| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 17 → 18 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ | ⚠️ 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/hostels/p/30515/aldea-hostel-cordoba/?from=2026-12-26&to=2026-12-27&guests=1) ($16.80) |
+| ✈️ Flight backup | **[Aldea Hostel Córdoba](https://www.google.com/maps?ftid=0x943298792a6b9d6d:0xdf253af57f90927c)** · bed in a 6-bed mixed dorm, Day 17 → 18 (then the [Córdoba guide](cordoba.md)'s plan) | $15 ✅ | ⚠️ 9.1 | 🚕 ≈ 23 min · [route](https://www.google.com/maps/dir/?api=1&origin=-31.3155152,-64.2136596&destination=-31.4111141,-64.1887784&travelmode=driving) | [Booking](https://www.booking.com/hotel/ar/aldea-hostel.html?checkin=2026-12-26&checkout=2026-12-27&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Aldea-Hostel-Cordoba/Cordoba/30515?from=2026-12-26&to=2026-12-27&guests=1&currency=USD) ($16.80) |
 
 <details><summary>How to read these tables</summary>
 
