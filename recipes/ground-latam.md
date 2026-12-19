@@ -111,6 +111,7 @@ The booking form on `transaraucania.cl` reads its fares from an open API. `curl 
 - **Low season:** the Puno → Chivay tourist buses (Peru Baby Lama S/100, Nativa Express S/140, both ≈ 06:00 → 12:30) run "subject to availability" from January to March. A listing is not a promise: confirm with the operator a week ahead.
 - **Compare with Tickets Bolivia before buying a Peruvian leg there.** Puno → Arequipa on Transzela was $21 on Tickets Bolivia against S/35–50 (≈ $10–14) on redBus.
 - Operator ratings are in `totalRatings` (of 5) with `numberOfReviews`; several cheap operators on Puno → Arequipa score under 2.5.
+- **Some operators load redBus only about a week ahead, and their own shops do the same (19 Dec 2026).** Transzela's own shop opens a dated search at `https://www.transzela.com.pe/ventasweb?data=<base64 of "3|4|YYYY-MM-DD">` (3 = Puno, 4 = Arequipa); it is a JavaScript app, so read it in a tab (`tpl/pagetext.mjs`), and a date beyond its window answers "No hay salidas disponibles". Cruz del Sur's own shop sells two months ahead: `https://viaje.cruzdelsur.com.pe/search/puno/arequipa/18-Feb-27/p/A1/departures`. Civa's shop gave an automated tab the same empty answer for a route it certainly runs: an empty answer there means nothing.
 
 ## Tracopa (David ↔ San José, Costa Rica: the timetable by curl)
 

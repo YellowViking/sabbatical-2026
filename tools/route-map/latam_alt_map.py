@@ -27,7 +27,7 @@ COPAN, CHIQUI, LACEIBA, UTILA = (14.84,-89.15), (14.8,-89.54), (15.77,-86.79), (
 XELA, COBAN, SEMUC, FLORES = (14.84,-91.52), (15.47,-90.37), (15.53,-89.96), (16.93,-89.89)
 # alternative legs: (colour key, drawn like this mode, stops/waypoints, opacity, guide)
 ALEGS = [
- ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,12],1,'huacachina-paracas'),
+ ('optc','bus',[LIMA,PARACAS,HUACA,NAZCA,CHALA,CAMANA,11],1,'huacachina-paracas'),
  ('carib','bus',[15,GUAPILES,LIMON,PVIEJO,SIXAOLA,CHANGUI,BOCAS],1,'bocas-del-toro'), ('carib','boat',[BOCAS,ALMIRANTE],1,'bocas-del-toro'),
  ('carib','bus',[ALMIRANTE,CHIRIQUI_G,FORTUNA_RES,GUALACA,14],1,'bocas-del-toro'),
 ]
