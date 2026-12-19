@@ -75,10 +75,10 @@
    "kind": "⛴ boat back to Copacabana, then 🚌 across the border to Puno on arrival (after Candelaria). One night: the tourist bus to Chivay leaves at 06:00"
   },
   {
-   "id": "chivay",
+   "id": "cabanaconde",
    "guide": "colca-canyon",
    "nights": 1,
-   "kind": "🚌 Puno → Chivay direct on arrival (the 06:00 tourist bus, in ≈ 12:30), instead of going down to Arequipa and back up at 03:00 (path chosen 18 Dec 2026: ≈ 6 h less on the road, no pre-dawn pickup). The Colca trek starts here the next morning"
+   "kind": "🚌 Puno → Chivay direct on arrival (the 06:00 tourist bus, in ≈ 12:30), then a combi or the ≈ 15:20 bus on to Cabanaconde, instead of going down to Arequipa and back up at 03:00 (path chosen 18 Dec 2026). The Colca loop starts here the next morning, walked without a guide; the big pack stays at the homestay"
   },
   {
    "id": "san-juan-de-chuccho",
@@ -95,14 +95,20 @@
   {
    "id": "arequipa",
    "guide": "arequipa",
-   "nights": 3,
-   "kind": "🚌 up out of the canyon and back by the trek's van on arrival (≈ 17:30): the old town and Yanahuara, then the spare day, the buffer before the fixed flights to Lima and Panama"
+   "nights": 2,
+   "kind": "🚌 up out of the canyon and back by the 09:30 public bus on arrival (≈ 15:15): the old town and Yanahuara (Day 42, also the buffer), then the midday flight to Lima on Day 43"
+  },
+  {
+   "id": "lima",
+   "guide": "arequipa",
+   "nights": 1,
+   "kind": "✈ Arequipa → Lima on arrival (LATAM LA2108 12:40 → 14:15, the clearest hours at Arequipa's airport). A transit night since 18 Dec 2026, so that the Copa ticket doesn't hang on a fog-prone morning flight on a separate ticket"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
    "nights": 2,
-   "kind": "✈ Arequipa → Lima → Panama City on arrival (out of South America from Lima: JetSMART 08:17 → Lima 09:55, then Copa CM760 13:20 → 17:08, the first flight of a Copa ticket Lima → San José with a 6-night Panama Stopover, the only cheap Copa fare from Lima). 2 nights"
+   "kind": "✈ Lima → Panama City on arrival (Copa CM760 13:20 → 17:08, the first flight of a Copa ticket Lima → San José with a 6-night Panama Stopover, the only cheap Copa fare from Lima). 2 nights"
   },
   {
    "id": "boquete",
