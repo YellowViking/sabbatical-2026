@@ -16,23 +16,23 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $6.6–7.2k for the trip, and carry about $8.0k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $92–102 a day all-in** over the 71 days, inside the $80–120/day target.
+**Plan on about $6.5–7.2k for the trip, and carry about $8.0k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $92–102 a day all-in** over the 71 days, inside the $80–120/day target.
 
-It's ≈ $1.0–1.2k more than the short route of that morning ($5.4–6.2k), for 15 more days:
+It's ≈ $1.0–1.1k more than the short route of that morning ($5.4–6.2k), for 15 more days:
 - **Living, +$0.4k:** 7 more nights in Bolivia, 7 in Peru and one more in León. They are the cheapest nights of the trip (≈ $24 a night with the bed), so the daily average falls from ≈ $96–111 to ≈ $92–102.
 - **Days out, +$0.3–0.4k:** La Paz's three paid days (Tiwanaku, Pico Austria, the Death Road) and the Colca: the guided 2-day trek from Arequipa (US$70–84, with the road, the bed and four meals) and the S/70 ticket.
 - **Transport, ≈ +$0.1k:** six flight tickets instead of four, at about the same total. Sucre → La Paz ($120.80), Arequipa → Lima ($61.91), one Copa ticket out of Lima ($267.82) and the flight to David ($85.30) come to $535.83, against $505.05 for the two tickets of the short route; the buses and boats from La Paz to Arequipa and Lima's airport bus add ≈ $90.
 
 | Item | Amount | Notes |
 |---|---:|---|
-| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.10k** (≈ $44/night) | table (b) |
+| **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.09k** (≈ $44/night) | table (b) |
 | 10% cushion on living | ≈ $0.31k | |
 | **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.34–1.48k | list (c) and each guide's Book table; the low end takes the coach to David instead of the flight |
 | **The jeep tour San Pedro → Uyuni**, beds and meals included (US$260 + ≈ $18–21 park fees and border tax) | ≈ $0.28k | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Sights, park fees and day tours (core) | ≈ $1.12–1.41k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade, one closed border or one missed connection |
-| **Expected spend** | **≈ $6.6–7.2k** | |
+| **Expected spend** | **≈ $6.5–7.2k** | |
 | Optional extras | + ≈ $0.3–0.5k | the Villarrica climb ($145–150), the Osorno tour and chairlift (≈ $51), a second Base Torres day if the towers were in cloud (≈ $44), dinner at the Paine Grande refugio ($53), trekking poles ($16), Cerro Toco ($72–82), Gravity instead of Barracuda on the Death Road (+$64), the Potosí mint's 14:30 tour on the Day 24 lunch stop (Bs 70 ≈ $5.90), the Miraflores locks visitor centre ($17.22), the La Fortuna waterfall ($20) |
 | **Private-room buffer** | + ≈ $0.8k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Uyuni, Copacabana, Puno and the Managua airport night |
 
@@ -45,13 +45,13 @@ It's ≈ $1.0–1.2k more than the short route of that morning ($5.4–6.2k), fo
 
 | Country | Days | Nights | Beds (picks) | Food / day | 2 beers / day | Local + small / day | Subtotal | Note |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| Chile | Day 1 → 21 | 20 | ≈ $467 | $24 | $9.5 | $7.5 | **≈ $1,287** | Ventana Sur, Santiago, $43.40 (2 nights × $21.70; one breakfast, because it starts at 09:30; the Day 3 night is on the bus to Pucón) · Soley, Pucón, ≈ $104 ($82.58 for 4 nights on Hostelworld, + the floating Day 8 night, ≈ $21 on Booking, booked separately) · MaPatagonia, Puerto Varas, $37.94 (2 nights on Booking; if the floating night goes there instead, its 3 nights on Hostelworld, $58.80, replace Soley's $21 + the $37.94) · Torres del Paine $192.08 (Erratic Rock, Puerto Natales, $78.08 for 4 × $19.52; a bunk with sheets in the Paine Grande refugio, $114) · Lackuntur, San Pedro, $90 (5 × $18): **≈ $24 a night**. Chile is in its summer holiday peak |
+| Chile | Day 1 → 21 | 20 | ≈ $458 | $24 | $9.5 | $7.5 | **≈ $1,278** | Ventana Sur, Santiago, $43.40 (2 nights × $21.70; one breakfast, because it starts at 09:30; the Day 3 night is on the bus to Pucón) · Soley, Pucón, ≈ $95 ($69 for 4 nights at Booking's mobile-only price + the 10% tax at the desk ≈ $76, + the floating Day 8 night, ≈ $19, booked separately) · MaPatagonia, Puerto Varas, $37.94 (2 nights on Booking; if the floating night goes there instead, its 3 nights on Hostelworld, $58.80, replace Soley's $19 + the $37.94) · Torres del Paine $192.08 (Erratic Rock, Puerto Natales, $78.08 for 4 × $19.52; a bunk with sheets in the Paine Grande refugio, $114) · Lackuntur, San Pedro, $90 (5 × $18): **≈ $24 a night**. Chile is in its summer holiday peak |
 | Bolivia | Day 21 → 37 | 16 | ≈ $141 | $9 | $3.7 | $3 | **≈ $371** | Hostal Cáceres, Uyuni, $24 (a double with its own bathroom) · Villa Oropeza, Sucre, $33.06 (6 × $5.51 on Hostelworld) · Raven, La Paz, $40 (5 × $8) · Mia Posada, Copacabana, $44 (2 nights on Hostelworld, a double room with its own bathroom): **≈ $10.08 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
 | Peru | Day 37 → 44 | 7 | ≈ $72 | $10.5 | $5.2 | $4 | **≈ $210** | Gran Puno Inn, Puno, $17.10 (1 night, a single room with breakfast) · Way Kap, Arequipa, $41.19 (4 nights in two stays, $20.54 + $20.65; a dorm bed with breakfast) · Casaroma, Lima, $14 (a dorm bed with breakfast, the night before the Copa flight): **≈ $12 a night** over the 6 bed nights. The night at Sangalle is in the Colca trek's price, with four meals; the trek's last lunch, water and snacks cost about what those meals save |
 | Panama | Day 44 → 50 | 6 | ≈ $220 | $17 | $5.0 | $5.5 | **≈ $385** | El Machico, Panama City, $41.58 (2 × $20.79) · ONDA, Boquete, $178.28 (4 × $44.57; the $143.19 of the 14 Dec check turned out to be a female-only dorm), 10% tax included: **≈ $37 a night**, the dearest dorms on the route |
 | Costa Rica | Day 50 → 58 | 8 | ≈ $137 | $22 | $7.5 | $7 | **≈ $429** | Chillout, San José, ≈ $14.80 · Alpha Arenal, La Fortuna, $30.51 (3 × $10.17) · OutBox Inn, Monteverde, $76.28 (3 × $25.43) · Pura Vida, Liberia, $15.82 (1 night), 13% VAT included: **≈ $17 a night** |
 | Nicaragua | Day 58 → 71 | 13 | ≈ $208 | $10 | $3.1 | $3 | **≈ $417** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, ≈ $63.25 (5 × $12.65) · Runway 108, Managua airport, $50 (a double with its own bathroom), 15% VAT included: **≈ $16 a night** |
-| **Total** | | **70** | **≈ $1,246** (≈ $18/night) | | | | **≈ $3,100** (≈ $44/night) | |
+| **Total** | | **70** | **≈ $1,237** (≈ $18/night) | | | | **≈ $3,091** (≈ $44/night) | |
 
 - **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult. Chile's and the Andes' were checked live on 14 Dec for these nights (the Lima bed on 18 Dec; Copacabana, Puno and Arequipa on 19 Dec). From Panama City on they were checked on 18 Dec for the same weekdays two weeks earlier, so they are estimates until re-priced (Monteverde and Liberia were read on 19 Dec for their own nights, in a US spring-break week); Boquete's first nights fall in its jazz festival. Booking prices are the Genius (Level 3) price when signed in. Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking). They are leads, not quotes, and match the dish prices in the guides. The table assumes two bar beers a day; a third is about +$0.2k.

@@ -40,7 +40,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 - **Fixed:** Pucón Day 4 → 8 (4 nights) and Puerto Varas Day 9 → 11 (2 nights). The Day 11 flight doesn't change.
 - **Floating:** the Day 8 → 9 night, **in Pucón by default**.
-- **Decide by the evening of Day 5.** Soley's floating night in Pucón cancels free only before Day 6; switching later costs that ≈ $21 night.
+- **Decide by the evening of Day 5.** Soley's floating night in Pucón cancels free only before Day 6; switching later costs that ≈ $19 night.
 
 | Where the Day 8 night goes | When |
 |---|---|
@@ -49,7 +49,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 **Forecasts:** [Pucón](https://www.yr.no/en/forecast/daily-table/2-3875070) (yr.no) · [Saltos del Petrohué](https://www.yr.no/en/forecast/daily-table/2-11883443) (yr.no) · [Villarrica summit](https://www.mountain-forecast.com/peaks/Volcan-Villarrica) (mountain-forecast.com) · [Osorno summit](https://www.mountain-forecast.com/peaks/Osorno-volcano) (mountain-forecast.com).
 
-**Booking it:** MaPatagonia for Day 9 → 11 ($37.94 on Booking) and Soley's floating night in Pucón as a separate booking (≈ $21, free cancellation before Day 6; see the [Pucón guide](pucon.md#-the-floating-day-day-8)). **If the night comes here:** cancel Soley's, and add the Day 8 → 9 night at MaPatagonia (all 3 nights were $58.80 on Hostelworld). JAC runs the same timetable on Day 8 and Day 9 ✅.
+**Booking it:** MaPatagonia for Day 9 → 11 ($37.94 on Booking) and Soley's floating night in Pucón as a separate booking (≈ $19, free cancellation before Day 6; see the [Pucón guide](pucon.md#-the-floating-day-day-8)). **If the night comes here:** cancel Soley's, and add the Day 8 → 9 night at MaPatagonia (all 3 nights were $58.80 on Hostelworld). JAC runs the same timetable on Day 8 and Day 9 ✅.
 
 ## 📅 Day by day
 
