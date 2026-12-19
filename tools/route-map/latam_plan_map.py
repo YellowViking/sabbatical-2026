@@ -27,7 +27,7 @@ S = [
  (9,'Copacabana + Isla del Sol','{}',-16.0,-69.1, 8,-13,'start'),
  (10,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
  (11,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),     # since 18 Dec 2026 reached from Puno direct (Chivay), before Arequipa
- (12,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),
+ (12,'Arequipa (+ a Lima night)','{}',-16.4,-71.54, -12,12,'end'),   # the Lima transit night (since 18 Dec 2026) lives in the Arequipa guide
  (13,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
  (14,'Boquete','{}',8.78,-82.43, 0,-12,'middle'),
  (15,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
@@ -37,7 +37,7 @@ S = [
  (19,'Granada','{}',11.93,-85.96, 10,2,'start'),
  (20,'León','{}',12.43,-86.88, -10,4,'end'),
 ]
-SHORT = {9:'Isla del Sol', 11:'Colca', 15:'La Fortuna', 17:'Liberia'}
+SHORT = {9:'Isla del Sol', 11:'Colca', 12:'Arequipa', 15:'La Fortuna', 17:'Liberia'}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
 # A guide with two separate stays gets both ranges; a night bus is nobody's stay.
