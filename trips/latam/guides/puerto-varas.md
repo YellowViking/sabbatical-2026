@@ -40,7 +40,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 - **Fixed:** Pucón Day 4 → 8 (4 nights) and Puerto Varas Day 9 → 11 (2 nights). The Day 11 flight doesn't change.
 - **Floating:** the Day 8 → 9 night, **in Pucón by default**.
-- **Decide by the evening of Day 5.** Lucky's floating night in Pucón cancels free only before Day 6; switching later costs that $21 night.
+- **Decide by the evening of Day 5.** Soley's floating night in Pucón cancels free only before Day 6; switching later costs that ≈ $21 night.
 
 | Where the Day 8 night goes | When |
 |---|---|
@@ -49,7 +49,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 **Forecasts:** [Pucón](https://www.yr.no/en/forecast/daily-table/2-3875070) (yr.no) · [Saltos del Petrohué](https://www.yr.no/en/forecast/daily-table/2-11883443) (yr.no) · [Villarrica summit](https://www.mountain-forecast.com/peaks/Volcan-Villarrica) (mountain-forecast.com) · [Osorno summit](https://www.mountain-forecast.com/peaks/Osorno-volcano) (mountain-forecast.com).
 
-**Booking it:** MaPatagonia for Day 9 → 11 ($37.94 on Booking) and Lucky's floating night in Pucón as a separate booking ($21, free cancellation before Day 6; see the [Pucón guide](pucon.md#-the-floating-day-day-8)). **If the night comes here:** cancel Lucky's, and add the Day 8 → 9 night at MaPatagonia (all 3 nights were $58.80 on Hostelworld). JAC runs the same timetable on Day 8 and Day 9 ✅.
+**Booking it:** MaPatagonia for Day 9 → 11 ($37.94 on Booking) and Soley's floating night in Pucón as a separate booking (≈ $21, free cancellation before Day 6; see the [Pucón guide](pucon.md#-the-floating-day-day-8)). **If the night comes here:** cancel Soley's, and add the Day 8 → 9 night at MaPatagonia (all 3 nights were $58.80 on Hostelworld). JAC runs the same timetable on Day 8 and Day 9 ✅.
 
 ## 📅 Day by day
 
@@ -75,7 +75,7 @@ Dates and 1 adult are pre-filled. The first channel listed was the cheapest when
 | Backup 2 | **[Casa Azul Hostel](https://www.google.com/maps?ftid=0x961826d083304067:0xd7c6b39f4cb9fba3)** · bed in a 4-bed mixed dorm, kitchen | $69 ✅ (Booking, a property discount) | 9.5 | [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-41.3167866,-72.9829654&destination=-41.3215899,-72.9817751&travelmode=walking) from the JAC stop | [Booking](https://www.booking.com/hotel/cl/casa-azul-puerto-varas.html?checkin=2027-01-20&checkout=2027-01-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Private room | **[MaPatagonia Hostel](https://www.google.com/maps?ftid=0x961826d5cdc11f7d:0x6011ad57543d5db2)** · "budget double or twin" (2 bunk beds, shared bathroom) | $99.02 ✅ (Booking, Genius price when signed in; $110.02 without) | 9.8 | [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-41.3180496,-72.9882601&destination=-41.3167866,-72.9829654&travelmode=walking) from the JAC stop | [Booking](https://www.booking.com/hotel/cl/margouya-patagonia.html?checkin=2027-01-20&checkout=2027-01-22&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-**Beds, if the floating night comes here** (Day 8 → 11, 3 nights; then cancel Lucky's floating night in Pucón). Only the pick was re-checked for 3 nights; the other rows are the first check's prices for Day 8 → 10 (2 nights).
+**Beds, if the floating night comes here** (Day 8 → 11, 3 nights; then cancel Soley's floating night in Pucón). Only the pick was re-checked for 3 nights; the other rows are the first check's prices for Day 8 → 10 (2 nights).
 
 | | Where | Total | Location | From the bus | Book |
 |---|---|---:|:---:|---|---|
