@@ -4,9 +4,9 @@
 
 Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [mountain route](history/route-v7-options.md) and re-run for the current plan in section 0: does the route put each region in its best weeks, or would a different order, or different stops, give clearer summit mornings, fewer rain days, cooler days and fewer closed roads?
 
-## 0. The current plan (18 Dec: through Bolivia to Santa Cruz), on its own days
+## 0. The current plan (18 Dec: on through La Paz and southern Peru, out from Lima), on its own days
 
-<sub>Checked 14 Dec 2026; re-cut on 18 Dec, when the stops north of Sucre were dropped. Rain days = share of days with ≥ 1 mm over each stop's nights ± 7 days. Sources: CHIRPS satellite rain 2011–26 (via ClimateSERV), NOAA GHCN gauges 1991–2025 where one is near, and the hourly airport reports (METAR, 2012–26, from the Iowa Environmental Mesonet) for *when* in the day it rains. Two rows come from station normals instead: Torres del Paine (DMC's Puerto Natales station, from [its guide](guides/torres-del-paine.md)) and Santa Cruz (SENAMHI's 1991–2020 normals for El Trompillo airport, via Wikipedia's climate box). Costa Rica's row was recomputed on 18 Dec for the plan's own days. The Panama and Nicaragua rows were computed for dates 15 days later than the plan's; both windows are in the dry season. Sections 1–7 below are the earlier study of the superseded mountain route; its conclusions about the altiplano still hold.</sub>
+<sub>Checked 14 Dec 2026 for the plan's own days; the altiplano was checked again on 18 Dec against gauges and hourly airport reports. Rain days = share of days with ≥ 1 mm over each stop's nights ± 7 days. Sources: CHIRPS satellite rain 2011–26 (via ClimateSERV), NOAA GHCN gauges 1991–2025 where one is near, and the hourly airport reports (METAR, 2012–26, from the Iowa Environmental Mesonet) for *when* in the day it rains. The Torres del Paine row comes from station normals instead (DMC's Puerto Natales station, from [its guide](guides/torres-del-paine.md)). The Colca and Arequipa rows were computed for the 14 Dec plan's days (Arequipa Day 38 → 44 around a Day 40 → 42 trek), within three days of these. The Panama, Costa Rica and Nicaragua rows were computed for days one later than the plan's. Sections 1–7 below are the earlier study of the superseded mountain route.</sub>
 
 | Days | Stop | Rain days | Soakers (≥ 10 mm) | When it rains |
 |---|---|---:|---:|---|
@@ -16,41 +16,35 @@ Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [
 | 11 → 16 | Torres del Paine (Puerto Natales) | ≈ 22 % (6.7 days in January) | n/a | Any hour, and the park's west side is wetter than town. Wind matters more: Punta Arenas averages 30 km/h or more on half of January's days |
 | 16 → 21 | San Pedro de Atacama | 8–17 % | 2 % | Evening showers, 20:00–24:00 (Calama) |
 | 21 → 24 | Uyuni + the jeep tour | 38–39 % | 2–5 % | No station; brief storms |
-| 24 → 29 | Sucre and the Maragua trek | 50–53 % | 15–17 % | Mostly afternoon, but about 1 morning in 4 is wet too |
-| 29 → 30 | Santa Cruz | ≈ 32 % (9 days in February) | n/a | Hot, humid lowlands: 31 / 22 °C and 121 mm in the month |
-| 30 → 36 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
-| 36 → 44 | Costa Rica | 1–28 % | 0–9 % | Afternoon; La Fortuna (Caribbean side) is the wettest at 28 %, then Monteverde 12 %, San José 5 %, Liberia 1 % |
-| 44 → 56 | Nicaragua | 0–12 % | 0–2 % | Dry season |
-
-**The pattern:** Chile and Central America are dry on these dates. Bolivia's highlands (Day 21 → 29) are in their rainy season: rain on about 2 days in 5 around Uyuni and every other day in Sucre. It comes as afternoon and night storms, so mornings mostly work, and about 1 day in 6–8 is a real soaker.
-
-**This summer:** NOAA's 11 Dec update gives a strong to very strong El Niño through January–March (> 81 %). In past El Niño Februaries the altiplano was drier: Uyuni (satellite) 16–24 % against 38–39 %, Sucre 42 % against 50 %, La Paz's gauge 53 % rain days against 61 % in other years, Juliaca 50 % against 69 %. It isn't guaranteed: La Paz had 76 % in February 2024.
-
-**What was cut on 18 Dec, and why.** The 14 Dec plan went on from Sucre across the altiplano. These were its wettest nights, on the 14 Dec dates:
-
-| Days (14 Dec plan) | Stop | Rain days | Soakers (≥ 10 mm) | When it rains |
-|---|---|---:|---:|---|
-| 30 → 35 | La Paz | 53–60 % | 12–15 % | 14:00–17:00 and overnight. On 65 % of rainy days the morning (06–12) stays dry; thunder on 60 % of days |
+| 24 → 30 | Sucre and the Maragua trek | 50–53 % | 15–17 % | Mostly afternoon, but about 1 morning in 4 is wet too |
+| 30 → 35 | La Paz | 53–60 % | 12–15 % | 14:00–17:00 and overnight. The morning (06–12) is dry on about 4 days in 5; thunder on 60 % of days |
 | 35 → 37 | Isla del Sol | 58 % | 16 % | Mostly night and early morning over the lake |
 | 37 → 38 | Puno | 63–65 % | 18–19 % | Evening and night, 20:00–24:00 (Juliaca) |
-| 38 → 44 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle |
-| 40 → 42 | Colca (Chivay, Sangalle) | 76–77 % by satellite, which is too high: ≈ 50 % by the Chivay gauge (see the check below) | 6–12 % | Mostly light showers |
+| 38 → 41 | Colca (Chivay, Sangalle) | ≈ 50 % by the Chivay gauge (the satellite's 76–77 % is too high: see the check below) | 6–12 % | Mostly light showers |
+| 41 → 44 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle |
+| 44 → 50 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
+| 50 → 58 | Costa Rica | 3–22 % | 0–10 % | Afternoon; La Fortuna (Caribbean side) is the wettest at 22 % |
+| 58 → 71 | Nicaragua | 0–12 % | 0–2 % | Dry season |
 
-**Moving the Andes didn't help much.** All 27 Andes nights moved to the end of the trip, with Central America in February instead (dry either way: 0–25 %), gave:
+**The pattern:** Chile and Central America are dry on these dates. The altiplano block (Day 21 → 44) is in its rainy season. Rain falls on about every other day in Sucre, La Paz and the Colca and on 3 days in 5 at Lake Titicaca, but it comes as afternoon and night storms. Mornings mostly work, and about 1 day in 6–8 is a real soaker. Plan each day's outing for the morning, and use the swap days (La Paz's Days 31–33, Arequipa's Day 43).
 
-| Stop | 14 Dec plan | Andes last, north → south | Andes last, south → north |
+**This summer:** NOAA's 11 Dec update gives a strong to very strong El Niño through January–March (> 81 %). In past El Niño Februaries the altiplano was drier: La Paz's gauge logged 53 % rain days against 61 % in other years, Juliaca 50 % against 69 %, Uyuni (satellite) 16–24 % against 38–39 %, Sucre 42 % against 50 %. It isn't guaranteed: La Paz had 76 % in February 2024, and Colca and Arequipa weren't drier in 2016 or 2024.
+
+**Moving the Andes doesn't help much.** All 27 Andes nights moved to the end of the trip, with Central America in February instead (dry either way: 0–25 %), gives:
+
+| Stop | The plan | Andes last, north → south | Andes last, south → north |
 |---|---:|---:|---:|
 | Uyuni + the jeep tour | 38–39 % | 6–17 % | 25 % |
 | Sucre | 50 % | 40 % | 46 % |
 | La Paz | 53 % | 53 % | 50 % |
 | Isla del Sol, Puno | 58–63 % | 48–56 % | 48–54 % |
-| Colca | 76–77 % | 71–75 % | 58–60 % |
+| Colca | 76–77 % (satellite) | 71–75 % | 58–60 % |
 
-It also needed new flights, ≈ +$400–750 (Santiago → Panama $503, Managua → Lima $570 on 14 Dec), and a different award home. The 10 Dec study found the same: the Andes are 42–49 % wet in every order.
+It also needs new flights, ≈ +$400–750 (Santiago → Panama $503, Managua → Lima $570 on 14 Dec), and a different award home. The 10 Dec study found the same: the Andes are 42–49 % wet in every order.
 
-**So the way out was to cut**, as the 14 Dec study said. On 18 Dec the 14 nights north of Sucre came out (La Paz, Isla del Sol, Puno, Arequipa and the Colca), and Bolivia is left by air from Santa Cruz. What stays of the rainy Andes is Uyuni and Sucre, 8 nights, the two least wet stops of the block apart from Arequipa. The cost is southern Peru's canyon and Lake Titicaca; their guides are kept in [alternatives](alternatives.md#the-andes-north-of-sucre-dropped-18-dec-2026).
+**Cut on 18 Dec, and put back the same day.** On those rain-day shares the 14 nights north of Sucre (La Paz, Isla del Sol, Puno, Arequipa and the Colca) were dropped on the morning of 18 Dec, with a short way out of Bolivia by air from Santa Cruz. The user doubted it ("is andes really that wet with no dry window? i remember going to huaraz in feb, and was mostly fine since rain storm was predictable and can plan around"), the check below bore that out, and the stops went back in, because southern Peru is new ground ("south peru ive never been, its good to finish that part and fly out from lima"). The short way out is kept as a fallback in [alternatives](alternatives.md#the-short-way-out-via-santa-cruz-dropped-18-dec-2026).
 
-**Checked again on 18 Dec, against gauges and the airports' hourly reports: the rain is real, but it can be planned around.** The user's test was Huaraz in the wet season ("mostly fine since rain storm was predictable and can plan around"). The stops that were cut behave the same way, and none is wetter than Huaraz or than Sucre, which stays.
+**The check, against gauges and the airports' hourly reports: the rain is real, but it can be planned around.** The test was Huaraz in the wet season. These stops behave the same way, and none is wetter than Huaraz or than Sucre.
 
 *When it rains in February* (every hourly airport report, 2012–2026; [`metar_rain_hours.py`](../../tools/latam/metar_rain_hours.py)):
 
@@ -77,9 +71,9 @@ It also needed new flights, ≈ +$400–750 (Santiago → Panama $503, Managua �
 
 - **There is no dry spell of weeks inside January–March.** January is the peak, February has 20–40 % less rain at La Paz, Copacabana and Sucre, and the season ends in April (La Paz: rain on 33 % of April days, 13 % in May).
 - **There is a dry window most days.** The morning is dry on about four days in five, and the first rain comes around 13:00. A washout is about one day in ten in La Paz and one in twenty-five by the lake.
-- **The cut stops are no wetter than what stayed.** La Paz in February gets less rain than Sucre or Huaraz. The Colca's 76–77 % was a satellite count; Chivay's gauge has the same February total as Sucre, where the gauge counts rain on half the days. Arequipa is close to dry.
+- **These stops are no wetter than Sucre.** La Paz in February gets less rain than Sucre or Huaraz. The Colca's 76–77 % was a satellite count; Chivay's gauge has the same February total as Sucre, where the gauge counts rain on half the days. Arequipa is close to dry.
 - **Dry is not clear.** Cloud builds by late morning, so a mountain day (Pico Austria, Chacaltaya) still needs an early start and some luck, and over the lake the rain comes at night and early in the morning.
-- **So the weather is not a reason to drop these stops.** What the cut still buys is 14 nights, ≈ $1.0–1.1k, and Central America before US spring break and Semana Santa. Putting back only the Bolivian part (La Paz and Lake Titicaca, ≈ 6 nights) is priced in [alternatives.md](alternatives.md#the-andes-north-of-sucre-dropped-18-dec-2026).
+- **So the weather is not a reason to drop these stops**, and they are in the plan. Each one keeps its outings in the morning: the La Paz mountain day and the Death Road start before 08:00, the Isla del Sol ridge walk is a morning walk, and the Colca trek walks from dawn.
 
 **Short answer of the earlier study (the mountain route): keep the order.**
 - 10 alternative orders were scored. None is clearly better. The best ones drop a region rather than reorder it, and the gain is small (§4).

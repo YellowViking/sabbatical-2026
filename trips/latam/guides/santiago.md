@@ -258,7 +258,7 @@ Prices from menus and Google Maps (USD at CLP 1,031). **Locals' price vs tourist
 
 ## 💉 Yellow-fever shot (Day 1)
 
-Skip this if you already hold the yellow-fever certificate. If not, Santiago is the place to get it: after Bolivia, Costa Rica and Nicaragua both require the certificate, and it only counts from 10 days after the shot. A shot on Day 1 is valid from Day 11, well before Bolivia (Day 21), the flight to Panama (Day 30) and the two land borders (Days 36 and 44).
+Skip this if you already hold the yellow-fever certificate. If not, Santiago is the place to get it: after Bolivia, Costa Rica and Nicaragua both require the certificate, and it only counts from 10 days after the shot. A shot on Day 1 is valid from Day 11, well before Bolivia (Day 21), the flight to Panama (Day 44) and the two land borders (Days 50 and 58).
 
 **What Chile asks for** ✅ ([Health Ministry](https://www.minsal.cl/vacunacion-para-el-viajero/), [ChileAtiende](https://www.chileatiende.gob.cl/fichas/53431-vacuna-contra-la-fiebre-amarilla)):
 - A **medical order** (*orden médica*) and your **passport**.
@@ -270,7 +270,7 @@ Skip this if you already hold the yellow-fever certificate. If not, Santiago is 
 **Stock is the risk.** Every clinic's page says the vaccine is "subject to stock", and Safevac showed it sold out on 18 Dec 2026. So reserve before you fly:
 1. Two weeks before Day 1, write to two of the clinics below. Ask: is the yellow-fever vaccine in stock for Day 1 or Day 2, what does it cost, can a foreign passport holder book, and can their own doctor write the medical order or must you bring one.
 2. Book the slot for the Day 1 afternoon (≈ 15:00). Day 2's afternoon is the spare: Day 3 is the hike and the night bus.
-3. **If no clinic confirms stock by a week before the flight, get the shot in Seattle before you leave.** It costs more, but a missing certificate can stop you at Copa's check-in on Day 30.
+3. **If no clinic confirms stock by a week before the flight, get the shot in Seattle before you leave.** It costs more, but a missing certificate can stop you at Copa's check-in on Day 44.
 
 | Centre (all on the Health Ministry's list of authorised centres) | From ★ the bed | Hours | How to book | What its page says |
 |---|---|---|---|---|
@@ -283,10 +283,10 @@ Skip this if you already hold the yellow-fever certificate. If not, Santiago is 
 - **Before you leave the desk, check the yellow booklet:** your name as in the passport, the date, the vaccine and its batch, the clinician's signature and the centre's official stamp. Borders accept only this booklet, not a receipt. Keep it with the passport.
 - **Afterwards** ≈: some people get a mild fever, a headache or aches a few days after the shot. Those days fall in [Pucón](pucon.md), so keep the Villarrica climb off a day when you feel off.
 - **Backup later in Chile:** [Clínica Puerto Varas](https://www.google.com/maps?ftid=0x961826d51b556095:0x93210833fb1f39b0) (Otto Bader 810) is on the ministry's list too. A shot there on Day 9 or 10 is valid from Day 19 or 20, still before Bolivia. Its stock wasn't checked.
-- **Why not in Bolivia**, where the shot is free at public health centres (Santa Cruz's health office even runs a free point at Viru Viru airport, 08:00–14:00; Red Uno, 15 Dec 2026):
+- **Why not in Bolivia**, where the shot is free at public health centres (Red Uno, 15 Dec 2026):
   - The CDC says Bolivia itself asks every arriving traveller for the certificate, so you should hold it at Hito Cajón on Day 21.
-  - Sucre's only working day on this plan is Day 25, the first trek day; then the offices close for Carnaval. A shot on Day 25 is valid from Day 35: too late for the Day 30 flight, where Copa can refuse boarding without a valid certificate, and one day before the Costa Rican border.
-  - The Santa Cruz night (Day 29) is inside the yellow-fever area, and the vaccine takes about 10 days to protect.
+  - Sucre's only working day before Carnaval is Day 25, the first trek day; then the offices close. A shot on Day 25 counts from Day 35: in time for the Day 44 flight, but with nothing in hand if the health centre has no stock that day.
+  - The Death Road ride from La Paz (Day 33 by default) drops into the Yungas at ≈ 1,100 m, below the 2,300 m line under which the CDC recommends the vaccine, and the vaccine takes about 10 days to protect.
 
 <sub>Checked 18 Dec 2026: the ministry's pages, each clinic's own page, and the ministry's list of authorised centres (its site blocks foreign connections; read from a web-archive copy of October 2025).</sub>
 

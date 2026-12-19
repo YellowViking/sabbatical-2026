@@ -1,5 +1,5 @@
 {
- "_doc": "Route since 18 Dec 2026 (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"): Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ Santa Cruz → ✈ Panama City (Copa) → Boquete → Costa Rica → Nicaragua → home from Managua on Day 56. La Paz, Isla del Sol, Puno, Arequipa and the Colca were dropped (14 nights) and Panama City went from 3 nights to 2. Earlier history: Single source of truth for the v7 trip days (South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with Altos de Lircay and the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), the Carretera Austral was added (the user's pick), and Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake), its 2 nights going to Panama City; then a day-distribution study moved nights (user picked all three: Puerto Varas −1 → Carretera Austral +1; La Paz +1 and Isla del Sol 2 instead of Copacabana, Arequipa −1; Monteverde and Liberia −1 → Ometepe and León +1) ; Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (day trip + 1 tent night, flown straight into Puerto Natales on a Friday), its sixth night going back to Puerto Varas (14 Dec): Santiago → the Andes north → Central America → home from Managua; Guatemala dropped; see start-mid-january.md). Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Route since 18 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Isla del Sol → Puno → the Colca Canyon (direct from Puno) → Arequipa → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → Costa Rica → Nicaragua → home from Managua on Day 71 (Tue 23 Mar 2027). History of 18 Dec: in the morning the stops north of Sucre were cut (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"), with a short way out by Santa Cruz and home on Day 56; in the afternoon they were put back after a weather re-check (user: \"south peru ive never been, its good to finish that part and fly out from lima\"). Changes against the 14 Dec plan: Puno → Chivay direct by tourist bus, so the Colca comes before a single 3-night Arequipa stay; Panama City 2 nights instead of 3; León 5 nights, because no award seat home is sold on Day 70 (drop the fifth night if one opens). Earlier history: South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake); a day-distribution study moved nights (La Paz +1 and Isla del Sol 2 instead of Copacabana; Monteverde and Liberia −1 → Ometepe and León +1); Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (one refugio night + a day trip, flown straight into Puerto Natales on a Friday); Guatemala dropped; see start-mid-january.md. Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2027-01-12",
  "trip_day_1": "2027-01-12",
  "stays": [
@@ -54,26 +54,62 @@
   {
    "id": "sucre",
    "guide": "sucre",
-   "nights": 5,
-   "kind": "🚌 Uyuni → Potosí by the 07:00 bus, then a shared car or the 12:30 bus to Sucre on arrival (≈ 14:00–16:30; Potosí was cut on 14 Dec). Sucre covers Carnaval. 5 nights since 18 Dec: the stay ends with the evening flight to Santa Cruz"
+   "nights": 6,
+   "kind": "🚌 Uyuni → Potosí by the 07:00 bus, then a shared car or the 12:30 bus to Sucre on arrival (≈ 14:00–16:30; Potosí was cut on 14 Dec). Sucre covers Carnaval, so La Paz comes after it. 6 nights again since the Andes north of Sucre came back on 18 Dec 2026: the flight to La Paz is on Ash Wednesday morning"
   },
   {
-   "id": "santa-cruz",
-   "guide": "santa-cruz",
+   "id": "la-paz",
+   "guide": "la-paz",
+   "nights": 5,
+   "kind": "✈ BoA Sucre → Cochabamba → La Paz on arrival (Ash Wednesday, after Carnaval; 09:05 → 11:25). 5 nights: weather-swap days for the mountain day. Back in the plan since 18 Dec 2026 (user: \"south peru ive never been, its good to finish that part and fly out from lima\")"
+  },
+  {
+   "id": "isla-del-sol",
+   "guide": "copacabana-isla-del-sol",
+   "nights": 2,
+   "kind": "🚌 La Paz → Copacabana, then the 13:30 boat to Isla del Sol on arrival (2 nights on the island)"
+  },
+  {
+   "id": "puno",
+   "guide": "puno",
    "nights": 1,
-   "kind": "✈ BoA Sucre → Santa Cruz on the evening of arrival (18:30 → 19:15): one night in town before the Copa flight to Panama (added 18 Dec: Bolivia is left by air from Santa Cruz, and La Paz, Titicaca and southern Peru are dropped)"
+   "kind": "⛴ boat back to Copacabana, then 🚌 across the border to Puno on arrival (after Candelaria). One night: the tourist bus to Chivay leaves at 06:00"
+  },
+  {
+   "id": "chivay",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "🚌 Puno → Chivay direct on arrival (the 06:00 tourist bus, in ≈ 12:30), instead of going down to Arequipa and back up at 03:00 (path chosen 18 Dec 2026: ≈ 6 h less on the road, no pre-dawn pickup). The Colca trek starts here the next morning"
+  },
+  {
+   "id": "san-juan-de-chuccho",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek, night 1: San Juan de Chuccho, on the canyon floor"
+  },
+  {
+   "id": "sangalle",
+   "guide": "colca-canyon",
+   "nights": 1,
+   "kind": "Colca trek, night 2: the Sangalle oasis"
+  },
+  {
+   "id": "arequipa",
+   "guide": "arequipa",
+   "nights": 3,
+   "kind": "🚌 up out of the canyon and back by the trek's van on arrival (≈ 17:30): the old town and Yanahuara, then the spare day, the buffer before the fixed flights to Lima and Panama"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
    "nights": 2,
-   "kind": "✈ Copa Santa Cruz → Panama City on arrival (CM220 11:45 → 15:37; Ash Wednesday, the day after Panama's Carnaval), the first flight of a Santa Cruz → David ticket with a 2-night Panama Stopover. 2 nights since 18 Dec: one city and canal day plus the morning of the leaving day; the Soberanía rainforest day was cut (La Fortuna and Monteverde cover rainforest)"
+   "kind": "✈ Arequipa → Lima → Panama City on arrival (out of South America from Lima: JetSMART 08:17 → Lima 09:55, then Copa CM760 13:20 → 17:08, the first flight of a Copa ticket Lima → San José with a 6-night Panama Stopover, the only cheap Copa fare from Lima). 2 nights"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "✈ Copa Panama City → David on arrival (CM28 17:50 → 18:58, the second flight of the Santa Cruz ticket), then the bus up to Boquete (≈ 20:45)"
+   "kind": "✈ Copa Panama City → David on arrival (CM28 17:50 → 18:58, a ticket of its own since the route leaves from Lima), then the bus up to Boquete (≈ 20:45). The jazz festival runs on the first three days"
   },
   {
    "id": "san-jose",
@@ -114,14 +150,14 @@
   {
    "id": "leon",
    "guide": "leon",
-   "nights": 4,
-   "kind": "🚐 Granada → León on arrival (the last night is a buffer)"
+   "nights": 5,
+   "kind": "🚐 Granada → León on arrival. 5 nights since 18 Dec 2026: Day 68 is the buffer, and the fifth night (Day 69, Palm Sunday) exists only because no award seat home is sold on Day 70; drop it if one opens"
   },
   {
    "id": "managua-airport",
    "guide": "leon",
    "nights": 1,
-   "kind": "🚌 León → Managua, a night by the airport for the 07:00 flight home on Day 56: Alaska award 25,000 points + $94.42, AA1318 07:00 → Miami → AA1717 → New York → AS17 (Seattle 22:06); 9 seats on 18 Dec 2026"
+   "kind": "🚐 León → Managua (Bigfoot 09:00), a night by the airport for the morning flight home on Day 71 (not booked; read 18 Dec: LifeMiles 25,000 + $60.49 on United 05:45 via Houston, or Alaska 25,000 + $100.02 / 50,000 + $94.42 on American 06:00 via Miami)"
   }
  ],
  "optional": [
@@ -132,8 +168,8 @@
   },
   {
    "guide": "huacachina-paracas",
-   "anchor": null,
-   "note": "option C (hung off Arequipa, which was dropped on 18 Dec 2026): kept with its old-plan days"
+   "anchor": "arequipa",
+   "note": "option C"
   },
   {
    "guide": "somoto",
@@ -361,29 +397,9 @@
    "note": "Dropped 14 Dec 2026 (user: mainstream stops only): Villa Cerro Castillo has 1 hostel, Puerto Río Tranquilo no dorm beds, buses run only some days and the glacier tour needs 2; kept as an alternative with its Day 10 → 17 plan"
   },
   {
-   "guide": "la-paz",
+   "guide": "santa-cruz",
    "anchor": null,
-   "note": "Dropped 18 Dec 2026 (the altiplano's rainy season; Bolivia is left by air from Santa Cruz after Sucre): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "copacabana-isla-del-sol",
-   "anchor": null,
-   "note": "Dropped 18 Dec 2026 (the altiplano's rainy season; Bolivia is left by air from Santa Cruz after Sucre): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "puno",
-   "anchor": null,
-   "note": "Dropped 18 Dec 2026 (the altiplano's rainy season; Bolivia is left by air from Santa Cruz after Sucre): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "arequipa",
-   "anchor": null,
-   "note": "Dropped 18 Dec 2026 (the altiplano's rainy season; Bolivia is left by air from Santa Cruz after Sucre): kept as an alternative with its old-plan days"
-  },
-  {
-   "guide": "colca-canyon",
-   "anchor": null,
-   "note": "Dropped 18 Dec 2026 (the altiplano's rainy season; Bolivia is left by air from Santa Cruz after Sucre): kept as an alternative with its old-plan days"
+   "note": "Dropped 18 Dec 2026, the same day it was added: the one-night exit by Santa Cruz (Sucre → Santa Cruz → Copa to Panama) of the short route; kept as the fallback with its Day 29 → 30 plan"
   }
  ],
  "fixed_events": [
