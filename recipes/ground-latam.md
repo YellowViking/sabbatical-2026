@@ -114,3 +114,14 @@ The booking form on `transaraucania.cl` reads its fares from an open API. `curl 
 ## Tracopa (David ↔ San José, Costa Rica: the timetable by curl)
 
 Tracopa runs the one through bus a day between David (Panama) and San José, and sells it only at its windows. Its timetable for a date reads without a browser: `POST https://www.tracopacr.com/Rutas_Horarios/Horarios` with `fecha=YYYY-MM-DD&origen=703&destino=720` (David 703, San José 720, Paso Canoas 708: the `<option>` values of the form on `/Rutas_Horarios`). The answer is a small HTML table: `HORA · ORIGEN · DESTINO · VIA · TIPO` (2 Mar 2027: `08:30:00 DAVID SAN JOSE Costanera DIRECTO`). Tool: `tpl/tracopa.sh YYYY-MM-DD [origin id] [destination id]`. It gives times only: no fare and no seat count. The fare ($21 from David) and the window's hours (from 07:00) are on Tracopa's route page.
+
+## Aeroexpreso (Peru airport transfers: Arequipa, Cusco, Juliaca and others; by curl)
+
+`aeroexpreso.com.pe` sells pre-booked airport transfers in Arequipa, Cusco, Jauja, Juliaca, Piura, Tacna, Talara and Tumbes, and a shuttle at Huaraz (Anta). Google Maps lists it as a transit "bus" from its GTFS feed, with a fare that is the per-person price of a full car. Its own search answers without a browser:
+
+`GET https://www.aeroexpreso.com.pe/wp-admin/admin-ajax.php?action=icc_buscador_buscar&desde=<id>&hacia=<id>&fecha=YYYY-MM-DD&pax=1`
+
+- The answer is a JSON list of departures: `hora_salida`, `hora_llegada`, `embarques` (each pickup point with its time; one is the free hotel pickup), `vuelos` (the flight each departure is timed for) and `precio` (`clase`, `vehiculo`, `precio_venta` in soles **per passenger**, `precio_usd`).
+- **Always query with the real passenger count.** Arequipa → airport on 23 Feb 2027 was S/54 for 1, S/27 each for 2 and S/16 each for 4: Google's "S/16" is the 4-passenger price.
+- The ids are in `window.ICCB_D.DATOS` on `/en/booking/` (`ciudades`, `origenes`, `destinos`, `paradas`): Arequipa 232, Arequipa airport 234.
+- Seats are sold only on the site, not at the airport. Used 18 Dec 2026.

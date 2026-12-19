@@ -24,6 +24,8 @@ From any google.com/maps tab: `GET /maps/preview/directions?authuser=0&hl=en&gl=
 
 ## Google Maps reviews
 
+Keyword search inside a place's reviews: `tpl/maps-review-dom.mjs` (`N='["place name city",…]' KW='["bridge","puente"]'`) drives the Maps UI's own review search and returns the matching snippets (no dates). `tpl/maps-review-search.mjs`, the replay of that request, returns empty lists for every keyword (checked 18 Dec 2026): an empty answer from it means nothing.
+
 ⚠️ **No replayable API yet** (photos do have one: see the hspqX row). The Reviews tab loads them without a visible `listugcposts`/XHR (7 Oct); the DOM read `div[data-review-id] .wiI7pd` (sort menu → Newest / Lowest rating) is the fallback. Capture the real request next time and record it here
 
 ## Ask Maps (Gemini inside Google Maps: place-aware answers on access, parking, fees, swell, closures)
