@@ -27,6 +27,7 @@ def repo_root(path):
 MONTHS = 'Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec'
 WD = 'Mon|Tue|Wed|Thu|Fri|Sat|Sun'
 URL = re.compile(r'https?://[^\s)<>"\']+')
+TAG = re.compile(r'<!--.*?-->|</?[A-Za-z][^<>]*>', re.S)   # real tags only: a bare '<' ("< 7 °C") is text
 MDLINK = re.compile(r'!?\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
 DAYROW = re.compile(rf'^\| \*\*Day (\d{{1,3}})\*\*')
 NUM = re.compile(r'(?:US)?\$ ?\d[\d,]*(?:\.\d+)?|\b(?:CLP|Bs|S/|C\$|₡|PEN|BOB|CRC|NIO) ?\d[\d,.]*|\b\d{1,2}:\d{2}\b')
@@ -37,13 +38,13 @@ WD_LABEL = re.compile(rf'\bDays? \d+ \((?:{WD})[a-z]*\)')
 def visible(s):
     """the text a reader sees: link targets, images, tags and bare URLs removed"""
     s = MDLINK.sub(lambda m: m.group(1), s)
-    s = re.sub(r'<[^>]+>', ' ', s)
+    s = TAG.sub(' ', s)
     return URL.sub('', s)
 
 
 def slug(text):
     text = MDLINK.sub(lambda m: m.group(1), text)
-    text = re.sub(r'<[^>]+>', '', text).replace('`', '').replace('*', '').strip().lower()
+    text = TAG.sub('', text).replace('`', '').replace('*', '').strip().lower()
     return ''.join(ch for ch in text if ch in '-_ ' or unicodedata.category(ch)[0] in 'LN' or unicodedata.category(ch) in ('Mn', 'Mc')).replace(' ', '-')
 
 
