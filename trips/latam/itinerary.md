@@ -188,7 +188,7 @@ Every guide has its own **Book (one click)** table, with dates and 1 adult pre-f
 
 **🛂 Entry paperwork**
 
-- **Yellow fever:** get the shot at least 10 days before Day 21 and carry the original certificate to Managua. The plan: in Santiago on Day 1, ≈ $90–105, at a clinic reserved before you fly ([how](guides/santiago.md#-yellow-fever-shot-day-1)). If no clinic confirms stock a week before the flight: in Seattle, ≈ $330.
+- **Yellow fever:** get the shot at least 10 days before Day 21 and carry the original certificate to Managua. The plan: in Santiago on Day 1, ≈ $90–105, at a clinic reserved before you fly ([how](guides/santiago.md#-yellow-fever-shot-day-1)). If no Santiago clinic has it: [Clínica Puerto Varas](guides/santiago.md#-yellow-fever-shot-day-1) on Day 9 or 10, still in time for Bolivia.
   - Who asks for it: Bolivia ([CDC](https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia)), Costa Rica at the land border ([its decree](https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=82882&param2=145667&param3=1)) and Nicaragua. Have it at Copa's check-in for Panama too.
 - **Bolivia:** visa-free for US passports. **Peru (Day 37, by land):** no visa.
 - **Panama (Day 44):** proof of funds ($500–1,000; a credit card covers it) and of onward travel: the Copa ticket's second flight is that proof.
@@ -256,7 +256,7 @@ The other beds had room when checked: book them a few weeks ahead from each guid
   - **Hostelworld:** [Soley](guides/pucon.md) $74.32 (not $82.58) · [Mia Posada](guides/copacabana-isla-del-sol.md) $39.60 (not $44).
   - **[El Machico](guides/panama-city.md):** Hostelworld's app shows $37.80 against $41.58 on Booking. Cheaper if the listing's "tax included" holds 🟡; the same if the desk adds the 10% tax.
 - **Chile's 19% VAT on beds: pay in US dollars**, with your passport and the PDI entry record. [Ventana Sur](guides/santiago.md), [MaPatagonia](guides/puerto-varas.md) and [Lackuntur](guides/san-pedro-de-atacama.md) waive it ✅ (≈ $32 saved). [Soley](guides/pucon.md) and [Erratic Rock](guides/torres-del-paine.md) don't, so they are booked on Hostelworld at prices that include it. Carry ≈ $150 in clean dollar bills.
-- **Not in the total:** the yellow-fever shot (≈ $90–105 in Santiago on Day 1; ≈ $330 in Seattle).
+- **Not in the total:** the yellow-fever shot (≈ $90–105 in Santiago on Day 1).
 - **Points:** 30,000 Alaska miles in, and 25,000 home (LifeMiles or Alaska; 50,000 on Alaska to land the same day). Neither is booked.
 
 ## Guides

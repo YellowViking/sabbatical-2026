@@ -112,7 +112,7 @@ It's ≈ $1.3–1.4k more than the short route of that morning ($5.4–6.2k), fo
 **Admin, ≈ $0.26–0.42k:**
 - Travel insurance ≈ $190–320 for 10 weeks, and eSIMs ≈ $70–100.
 - No visa fees on this route for a US passport. Bolivia is visa-free, Peru stamps you in at the Kasani post, and Nicaragua's MINT registration is free. The Costa Rica exit tax and the Nicaraguan entry fee are in transport.
-- **The yellow-fever vaccine:** the certificate is needed for Bolivia, and again at the Costa Rican and Nicaraguan borders after Bolivia and Peru (the itinerary's entry-paperwork row). If you don't have it, the plan is to get the shot in Santiago on Day 1 (≈ $90–105 with the medical order; ≈ $330 in Seattle); that isn't included above.
+- **The yellow-fever vaccine:** the certificate is needed for Bolivia, and again at the Costa Rican and Nicaraguan borders after Bolivia and Peru (the itinerary's entry-paperwork row). If you don't have it, the plan is to get the shot in Santiago on Day 1 (≈ $90–105 with the medical order); that isn't included above.
 
 ## (d) Levers
 

@@ -302,13 +302,13 @@ The port city's painted hills, 120 km west: ≈ 21 °C in January when Santiago 
 Skip this if you already hold the yellow-fever certificate. If not, get it here: after Bolivia, Costa Rica and Nicaragua both require it, and it counts only from 10 days after the shot. A shot on Day 1 is valid from Day 11, well before Bolivia (Day 21), the flight to Panama (Day 44) and the two land borders (Days 50 and 58).
 
 - **You need** ✅ ([Health Ministry](https://www.minsal.cl/vacunacion-para-el-viajero/), [ChileAtiende](https://www.chileatiende.gob.cl/fichas/53431-vacuna-contra-la-fiebre-amarilla)): a **medical order** (*orden médica*) and your **passport**, at an authorised international vaccination centre, which hands you the international certificate. The vaccine is licensed for ages 9 months to 59.
-- **Price** ≈: about **$90–105 in all**, against ≈ $330 in Seattle. The dose (Stamaril) is CLP 84,000–120,000 ≈ $81–116, plus ≈ CLP 4,000 ≈ $4 for the medical order.
+- **Price** ≈: about **$90–105 in all**. The dose (Stamaril) is CLP 84,000–120,000 ≈ $81–116, plus ≈ CLP 4,000 ≈ $4 for the medical order.
 - **Stock is the risk:** every clinic's page says "subject to stock", and Safevac showed it sold out in December 2026.
 
 **Reserve before you fly:**
 1. Two weeks before Day 1, write to two of the clinics below. Ask: is the vaccine in stock for Day 1 or Day 2, what does it cost, can a foreign passport holder book, and can their own doctor write the medical order.
 2. Book the slot for the Day 1 afternoon (≈ 15:00). Day 2's afternoon is the spare.
-3. **If no clinic confirms stock by a week before the flight, get the shot in Seattle.** A missing certificate can stop you at Copa's check-in on Day 44.
+3. **If no Santiago clinic confirms stock, write to Clínica Puerto Varas** (below) for Day 9 or 10. Day 11 is the last day that counts for Bolivia, and a missing certificate can also stop you at Copa's check-in on Day 44.
 
 | Centre (all on the Health Ministry's list) | From ★ the bed | Hours | Booking, and what its page says |
 |---|---|---|---|
@@ -320,7 +320,7 @@ Skip this if you already hold the yellow-fever certificate. If not, get it here:
 - **The medical order** 🟡: online services write one after a short form (MiOrdenGratis CLP 4,500, Quiero Mi Orden from CLP 3,890). Ask the clinic whether that works without a Chilean ID number, and whether a letter from your own doctor will do.
 - **Before you leave the desk, check the yellow booklet:** your name as in the passport, the date, the vaccine and its batch, the clinician's signature and the centre's official stamp. Borders accept only this booklet, not a receipt.
 - **Afterwards** ≈: a mild fever, a headache or aches are possible a few days later, in [Pucón](pucon.md). Keep the Villarrica climb off a day when you feel off.
-- **Backup later in Chile:** [Clínica Puerto Varas](https://www.google.com/maps?ftid=0x961826d51b556095:0x93210833fb1f39b0) (Otto Bader 810) is on the ministry's list too; its stock wasn't checked. A shot there on Day 9 or 10 is valid from Day 19 or 20, still before Bolivia.
+- **The backup:** [Clínica Puerto Varas](https://www.google.com/maps?ftid=0x961826d51b556095:0x93210833fb1f39b0) (Otto Bader 810) is on the ministry's list too; its stock wasn't checked. A shot there on Day 9 or 10 is valid from Day 19 or 20, still before Bolivia.
 - **Not in Bolivia,** though the shot is free at public health centres there: Bolivia itself asks arriving travellers for the certificate (CDC), so hold it at Hito Cajón on Day 21.
 
 ## ℹ️ Good to know
