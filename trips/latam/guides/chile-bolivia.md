@@ -15,7 +15,7 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 | [Santiago](santiago.md) | Day 1 → 3, then the night bus south |
 | [Pucón](pucon.md) | Day 4 → 8, + the floating Day 8 night |
 | [Puerto Varas](puerto-varas.md) | Day 9 → 11, or Day 8 → 11 with the floating night |
-| [Torres del Paine (Puerto Natales)](torres-del-paine.md) | Day 11 → 16: a night in the Paine Grande refugio, Base Torres by day<br>✈️ in nonstop to Puerto Natales, out by Punta Arenas |
+| [Torres del Paine (Puerto Natales)](torres-del-paine.md) | Day 11 → 16: two hut nights on the W (Base Torres, the Cuernos lake trail, the Valle del Francés)<br>✈️ in nonstop to Puerto Natales, out by Punta Arenas |
 | [San Pedro de Atacama](san-pedro-de-atacama.md) | Day 16 → 21, ✈️ by Calama |
 | [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) | Day 21 → 23, then a night in Uyuni (Day 23 → 24) |
 | [Sucre](sucre.md) | Day 24 → 30, over Carnaval |
