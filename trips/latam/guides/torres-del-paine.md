@@ -73,7 +73,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ## 📅 Day by day
 
-Walk east to west, with one light pack; the city bag stays at Erratic Rock. Carry food for three days, a sleeping bag if the hut bed comes without bedding 🟡 ([details](#which-nights-in-the-park)), and pesos.
+Walk east to west, with one light pack; the city bag stays at Erratic Rock. Carry food for three days and pesos. No sleeping bag: the hut bed comes with one ([details](#which-nights-in-the-park)).
 
 | Day | Plan |
 |---|---|
@@ -119,7 +119,7 @@ Dates and 1 adult are pre-filled where the site allows it. The first channel lis
 | Day 14 | ⛴ **Pehoé catamaran** Paine Grande 18:40 → Pudeto 19:10; or 17:00 → 17:30 | ✅ CLP 28,000 ≈ $27.05<br>Pay in pesos: the USD price is $31 | [Booking Patagonia](https://bookingpatagonia.travel/compra-libre?tipoProveedor=TRANSPORTE&fechaInicio=25-01-2027&cantidadPasajeros=1&cantidadAdultos=1&cantidadNinos=0&edadesNinos=&sucursalId=39&sucursalIdHasta=38&autoSearch=true) |
 | Day 14 | 🚌 **Bus-Sur** Pudeto 19:35 → Puerto Natales 21:40 · 23 seats; or 17:40 → 20:30 · 34 | ✅ CLP 18,000 ≈ $17.39 | [recorrido.cl](https://www.recorrido.cl/es/bus/torres-del-paine/puerto-natales/25-01-2027) |
 | Day 15, if you go to Grey | 🚌 Bus-Sur 07:05 → Pudeto · 36 seats, ⛴ 10:30 and 18:40, 🚌 19:35 → 21:40 · 31 seats | ≈ $89 in all ✅ | [bus out](https://www.recorrido.cl/es/bus/puerto-natales/torres-del-paine/26-01-2027) · [boat out](https://bookingpatagonia.travel/compra-libre?tipoProveedor=TRANSPORTE&fechaInicio=26-01-2027&cantidadPasajeros=1&cantidadAdultos=1&cantidadNinos=0&edadesNinos=&sucursalId=38&sucursalIdHasta=39&autoSearch=true) · [boat back](https://bookingpatagonia.travel/compra-libre?tipoProveedor=TRANSPORTE&fechaInicio=26-01-2027&cantidadPasajeros=1&cantidadAdultos=1&cantidadNinos=0&edadesNinos=&sucursalId=39&sucursalIdHasta=38&autoSearch=true) · [bus back](https://www.recorrido.cl/es/bus/torres-del-paine/puerto-natales/26-01-2027) |
-| Days 12–14 | Trekking poles and, if needed, a sleeping bag (−9 °C), [Natales Outdoor](https://www.google.com/maps?ftid=0xbdafe9d0694d8f59:0xcef76a0bc45e449c) | $8 a day each | [natalesoutdoor.com](https://natalesoutdoor.com/gear-rental) |
+| Days 12–14 | Trekking poles, [Natales Outdoor](https://www.google.com/maps?ftid=0xbdafe9d0694d8f59:0xcef76a0bc45e449c) | $8 a day | [natalesoutdoor.com](https://natalesoutdoor.com/gear-rental) |
 
 - **The huts' tax:** the dollar price is for foreign visitors. Show your passport and the white PDI slip from Chilean immigration, or the desk adds 19% ✅. The peso price (CLP 122,000) is for residents.
 
@@ -190,7 +190,7 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 | No night in the park | – | Base Torres and Grey as day trips; no Valle del Francés |
 
 - **What the extra ≈ $260 buys:** the lake trail under the Cuernos, two evenings in the park, and one bus in and one out. The one-night plan has the Grey glacier included.
-- **Bedding** 🟡: Las Torres says a pillow is included; its booking page doesn't mention sheets or blankets. Check before you pay, or rent a sleeping bag in Natales.
+- **Bedding** ✅: each hut bed has a sleeping bag and a pillow, no sheets or blankets ([Las Torres help centre](https://helpcenter.lastorres.com/help-center-las-torres-patagonia/almohadas-y-cobijas), in Spanish; the English page drops that sentence). Bring a thin liner: the bags are reused. The booking page's "Single bed" doesn't say so, but guests of the last two seasons confirm it ([Reddit](https://www.reddit.com/r/Patagonia/comments/1o6snom/refugios_provide_sleeping_bags/)).
 - **The whole W in beds isn't on sale:** Paine Grande has no bunk for the Day 14 night. A pitch there is $13 (20 left), with your own gear.
 
 ### Food, water, cooking
@@ -219,7 +219,7 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 | 🛖 Two hut nights | 460.00 |
 | **Total** | **≈ 1,015 + food** |
 
-Not included: the Grey day (≈ $89) or a second Base Torres day (≈ $44), hut meals, poles or a sleeping bag ($8 a day each), and the Transvip van at Calama (≈ $17.29).
+Not included: the Grey day (≈ $89) or a second Base Torres day (≈ $44), hut meals, poles ($8 a day), and the Transvip van at Calama (≈ $17.29).
 
 ### 🥾 Hiking alone
 
