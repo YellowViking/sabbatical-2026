@@ -113,7 +113,7 @@ The rule: Booking location ≥ 9.2 (9.4+ preferred), then bed privacy curtains. 
 - 🛒 **Or cook:** [Super Madrid](https://www.google.com/maps?ftid=0x8f757cd608d579a1:0xad5aedd010d1f711) (🚶 ≈ 2 min, 130 m), 05:30–22:30 every day 🟡.
 - Other sodas near the bed shut by 16:00–17:30; the [central market](https://www.google.com/maps?ftid=0x8f757d29ee555555:0x9419781315a6eb17)'s are for lunch (≈).
 - 💵 **Colones:** bring them from Santa Elena (the ATM next to the Monteverde bed), in small notes: ₡2,140 for the border bus, plus dinner. The hostel takes US$. If short, go before dark to the [BAC machine at Liberia Plaza](https://www.google.com/maps?ftid=0x8f757dbc2de6aef7:0x12b6e47a1b49bc7e) (🚶 ≈ 9 min) or [Banco Nacional](https://www.google.com/maps?ftid=0x8f757d2bac3d80eb:0x1046a909028851bb) (🚶 ≈ 11 min).
-- 💵 **Dollars for Nicaragua:** ≈ $15 in small, clean US$ notes, kept from Panama (Days 44–50). Whether Liberia's ATMs give dollars isn't known 🟡.
+- 💵 **Dollars for Nicaragua:** ≈ $15 in small, clean US$ notes, kept from Panama (Days 43–50). Whether Liberia's ATMs give dollars isn't known 🟡.
 - 🛂 **The border papers, tonight** ([Ometepe guide](ometepe.md#-getting-here-liberia--peñas-blancas--rivas--san-jorge--moyogalpa-day-58)):
   - the passport and the **yellow-fever card**;
   - the confirmation of Nicaragua's **online pre-registration** (sent by Day 51);

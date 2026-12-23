@@ -258,7 +258,7 @@ The 13:30 bus, its price and its links are in [*Book*](#-book-one-click).
 - **Border at [Kasani](https://www.google.com/maps?ftid=0x915c33fe2b40250d:0xe6418bd3f7cd428e)**, ≈ 15 min after Copacabana:
   1. At the Bolivian post, take your passport and daypack and get the **Bolivian exit stamp**. Have the entry paper from Hito Cajón ready, if you were given one.
   2. Walk ≈ 200–300 m over the line to the **Peruvian entry post** on the [Yunguyo](https://www.google.com/maps?ftid=0x915c2d634d2ef175:0x712dc997df97e829) side, where the bus waits.
-  3. US passport: no visa and no fee for Peru. Keep the entry record until you fly out of Peru on Day 44.
+  3. US passport: no visa and no fee for Peru. Keep the entry record until you fly out of Peru on Day 43.
   4. **Don't carry coca leaves** or coca sweets across: it is illegal.
 - **Border hours:** Peru's post is open 07:00–20:00 Peru time ✅ (08:00–21:00 Bolivian time). Bolivia's hours aren't published: ≈ 08:30–19:00 Bolivian time 🟡. The 13:30 bus is there ≈ 13:50.
 - **Time at the border:** 30–60 min normally, up to 2 h on holidays or after a strike 🟡.

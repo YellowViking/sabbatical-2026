@@ -56,7 +56,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 ## 📅 Day by day
 
-La Paz has no spare day: the spare time before the Day 44 flight is in [Arequipa](arequipa.md).
+La Paz has no spare day: the spare time before the Day 43 flight is in [Arequipa](arequipa.md).
 
 - **Outdoors before ≈ 13:00:** February's storms come in the afternoon.
 - **Days 31–33 swap by the 48-h mountain forecast.** The clearest morning gets the mountain. Tiwanaku is weatherproof and the Death Road runs in the rain: they take the other two.

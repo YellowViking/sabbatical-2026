@@ -301,7 +301,7 @@ The port city's painted hills, 120 km west: ≈ 21 °C in January when Santiago 
 
 ## 💉 Yellow-fever shot (Day 1)
 
-Skip this if you already hold the yellow-fever certificate. If not, get it here: after Bolivia, Costa Rica and Nicaragua both require it, and it counts only from 10 days after the shot. A shot on Day 1 is valid from Day 11, well before Bolivia (Day 21), the flight to Panama (Day 44) and the two land borders (Days 50 and 58).
+Skip this if you already hold the yellow-fever certificate. If not, get it here: after Bolivia, Costa Rica and Nicaragua both require it, and it counts only from 10 days after the shot. A shot on Day 1 is valid from Day 11, well before Bolivia (Day 21), the flight to Panama (Day 43) and the two land borders (Days 50 and 58).
 
 - **You need** ✅ ([Health Ministry](https://www.minsal.cl/vacunacion-para-el-viajero/), [ChileAtiende](https://www.chileatiende.gob.cl/fichas/53431-vacuna-contra-la-fiebre-amarilla)): a **medical order** (*orden médica*) and your **passport**, at an authorised international vaccination centre, which hands you the international certificate. The vaccine is licensed for ages 9 months to 59.
 - **Price** ≈: about **$90–105 in all**. The dose (Stamaril) is CLP 84,000–120,000 ≈ $81–116, plus ≈ CLP 4,000 ≈ $4 for the medical order.
@@ -310,7 +310,7 @@ Skip this if you already hold the yellow-fever certificate. If not, get it here:
 **Reserve before you fly:**
 1. Two weeks before Day 1, write to two of the clinics below. Ask: is the vaccine in stock for Day 1 or Day 2, what does it cost, can a foreign passport holder book, and can their own doctor write the medical order.
 2. Book the slot for the Day 1 afternoon (≈ 15:00). The spares: the Day 2 afternoon, Day 3 after the hike (two centres stay open until 18:00) and the Day 4 morning.
-3. **If no Santiago clinic confirms stock, write to Clínica Puerto Varas** (below) for Day 9 or 10. Day 11 is the last day that counts for Bolivia, and a missing certificate can also stop you at Copa's check-in on Day 44.
+3. **If no Santiago clinic confirms stock, write to Clínica Puerto Varas** (below) for Day 9 or 10. Day 11 is the last day that counts for Bolivia, and a missing certificate can also stop you at Copa's check-in on Day 43.
 
 | Centre (all on the Health Ministry's list) | From ★ the bed | Hours | Booking, and what its page says |
 |---|---|---|---|

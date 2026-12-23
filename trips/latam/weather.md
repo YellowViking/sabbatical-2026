@@ -21,8 +21,8 @@ Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [
 | 35 → 37 | Copacabana (Isla del Sol by day) | 58 % | 16 % | Mostly night and early morning over the lake |
 | 37 → 38 | Puno | 63–65 % | 18–19 % | Evening and night, 20:00–24:00 (Juliaca) |
 | 40 → 41 | Colca (the guided trek from Arequipa: Chivay, Sangalle) | ≈ 50 % by the Chivay gauge (the satellite's 76–77 % is too high: see the check below) | 6–12 % | Mostly light showers, from early afternoon. The trek's first day walks from mid-morning to ≈ 17:30, so its last three hours are in the storm hours |
-| 38 → 40, 41 → 44 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle. Fog is the airport's problem, in the early morning and above all the evening: the flight out leaves at 08:45, with four later ones behind it ([why](guides/arequipa.md#-leaving-arequipa--lima--panama-city-day-44)) |
-| 44 → 50 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
+| 38 → 40, 41 → 43 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle. Fog is the airport's problem, in the early morning and above all the evening: the flight out leaves at 08:45, with four later ones behind it ([why](guides/arequipa.md#-leaving-arequipa--lima--panama-city-day-44)) |
+| 43 → 50 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
 | 50 → 58 | Costa Rica | 3–22 % | 0–10 % | Afternoon; La Fortuna (Caribbean side) is the wettest at 22 % |
 | 58 → 71 | Nicaragua | 0–12 % | 0–2 % | Dry season |
 

@@ -58,7 +58,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Southern Peru +
 | **Day 41** (Sun) | 🥾 **Up ≈ 04:30; the climb starts at 05:00** ✅, by head torch (sunrise ≈ 05:45). Eat a snack first and carry 1.5 litres: breakfast comes after the climb.<br>⛰️ ≈ 3 h ✅, ≈ 6 km and ≈ 1,100 m up to [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d), each at their own pace ([AllTrails](https://www.alltrails.com/trail/peru/arequipa/cabanaconde-sangalle) ★ 4.7 (500)).<br>🍳 At the top ≈ 08:00–08:30: breakfast (included ✅).<br>🚐 ≈ 09:30, the van: stops above the terraces and in the valley's villages ✅.<br>♨️ **≈ 1 h at the hot springs in [Yanque](https://www.google.com/maps?ftid=0x9169e153ab343455:0x540dc38e88ebaab6)** (S/15, optional ✅), then **lunch in [Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef)** (a buffet ≈ S/45, optional ✅).<br>🦙 Back over [Patapampa](https://www.google.com/maps?ftid=0x91420ab7c5308419:0x44188b8037abd60d) and through the Salinas y Aguada Blanca reserve (vicuñas) ✅.<br>🏨 **Arequipa ≈ 17:30** ✅, a few minutes' walk from [Way Kap](https://www.google.com/maps?ftid=0x91424b61e2926327:0xd9b279a9a0f7da9e). Check in again and fetch the backpack. |
 
 **If it slips a day:**
-- **The trek can start on Day 41 or Day 42** and still make the flights: from a Day 42 start you are back ≈ 17:30 on Day 43, and the Uber to the airport leaves at 06:30 on Day 44. Each day of delay costs one of Arequipa's two free days.
+- **The trek can start on Day 41** and still make the flights: you are back ≈ 17:30 on Day 42, and the Uber to the airport leaves at 06:30 on Day 43. It costs Day 42, Arequipa's rest day.
 - **To move it:** the office, or GetYourGuide (free until the day before ✅). At the hostel, add the night of Day 40 and give up the night of Day 41 (≈ $10 each).
 - **A second slip doesn't fit:** the canyon becomes a day tour, or is dropped.
 - Rain isn't a slip (the treks go in the rain); a closed road or a strike is.
@@ -208,10 +208,10 @@ You don't: both days are walked with the guide and the group. AUTOCOLCA publishe
 ## 🚌 Leaving: the Colca → Arequipa, Day 41
 
 - **The plan:** the trek's van, in **Arequipa ≈ 17:30** ✅, in daylight (sunset ≈ 18:15). No bus, no taxi.
-- **If the van is late:** highland road times can double from January to April, with landslide delays. Nothing fixed follows until the Day 44 flight at 08:45.
+- **If the van is late:** highland road times can double from January to April, with landslide delays. Nothing fixed follows until the Day 43 flight at 08:45.
 - **If the road is shut** (a slide, or a strike without notice): the group waits it out in [Cabanaconde](https://www.google.com/maps?ftid=0x916a02f3c4666f59:0x84ee0d10c1cb234d) or [Chivay](https://www.google.com/maps?ftid=0x9169e721e3922397:0x102d3bcf102d2aef), and the operator decides. A van back by the Day 42 evening still makes the flight. More under *Protests and road blocks* in the [Puno guide](puno.md).
 - **By public bus:** only if you went [on your own](#-on-your-own-instead).
-- Next: Days 41 → 44 in the [Arequipa guide](arequipa.md), then ✈ through Lima to [Panama City](panama-city.md).
+- Next: Days 41 → 43 in the [Arequipa guide](arequipa.md), then ✈ through Lima to [Panama City](panama-city.md).
 
 ---
 <sub>Photos: Google Maps contributors (Sangalle, Cruz del Cóndor, Mirador San Miguel, Mirador de Patapampa). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Colca-condor-c03.jpg">Colca condor</a> (Colegota, CC BY-SA 2.5 es), <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_traditional_alpaca_chicharr%C3%B3n_in_Santa_Luc%C3%ADa,_Puno,_Peru.jpg">Alpaca chicharrón in Santa Lucía</a> (H.dav.are, CC BY-SA 4.0).</sub>

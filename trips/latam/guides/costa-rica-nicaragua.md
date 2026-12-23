@@ -49,7 +49,7 @@ Part of the [LatAm itinerary](../itinerary.md) · ← [Boquete](boquete.md), in 
 1. **Costa Rica entry, Day 50** (Paso Canoas, by bus from David)
    - **Proof of onward travel:** officers can ask, and the Day 71 flight leaves from Managua, so it may not count. The [Boquete guide](boquete.md) suggests a **Tica Bus San José → Managua ticket bought online ($33)**.
    - **Yellow-fever certificate: required** ✅, at land borders too (decree 39997). Anyone coming from Bolivia or Peru needs the shot at least 10 days before entry.
-   - **Don't rely on the exemption** for six days spent in a non-risk country: you reach Paso Canoas about 5 days 13 hours after landing in Panama from Lima, at 20:27 on Day 44 ([sources](la-fortuna.md#-getting-here-boquete--san-josé--la-fortuna-days-5051)).
+   - **Don't rely on the exemption** for six days spent in a non-risk country: you reach Paso Canoas about 6 days 13 hours after landing in Panama from Lima, at 20:27 on Day 43, so it fits by hours only ([sources](la-fortuna.md#-getting-here-boquete--san-josé--la-fortuna-days-5051)).
    - **US spring break 🟡:** the first big college week is Days 54–61 and the Texas school districts are off on Days 56–60: the end of Monteverde and the Liberia night. La Fortuna gets Quebec's school week and a small first wave.
    - **Book a week or more ahead:** the Monteverde bed, the Day 54 jeep-boat-jeep, the night walk and the Liberia bed.
    - Panama's exit formalities and Tracopa's cash-only ticket windows are in the Boquete guide.
@@ -57,7 +57,7 @@ Part of the [LatAm itinerary](../itinerary.md) · ← [Boquete](boquete.md), in 
    - **Nicaragua's online pre-registration: file it by Day 51**, on the Interior Ministry's free [form](https://solicitudes.mint.gob.ni/Tramites/RegistroN.aspx) or by e-mail to solicitudes@mint.gob.ni.
    - The tourism board calls it mandatory and gives no deadline ✅ ([visitanicaragua.com](https://www.visitanicaragua.com/en/sobre-nicaragua/requisitos-migratorios/)). The 7 days ahead come from Spain's foreign ministry, which warns of delays of more than 24 h without it ✅ ([exteriores.gob.es](https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Nicaragua)).
    - **Yellow-fever card: carry the original**, on paper or digital. Nicaragua asks it of anyone coming from **Bolivia, Peru or Panama** ✅ (Resolution 341-2025, [INAC](https://www.inac.gob.ni/el-estado-de-nicaragua-presenta-las-nuevas-disposiciones-ante-la-fiebre-amerilla/)). No exemption fits.
-   - ⚠️ The rule's "at least 6 days" since leaving the risk country can be read two ways 🟡. You arrive 8 days after leaving Panama, 14 after Peru and 21 after Bolivia: the officer decides.
+   - ⚠️ The rule's "at least 6 days" since leaving the risk country can be read two ways 🟡. You arrive 8 days after leaving Panama, 15 after Peru and 21 after Bolivia: the officer decides.
    - **Who gets refused:** US citizens "may be denied entry … without explanation" (State Department). The usual targets are NGO workers, academics and students, business people, religious workers and journalists. Officials may check phones and social media.
    - Travel as a plain tourist, with the MINT confirmation and the onward ticket Nicaragua asks for ✅: **book the Day 71 award before Day 58**.
    - **Costa Rica's land exit tax: $8** ≈, paid online at BCR beforehand, or ≈ $9–10 at the border kiosks.
