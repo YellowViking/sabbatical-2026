@@ -70,3 +70,11 @@ The reserve sells its timed tickets through `app.getfloraplus.com`, and the engi
 - `GET …/api/public/actividades?id=<id>` → the ticket's name (`titulo_en`) and description. `GET …/api/public/tarifas?actividad_id=<id>` → the prices (`nombre_en`, `precio` in USD, and `versiones[]` with the date each price starts).
 - Activity ids seen: 93 = the self-guided walk on the Heart of the Forest Trail, 94 = the self-guided walk on the Continental Divide Trail, 153 = "Ultimate Edition". Other ids come from the ticket links on the reserve's own pages.
 - An empty `data` for a far date means the slots aren't loaded yet, not that the day is sold out: read a nearer day with the same weekday too.
+
+## Chile park passes: which days are on sale (pasesparques.cl)
+
+CONAF's passes (Torres del Paine, Huerquehue, the Saltos del Petrohué in Vicente Pérez Rosales…) are sold online only, and a month opens for sale late. The park page is a React app: the HTML from `curl` holds no dates, and no JSON endpoint was found. This is the UI fallback: read the date picker's enabled days.
+
+`U='<park page URL>' MONTHS=2 HARD=80000 ./pwlock.sh node pw.mjs tpl/pasesparques-cal.mjs` → `[{m:'enero 2027', on:'2,3,…', off:'1'}, …]`. `on` = days that can be bought; `off` = closed days (Huerquehue shuts on Mondays) or days not on sale yet. About 10 s a park.
+
+- 22 Dec 2026: January 2027 was on sale for the Saltos del Petrohué (`/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600`), and not yet for Torres del Paine (`/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412`) or Huerquehue (`/es/pucon-256/parque-nacional-huerquehue-3470`). Each park opens on its own day, so read every park the plan needs.
