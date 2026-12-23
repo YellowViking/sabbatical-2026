@@ -297,6 +297,12 @@ CONAF advises against walking alone, but the W is at its busiest in January: the
   - **Back from Pudeto:** Bus-Sur 10:30, 14:25, 14:30, **17:40**, 19:15, 19:30 (not on Day 5), **19:35**, the last; Austral Bus 14:40.
   - **Back from Laguna Amarga:** Bus-Sur 11:00, 14:50, 15:00, 20:00 (not on Day 5), **20:05**; Austral Bus 15:30 and 20:15, the last.
 - **The catamaran** ✅: Pudeto → Paine Grande 08:00, 10:30, 16:15, 18:00; Paine Grande → Pudeto 08:40, 11:20, 17:00, 18:40. A 60 L bag is included. A change costs CLP 5,000; you get CLP 23,000 back if you cancel 72 h ahead. No bus reaches Pudeto for the 08:00.
+- **A rental car: priced, not the plan.**
+  - **The price** ✅ (Kayak): Day 4 → 9 from [Puerto Natales airport](https://www.kayak.com/cars/PNT/2027-01-15-19h/2027-01-20-08h?sort=price_a), **from $353** before fuel; dropped at Punta Arenas airport instead, [from $513](https://www.kayak.com/cars/PNT/PUQ/2027-01-15-19h/2027-01-20-10h?sort=price_a). A single day from town on Day 8: [one car, $290](https://www.kayak.com/cars/Puerto-Natales,Chile-c54143/2027-01-19-08h/2027-01-19-20h?sort=price_a). Fuel ≈ $35–50 for each return trip to the park 🟡, and the park has no pump.
+  - **The buses it replaces cost ≈ $98** (Days 4, 5, 6, 7 and 9). The catamaran is paid either way.
+  - **It doesn't fit Days 6–7:** you walk in at the Welcome Centre and come out by boat at Pudeto, on the other side of the park. The car waits two days, and you still need a bus and the shuttle back to it.
+  - **What it would buy:** the towers trail by ≈ 07:30 on Day 5 (no bus reaches Laguna Amarga before 09:00), and the roadside lookouts and wildlife. It costs a 2-hour drive alone on each side of a 21 km hike.
+  - **Without a car:** the bus from Laguna Amarga to Pudeto runs the same park road, and [Salto Grande](https://www.google.com/maps?ftid=0xbda5391f0bccd229:0xac88a7adc42aa873) is a short walk from the Pudeto pier ≈.
 - **Leave no trace:** no fires anywhere, all rubbish out, and stay on the trail.
 
 ## ✈️ Leaving: Puerto Natales → Punta Arenas → Puerto Montt, Day 9
