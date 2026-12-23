@@ -9,6 +9,8 @@ Part of the [LatAm itinerary](itinerary.md). The start has moved from early Dece
 > **History, short:** on 10 Dec the pick was Central America first without Guatemala (landing in Managua), and the same day a Liberia stop was added. Earlier on 14 Dec the flight in moved and 5 spare days went on the end. Later on 14 Dec the order flipped to South America first, then the start moved a week earlier. **Everything below this box is the comparison that led here,** in the trip-day numbering of its own day.
 >
 > **Update 18 Dec 2026: the route was cut short in the morning and restored in the afternoon.** South America first stands. The stops north of Sucre (La Paz, Lake Titicaca, Puno, the Colca and Arequipa) were dropped for a few hours, with a short way out by Santa Cruz and home on Day 56, and then put back: the rain there turned out workable, and southern Peru is new ground. The route now leaves South America from Lima (✈ Arequipa → Lima → Panama City on Day 44) and comes home from Managua on **Day 71 = Tue 23 Mar** on a 25,000-mile award (no award seat is sold on Day 70). The direction was compared once more, Nicaragua first against Santiago first, and the flights came out about equal. See [how the route was chosen](README.md#how-the-route-was-chosen) and the [itinerary](itinerary.md).
+>
+> **Update 22 Dec 2026: Chile runs south-first.** Santiago → ✈ Torres del Paine → ✈ Puerto Varas → Pucón → ✈ San Pedro de Atacama, with one hut night on the W: no night bus, and the same weather odds. See [how the route was chosen](README.md#how-the-route-was-chosen).
 
 ## Re-checked 14 Dec: where to fly in
 

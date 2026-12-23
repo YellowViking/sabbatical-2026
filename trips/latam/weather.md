@@ -6,14 +6,14 @@ Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [
 
 ## 0. The current plan (18 Dec: on through La Paz and southern Peru, out from Lima), on its own days
 
-<sub>Checked 14 Dec 2026 for the plan's own days; the altiplano was checked again on 18 Dec against gauges and hourly airport reports. Rain days = share of days with ≥ 1 mm over each stop's nights ± 7 days. Sources: CHIRPS satellite rain 2011–26 (via ClimateSERV), NOAA GHCN gauges 1991–2025 where one is near, and the hourly airport reports (METAR, 2012–26, from the Iowa Environmental Mesonet) for *when* in the day it rains. The Torres del Paine row comes from station normals instead (DMC's Puerto Natales station, from [its guide](guides/torres-del-paine.md)). The Colca and Arequipa rows were computed for the 14 Dec plan's days (Arequipa Day 38 → 44 around a Day 40 → 42 trek), within three days of these. The Panama, Costa Rica and Nicaragua rows were computed for days one later than the plan's. Sections 1–7 below are the earlier study of the superseded mountain route.</sub>
+<sub>Checked 14 Dec 2026 for the plan's own days; the altiplano was checked again on 18 Dec against gauges and hourly airport reports. Rain days = share of days with ≥ 1 mm over each stop's nights ± 7 days. Sources: CHIRPS satellite rain 2011–26 (via ClimateSERV), NOAA GHCN gauges 1991–2025 where one is near, and the hourly airport reports (METAR, 2012–26, from the Iowa Environmental Mesonet) for *when* in the day it rains. The Torres del Paine row comes from station normals instead (DMC's Puerto Natales station, from [its guide](guides/torres-del-paine.md)). Chile was turned south-first on 22 Dec: the Pucón row was computed for the nights a week earlier, inside its ± 7-day window. The Colca and Arequipa rows were computed for the 14 Dec plan's days (Arequipa Day 38 → 44 around a Day 40 → 42 trek), within three days of these. The Panama, Costa Rica and Nicaragua rows were computed for days one later than the plan's. Sections 1–7 below are the earlier study of the superseded mountain route.</sub>
 
 | Days | Stop | Rain days | Soakers (≥ 10 mm) | When it rains |
 |---|---|---:|---:|---|
 | 1 → 4 | Santiago | 0 % | 0 % | It doesn't |
-| 4 → 9 | Pucón | 12 % | 4 % | Night and early morning (Temuco airport) |
+| 4 → 9 | Torres del Paine (Puerto Natales) | ≈ 22 % (6.7 days in January) | n/a | Any hour, and the park's west side is wetter than town. Wind matters more: Punta Arenas averages 30 km/h or more on half of January's days |
 | 9 → 11 | Puerto Varas | 30 % | 4 % | Any hour: fronts off the Pacific (Puerto Montt) |
-| 11 → 16 | Torres del Paine (Puerto Natales) | ≈ 22 % (6.7 days in January) | n/a | Any hour, and the park's west side is wetter than town. Wind matters more: Punta Arenas averages 30 km/h or more on half of January's days |
+| 11 → 16 | Pucón | 12 % | 4 % | Night and early morning (Temuco airport) |
 | 16 → 21 | San Pedro de Atacama | 8–17 % | 2 % | Evening showers, 20:00–24:00 (Calama) |
 | 21 → 24 | Uyuni + the jeep tour | 38–39 % | 2–5 % | No station; brief storms |
 | 24 → 30 | Sucre and the Maragua trek | 50–53 % | 15–17 % | Mostly afternoon, but about 1 morning in 4 is wet too |

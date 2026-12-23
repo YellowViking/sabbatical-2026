@@ -1,11 +1,11 @@
 # 🇨🇱 San Pedro de Atacama
 
-Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Torres del Paine](torres-del-paine.md) · [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) →
+Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Pucón](pucon.md) · [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) →
 
 > **Stop 5 · Day 16 → 21 · 5 nights.** An adobe oasis town at 2,400 m in the Atacama desert, and the place to get used to the altitude before the jeep tour.<br>
-> 🚲 **Day 16** arrive late · **Day 17** easy day · **Day 18** Valle de la Luna by bike · **Day 19** the high lagoons by tour (≈ $85–120) · **Day 20** Cerro Toco (US$72–82, optional) or Laguna Cejar · **Day 21** jeep tour<br>
+> 🚲 **Day 16** in ≈ 19:10 · **Day 17** easy day · **Day 18** Valle de la Luna by bike · **Day 19** the high lagoons by tour (≈ $85–120) · **Day 20** Cerro Toco (US$72–82, optional) or Laguna Cejar · **Day 21** jeep tour<br>
 > 🛏️ **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)**, a bed in a 4-bed mixed dorm: **$90** for 5 nights on Booking, signed in ✅ · backup Backpackers San Pedro, $105.40 → [Where to sleep](#️-where-to-sleep)<br>
-> ✈️ **In:** Sky from Punta Arenas via Santiago to Calama on Day 16, landing 20:12, $258.92 ✅, then the Transvip van to the door, $17.29 ✅ · **Out:** the [jeep tour to Uyuni](uyuni-jeep-tour.md), Day 21 → [Book](#-book-one-click)
+> ✈️ **In:** Day 16, the van from Pucón to Temuco airport, then LATAM via Santiago to Calama, landing 16:41, $126.55 ✅, then the Transvip van to the door, $17.29 ✅ · **Out:** the [jeep tour to Uyuni](uyuni-jeep-tour.md), Day 21 → [Book](#-book-one-click)
 
 <sub>Prices last checked: Dec 2026 (tours and tickets Nov–Dec 2026), USD, 1 adult. CLP 1,035 = US$1. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
@@ -58,7 +58,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Day | Plan |
 |---|---|
-| **Day 16** (Wed) | ✈️ **Sky** from Punta Arenas 11:18 via Santiago (14:43 → 18:06), landing at [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) **20:12**.<br>💵 Take pesos from an airport ATM: San Pedro's often run dry.<br>🚐 **Transvip van**, the 20:30 pickup, to ★ [Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)'s door: ≈ 1 h 50, CLP 17,900 ✅.<br>😴 In ≈ 22:15: straight to bed. |
+| **Day 16** (Wed) | 🚐 **TransAraucanía van** from Pucón to [Temuco airport](https://www.google.com/maps?ftid=0x9614dec58f5d709b:0xfdcdf026ce8a1f31) ([Pucón](pucon.md) guide).<br>✈️ **LATAM LA24 11:27** → Santiago → [Calama airport (CJC)](https://www.google.com/maps?ftid=0x96ac081e3e078f91:0xee9faa9acc913a26) **16:41**, on one ticket.<br>💵 Take pesos from an airport ATM: San Pedro's often run dry.<br>🚐 **Transvip van**, the 17:15 pickup, to ★ [Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)'s door: ≈ 1 h 50, CLP 17,900 ✅.<br>🛒 In ≈ 19:10, an hour before sunset: buy tonight's food, then an early night. |
 | **Day 17** (Thu) | 😴 **Easy day at 2,400 m.** Sleep in, then buy food for the stay and get cash on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4).<br>🚲 Late afternoon, when it cools: the short bike loop north to the **[Pukará de Quitor](https://www.google.com/maps?ftid=0x96a974155f1940dd:0x62bfa2c3ec962f36)** ruins and into the **[Garganta del Diablo](https://www.google.com/maps?ftid=0x96a9769f5503f07d:0x5438fa2d5ebae766)** ([AllTrails](https://www.alltrails.com/trail/chile/antofagasta/pukara-de-quitor-quebrada-del-diablo) ★ 4.8). Turn back whenever you like.<br>✨ Dark from ≈ 21:30 until the moon rises ≈ 00:35. |
 | **Day 18** (Fri) | 🚲 **[Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43) by rented bike:** bikes may enter only **09:00–11:00** ✅. Buy the entry online first; hire the bike on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4).<br>🏊 Afternoon: the pool, then the **[Valle de Marte](https://www.google.com/maps?ftid=0x96a9746dd28b6975:0x5cd239e0b1f62c22)** dunes at sunset.<br>🛒 Top up food and cash. 🎟️ **Book the Day 19 tour today.**<br>✨ Moonrise ≈ 01:15. |
 | **Day 19** (Sat) | 🏔️ **Altitude day: the [Lagunas Miscanti](https://www.google.com/maps?ftid=0x96a86cb42db87b2f:0xe077689a17ec8b7a) and [Miñiques](https://www.google.com/maps?ftid=0x96a86d19f183ad5d:0xe1ad2756b13f440b) and [Piedras Rojas](https://www.google.com/maps?ftid=0x96a80bb34e78af23:0xbcc27bc16d39c5a7)** by day tour, ≈ 07:00 → 18:00, at ≈ 4,000–4,200 m.<br>🚶 Walk slowly, drink 3 L, no alcohol tonight.<br>⚠️ The operator can cut Piedras Rojas or turn back on the day. |
@@ -73,9 +73,9 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive.
 
 | | Bed | Location | Total | Book |
 |---|---|:---:|---|---|
-| ⭐ **Pick** | **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** · 4-bed mixed dorm | 9.4 | **$90** ✅ signed in ($99.85 without)<br>5 × $18; free cancellation | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc)** · 4-bed mixed dorm | 9.4 | **$90** ✅ signed in ($99.60 without)<br>5 × $18; free cancellation | [Booking](https://www.booking.com/hotel/cl/hostal-lackuntur.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup 1 | **[Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3)** · 4-bed mixed dorm | 9.6 *(HW)* | $105.40 ✅<br>5 × $21.08 | [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Backpackers-San-Pedro/San-Pedro-de-Atacama/47324?from=2027-01-27&to=2027-02-01&guests=1&currency=USD) |
-| Backup 2 | **[Hostal Copart](https://www.google.com/maps/search/?api=1&query=Hostal%20Copart%2C%20San%20Pedro%20de%20Atacama)** · 4-bed mixed dorm | **9.9** | $106 ✅ on a phone, with breakfast ($109.46 on a computer, without); both signed in<br>Male dorm: $113 | [Booking](https://www.booking.com/hotel/cl/hostal-copart.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup 2 | **[Hostal Copart](https://www.google.com/maps?ftid=0x96a975bb57fd9bbf:0xd89459dde9a74e74)** · 4-bed mixed dorm | **9.9** | $106 ✅ on a phone, with breakfast ($109.46 on a computer, without); both signed in<br>Male dorm: $113 | [Booking](https://www.booking.com/hotel/cl/hostal-copart.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Private room | **[Hostal Ayni](https://www.google.com/maps?ftid=0x96a974ff3f47267f:0x3e2609dbde580877)** · single room | 9.7 | $203 ✅ on a phone ($225 on a computer)<br>$40.60 a night | [Booking](https://www.booking.com/hotel/cl/hostal-familiar-ayni.html?checkin=2027-01-27&checkout=2027-02-01&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 - **Lackuntur's VAT:** the $90 is before Chile's 19% VAT. It waives the VAT ✅ for foreign tourists who pay in US dollars and show the passport and the PDI record; in pesos it is ≈ $107. Booking lists cards as its payment method, and a guest in March 2026 says it takes dollars or pesos.
@@ -85,8 +85,9 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive.
 
 | | What | When | Price | Book |
 |---|---|---|---|---|
-| In | ✈️ **Sky, one ticket** · Punta Arenas → Santiago → [Calama airport (CJC)](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama) | Day 16, 11:18 → 20:12 | **Light CLP 267,980 ($258.92)** ✅, 9 seats at that price<br>Zero $210.61, under-seat bag only | [Sky](https://initial-sale.skyairline.com/es/chile?origin=PUQ&destination=CJC&departureDate=2027-01-27&arrivalDate=2027-01-27&flightType=OW&ADT=1) |
-| ⚠️ In | 🚐 **Transvip shared van** · Calama airport → the hostel door, ≈ 1 h 50 | Day 16, the **20:30** pickup | **CLP 17,900 ($17.29)** ✅ | [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air) |
+| ⚠️ In | 🚐 **TransAraucanía shared van** · Pucón → [Temuco airport](https://www.google.com/maps?ftid=0x9614dec58f5d709b:0xfdcdf026ce8a1f31) | Day 16, for the 11:27 flight | **CLP 16,000 ($15.46)** ✅ | [transaraucania.cl](https://www.transaraucania.cl/), ≥ 24 h ahead · times: [Pucón guide](pucon.md) |
+| ⚠️ In | ✈️ **LATAM LA24, one ticket** · Temuco → Santiago → [Calama airport (CJC)](https://www.google.com/maps?ftid=0x96ac081e3e078f91:0xee9faa9acc913a26) | Day 16, **11:27 → 16:41** | **Light CLP 130,980 ($126.55)** ✅, 4 seats at that price<br>later, same fare: LA26 14:05 → 19:44 | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=ZCO&destination=CJC&outbound=2027-01-27T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ In | 🚐 **Transvip shared van** · Calama airport → the hostel door, ≈ 1 h 50 | Day 16, the **17:15** pickup | **CLP 17,900 ($17.29)** ✅ | [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air) |
 | Ticket | 🚲 **[Valle de la Luna](https://www.google.com/maps?ftid=0x96a972ff8dc8582d:0x7ad176d2c4b12f43)** · online only; card at the gate, no cash | Day 18 | CLP 10,800 ($10.43) ✅ | [valledelaluna.com/shop](https://valledelaluna.com/shop) |
 | Tour | 🏔️ **[Lagunas Miscanti and Miñiques](https://www.google.com/maps?ftid=0x96a86cb42db87b2f:0xe077689a17ec8b7a) + [Piedras Rojas](https://www.google.com/maps?ftid=0x96a80bb34e78af23:0xbcc27bc16d39c5a7)** | Day 19 | ≈ $85–120<br>+ entries: CLP 8,000 ✅ and ≈ 15,000 (Piedras Rojas) | on [Caracoles](https://www.google.com/maps?ftid=0x96a974578b716aed:0x709cbd7d12a29da4) on Day 18, or online<br>entries: [socairechile.cl](https://socairechile.cl/) |
 | Tour | 🏔️ **[Cerro Toco](https://www.google.com/maps?ftid=0x96a9bf76dbedd6f1:0xae7a69a68938ccf2)**, guided (optional) | Day 20 | Vulcano CLP 85,000 ($82) ✅<br>Nomades CLP 75,000 ($72) ✅ | from the operators |
@@ -100,14 +101,15 @@ Dates and 1 adult are pre-filled. ⚠️ = time-sensitive.
 
 </details>
 
-## ✈️ Getting here: Punta Arenas → Santiago → Calama → San Pedro de Atacama, Day 16
+## ✈️ Getting here: Pucón → Temuco → Santiago → Calama → San Pedro de Atacama, Day 16
 
 Times, prices and links are in [*Book*](#-book-one-click).
 
-- **Flight:** one ticket protects the 3 h 23 connection in Santiago. It is domestic: no immigration or SAG food check. The bus from Puerto Natales to Punta Arenas airport is in the [Torres del Paine guide](torres-del-paine.md).
-- **Bags:** on the Zero fare a cabin bag is from US$16 a flight when you book, US$32 at the airport ✅.
-- **Van:** on [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air)'s form choose "Desde aeropuerto" → "Calama – Aeropuerto El Loa", then the hostel's address, the date, the landing time and 1 passenger. Or book at its counter in arrivals at [Calama airport](https://www.google.com/maps/search/?api=1&query=Aeropuerto%20El%20Loa%2C%20Calama).
-- **The 20:30 pickup** has a window of 20:15–20:45. Pickups run every 15 min, 07:00–22:45 ✅, so a late landing is covered.
+- **To Temuco airport:** the van's pickup time and the fallback are in the [Pucón guide](pucon.md).
+- **Flight:** one ticket covers the change in [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5). Both flights are domestic: no immigration or SAG food check. Light is the fare with the 12 kg cabin bag.
+- **If the van can't make the 11:27:** LA26 14:05 → 19:44 at the same fare (9 seats), with the 20:15 van pickup: in ≈ 22:10.
+- **Van:** on [Transvip](https://reservas.transvip.cl/public/index.php/home/index/air)'s form choose "Desde aeropuerto" → "Calama – Aeropuerto El Loa", then the hostel's address, the date, the landing time and 1 passenger. Or book at its counter in arrivals at [Calama airport](https://www.google.com/maps?ftid=0x96ac081e3e078f91:0xee9faa9acc913a26).
+- **The 17:15 pickup** has a window of 17:00–17:30. Pickups run every 15 min, 07:00–22:45 ✅, so a late flight is covered.
 - **The ride:** ≈ 100 km at a flat fare. A private van is CLP 120,000 (≈ 1 h 35).
 - **Other ways** 🟡: other airport shuttles (Licancabur, Transfer Pampa), ≈ CLP 15,000–20,000 a seat. Or a taxi into Calama and a Tur Bus or Frontera bus (≈ CLP 7,000, 1 h 30); the last leave in the evening.
 
@@ -115,7 +117,7 @@ Times, prices and links are in [*Book*](#-book-one-click).
 
 Prices, taxes and links are in [*Book*](#-book-one-click).
 
-| | ⭐ [Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc) | Backup 1: [Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3) | Backup 2: [Hostal Copart](https://www.google.com/maps/search/?api=1&query=Hostal%20Copart%2C%20San%20Pedro%20de%20Atacama) |
+| | ⭐ [Hostal Lackuntur](https://www.google.com/maps?ftid=0x96a97456bdf43459:0x7c7f7fa575f756bc) | Backup 1: [Backpackers San Pedro](https://www.google.com/maps?ftid=0x96a97456a72ea0c5:0x745f6b7f34b758a3) | Backup 2: [Hostal Copart](https://www.google.com/maps?ftid=0x96a975bb57fd9bbf:0xd89459dde9a74e74) |
 |---|---|---|---|
 | **Booking** | **9.3 (1,219)** · location **9.4** | only 8 reviews | **9.3 (1,143)** · location **9.9** · 2.5% below 7 |
 | **Hostelworld** | not listed | **97 (2,797)** · atmosphere 97 · 5% below 7 | only 4 reviews ($28.74 a night) |

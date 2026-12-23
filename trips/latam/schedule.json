@@ -1,43 +1,37 @@
 {
- "_doc": "Route since 19 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Copacabana (Isla del Sol by day) → Puno → Arequipa as the base, with the Colca Canyon as a guided 2-day trek from it → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → San José → La Fortuna → Monteverde → a transit night in Liberia → Ometepe → Granada → León → home from Managua on Day 71 (Tue 23 Mar 2027). Changes of 19 Dec, after a check of every stop against about 70 blog itineraries (the user: \"see if your chose stops make logic sense and it's typical as per gringo trail. in general, stay in one location is preferred as well\"): Copacabana replaced the two Isla del Sol nights; the Colca is done from Arequipa instead of direct from Puno by Chivay and Cabanaconde (three one-night beds gone); Rincón de la Vieja dropped and its night given to Monteverde. Before that, route since 18 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Isla del Sol → Puno → the Colca Canyon (direct from Puno) → Arequipa → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → Costa Rica → Nicaragua → home from Managua on Day 71 (Tue 23 Mar 2027). History of 18 Dec: in the morning the stops north of Sucre were cut (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"), with a short way out by Santa Cruz and home on Day 56; in the afternoon they were put back after a weather re-check (user: \"south peru ive never been, its good to finish that part and fly out from lima\"). Changes against the 14 Dec plan: Puno → Chivay direct by tourist bus, so the Colca comes before a single 3-night Arequipa stay; Panama City 2 nights instead of 3; León 5 nights, because no award seat home is sold on Day 70 (drop the fifth night if one opens). Earlier history: South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake); a day-distribution study moved nights (La Paz +1 and Isla del Sol 2 instead of Copacabana; Monteverde and Liberia −1 → Ometepe and León +1); Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (one refugio night + a day trip, flown straight into Puerto Natales on a Friday); Guatemala dropped; see start-mid-january.md. Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
+ "_doc": "Route since 22 Dec 2026: Santiago → ✈ Torres del Paine → ✈ Puerto Varas → Pucón → ✈ San Pedro, then as before. The Chilean stops are the same with the same nights, in a new order (south first): the night bus Santiago → Pucón is gone and Santiago has a third night; Torres del Paine has one hut night (Cuernos) and Base Torres as a day trip from Puerto Natales (the user's choice of 22 Dec). Before that, route since 19 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Copacabana (Isla del Sol by day) → Puno → Arequipa as the base, with the Colca Canyon as a guided 2-day trek from it → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → San José → La Fortuna → Monteverde → a transit night in Liberia → Ometepe → Granada → León → home from Managua on Day 71 (Tue 23 Mar 2027). Changes of 19 Dec, after a check of every stop against about 70 blog itineraries (the user: \"see if your chose stops make logic sense and it's typical as per gringo trail. in general, stay in one location is preferred as well\"): Copacabana replaced the two Isla del Sol nights; the Colca is done from Arequipa instead of direct from Puno by Chivay and Cabanaconde (three one-night beds gone); Rincón de la Vieja dropped and its night given to Monteverde. Before that, route since 18 Dec 2026: Santiago → the lakes → Torres del Paine → San Pedro → the jeep tour to Uyuni → Sucre over Carnaval → ✈ La Paz → Isla del Sol → Puno → the Colca Canyon (direct from Puno) → Arequipa → ✈ Lima → ✈ Panama City (Copa) → ✈ David → Boquete → Costa Rica → Nicaragua → home from Managua on Day 71 (Tue 23 Mar 2027). History of 18 Dec: in the morning the stops north of Sucre were cut (user: go into Bolivia rather than loop back to Santiago; \"we can cut it short, but at least i want to be there\"), with a short way out by Santa Cruz and home on Day 56; in the afternoon they were put back after a weather re-check (user: \"south peru ive never been, its good to finish that part and fly out from lima\"). Changes against the 14 Dec plan: Puno → Chivay direct by tourist bus, so the Colca comes before a single 3-night Arequipa stay; Panama City 2 nights instead of 3; León 5 nights, because no award seat home is sold on Day 70 (drop the fifth night if one opens). Earlier history: South America first, decided 14 Dec 2026, leaving a week earlier (Day 1 = Tue 12 Jan) with the Lake District (Pucón, Puerto Varas) added before San Pedro; the user swapped La Serena + Elqui for the lakes the same day (\"save some beach days since ill be back from hawaii\"), the Cajón del Maipo went when El Morado turned out closed (since 11 Dec), Valparaíso was cut (\"we can potentially cut Valparaíso\"), Altos de Lircay became optional (\"too local\"), its nights going to Puerto Varas; El Valle de Antón dropped (its main hikes closed after the 9 Oct 2026 earthquake); a day-distribution study moved nights (La Paz +1 and Isla del Sol 2 instead of Copacabana; Monteverde and Liberia −1 → Ometepe and León +1); Potosí cut, its 2 nights to Sucre (14 Dec); the Carretera Austral swapped for Torres del Paine and the Maragua trek made guided (14 Dec, user: mainstream stops with easy transit and a hostel scene); Torres del Paine made a budget plan (one refugio night + a day trip, flown straight into Puerto Natales on a Friday); Guatemala dropped; see start-mid-january.md. Day 1 = `trip_day_1`. Edit nights (or insert a stay), then run: python3 tools/latam/reschedule.py --apply. Guides keep relative 'Day N' labels; booking-link dates and holiday tags are regenerated. Optional guides move with their anchor stay; anchor null = frozen (dropped or candidate stops keep their old-plan days).",
  "start": "2027-01-12",
  "trip_day_1": "2027-01-12",
  "stays": [
   {
    "id": "santiago",
    "guide": "santiago",
-   "nights": 2,
-   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026; a week earlier, same day (2 nights since 18 Dec: the third night is the night bus to Pucón)"
-  },
-  {
-   "id": "bus-santiago-pucon",
-   "guide": "santiago",
-   "nights": 1,
-   "kind": "night bus Santiago → Pucón (JAC, leaves the evening of Santiago's last day, in Pucón ≈ 07:15 on arrival day; replaces the day bus since 18 Dec 2026: the Turbus 10:00 was withdrawn, and the user asked for transport that wastes no day)"
-  },
-  {
-   "id": "pucon",
-   "guide": "pucon",
-   "nights": 5,
-   "kind": "🚌 night bus from Santiago, in ≈ 07:15 on arrival: Villarrica, Huerquehue, El Cañi, Ojos del Caburgua (four full days for four outings, then the Day 8 night, which floats between Pucón and Puerto Varas by weather)"
-  },
-  {
-   "id": "puerto-varas",
-   "guide": "puerto-varas",
-   "nights": 2,
-   "kind": "🚌 Pucón → Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (2 nights since 14 Dec, the night back from Torres del Paine; the Day 8 night floats between Pucón and Puerto Varas by weather)"
+   "nights": 3,
+   "kind": "✈ Seattle → Dallas → Santiago (Alaska award 30k + $25.60, AA flights): leaves Mon 11 Jan 12:55, lands Tue 12 Jan 08:35 (Day 1). South America first, decided 14 Dec 2026. 3 nights since 22 Dec 2026: the night bus to Pucón is gone (south first), so the third night is a bed and Day 3 a full day in the Cajón del Maipo"
   },
   {
    "id": "torres-del-paine",
    "guide": "torres-del-paine",
    "nights": 5,
-   "kind": "✈ Puerto Montt → Puerto Natales direct (Friday; the airport opens only Fri–Sun in January): two hut nights on the W, east to west (Central, then Cuernos: Base Torres, the lake trail, the Valle del Francés; since 21 Dec 2026, user: \"if we can stay overnight in the park wouldnt that be the best?\") + 1 spare day (Grey by boat); out by bus to Punta Arenas; replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"), then the budget plan the same day (user: \"figure out a budget way to visit tdp\")"
+   "kind": "✈ Santiago → Puerto Natales direct on arrival (LATAM 14:56 → 18:13; the airport opens only Fri–Sun in January). South first since 22 Dec 2026 (user: \"is it better to start from the southern tip and traverse north after?\"): no night bus, and the longest travel day falls from ≈ 15 h to ≈ 10 h. One hut night on the W (user, 22 Dec: \"South first, Cuernos only\"): Base Torres as a day trip from town, the lake trail to the Cuernos hut, the Valle del Francés and out by boat, + 1 spare day (Grey, or the towers again); out by bus to Punta Arenas airport. Replaced the Carretera Austral on 14 Dec (user: \"make sure our stops are mainstream, lets not go to places that are hard to get by transit or lacking backpacking scene\"), then the budget plan the same day (user: \"figure out a budget way to visit tdp\")"
+  },
+  {
+   "id": "puerto-varas",
+   "guide": "puerto-varas",
+   "nights": 2,
+   "kind": "✈ Punta Arenas → Puerto Montt on arrival (LATAM 12:34 → 14:48), then the airport transfer to Puerto Varas: Petrohué falls, Lago Todos los Santos, Volcán Osorno (2 nights since 14 Dec)"
+  },
+  {
+   "id": "pucon",
+   "guide": "pucon",
+   "nights": 5,
+   "kind": "🚌 Puerto Varas → Pucón by the JAC 09:30 on arrival (in at 14:20): Villarrica, Huerquehue, El Cañi, Ojos del Caburgua (four full days for four outings; out by the airport van to Temuco)"
   },
   {
    "id": "san-pedro",
    "guide": "san-pedro-de-atacama",
    "nights": 5,
-   "kind": "✈ Punta Arenas → Santiago → Calama (lands 20:12), then the transfer to San Pedro (5 nights since 14 Dec: the late arrival day plus three days at 2,400 m before the jeep tour climbs to 4,900 m)"
+   "kind": "✈ Temuco → Santiago → Calama on arrival (LATAM, lands 16:41), then the transfer to San Pedro (5 nights since 14 Dec: the arrival day plus three days at 2,400 m before the jeep tour climbs to 4,900 m)"
   },
   {
    "id": "uyuni-tour",
