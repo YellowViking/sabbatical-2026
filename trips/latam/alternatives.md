@@ -87,7 +87,7 @@ For a few hours on 18 Dec the route stopped at Sucre: it left Bolivia by air fro
 | Day 32 | ✈ Copa CM28 Panama City 17:50 → David, then the bus to Boquete | In the same ticket |
 | Day 32 → 56 | Boquete, Costa Rica and Nicaragua as in the itinerary, 14 days earlier, with 4 nights in León | Home on Day 56, a Monday |
 
-**What it saves:** 15 nights and ≈ $1.3–1.4k (≈ $5.4–6.2k against ≈ $6.8–7.5k). Costa Rica falls before the US spring-break weeks and León two weeks before Semana Santa.
+**What it saves:** 15 nights and ≈ $1.2–1.3k (≈ $5.4–6.2k against ≈ $6.7–7.4k). Costa Rica falls before the US spring-break weeks and León two weeks before Semana Santa.
 
 **What it costs:** La Paz (Tiwanaku, a mountain day, the Death Road), Isla del Sol, the Colca Canyon and Arequipa: the only part of Peru not yet visited.
 
