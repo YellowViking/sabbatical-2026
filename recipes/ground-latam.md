@@ -100,8 +100,9 @@ The JSON answer has `service[].{service_name, price, max_limit}` (Van Compartida
 
 The booking form on `transaraucania.cl` reads its fares from an open API. `curl https://reservas-server.transaraucania.cl/api/place` → `data[].{name, city, price, active}`: the fare zones, in CLP per person (18 Dec 2026: Temuco 9,000, Villarrica 13,000, Pucón 16,000). `…/api/promotion` lists three cheaper pickup points in Temuco (CLP 8,000). No tool: it is one `curl`.
 
-- There is no timetable. The vans are "synchronised with each flight's arrival" (the airport's transport page), take about 1 h 30 to Pucón, and must be booked in the form at least 24 h ahead (*Desde: Aeropuerto*, *Hacia: Pucón*).
-- The company's services page still says the Pucón run goes "con un mínimo de pasajeros", so a van for one passenger is not certain.
+- **From the airport** there is no timetable. The vans are "synchronised with each flight's arrival" (the airport's transport page), take about 1 h 30 to Pucón, and must be booked in the form at least 24 h ahead (*Desde: Aeropuerto*, *Hacia: Pucón*).
+- **To the airport the form offers fixed departures** (22 Dec 2026): from Pucón 05:00, 06:30, 08:30, 10:00, 12:00, 15:00, 17:00 and 18:30, every day; from Villarrica 40 min later (05:40 … 19:10). They are hard-coded in the site's script, not in the API: `curl` the home page, then its `static/js/main.*.chunk.js`, and read the two lists beside `"toAirport"`. The form's note: the Pucón times are measured from Hotel Enjoy, and the company e-mails the final pick-up time.
+- The company's services page still says the Pucón run goes "con un mínimo de pasajeros", so a van for one passenger is not certain; the form itself accepts one passenger.
 - The fallback without a taxi: the van to Temuco (CLP 9,000), then JAC Temuco → Pucón every 15–30 min (2 h 20, CLP 7,900).
 
 ## redBus Peru (Peruvian long-distance and tourist buses, dated search)
