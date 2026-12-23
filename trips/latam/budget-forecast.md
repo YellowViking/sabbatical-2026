@@ -17,24 +17,24 @@ All prices are in **USD**. Earlier forecasts are in git history:
 
 ## (a) Bottom line
 
-**Plan on about $6.7–7.4k for the trip, and carry about $8.2k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $94–104 a day all-in** over the 71 days, inside the $80–120/day target.
+**Plan on about $6.7–7.3k for the trip, and carry about $8.1k.** That's the expected spend plus a ≈ $0.8k private-room buffer. It works out at **≈ $94–103 a day all-in** over the 71 days, inside the $80–120/day target.
 
-It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–6.2k), for 15 more days:
+It's ≈ $1.1–1.3k more than the short route of the morning of 18 Dec ($5.4–6.2k), for 15 more days:
 - **Torres del Paine, +$0.1k:** a hut bed at Los Cuernos ($230) instead of a bunk at Paine Grande ($114).
 - **Living, +$0.4k:** 7 more nights in Bolivia, 7 in Peru and one more in León. They are the cheapest nights of the trip (≈ $24 a night with the bed), which holds the daily average down.
 - **Days out, +$0.3–0.4k:** La Paz's three paid days (Tiwanaku, Pico Austria, the Death Road) and the Colca: the guided 2-day trek from Arequipa (US$70–84, with the road, the bed and four meals) and the S/70 ticket.
-- **Transport, ≈ +$0.1k:** seven flight tickets instead of four. Sucre → La Paz ($120.80), Arequipa → Lima ($61.91), one Copa ticket out of Lima ($309.12) and the flight to David ($85.30) come to $577.13, against $505.05 for the two tickets of the short route; the buses and boats from La Paz to Arequipa and Lima's airport bus add ≈ $90; Chile's south-first order takes ≈ $26 off.
+- **Transport, ≈ +$0.1k:** six flight tickets instead of four. Sucre → La Paz ($120.80), Arequipa → Lima ($87.87) and one Copa ticket out of Lima ($309.12) come to $517.79, against $505.05 for the two tickets of the short route; the buses and boats from La Paz to Arequipa and the coach to David add ≈ $95; Chile's south-first order takes ≈ $26 off.
 
 | Item | Amount | Notes |
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.21k** (≈ $46/night) | table (b) |
 | 10% cushion on living | ≈ $0.32k | |
-| **Intercity transport** (buses, boats, shuttles, seven paid flight tickets, border fees, the award taxes both ways) | ≈ $1.35–1.49k | list (c) and each guide's Book table; the low end takes the coach to David instead of the flight |
+| **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.36–1.43k | list (c) and each guide's Book table |
 | **The jeep tour San Pedro → Uyuni**, beds and meals included (US$260 + ≈ $18–21 park fees and border tax) | ≈ $0.28k | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Sights, park fees and day tours (core) | ≈ $1.09–1.38k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
 | Route-change reserve | ≈ $0.15–0.25k | one blockade, one closed border or one missed connection |
-| **Expected spend** | **≈ $6.7–7.4k** | |
+| **Expected spend** | **≈ $6.7–7.3k** | |
 | Optional extras | + ≈ $0.3–0.5k | the Villarrica climb ($145–150), the Osorno tour and chairlift (≈ $51), the Grey glacier day (≈ $89) or a second Base Torres day (≈ $44), a second hut night at Central ($230), hut meals, trekking poles ($24), Cerro Toco ($72–82), Gravity instead of Barracuda on the Death Road (+$64), the Potosí mint's 14:30 tour on the Day 24 lunch stop (Bs 70 ≈ $5.90), the Miraflores locks visitor centre ($17.22), the La Fortuna waterfall ($20) |
 | **Private-room buffer** | + ≈ $0.8k | Every guide names a private alternative. Privates cost 2–4× a dorm in Chile, Panama and Costa Rica, but only $5–15 more a night in Bolivia, Peru and Nicaragua. Several picks are already private rooms: Uyuni, Copacabana, Puno and the Managua airport night |
 
@@ -49,27 +49,26 @@ It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | Chile | Day 1 → 21 | 20 | ≈ $595 | $24 | $9.5 | $7.5 | **≈ $1,415** | Ventana Sur, Santiago, $62.14 (3 nights on Hostelworld, the same on a phone) · Puma House, Puerto Natales, $81.16 (4 nights in two stays, CLP 21,000 a night on its own site; $112 on Hostelworld) · Refugio Los Cuernos on the W, $230 (one night, with a sleeping bag) · MaPatagonia, Puerto Varas, $38.66 (2 nights on Booking) · Soley, Pucón, $93.21 (5 nights at Hostelworld's Mobile Deal, tax included; $103.56 from a computer) · Lackuntur, San Pedro, $90 (5 × $18): **≈ $30 a night**, or ≈ $19 without the hut. Chile is in its summer holiday peak |
 | Bolivia | Day 21 → 37 | 16 | ≈ $137 | $9 | $3.7 | $3 | **≈ $366** | Hostal Cáceres, Uyuni, $24 (a double with its own bathroom) · Villa Oropeza, Sucre, $33.06 (6 × $5.51 on Hostelworld) · Raven, La Paz, $40 (5 × $8) · Mia Posada, Copacabana, $39.60 (2 nights at Hostelworld's Mobile Deal, booked from a phone; $44 from a computer; a double room with its own bathroom): **≈ $9.76 a night** over the 14 bed nights. The jeep tour's 2 nights are in the tour price (≈ $5/day for drinks) |
-| Peru | Day 37 → 44 | 7 | ≈ $68 | $10.5 | $5.2 | $4 | **≈ $206** | Gran Puno Inn, Puno, $15.39 (1 night at Booking's mobile-only price, on a phone or in the app; $17.10 on a computer; a single room with breakfast) · Way Kap, Arequipa, $41.19 (4 nights in two stays, $20.54 + $20.65; a dorm bed with breakfast) · Casaroma, Lima, $11.90 (Booking's mobile-only price, on a phone or in the app; $14 on a computer; a dorm bed with breakfast, the night before the Copa flight): **≈ $11 a night** over the 6 bed nights. The night at Sangalle is in the Colca trek's price, with four meals; the trek's last lunch, water and snacks cost about what those meals save |
+| Peru | Day 37 → 44 | 7 | ≈ $66 | $10.5 | $5.2 | $4 | **≈ $204** | Gran Puno Inn, Puno, $15.39 (1 night at Booking's mobile-only price, on a phone or in the app; $17.10 on a computer; a single room with breakfast) · Way Kap, Arequipa, $51.04 (5 nights in two stays, $20.42 + $30.62; a dorm bed with breakfast): **≈ $11 a night** over the 6 bed nights. The night at Sangalle is in the Colca trek's price, with four meals; the trek's last lunch, water and snacks cost about what those meals save |
 | Panama | Day 44 → 50 | 6 | ≈ $220 | $17 | $5.0 | $5.5 | **≈ $385** | El Machico, Panama City, $41.58 (2 × $20.79 on Booking or Agoda, signed in; $37.80 in Hostelworld's app if its "tax included" holds) · ONDA, Boquete, $178.28 (4 × $44.57; the $143.19 of the 14 Dec check turned out to be a female-only dorm), 10% tax included: **≈ $37 a night**, the dearest dorms on the route |
 | Costa Rica | Day 50 → 58 | 8 | ≈ $134 | $22 | $7.5 | $7 | **≈ $426** | Chillout, San José, ≈ $14.80 · Alpha Arenal, La Fortuna, ≈ $27.46 (3 × $9.15 at Booking's mobile-only price, on a phone or in the app, with VAT; $30.51 on a computer) · OutBox Inn, Monteverde, $76.28 (3 × $25.43) · Pura Vida, Liberia, $15.82 (1 night), 13% VAT included: **≈ $17 a night** |
 | Nicaragua | Day 58 → 71 | 13 | ≈ $202 | $10 | $3.1 | $3 | **≈ $411** | Hospedaje Soma, Ometepe, $46 (4 × $11.50) · De Boca en Boca, Granada, $48.30 (3 × $16.10) · Casa Lula, León, ≈ $63.25 (5 × $12.65) · Runway 108, Managua airport, $44.55 (Booking's mobile-only price, on a phone or in the app; $49.50 on a computer; a double with its own bathroom), 15% VAT included: **≈ $16 a night** |
-| **Total** | | **70** | **≈ $1,357** (≈ $19/night) | | | | **≈ $3,211** (≈ $46/night) | |
+| **Total** | | **70** | **≈ $1,355** (≈ $19/night) | | | | **≈ $3,209** (≈ $46/night) | |
 
-- **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult. The Andes' were checked live on 14 Dec for these nights (the Lima bed on 18 Dec; Copacabana, Puno and Arequipa on 19 Dec); Chile's were read again on 22 Dec for the south-first nights. From Panama City on they were checked on 18 Dec for the same weekdays two weeks earlier, so they are estimates until re-priced (Monteverde and Liberia were read on 19 Dec for their own nights, in a US spring-break week); Boquete's first nights fall in its jazz festival. Booking prices are the Genius (Level 3) price when signed in. On 19 Dec every pick and backup was also priced from a phone for its own nights: where a pick has Booking's mobile-only price (10% under the Genius price) or Hostelworld's Mobile Deal, that price is the one counted here (Soley, Mia Posada, Gran Puno Inn, Casaroma, Alpha Arenal and Runway 108, ≈ $27 less in all), so book those six from a phone or the app. The apps were read too (their own price feeds, not a checkout screen): Booking's app gives the phone price to the cent, Agoda's uses its phone site's prices, and Hostelworld's app adds an app-only 5–15% at seven of the guides' hostels, none of which makes a pick cheaper than it already is except perhaps El Machico ($37.80 against $41.58, if its listing's "tax included" holds). Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
+- **Beds** are the pick totals from the [itinerary](itinerary.md) and the guides, for 1 adult. The Andes' were checked live on 14 Dec for these nights (Copacabana and Puno on 19 Dec; Arequipa on 22 Dec for its five nights); Chile's were read again on 22 Dec for the south-first nights. From Panama City on they were checked on 18 Dec for the same weekdays two weeks earlier, so they are estimates until re-priced (Monteverde and Liberia were read on 19 Dec for their own nights, in a US spring-break week); Boquete's first nights fall in its jazz festival. Booking prices are the Genius (Level 3) price when signed in. On 19 Dec every pick and backup was also priced from a phone for its own nights: where a pick has Booking's mobile-only price (10% under the Genius price) or Hostelworld's Mobile Deal, that price is the one counted here (Soley, Mia Posada, Gran Puno Inn, Alpha Arenal and Runway 108, ≈ $25 less in all), so book those five from a phone or the app. The apps were read too (their own price feeds, not a checkout screen): Booking's app gives the phone price to the cent, Agoda's uses its phone site's prices, and Hostelworld's app adds an app-only 5–15% at seven of the guides' hostels, none of which makes a pick cheaper than it already is except perhaps El Machico ($37.80 against $41.58, if its listing's "tax included" holds). Hostelworld adds a small booking fee. Chile adds 19% VAT unless you pay in dollars as a tourist.
 - **Food, beer and local costs** are the midpoints of late-2026 backpacker ranges (Budget Your Trip, Numbeo, Hostelz, Indie Traveller, r/backpacking). They are leads, not quotes, and match the dish prices in the guides. The table assumes two bar beers a day; a third is about +$0.2k.
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $1.35–1.49k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
-- **Flights, ≈ $0.99–1.08k** (the plan as picked: $1,070.80):
+**Intercity transport, ≈ $1.36–1.43k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
+- **Flights, ≈ $1.01–1.03k** (the plan as picked: $1,011.46):
   - Award taxes in (Seattle → Dallas → Santiago, Day 0): $25.60.
   - LATAM Santiago → Puerto Natales, nonstop, Day 4 (a Friday), LA1873 14:56: $106.98 Light with a cabin bag (Basic $79.22, under-seat bag only); 1 seat at the Light price on 22 Dec. Sky's H2 97 at 16:32 is $107.24 Light (9 seats). Puerto Natales airport is shut Monday–Thursday in January for runway works.
   - LATAM Punta Arenas → Puerto Montt, Day 9, LA310 12:34: $149.05 Light on 22 Dec (9 seats; $135.26 that morning). It leaves from Punta Arenas because Day 9 is a Wednesday.
   - LATAM Temuco → Santiago → Calama, Day 16, one ticket, LA24 11:27: $126.55 Light on 22 Dec (4 seats; the 14:05 costs the same).
   - BoA Sucre → Cochabamba → La Paz, Day 30 (Ash Wednesday), 09:05 → 11:25: $120.80 ✅ on BoA's own site (18 Dec, 9 seats); no nonstop and no other airline. The sleeper bus the evening before or after is $27–31.
-  - LATAM Arequipa → Lima, Day 43, 12:40 (LA2108): $61.91 ✅ on the Light fare, with a cabin bag (9 seats on 18 Dec). It flies the day before the Copa flight, at the clearest time of day at Arequipa's airport. JetSMART's 08:17 on Day 44 ($57.65) was the same-morning plan.
-  - Copa Lima → Panama City → San José, one ticket with the free 6-night Panama Stopover: **$309.12** ✅ on Copa's own site on 22 Dec, on every departure of that week; it was $267.82 on 18 Dec (CM760 on Day 44; CM460 to San José on Day 50, which the plan leaves unflown). A Copa ticket that ends in Panama City costs $811.49, and one that ends in David $863.69.
-  - Copa Panama City → David, Day 46, 17:50: $85.30 ✅, a ticket of its own. The coach from Albrook is ≈ $15–22 🟡.
+  - LATAM Arequipa → Lima, Day 44, 08:45 (LA2204): $87.87 ✅ on the Light fare, with a cabin bag, on LATAM's Peru site on 22 Dec (9 seats; $61.91 on 18 Dec; Basic, $67.81, has no cabin bag). It leaves 6 h 20 in Lima before the Copa flight, and four later flights at the same fare still connect.
+  - Copa Lima → Panama City → San José, one ticket with the free 6-night Panama Stopover: **$309.12** ✅ on Copa's own site on 22 Dec, on every departure of that week; it was $267.82 on 18 Dec (CM132 at 16:40 on Day 44; CM162 to San José on Day 50, which the plan leaves unflown). A Copa ticket that ends in Panama City costs $811.49, and one that ends in David $863.69.
   - Award taxes home: $85.49 with LifeMiles ($60.49 + a $25 fee), or $94.42–100.02 with Alaska.
 - **Chile, ≈ $0.08k:**
   - Santiago airport ⇄ Santa Isabel on Day 1 and Day 4: Centropuerto's return ticket, CLP 4,300 ≈ $4.15, + two Metro rides, ≈ CLP 1,630 ≈ $1.57.
@@ -85,8 +84,8 @@ It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–
   - The Isla del Sol day trip, Day 36: the boats and the island's community fees, ≈ Bs 110–180 🟡 (≈ $9–15; the dearer end is the north-to-south walk).
   - Copacabana → Puno, Day 37: Trans Titicaca, $10.
   - The jeep tour's border tax is in the tour line.
-- **Peru, ≈ $0.03k:** Puno → Arequipa on Day 38, Transzela, S/35 ≈ $10 (its own shop; the reference timetable); the Colca road is in the trek's price; Arequipa's combi from the bus terminal, ≈ $1, and Uber to the airport on Day 43, ≈ S/15–30 ≈ $4–9 🟡 (the hostel's taxi is ≈ S/25–35; the city bus, S/1.30, ends 1.6 km from the terminal); Lima's airport bus, S/20 ≈ $5.76 each way ✅.
-- **Panama, ≈ $0.01–0.03k:** the Metro from and back to Tocumen, ≈ $2; on Day 46, after the flight to David, a short taxi from David's airport to the bus terminal (≈ $5–10 🟡) and the Boquete bus ($1.75–2.00); Boquete → David on Day 50, ≈ $2. If the last Boquete bus has gone, the taxi from the airport is ≈ $25–40 🟡. (By coach instead of the flight: Albrook → David, ≈ $15–22 🟡.)
+- **Peru, ≈ $0.02k:** Puno → Arequipa on Day 38, Transzela, S/35 ≈ $10 (its own shop; the reference timetable); the Colca road is in the trek's price; Arequipa's combi from the bus terminal, ≈ $1, and Uber to the airport on Day 44, ≈ S/15–30 ≈ $4–9 🟡 (the hostel's taxi is ≈ S/25–35; the city bus, S/1.30, ends 1.6 km from the terminal).
+- **Panama, ≈ $0.03–0.05k:** the Metro from Tocumen and to Albrook, ≈ $3 with the card; on the arrival night a short Uber for the last stretch, ≈ $3–5 (≈ $20–30 🟡 from the airport if you come out late); the coach Albrook → David on Day 46, $15.20 🟡; the Boquete bus ($1.75–2.00); Boquete → David on Day 50, ≈ $2. (By air instead of the coach: Copa to David, $85.30 ✅, and a short taxi from David's airport, ≈ $5–10 🟡.)
 - **Costa Rica, ≈ $0.13k:**
   - Tracopa David → San José, $21, cash at the window.
   - A $33 Tica Bus ticket out of Costa Rica, bought online as proof of onward travel at Paso Canoas (Tracopa only sells at the window).
@@ -119,18 +118,18 @@ It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–
 ## (d) Levers
 
 - **Down:**
-  - **The short way out of Bolivia by air from Santa Cruz** instead of La Paz and southern Peru: 15 nights and ≈ $1.2–1.3k less ([alternatives](alternatives.md#the-short-way-out-via-santa-cruz-dropped-18-dec-2026)).
+  - **The short way out of Bolivia by air from Santa Cruz** instead of La Paz and southern Peru: 15 nights and ≈ $1.1–1.3k less ([alternatives](alternatives.md#the-short-way-out-via-santa-cruz-dropped-18-dec-2026)).
   - **The sleeper bus Sucre → La Paz** ($27–31) instead of BoA: ≈ −$90, arriving at 06:00–07:00 after a night on the road.
-  - **The coach Albrook → David** (≈ $15–22 🟡) instead of the Copa flight on Day 46: ≈ −$65, and the Panama City morning goes.
+  - **The Copa flight to David** ($85.30 ✅ and a short taxi) instead of the coach on Day 46: ≈ +$75–80, for a free morning in Panama City and a night arrival in Boquete.
   - Drinks: a third drink a day costs +$0.2k; a dry week saves about $0.05k.
   - Self-cater where the picks have kitchens (Lackuntur, Chillout, most Chile hostels): worth about $5–8/day in Chile and Costa Rica.
   - **Cheaper beds:**
     - Doña Cata instead of ONDA in Boquete: −$116.68, but no curtains and bar noise on the weekend nights (the itinerary's *Open decisions*).
     - Hospedaje Central's dorm instead of Soma on Ometepe: −$6.
     - Kory Wasy instead of Hostal Cáceres in Uyuni: −$5.
-    - Econunay instead of Way Kap in Arequipa: ≈ −$5 over the four nights (location exactly 9.2, water cut at night).
+    - Econunay instead of Way Kap in Arequipa: ≈ −$5 over the five nights (location exactly 9.2, water cut at night).
     - Hostal Puerto Alegre instead of Mia Posada in Copacabana: −$13 for its double, −$18 for a dorm bed, both at Hostelworld's Mobile Deal (only 21 reviews).
-  - **The same-morning flight to Lima** (JetSMART 08:17 on Day 44, $57.65, with a third Arequipa night) instead of the Lima night: ≈ −$10–20, and the Copa ticket then hangs on a morning without fog in Arequipa.
+  - **A night in Lima** (fly at midday on Day 43; Casaroma, $11.90 on a phone or in the app, and the airport bus both ways) instead of the same-day connection: ≈ +$13 after the Arequipa night it replaces, for a whole night of cushion before the Copa flight.
   - **Cheaper days out:** Chacaltaya instead of Pico Austria, ≈ −$80–90; the unguided Maragua trek instead of Jalq'a Tours, ≈ −$113 (public trufis and a homestay; see the Sucre guide).
   - **LATAM Basic instead of Light** on the Day 4 flight: −$27.76, but only an under-seat bag.
   - **Day trips only in Torres del Paine** (a town bed instead of the hut): ≈ −$160, and no Valle del Francés.
@@ -140,7 +139,7 @@ It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–
   - **Flying the Copa ticket's second flight** on Day 50 instead of taking Tracopa (a David → Panama City ticket, ≈ $86 🟡, less the $21 bus): ≈ +$65.
   - **The Colca on your own** (the public bus from Arequipa on Day 39, a night in Cabanaconde and one at Sangalle) instead of the guided trek: ≈ −$20–30, and no 03:00 start; it costs the Day 39 city day.
   - Private rooms everywhere: about +$1.2–1.5k.
-  - Option C (Huacachina + Paracas, overland to Lima): ≈ +3 days, ≈ $40–60 living each.
+  - Option C (Huacachina by night bus, then a bus to Lima's airport): it fits the same days at about the cost of flying. Not taken: the coast road in an El Niño February ([alternatives](alternatives.md)).
   - The Caribbean crossing via Bocas del Toro instead of Tracopa: ≈ +4 days. Each day adds ≈ $40–60 living.
   - Road blocks in Bolivia or southern Peru: extra nights or a flight, +$0.1–0.3k (the route-change reserve, Sucre's spare days and Arequipa's Day 42 cover one event).
 
@@ -148,7 +147,7 @@ It's ≈ $1.2–1.3k more than the short route of the morning of 18 Dec ($5.4–
 
 Recent reports put Central and South America at **$50–70/day** in hostels (r/backpacking), and Central America alone at **$25–60/day**.
 
-Here, living comes to ≈ $46 a night before transport. With intercity transport, tours, fees and admin it's ≈ $94–104 a day. That's above the pure-backpacker figure because the route covers 6 countries in 10 weeks, with seven paid flight tickets, the jeep tour, several paid days out and three weeks of Chile in its peak season.
+Here, living comes to ≈ $46 a night before transport. With intercity transport, tours, fees and admin it's ≈ $94–103 a day. That's above the pure-backpacker figure because the route covers 6 countries in 10 weeks, with six paid flight tickets, the jeep tour, several paid days out and three weeks of Chile in its peak season.
 
 ## (f) Open issues
 - **Not confirmed with the operators:**
@@ -157,8 +156,8 @@ Here, living comes to ≈ $46 a night before transport. With intercity transport
   - the shared cars Potosí → Sucre on Day 24 (no advance sale; fare and departure point are leads);
   - the Isla del Sol boat times and 2027 fares (Day 36): no boat association publishes them, and the island's community fees change;
   - the Colca trek: whether a walk-in at Peru Baby Lama's office pays the site's US$70, its card surcharge, and what the optional extras come to (hot springs, the last lunch, pole hire);
-  - the Uber fare to Arequipa's airport (Day 43), and where the airport bus waits at Lima's new terminal;
-  - the evening buses David → Boquete and the taxi fare from David's airport on Day 46;
+  - the Uber fare to Arequipa's airport (Day 44), and what LATAM and Copa do when a delay breaks a connection between their separate tickets;
+  - the David coaches on Day 46: Panachif's times and its $15.20 come from a bus directory dated June 2026, TDP's from its Instagram profile as Google quotes it, and the 7–8 hours from neither company;
   - the change at La Irma on Day 57: no passing times are published, and the fare on from there is an estimate;
   - the Concepción guide's solo price, Mombacho's fees (it has no official site), and whether a second person joins the El Hoyo overnight (Day 67);
   - the Nicaraguan ferry and bus times (published as reference times only), and Tranbasa's border timetable (a 2011 sheet).
@@ -167,7 +166,7 @@ Here, living comes to ≈ $46 a night before transport. With intercity transport
   - Transzela's Puno → Arequipa bus for Day 38 (its own shop sells ≈ a week ahead; S/35 is the reference fare), and the Colca trek's price at the office.
   - The Day 54 jeep-boat-jeep needs 4 people, or you pay the gap.
 - **Fares and rates:**
-  - The Copa through fare (Lima → Panama City → San José with the 6-night stop) rose from $267.82 on 18 Dec to $309.12 on 22 Dec, on Copa's own site; its plain Lima → Panama City fare had gone from $256 to $811.49 in the four days before 18 Dec. It, Chile's three LATAM tickets (1, 9 and 4 seats at these prices on 22 Dec), BoA's Ash Wednesday flight and LATAM's midday flight to Lima are the fares that can move: book them first. The plain fare and the David fare weren't read again on 22 Dec.
+  - The Copa through fare (Lima → Panama City → San José with the 6-night stop) rose from $267.82 on 18 Dec to $309.12 on 22 Dec, on Copa's own site; its plain Lima → Panama City fare had gone from $256 to $811.49 in the four days before 18 Dec. It, Chile's three LATAM tickets (1, 9 and 4 seats at these prices on 22 Dec), BoA's Ash Wednesday flight and LATAM's flight to Lima ($61.91 on 18 Dec, $87.87 on 22 Dec) are the fares that can move: book them first. Copa's plain fare and its David fare weren't read again on 22 Dec.
   - The Central America beds were priced for the nights two weeks earlier. Peru's 18 % tax isn't owed by a foreign tourist who shows the passport with its entry stamp; Way Kap's Booking price is shown "Excluded: 18 % VAT" (at most $7.41 more if it were charged). Chile's 19% VAT is waived only by a hostel registered for it, and only for US dollars: Ventana Sur, MaPatagonia, Puma House and Lackuntur say on their own listings that they waive it, so the Hostelworld and Booking prices here are before it (≈ $36 more over Ventana Sur, MaPatagonia and Lackuntur if you paid in pesos); Soley's Hostelworld price includes it, and Puma House is counted at its own site's peso price.
   - Bolivian fares may rise after the late-2026 diesel price rise. The three-month diesel price deal of 8 Dec outlasts your Bolivian days, but it wasn't settled on 18 Dec, and blockades are the main risk to Days 21 → 37; in southern Peru the miners' road blocks of early December can return in January.
   - Exchange rates move: CLP ≈ 1,035, BOB ≈ 11.9 (the official rate), PEN ≈ 3.5, CRC ≈ 447, NIO ≈ 36.7 per USD. Cards give roughly the market rate.

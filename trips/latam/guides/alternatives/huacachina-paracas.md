@@ -1,6 +1,7 @@
 # 🇵🇪 Huacachina + Paracas (optional route C: Arequipa → Lima overland)
 
-> ⚠️ **Option C from [Arequipa](../arequipa.md): +3 days.** Not the plan (see [alternatives](../../alternatives.md)); its day numbers are from the earlier route it was planned for.
+> ⚠️ **Option C from [Arequipa](../arequipa.md): +3 days.** Not the plan (see [alternatives](../../alternatives.md)); its day numbers are from the earlier route it was planned for.<br>
+> A one-night version fits the current days at about the cost of flying: the night bus on Day 42, a night at the oasis, the morning bus to Lima for the Day 44 flight. It isn't taken, because the coast road is this season's weak point (the same page).
 
 Part of the [LatAm itinerary](../../itinerary.md) · region notes: [Panama + southern Peru](../peru-panama.md) · ← [Arequipa](../arequipa.md) · [Panama City](../panama-city.md) →
 

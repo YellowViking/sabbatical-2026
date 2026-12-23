@@ -49,7 +49,7 @@ Part of the [LatAm itinerary](../itinerary.md) · ← [Boquete](boquete.md), in 
 1. **Costa Rica entry, Day 50** (Paso Canoas, by bus from David)
    - **Proof of onward travel:** officers can ask, and the Day 71 flight leaves from Managua, so it may not count. The [Boquete guide](boquete.md) suggests a **Tica Bus San José → Managua ticket bought online ($33)**.
    - **Yellow-fever certificate: required** ✅, at land borders too (decree 39997). Anyone coming from Bolivia or Peru needs the shot at least 10 days before entry.
-   - **Don't rely on the exemption** for six days spent in a non-risk country: you reach Paso Canoas about 5 days 16 hours after landing in Panama from Lima, at 17:08 on Day 44 ([sources](la-fortuna.md#-getting-here-boquete--san-josé--la-fortuna-days-5051)).
+   - **Don't rely on the exemption** for six days spent in a non-risk country: you reach Paso Canoas about 5 days 13 hours after landing in Panama from Lima, at 20:27 on Day 44 ([sources](la-fortuna.md#-getting-here-boquete--san-josé--la-fortuna-days-5051)).
    - **US spring break 🟡:** the first big college week is Days 54–61 and the Texas school districts are off on Days 56–60: the end of Monteverde and the Liberia night. La Fortuna gets Quebec's school week and a small first wave.
    - **Book a week or more ahead:** the Monteverde bed, the Day 54 jeep-boat-jeep, the night walk and the Liberia bed.
    - Panama's exit formalities and Tracopa's cash-only ticket windows are in the Boquete guide.

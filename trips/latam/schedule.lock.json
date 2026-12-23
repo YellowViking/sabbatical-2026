@@ -72,7 +72,7 @@
    "id": "arequipa-before-colca",
    "guide": "arequipa",
    "nights": 2,
-   "kind": "🚌 Puno → Arequipa by a morning bus on arrival (≈ 6 h, several a day). Arequipa is the base: four nights in one hostel around the Colca trek, with the big pack in the hostel's store (since 19 Dec 2026, after the blog check: 9 of 13 blogs do the Colca as an out-and-back from Arequipa; the user chose that over the direct road from Puno)"
+   "kind": "🚌 Puno → Arequipa by a morning bus on arrival (≈ 6 h, several a day). Arequipa is the base: five nights in one hostel around the Colca trek (four until 22 Dec 2026), with the big pack in the hostel's store (since 19 Dec 2026, after the blog check: 9 of 13 blogs do the Colca as an out-and-back from Arequipa; the user chose that over the direct road from Puno)"
   },
   {
    "id": "sangalle",
@@ -83,26 +83,20 @@
   {
    "id": "arequipa",
    "guide": "arequipa",
-   "nights": 2,
-   "kind": "🚌 back on the trek's bus on arrival (the climb out at dawn, the hot springs at Yanque, in Arequipa ≈ 17:30), to the same hostel: Day 42 is the rest day and the buffer, then the midday flight to Lima on Day 43"
-  },
-  {
-   "id": "lima",
-   "guide": "arequipa",
-   "nights": 1,
-   "kind": "✈ Arequipa → Lima on arrival (LATAM LA2108 12:40 → 14:15, the clearest hours at Arequipa's airport). A transit night since 18 Dec 2026, so that the Copa ticket doesn't hang on a fog-prone morning flight on a separate ticket"
+   "nights": 3,
+   "kind": "🚌 back on the trek's bus on arrival (the climb out at dawn, the hot springs at Yanque, in Arequipa ≈ 17:30), to the same hostel for three nights: Day 42 is the rest day and a buffer, Day 43 a free day and the second buffer, and both flights leave on Day 44 (since 22 Dec 2026; before that the midday flight to Lima left on Day 43)"
   },
   {
    "id": "panama-city",
    "guide": "panama-city",
    "nights": 2,
-   "kind": "✈ Lima → Panama City on arrival (Copa CM760 13:20 → 17:08, the first flight of a Copa ticket Lima → San José with a 6-night Panama Stopover, the only cheap Copa fare from Lima). 2 nights"
+   "kind": "✈ Arequipa → Lima → Panama City on arrival, in one day on two tickets: LATAM LA2204 08:45 → Lima 10:20, then Copa CM132 16:40 → 20:27, the first flight of a Copa ticket Lima → San José with a 6-night Panama Stopover (the only cheap Copa fare from Lima). No night in Lima since 22 Dec 2026. 2 nights"
   },
   {
    "id": "boquete",
    "guide": "boquete",
    "nights": 4,
-   "kind": "✈ Copa Panama City → David on arrival (CM28 17:50 → 18:58, a ticket of its own since the route leaves from Lima), then the bus up to Boquete (≈ 20:45). The jazz festival runs on the first three days"
+   "kind": "🚌 the morning coach Panama City (Albrook) → David on arrival (≈ 7–8 h), then the bus up to Boquete (mid-afternoon); by coach since 22 Dec 2026, the Copa flight to David is the fallback. The jazz festival runs on the first three days"
   },
   {
    "id": "san-jose",

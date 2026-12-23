@@ -172,7 +172,7 @@ A private-room night: the dorm beds on sale fail the location floor (Booking ≥
   - **None was reported when checked.** In December 2026 informal miners, striking over a law that closes their registry, blocked the coastal Panamericana Sur and filled the streets of [Juliaca](https://www.google.com/maps?ftid=0x9167f3e5361625b9:0x2a1629113760cbfc).
   - **It can flare again:** the miners' federation rejects the law. The road to Arequipa runs through Juliaca, so a blockade there stops the bus, and flying is no way round. Look at Sutran's [road-alert map](https://alertasviales.sutran.gob.pe/) and the news in the days before Day 38.
   - Puno's teachers' union has threatened an open-ended strike in 2027, with no date yet.
-  - **The buffers** are in Arequipa: Day 39, the city day before the trek, and Day 42, the free day before the Day 43 midday flight to Lima. The fixed point is the Copa flight out of Lima on Day 44.
+  - **The buffers** are in Arequipa: Day 39, the city day before the trek, and Days 42 and 43, the free days before the flights. The fixed point is Day 44: the 08:45 flight to Lima and the Copa flight on from there.
 - **Cash:** soles from the ATM at the bus terminal or those on [Jr. Lima](https://www.google.com/maps?ftid=0x915d69eb5827e2c5:0x796ad8664da7a977) (BCP is there). Spend your bolivianos in Copacabana: the money-changers at the border pay poorly ≈. Here you need only the evening, the terminal tax and the bus (S/35–40). The Colca's cash can wait for Arequipa.
 - **Tourist info:** [iPerú](https://www.google.com/maps?ftid=0x915d691fbe6c94f5:0x57c310097ff3ded) on the Plaza (corner of Jr. Lima and Deustua), Mon–Sat 09:00–18:00.
 

@@ -94,7 +94,7 @@ The climbing is done on the jeep tour. After Sucre, keep the first La Paz aftern
 | Day 35, La Paz → Copacabana | Take a direct La Paz → Puno bus round the lake by the Desaguadero border, US$20–48 ✅, and lose Copacabana and the island.<br>**Or** wait a day in La Paz: one night in Copacabana, the island only as a Day 37 morning trip with the 18:00 bus 🟡 ([La Paz guide](la-paz.md#-leaving-la-paz--copacabana-day-35)). |
 | Day 37, Copacabana → Puno | The border is ≈ 15 min from town, so little Bolivian road is left. Peru's side: [Peru and Panama notes](peru-panama.md). |
 
-- **Spare days:** only Sucre's Days 28–29 inside Bolivia; La Paz and the lake have none. The next slack is in [Arequipa](arequipa.md) (Day 42), before the flight to Lima on Day 43 and the fixed Copa flight of Day 44.
+- **Spare days:** only Sucre's Days 28–29 inside Bolivia; La Paz and the lake have none. The next slack is in [Arequipa](arequipa.md) (Days 42 and 43), before the two fixed flights of Day 44.
 - **If the island boats don't sail on Day 36,** a short island visit fits the free Day 37 morning; you then take the 18:00 bus to Puno.
 
 ## Weather
