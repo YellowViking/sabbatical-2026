@@ -167,7 +167,7 @@ for k,st_,items,op,gd in ALEGS:
 for s_ in S:
     if 2 <= s_[0] <= 12: faded_stop(o, P, s_)
     else: tiny(o, P, *s_[3:5], tip=f'{s_[0]}. {s_[1]}: {s_[2]}', op=0.5)
-wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, a night, then ✈ to Panama City; option C ends here')
+wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa and ✈ on to Panama City the same day; option C ends here')
 tiny(o, P, *PARACAS, tip='Paracas (Ballestas islands)')
 wp_label(o, P, *NAZCA, 'Nazca', 0, 14, 'middle', 'Nazca (the Lines by plane, with option C)')
 for p in PINS:
