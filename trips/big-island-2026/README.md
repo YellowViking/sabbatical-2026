@@ -221,9 +221,9 @@ For two people, flights included, with prices checked live on 9 Dec 2026. The ro
 
 ## Who paid what
 
-Each of us pays half of every shared cost. Bookings so far:
+Each of us pays half of every shared cost. Paid so far:
 
-| Booking | Paid by | Amount |
+| Item | Paid by | Amount |
 |---|---|---|
 | Flights for two | YellowViking | $709.69 |
 | Pāhoa hostel, week 1 | YellowViking | $608.69 |
@@ -231,9 +231,10 @@ Each of us pays half of every shared cost. Bookings so far:
 | Budget rental car | Leo-ATP | $967.18 |
 | 2 mask & snorkel sets (Walmart, Reef Tourer, 11 Dec 2026) | YellowViking | $50.67 |
 | 2 manta snorkel vouchers (Groupon, My Kona Adventures, 12 Dec 2026) | YellowViking | $97.38 |
-| **Total** | YellowViking $1,466.43 · Leo-ATP $1,556.23 | **$3,022.66** ($1,511.33 each) |
+| Groceries, Day 2 (Malama Market, Pāhoa: $24.82 + $123.28) | YellowViking | $148.10 |
+| **Total** | YellowViking $1,614.53 · Leo-ATP $1,556.23 | **$3,170.76** ($1,585.38 each) |
 
-**To square up: YellowViking pays Leo-ATP $44.90.** Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
+**To square up: Leo-ATP pays YellowViking $29.15.** Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
