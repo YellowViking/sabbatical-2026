@@ -1,10 +1,14 @@
-# LatAm route map (v10: mid-January start, SOUTH AMERICA FIRST, Chile rebuilt 14 Dec 2026: the Lake District and Torres del Paine, which replaced the Carretera Austral the same day),
+# LatAm route map (v12: mid-January start, SOUTH AMERICA FIRST; Chile rebuilt 14 Dec 2026 with the Lake District and Torres del Paine;
+# 18 Dec 2026: the Andes north of Sucre were cut for a few hours and put back: La Paz, Titicaca, Puno, Arequipa and the Colca, out by air from Lima;
+# 19 Dec 2026, after the blog check: Copacabana is the bed (Isla del Sol by day), Arequipa is the base with the Colca as an out-and-back, Liberia is a transit night;
+# 22 Dec 2026: Chile runs south-first: ✈ Santiago → Puerto Natales, ✈ Punta Arenas → Puerto Montt, the bus Puerto Varas → Pucón, ✈ Temuco → Santiago → Calama;
+# 22 Dec 2026 (evening): no night in Lima (both flights on one day), and Panama City → David by coach instead of a flight),
 # same style as make_map.py. Usage:
 #   curl -sLo /tmp/countries.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson
 #   python3 tools/route-map/latam_plan_map.py /tmp/countries.geojson trips/latam/latam-route-draft.svg
 # Edit S (stops), L / CHL / CAL (legs by mode) and the two insets (Chile, Central America) to redraw the plan.
 # Trip days come from trips/latam/schedule.json. The map prints trip days only, never calendar dates.
-# Each stop links to its guide on the latam-route-v7-options branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
+# Each stop links to its guide on the latam-route-v8 branch; after merging, set GUIDE_BASE=…/blob/main/trips/latam/ and redraw.
 import json, math, sys, os
 GEO = sys.argv[1]; OUT = sys.argv[2]
 LON0, LON1, LAT0, LAT1 = -96.0, -40.0, -48.3, 19.5
@@ -16,30 +20,30 @@ def P(lat, lon): return ((lon - LON0) * K * SX, TOP + (LAT1 - lat) * SX)
 # Stops 1–4 are labelled in the Chile inset, 13–20 in the Central America inset (their dx, dy, anchor apply there).
 S = [
  (1,'Santiago','{}',-33.44,-70.65, 10,4,'start'),
- (2,'Pucón','{}',-39.27,-71.98, 10,4,'start'),
+ (2,'Torres del Paine','{}',-51.73,-72.5, 10,4,'start'),     # drawn at Puerto Natales, the base
  (3,'Puerto Varas','{}',-41.32,-72.98, 10,4,'start'),
- (4,'Torres del Paine','{}',-51.73,-72.5, 10,4,'start'),     # drawn at Puerto Natales, the base
+ (4,'Pucón','{}',-39.27,-71.98, 10,4,'start'),
  (5,'San Pedro de Atacama','{}',-22.91,-68.2, 12,8,'start'),
  (6,'Uyuni','town + jeep tour {}',-20.46,-66.83, -12,8,'end'),
  (7,'Sucre','{}',-19.04,-65.26, 12,-2,'start'),
  (8,'La Paz','{}',-16.5,-68.15, 12,4,'start'),
- (9,'Copacabana + Isla del Sol','{}',-16.0,-69.1, 8,-13,'start'),
+ (9,'Copacabana (Isla del Sol by day)','{}',-16.0,-69.1, 8,-13,'start'),   # since 19 Dec 2026 Copacabana is the bed and the island a day trip
  (10,'Puno','{}',-15.84,-70.02, 0,21,'middle'),
- (11,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),
- (12,'Colca Canyon (trek)','{}',-15.62,-71.95, -12,-4,'end'),
+ (11,'Arequipa','{}',-16.4,-71.54, -12,12,'end'),   # since 19 Dec 2026 the base: reached from Puno by bus, two stays around the Colca trek; since 22 Dec no Lima night
+ (12,'Colca Canyon (2-day trek)','{}',-15.62,-71.95, -12,-4,'end'),     # since 19 Dec 2026 a guided out-and-back from Arequipa (it was reached from Puno by Chivay on 18 Dec)
  (13,'Panama City','{}',8.98,-79.52, 0,-12,'middle'),
  (14,'Boquete','{}',8.78,-82.43, 0,-12,'middle'),
  (15,'La Fortuna (+ a San José night)','{}',10.47,-84.64, 10,-4,'start'),
  (16,'Monteverde','{}',10.28,-84.84, -11,8,'end'),     # nudged ≈ 3 km south-west so its pin clears La Fortuna's
- (17,'Liberia + Rincón de la Vieja','{}',10.63,-85.44, -10,4,'end'),
+ (17,'Liberia (a transit night)','{}',10.63,-85.44, -10,4,'end'),   # Rincón de la Vieja dropped on 19 Dec 2026
  (18,'Ometepe','{}',11.5,-85.55, 10,6,'start'),
  (19,'Granada','{}',11.93,-85.96, 10,2,'start'),
  (20,'León','{}',12.43,-86.88, -10,4,'end'),
 ]
-SHORT = {9:'Isla del Sol', 12:'Colca', 15:'La Fortuna', 17:'Liberia'}
+SHORT = {9:'Copacabana', 11:'Arequipa', 12:'Colca', 15:'La Fortuna', 17:'Liberia'}
 OPTIONAL = set()
 # Trip days come from trips/latam/schedule.json (stop n → guide → its stays), so the map follows a reschedule.
-# A guide with two separate stays (e.g. Arequipa, either side of the Colca trek) gets both ranges; a night bus is nobody's stay.
+# A guide with two separate stays gets both ranges; a night bus is nobody's stay.
 def from_schedule(S_):
     import datetime as _dt
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'trips', 'latam', 'schedule.json')
@@ -65,8 +69,8 @@ def from_schedule(S_):
     return out
 
 # each stop links to its guide when the SVG is opened on its own (GitHub shows embedded SVGs as plain images)
-GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v7-options/trips/latam/')
-GUIDES = dict(enumerate(['santiago','pucon','puerto-varas','torres-del-paine','san-pedro-de-atacama','uyuni-jeep-tour','sucre',
+GUIDE_BASE = os.environ.get('GUIDE_BASE', 'https://github.com/YellowViking/sabbatical-2026/blob/latam-route-v8/trips/latam/')
+GUIDES = dict(enumerate(['santiago','torres-del-paine','puerto-varas','pucon','san-pedro-de-atacama','uyuni-jeep-tour','sucre',
   'la-paz','copacabana-isla-del-sol','puno','arequipa','colca-canyon','panama-city','boquete','la-fortuna',
   'monteverde','rincon-de-la-vieja','ometepe','granada','leon'], 1))
 import datetime as _dt0
@@ -89,9 +93,10 @@ PASO, MDZ, TUC, JUJ, JAMA = (-32.82,-70.07), (-32.89,-68.84), (-26.82,-65.22), (
 CJC = (-22.5,-68.9)
 POTOSI = (-19.59,-65.75)   # cut as a stop on 14 Dec 2026: a lunch stop on the Day 24 buses Uyuni → Sucre
 LAG, SALAR, LIMA, PTY = (-22.2,-67.8), (-20.2,-67.6), (-12.02,-77.11), (8.98,-79.52)
-# Chile, Day 1 → 16: the bus south on Ruta 5, the lakes, ✈ Puerto Montt → Puerto Natales (nonstop, a Friday), the park by bus (a night at Paine Grande, Base Torres by day), the bus to Punta Arenas, ✈ Punta Arenas → Santiago → Calama
+# Chile, Day 1 → 16, south first since 22 Dec 2026: ✈ Santiago → Puerto Natales (nonstop, a Friday), the park by bus and boat (one hut night on the W), the bus to Punta Arenas,
+# ✈ Punta Arenas → Puerto Montt, the transfer to Puerto Varas, the bus to Pucón, the van to Temuco airport, ✈ Temuco → Santiago → Calama
 TALCA, CHILLAN, OSORNO = (-35.43,-71.66), (-36.6,-72.1), (-40.57,-73.13)
-PMC, PUQ, TDP = (-41.44,-73.09), (-53.0,-70.85), (-50.94,-72.97)
+PMC, PUQ, TDP, ZCO = (-41.44,-73.09), (-53.0,-70.85), (-50.94,-72.97), (-38.93,-72.65)
 L = [                       # main map (a leg tuple may end with 'e' / 'w': the side a flight arc bulges to)
  ('flight',[1,CJC],'e'),
  ('bus',[CJC,5]),
@@ -99,26 +104,28 @@ L = [                       # main map (a leg tuple may end with 'e' / 'w': the 
  ('bus',[6,POTOSI,7]),
  ('flight',[7,8]),
  ('bus',[8,9,10,11]),
- ('bus',[11,12,11]),
+ ('bus',[11,12]),                 # the Colca: out and back from Arequipa on the trek's bus
  ('flight',[11,LIMA]),
  ('flight',[LIMA,PTY]),
 ]
 CHL = [                     # Chile inset
- ('bus',[1,TALCA,CHILLAN,2]),
- ('bus',[2,OSORNO,3]),
- ('bus',[3,PMC]),
- ('flight',[PMC,4],'e'),
- ('bus',[4,TDP]),
- ('bus',[4,PUQ]),
- ('flight',[PUQ,1],'e'),
+ ('flight',[1,2],'e'),            # ✈ Santiago → Puerto Natales
+ ('bus',[2,TDP]),
+ ('bus',[2,PUQ]),
+ ('flight',[PUQ,PMC],'w'),        # ✈ Punta Arenas → Puerto Montt
+ ('bus',[PMC,3]),
+ ('bus',[3,OSORNO,4]),
+ ('bus',[4,ZCO]),
+ ('flight',[ZCO,1],'w'),          # ✈ Temuco → Santiago, the first flight of the ticket to Calama
 ]
 DAVID, PCANOAS, SISIDRO, KM80, SJO = (8.43,-82.43), (8.54,-82.84), (9.37,-83.7), (9.57,-83.8), (9.93,-84.08)
 PENONOME, SANTIAGO_PA = (8.52,-80.36), (8.1,-80.98)
 CARTI, LIB, PBLANCAS, SJORGE, MGA = (9.45,-78.98), (10.63,-85.44), (11.21,-85.61), (11.43,-85.84), (12.14,-86.25)
 PUNTA, ARENAL, IRMA = (9.98,-84.83), (10.52,-84.86), (10.24,-84.99)
 SOMOTO, HN, SV, PANA, GUA = (13.48,-86.58), (13.3,-87.2), (13.7,-89.2), (14.76,-91.14), (14.62,-90.45)
-CAL = [                     # El Valle de Antón dropped (14 Dec 2026; its nights went to Panama City): Panama City → David → Boquete by bus
- ('bus',[13,PENONOME,SANTIAGO_PA,DAVID,14]),
+CAL = [                     # Panama City → David by coach along the Interamericana (since 22 Dec 2026; it was a Copa flight), then the bus up to Boquete
+ ('bus',[13,PENONOME,SANTIAGO_PA,DAVID]),
+ ('bus',[DAVID,14]),
  ('bus',[14,DAVID,PCANOAS,SISIDRO,SJO]),
  ('bus',[SJO,15]),
  ('boat',[15,ARENAL,16]),
@@ -206,7 +213,7 @@ def inset_box(o, x0, y0, w, h, title, cid):
     o.append(f'<clipPath id="{cid}"><rect x="{x0:.0f}" y="{y0:.0f}" width="{w:.0f}" height="{h:.0f}"/></clipPath><g clip-path="url(#{cid})">')
 
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif">',
-   '<title>Latin America route v10, mid-January start, South America first: ✈ Santiago → Pucón → Puerto Varas → ✈ Puerto Natales and Torres del Paine → ✈ Calama → San Pedro de Atacama → Uyuni → Sucre (by bus via Potosí) → ✈ La Paz → Titicaca → Puno → Arequipa and Colca → ✈ Panama → Costa Rica → Ometepe → Granada → León → ✈ home from Managua</title>', f'<style>{CSS}</style>',
+   '<title>Latin America route v10, mid-January start, South America first: ✈ Santiago → ✈ Puerto Natales and Torres del Paine → ✈ Puerto Varas → Pucón → ✈ Calama → San Pedro de Atacama → Uyuni → Sucre (by bus via Potosí) → ✈ La Paz → Titicaca → Puno → Arequipa and Colca → ✈ Panama → Costa Rica → Ometepe → Granada → León → ✈ home from Managua</title>', f'<style>{CSS}</style>',
    f'<rect width="{W}" height="{H}" class="page"/>', f'<rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}" class="surface"/>',
    f'<clipPath id="map"><rect x="0" y="{TOP}" width="{W}" height="{H_MAP:.0f}"/></clipPath>','<g clip-path="url(#map)">']
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
@@ -221,8 +228,8 @@ for s_ in S:
         x,y=P(*s_[3:5]); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" class="dot ring" stroke-width="1.2"><title>{s_[0]}. {s_[1]}: {s_[2]}</title></circle>')
     else:
         draw_stop(o, P, s_, dates=False)
-waypoint(o, P, *LIMA, 'Lima (change planes)', -8, 4, 'end', 'Lima: change planes')
-waypoint(o, P, *CJC, 'Calama (✈ in)', -8, 4, 'end', 'Calama airport: ✈ from Santiago, then the van to San Pedro')
+waypoint(o, P, *LIMA, 'Lima (change)', -8, 4, 'end', 'Lima: ✈ in from Arequipa in the morning and ✈ Copa on to Panama City that afternoon, on two tickets, with no night')
+waypoint(o, P, *CJC, 'Calama (✈ in)', -8, 4, 'end', 'Calama airport: ✈ from Temuco by Santiago, then the van to San Pedro')
 waypoint(o, P, *POTOSI, 'Potosí', 8, 13, 'start', 'Potosí: a lunch stop on the Day 24 buses Uyuni → Sucre (cut as a stop on 14 Dec 2026)')
 
 # --- Chile inset (Pacific, lower left): Santiago to Punta Arenas
@@ -246,12 +253,13 @@ o.append(f'<path class="m-flight" d="M{CX0+82:.0f},{CY0+46:.0f} Q{(CX0+82+x)/2:.
 o.append(f'<path class="m-flight" d="M{x+3:.0f},{y-8:.0f} Q{x+8:.0f},{y-30:.0f} {x+22:.0f},{CY0-2:.0f}" fill="none" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round"/>')
 for i,t in enumerate(['✈ on to Calama,', f'Day {_dnum(SN[5], 0)}']):
     o.append(f'<text x="{CX0+CW-6:.0f}" y="{CY0+16+i*14:.0f}" class="ink2 t-date halo" text-anchor="end">{t}</text>')
-waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', 'Puerto Montt airport (El Tepual): ✈ nonstop to Puerto Natales (Day 11, a Friday)')
-waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: the 07:15 bus from Puerto Natales (≈ 2 h 30), then ✈ out to Santiago and Calama')
-waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: a night in the Paine Grande refugio (Grey, the Valle del Francés), then Base Torres as a day trip, by park bus and catamaran from Puerto Natales')
+waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', f'Puerto Montt airport (El Tepual): ✈ in from Punta Arenas (Day {_dnum(SN[3], 0)}), then the transfer to Puerto Varas')
+waypoint(o, PC, *ZCO, '✈ Temuco', -9, 4, 'end', f'Temuco airport: the van from Pucón, then ✈ to Santiago and Calama (Day {_dnum(SN[5], 0)})')
+waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: the 08:00 bus from Puerto Natales (≈ 2 h 30), then ✈ to Puerto Montt')
+waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: Base Torres as a day trip from town, then one hut night on the W (the Cuernos lake trail, the Valle del Francés), by park bus in and catamaran out')
 for s_ in S:
     if s_[1] in CHI: draw_stop(o, PC, s_, dates=False, r=7.5)
-x,y=PC(*SN[4][3:5]); o.append(f'<text x="{x-10:.0f}" y="{y+18:.0f}" class="ink2 t-date halo" text-anchor="end">Puerto Natales</text>')
+x,y=PC(*st['Torres del Paine'][3:5]); o.append(f'<text x="{x-10:.0f}" y="{y+18:.0f}" class="ink2 t-date halo" text-anchor="end">Puerto Natales</text>')
 o.append('</g>')
 
 # --- Central America inset (top right)
@@ -279,7 +287,7 @@ o.append('</g>')
 
 # title
 o.append(f'<text x="32" y="40" class="ink t-title" style="font-size:20px">Latin America, mid-January start: Chile → the Andes → Central America</text>')
-o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = landing in Santiago, 08:35 · ✈ home from Managua on {HOME} · the Lake District and Torres del Paine · 🎭 Bolivia’s Carnaval in Sucre</text>')
+o.append(f'<text x="32" y="64" class="ink2 t-sub">Day 1 = landing in Santiago, 08:35 · ✈ home from Managua on {HOME} · Torres del Paine and the Lake District · 🎭 Bolivia’s Carnaval in Sucre</text>')
 # legend + itinerary list
 ly=TOP+H_MAP+30; lx=32
 o.append(f'<text x="{lx}" y="{ly}" class="ink t-stop">How each leg is travelled</text>')
@@ -294,9 +302,9 @@ for ci,col in enumerate(cols):
         o.append(alink(GUIDES[s_[0]], f'<text x="{x0}" y="{y0}" class="ink t-list"><tspan font-weight="700">{s_[0]}.</tspan> {s_[1]} <tspan class="ink2">{s_[2]}</tspan></text>'))
 ny=ty+20+ROWS*17+10
 NOTES = [
- 'Flights: ✈ in to Santiago, Puerto Montt → Puerto Natales, Punta Arenas → Santiago → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua.',
- 'The rest is overland or by boat (Santiago → Pucón: the bus, or ✈ to Temuco). Buses link Puerto Natales, the park and Punta Arenas airport.',
- 'Longest days: Puerto Natales → Calama (a bus and two flights), the 3-day jeep tour across the Lípez to Uyuni, Boquete → San José (Tracopa), Liberia → Ometepe (Peñas Blancas).',
+ 'Flights: ✈ in to Santiago, on to Puerto Natales, Punta Arenas → Puerto Montt, Temuco → Calama, Sucre → La Paz, Arequipa → Lima → Panama City, ✈ home from Managua.',
+ 'The rest is overland or by boat. Buses link Puerto Natales, the park and Punta Arenas airport; a van links Pucón and Temuco airport.',
+ 'Longest days: Pucón → San Pedro (a van, two flights), the 3-day jeep tour to Uyuni, Arequipa → Panama City (two flights), Boquete → San José, Liberia → Ometepe.',
  'Altitude: 4 nights in San Pedro (2,400 m) before the jeep tour climbs to 4,900 m. Click a stop for its guide; extras and dropped stops are in alternatives.md.',
 ]
 for i,t in enumerate(NOTES): o.append(f'<text x="{lx}" y="{ny+i*18}" class="ink2 t-note">{t}</text>')

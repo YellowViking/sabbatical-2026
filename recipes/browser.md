@@ -28,6 +28,46 @@ How the agent browser is set up on each machine, and how to run things in it. Th
 
 (User, 14 Dec 2026: "if you need me to sign in on anything, bring it to the foreground and let me know".) Stop the headless agent Chrome, relaunch it with `HEADED=1 agent-up.sh`, open the sign-in pages with `/json/new?<url>`, bring the first forward with `/json/activate/<id>`, and tell the user which tabs. Warn the user first, because a headed window takes focus. Afterwards minimise the window (CDP `Browser.setWindowBounds {windowState:'minimized'}`) or restart it headless. Save and restore logins around any restart with `MODE=save|load FILE=~/.local/share/cdp-tools/secrets/<name>.json DOM='<regex>' node ~/.local/share/cdp-tools/ckio.mjs` (values never printed).
 
+**`agent-restart.sh` does these steps without hurting the other agents** (19 Dec 2026):
+
+```sh
+cd ~/.local/share/cdp-tools
+./agent-restart.sh headed 'https://accounts.google.com/ServiceLogin?hl=en&continue=https%3A%2F%2Fgemini.google.com%2Fapp'   # the window comes forward: tell the user first
+./agent-restart.sh wait 'gemini\.google\.com/app'     # until the tab has reached the page that follows the sign-in (prints host and path only)
+./agent-restart.sh headless                            # back to normal
+```
+
+It waits for and holds all three `pwlock` slots while it restarts, so no other agent's run is cut off (their open tabs do close; tools open their own again). It carries the other sites' session cookies over, and closes Chrome with CDP `Browser.close` so the cookie store is written out. On 19 Dec Google asked the user for a passkey, then offered to save a selfie video (optional: "No thanks"), then went on to the page in `continue=`. The sign-in survived the restart to headless.
+
+## The Google sign-in is shared, and a fast batch can cost it
+
+The agent Chrome holds one Google sign-in. Booking and Agoda "Sign in with Google", Maps saved lists, AI Mode and the Gemini app all hang on it, for every agent, and only the user can restore it.
+
+⚠️ **19 Dec 2026.** One agent put questions to the Gemini app from three tabs that reloaded the app for each question (8 loads a minute, 17 questions in 134 s). After two minutes Google showed its "unusual traffic" page (HTTP 429) on gemini.google.com, and in the same minute it **signed the browser out of the account**. Search kept answering signed out, so nothing looked broken, and the `SID` cookies were still there but no longer honoured. The user had to sign in again in a headed window.
+
+- **Against a signed-in Google app, keep to one lane and a person's pace**, with no page reload per question. Tell the user before a batch and say what is at stake. This is the exception to "parallel by default".
+- **To check the sign-in, load `https://myaccount.google.com/`.** Signed in, it stays there; signed out, it lands on `www.google.com/account/about/`. Cookies being present proves nothing.
+- A captcha page on one Google app does not block the others: pass that page to the unblock script (`tpl/google-captcha-unblock.sh 'https://gemini.google.com/app?hl=en'`). Check the sign-in as well before you call the block gone.
+
+## Gemini web app: a question about a file, on the user's Google plan
+
+(User, 19 Dec 2026: "can we not use gemini app? (or just figure the web endpoint just like we've been using playwright for?)") The user's Google AI plan covers the Gemini app and no API, so a question a model must answer about a sound, picture, video or document can go through the app at no charge, a few at a time.
+
+```sh
+JOBS=jobs.json OUT=answers.jsonl node ~/.local/share/cdp-tools/pw.mjs tpl/gemini-app-ask.mjs     # jobs.json: [{id, q, file}, …]
+Q='Describe what you hear.' FILE=/path/clip.wav node ~/.local/share/cdp-tools/pw.mjs tpl/gemini-app-ask.mjs
+```
+
+- **One temporary chat per question** in one background tab: nothing is left in the account's history and no question hears of another. The app is loaded once; later questions click "New chat" in the page. Answered ids in `OUT` are skipped, so a stopped run is taken up by running it again.
+- **The pace is built in**, for every agent on the machine: one run at a time (`/tmp/gemini-app.lock`), about 45 s between questions (`PAUSE`, not under 30 s) and at most 40 in a rolling hour (`PERHOUR`). It idles most of the time, so it needs no `pwlock` slot. About 100 questions went through at that pace in three hours on 19 Dec (40 of them in the first 31 minutes), right after the sign-in was restored, with no block. When the hour's 40 are used up, the tool waits for the next slot if one frees within ten minutes and ends the run otherwise. The first refusal (a limit notice, the captcha page) ends the run and is never retried.
+- **Nothing is replayed.** The upload is plain (a resumable `POST` to `push.clients6.google.com/upload/`, then `BardFrontendService/ProcessFile`), but the answer comes over a WebChannel session (`geminiweb-pa.clients6.google.com/v1/processSession`) with a binary payload and a per-session attestation header, so the page sends it.
+- **A WAV goes into the picture-and-video file input.** The inputs' accept lists name no audio type; the app takes it all the same and files it as `audio/wav`. The model is shown the file's name, so name it neutrally.
+- **About one answer in twenty says no sound was attached** ("no playable audio stream", "only a still image"). The tool writes that down as an error, not as an answer, and the next run asks again. Two running end the run.
+- **How far its word goes** (model "Auto", tried on real ESC-50 recordings, six-way choice): 26 of 36 picks right. Dogs, footsteps, laughter, cocks, the sea and thunder 3 of 3, birds and rain 2 of 3; crickets, low insect buzzes, wind and pouring water 1 of 3 each. It hears nothing above 8 kHz when clips are sent at 16 kHz, so high crickets come across as hiss.
+- **One answer is not a verdict on a short, sharp sound.** Asked twice about the same clip of footsteps it said footsteps, then a knock on a wooden door, then cart wheels; a hammer was a hammer and a drum. Ask such a clip three to five times (copies under other names) and report the count. A clip that holds a few sparse events and then silence reads as knocks whatever it is. When two versions are compared, make sure nothing else differs: on 19 Dec five renders were judged against each other whose random draw of sounds differed.
+- **Measure its "looped / spliced / cut off" remarks before use.** Of seven checked, three held (a laugh repeated sample for sample, a hammer on an exact 2.9 s cycle, test claps at even spacing) and four did not (two "drop-outs / spliced": the background level did not move with the voices; "barks copy-pasted" and "laughs mechanically cycled": the bouts were 0.1 to 0.24 alike at their best fit, where the same samples give 1.00). "Cuts off at the end" was true each time, of the test clip and not of the sound: fade test clips out.
+- `MODE=Pro` picks that entry of the model picker; `TEMP=0` keeps the chats in the history.
+
 ## Parallel runs
 
 (User, 14 Dec 2026: "we should always do parallel search on everything when possible".) `~/.local/share/cdp-tools/par.sh N VAR 'JOBS' TOOL.mjs [URL]` splits any one-page-per-query pw.mjs tool into N background tabs, one process each, under pwlock, and merges the JSON. New scripts open one tab per query (`ctx.newPage()` + `Promise.all`). Rate-limited sites get fewer lanes: Alaska ≤ 2, LifeMiles 2, Google Maps sequential. When several agents share Chrome, wrap every `pw.mjs` run in `~/.local/share/cdp-tools/pwlock.sh` (3 slots, waits up to 900 s).
@@ -37,8 +77,8 @@ How the agent browser is set up on each machine, and how to run things in it. Th
 A launchd job that drives the browser can't trust its start time. The Mac is usually asleep at a fixed hour. launchd then fires the job in a dark wake that lasts about two seconds, macOS sleeps again, and the browser freezes mid-run. The award watch lost 4 of its 6 scheduled runs this way on 14–17 Dec 2026 (`TIMEOUT`, or "Execution context was destroyed" at the next wake), and nothing reported it. What works now (`~/.local/share/cdp-tools/award-watch/watch.py`, with tests):
 
 - launchd ticks every 30 minutes and the script decides whether a run is due (one per slot, 08:15 and 20:15).
-- A tick in a dark wake waits: `pmset -g systemstate` lists `Graphics` when the Mac is fully awake. The dark-wake reading is taken from the wake codes in `pmset -g log` (`[CDNP]` against `[CDNVA]`) and hasn't been seen live yet; the script logs the capabilities it read each time it waits.
-- The run holds `caffeinate -i -w <pid>`: on battery this Mac sleeps after one idle minute.
+- A tick in a dark wake waits: `pmset -g systemstate` lists `Graphics` when the Mac is fully awake. In a dark wake it lists only `CPU Network` (seen live on 17 Dec 2026, lid closed, on battery); the script logs what it read each time it waits.
+- The run holds `caffeinate -i -w <pid>`: on battery this Mac sleeps after one idle minute. It does not keep a lid-closed Mac awake: a sweep started under `caffeinate -i` with the lid shut ran only in two-second slices every 15 minutes (17 Dec 2026). Browser sweeps need the lid open.
 - A run counts only when it got data. Otherwise the slot stays due, the next try backs off (30 → 240 min), and 24 hours without data sends a notification.
 - To see what happened to a run, put `pmset -g log | grep -E ' (Sleep|Wake|DarkWake) '` next to the job's log times. `par.sh` leaves each lane's raw output in `/tmp/par.*/`.
 

@@ -1,4 +1,5 @@
-# LatAm alternatives map (v10: mid-January start, South America first, Chile rebuilt 14 Dec 2026, Guatemala dropped): the main route faded, the open alternatives and fallbacks in colour,
+# LatAm alternatives map (v12: mid-January start, South America first, Chile rebuilt 14 Dec 2026, Guatemala dropped; 18 Dec 2026: the short way out of
+# Bolivia by air from Santa Cruz is a dropped alternative, a grey pin): the main route faded, the open alternatives and fallbacks in colour,
 # and the stops dropped from earlier routes as small grey pins. Reuses the base (projection, land, stops, legs, CSS)
 # from latam_plan_map.py, so trip days follow trips/latam/schedule.json. Trip days only, never calendar dates. Usage:
 #   python3 tools/route-map/latam_alt_map.py /tmp/countries.geojson trips/latam/latam-alternatives-map.svg
@@ -36,7 +37,7 @@ _gp = lambda slug: os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 _guide_or_alt = lambda slug: slug if os.path.exists(_gp(slug)) else 'alternatives.md'
 # lettered pins: (letter, colour key, guide, map label, legend text, (lat, lon), panel, label dx/dy/anchor, pin nudge, opacity)
 PINS = [
- ('A','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, using the spare Arequipa days: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
+ ('A','optc','huacachina-paracas','Huacachina + Paracas', 'Option C, +3 days: Arequipa → Nazca → Huacachina → Paracas → Lima by bus instead of flying Arequipa → Lima', HUACA,'main',(-11,4,'end'),(-26,22),1),
  ('B','carib','bocas-del-toro','Bocas del Toro', 'The Caribbean crossing (an extra, ≈ +4 days): Boquete → Bocas del Toro → Sixaola → Puerto Viejo → La Fortuna, instead of Tracopa via San José', BOCAS,'ca',(11,4,'start'),(18,12),1),
  ('C','carib','alternatives.md','Puerto Viejo', 'The Caribbean crossing: Puerto Viejo de Talamanca, Costa Rica\'s Caribbean beach village (no guide yet)', PVIEJO,'ca',(-11,4,'end'),(0,0),1),
  # Chile, around Santiago (14 Dec 2026): cut or optional, so lettered alternatives here, never route stops
@@ -46,7 +47,7 @@ PINS = [
  ('G','chl','la-serena-elqui','La Serena + Elqui', 'La Serena + the Elqui Valley: swapped for the Lake District (Pucón, Puerto Varas); the coast and the Elqui Valley’s dark skies', (-29.9,-71.25),'chile',(11,4,'start'),(0,0),1),
  ('H','chl',_guide_or_alt('nevados-de-chillan'),'Nevados de Chillán', 'Nevados de Chillán: the volcano and hot-spring valley above Chillán, between Santiago and Pucón; not on the route' + ('' if os.path.exists(_gp('nevados-de-chillan')) else ' (no guide yet)'), (-36.9,-71.45),'chile',(11,4,'start'),(0,0),1),
  # Panama (14 Dec 2026): dropped, so a lettered alternative in the Central America inset
- ('I','chl','el-valle-de-anton','El Valle de Antón', 'El Valle de Antón: dropped, its main hikes closed after the Oct 2026 earthquake; its 2 nights went to Panama City', (8.6,-80.13),'ca',(-9,-9,'end'),(0,0),1),
+ ('I','chl','el-valle-de-anton','El Valle de Antón', 'El Valle de Antón: dropped, its main hikes closed after the Oct 2026 earthquake; Cerro Gaital is still open', (8.6,-80.13),'ca',(-9,-9,'end'),(0,0),1),
 ]
 # stops dropped from earlier routes: (guide, map label, legend label, (lat, lon) or None = list only, panel)
 DROPPED = [
@@ -57,6 +58,7 @@ DROPPED = [
  ('potrerillos','Las Vegas','Las Vegas / Potrerillos',(-33.03,-69.27),'chile'), ('cafayate','Cafayate','Cafayate',(-26.07,-65.98),'main'),
  ('quebrada-de-humahuaca','Quebrada','Quebrada de Humahuaca',(-23.58,-65.4),'main'),
  ('potosi','Potosí','Potosí (now a lunch stop on the bus)',(-19.59,-65.75),'main'),
+ ('santa-cruz','Santa Cruz','Santa Cruz: the short way out of Bolivia, ✈ Sucre → Santa Cruz → Panama City (dropped 18 Dec 2026)',(-17.78,-63.18),'main'),
  ('san-gerardo-de-rivas','Chirripó','San Gerardo de Rivas (Chirripó)',(9.47,-83.58),'ca'), ('san-gerardo-de-dota','Dota','San Gerardo de Dota',(9.55,-83.8),'ca'),
  ('san-blas','San Blas','San Blas (tour only)',(9.57,-78.83),'ca'), ('miraflor','Miraflor','Miraflor',(13.25,-86.25),'ca'), ('esteli','Estelí','Estelí',(13.09,-86.35),'ca'), ('somoto','Somoto','Somoto Canyon',(13.48,-86.58),'ca'),
  ('olmue-la-campana','Olmué','Olmué / La Campana',(-32.99,-71.19),'chile'),
@@ -157,7 +159,7 @@ o=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999
 for name,d in land_paths(P,(LON0,LON1,LAT0,LAT1)): o.append(f'<path class="land" d="{d}"><title>{name}</title></path>')
 PANEL[:] = [0, TOP, W, TOP+H_MAP]
 occupy(CX0-1, CY0-30, CX0+CW+1, CY0+CH+1); occupy(IX0-1, IY0-30, IX0+IW+1, IY0+IH+1)
-for name,la,lo in [('BRAZIL',-10,-52),('BOLIVIA',-17.5,-62.5),('PERU',-9,-74),('CHILE',-26.5,-73.8),('ARGENTINA',-37,-66),('PARAGUAY',-21.8,-59),('URUGUAY',-32.4,-55.6),('ECUADOR',-1.8,-79.6)]:
+for name,la,lo in [('BRAZIL',-10,-52),('BOLIVIA',-15.2,-61.2),('PERU',-9,-74),('CHILE',-26.5,-73.8),('ARGENTINA',-37,-66),('PARAGUAY',-21.8,-59),('URUGUAY',-32.4,-55.6),('ECUADOR',-1.8,-79.6)]:
     country(o, P, name, la, lo)
 draw_legs(o, P, L, op=0.22); draw_legs(o, P, CHL, op=0.22)   # the main route, faded
 for k,st_,items,op,gd in ALEGS:
@@ -165,7 +167,7 @@ for k,st_,items,op,gd in ALEGS:
 for s_ in S:
     if 2 <= s_[0] <= 12: faded_stop(o, P, s_)
     else: tiny(o, P, *s_[3:5], tip=f'{s_[0]}. {s_[1]}: {s_[2]}', op=0.5)
-wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa, on to Panama City; option C ends here')
+wp_label(o, P, *LIMA, 'Lima', -7, 4, 'end', 'Lima: ✈ from Arequipa and ✈ on to Panama City the same day; option C ends here')
 tiny(o, P, *PARACAS, tip='Paracas (Ballestas islands)')
 wp_label(o, P, *NAZCA, 'Nazca', 0, 14, 'middle', 'Nazca (the Lines by plane, with option C)')
 for p in PINS:
