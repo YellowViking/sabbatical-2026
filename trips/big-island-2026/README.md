@@ -150,7 +150,7 @@ If the eruption has started, the crater rim at night gives the lava glow and the
 | LP pick | Why not |
 |---|---|
 | Waipiʻo Valley floor, the Muliwai Trail | The road down has been closed to visitors since 2022. Only a paid shuttle tour goes down |
-| Mauna Kea summit | Above the visitor station it's 4WD only, and our rental contract forbids it. A paid summit tour is the way up; Lake Waiʻau, below the summit, can be hiked (the option on Day 7) |
+| Mauna Kea summit | Above the visitor station it's 4WD only, and our rental contract forbids it. A paid summit tour is the way up; Lake Waiʻau, below the summit, can be hiked (the option on Day 7). [Puʻu Poliʻahu](https://www.alltrails.com/explore/trail/hawaii/hawaii/pu-u-poli-ahu-trail) (1.1 km, 4.7★) starts at the observatories, so it needs the same 4WD |
 | Mauna Loa Observatory Road and the summit trail | No public access since the 2022 eruption cut the road (NOAA, Dec 2026) |
 | Kahuku Pit Crater Trail (7.7 km) | It starts above a rutted stretch of Kahuku Road where NPS recommends 4WD; ask the rangers on Day 9 |
 | Manukā State Wayside | Below our 4.5★ floor: 4.1 on Google Maps, and its nature trail 3.9★ on AllTrails |
