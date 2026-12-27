@@ -120,3 +120,22 @@ Sales and Atmos Members Day award deals are announced on the newsroom: `curl htt
 ## Rental cars (any airport; peak weeks)
 
 Kayak results page, one per search: `kayak.com/cars/<PU>[/<DO>]/YYYY-MM-DD-HHh/YYYY-MM-DD-HHh?sort=price_a`. Read the cards with `~/.local/share/cdp-tools/tpl/cars/kayak-cards.mjs` (`J='[[key,url],…]' HARD=400000`): price, rental company (logo alt `Car agency: X`), pick-up type, cancellation terms. `kayak-deal.mjs` opens a deal to show the broker's terms. **At peak times, price one-way splits between the island's airports:** Big Island at Christmas 2026 was $2,642 for one KOA car, but KOA → ITO + ITO → KOA (swapped on a Hilo day) came to $1,354 (Car Rental 8, a broker that names the company only after booking) or $2,129 (Hertz). Costco Travel's form works by script (`costco-search.mjs`; pick suggestions with ArrowDown+Enter, times like `01:00 PM`; its noon label differs); Discount Hawaii's hub API is `GET hub.discountusacarrental.com/api/search/?location=…&pickup_date_time=…` (`dh-search.mjs`); Turo: `POST turo.com/api/v2/search` (`turo.mjs`; `avgDailyPrice` is before fees). All three were dearer than Kayak that week
+
+## 4WD jeep rentals on Hawaiʻi Island (the Mauna Kea summit road)
+
+The big agencies' contracts ban unpaved roads, and the summit road needs 4WD with low range. Two companies in Kailua-Kona allow it, both on Hulikoa Drive by the airport; Hilo has none (Dec 2026).
+
+**Hawaii Lifted Jeep Rentals** runs its own WordPress booking plugin: `POST https://www.hawaiiliftedjeeprentals.com/wp-admin/admin-ajax.php` with `action` and the `nonce` from `var HLJR` in the booking page. curl gets 403 even with the nonce, so call it from a tab on the page: `tpl/cars/hawaii-lifted.mjs` (`SPECS='["2027-01-05,06:30,2027-01-05,21:30"]'` lists every class with price and stock; add `CLS=71 SETS='{"none":[],"liability":[81]}' COUPON=…` for checkout totals). The calls are read-only.
+
+- Actions: `hljr_get_dates_config` (locations, opening hours, class names), `hljr_validate_dates` (classes, prices, stock), `hljr_get_charges` (extras and cover), `hljr_calculate_price` (the total). Arrays go as `additional_charges[]`.
+- The season of the **pick-up date** sets the day rate: $600–800 a day from 22 Dec to 3 Jan, $210–350 from 4 Jan. Price the days on both sides of a holiday.
+- No minimum rental. A rental of up to 26 hours still counts as one day.
+- The total adds a $7.50-a-day rental tax, a 3% card fee, a 1.5% service fee, a $3.57 insurance check and 4.712% tax: $280 becomes $318.64. Cover is extra unless the renter proves a personal policy with comprehensive and collision (liability $37.99 a day, id 81; CDW $59.99, id 80).
+- The live campaign code is in the booking page as `window.hljrcCodes` (ALOHA15, 15% off, in Dec 2026). A booking made with a code can't be refunded. The charges call also returns codes that belong to named groups and people: don't use those.
+- Dated link (it fills the form; checked): `/book-jeep/?pick_up_location=2&return_location=2&pick_up_date=YYYY-MM-DD&return_date=YYYY-MM-DD&pick_up_time=HH:MM&return_time=HH:MM&coupon_code=…`. Location 2 is Kona, 5 is Līhuʻe.
+- Its contract allows "state or county-maintained" roads at the renter's risk, names the Mauna Kea summit as allowed, and gives no cover at Green Sand Beach or Makalawena.
+
+**Big Island Jeep Rental** sells through Checkfront: `https://bigislandjeeprental.checkfront.com/reserve/?start_date=YYYY-MM-DD&end_date=YYYY-MM-DD`. curl gets 403 on the inventory call, so read the page with `tpl/cars/checkfront-list.mjs` (`J='[[key,url],…]'`). **The list is not proof that a short rental can be booked:** it showed single days as available at $133.50–148.50, but "Book Now" answered "A minimum of 3 Days required". Shorter rentals are by text only. Clicking "Book Now" on a valid range holds the Jeep for 15 minutes, so don't click it to read a price. Drivers must be 25; a full refund runs to 48 hours before.
+
+**Turo:** `tpl/cars/turo.mjs` runs the search (`makes=Jeep` in the URL), and `tpl/cars/turo-listing.mjs` reads one listing's price and "Rules of the road". All 34 Jeeps in Kona (5 hosts) carried "No off-roading" and none named Mauna Kea, so a Turo Jeep needs the host's written permission. The detail API returns `description` and `guidelines` as null to a signed-out session.
+

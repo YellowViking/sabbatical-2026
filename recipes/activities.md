@@ -84,3 +84,11 @@ CONAF's passes (Torres del Paine, Huerquehue, the Saltos del Petrohué in Vicent
 `U='<park page URL>' MONTHS=2 HARD=80000 ./pwlock.sh node pw.mjs tpl/pasesparques-cal.mjs` → `[{m:'enero 2027', on:'2,3,…', off:'1'}, …]`. `on` = days that can be bought; `off` = closed days (Huerquehue shuts on Mondays) or days not on sale yet. About 10 s a park.
 
 - 22 Dec 2026: January 2027 was on sale for the Saltos del Petrohué (`/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600`), and not yet for Torres del Paine (`/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412`) or Huerquehue (`/es/pucon-256/parque-nacional-huerquehue-3470`). Each park opens on its own day, so read every park the plan needs.
+
+## Mauna Kea: summit-road status, forecast and rules (by curl)
+
+- **Road status and summit weather now:** `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` → `data.roadStatus` ("Open"), and under `data.cfht` the temperature, wind and `lastUpdated`. The road-conditions phone line is (808) 935-6268.
+- **Forecast:** `http://mkwc.ifa.hawaii.edu/forecast/mko/` is plain HTML: a 5-day table (cloud cover, fog and precipitation chance, temperature in °C, wind) and the summit's sunset and moon times. It is issued in the morning; holiday weeks have no afternoon update and skip the holidays themselves.
+- **Rules** are on two plain pages under `hilo.hawaii.edu/maunakea/visitor-information/`: `public-safety` and `important-things-to-know`. In Dec 2026: 4WD only above the visitor station (4.5 miles of steep gravel), at least 30 minutes at the station first, the summit closed from 30 minutes after sunset to 30 minutes before sunrise, nobody under 13, no scuba in the 24 hours before, phones off above the station, muddy cars turned away, half a tank of fuel. Lake Waiʻau is a 30-minute walk each way from Park 3.
+- Sunset on the summit is about 9 minutes later than USNO's time for the same coordinates, because USNO assumes a sea-level horizon.
+
