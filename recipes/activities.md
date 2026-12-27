@@ -30,6 +30,12 @@ The embed API answers plain `curl` (no tab, no cookies; checked 18 Dec 2026), an
 
 `curl 'https://developer.nps.gov/api/v1/alerts?parkCode=havo,puho&api_key=DEMO_KEY'` (the public demo key works for a few calls). `…/visitorcenters?parkCode=` gives each visitor centre's `operatingHours`, `…/parks?parkCode=` gives fees, and `…/thingstodo?parkCode=` gives each walk's trailhead, distance and parking notes (e.g. Keanakākoʻi is a 1.6 km walk on the closed road). The park pages' alert lists are rendered by JavaScript, so curl gets nothing from them
 
+## Hawaiʻi state trails and access roads: open or closed, notices, route files (Nā Ala Hele, by curl)
+
+`https://hawaiitrails.ehawaii.gov/trails/api/trail` lists the state's 132 trails and access roads (26 on Hawaiʻi island) with `idKey`, `name`, `island`, length and `closed`. `…/api/trail/<idKey>` adds the description, `announcements[]` (title, description, `closed`), `sections[]` (directions) and `kmlFiles[]`; a route file downloads from `…/api/fs/<fileName>` (a KMZ whose `<coordinates>` are lng,lat). Plain curl, no key. To find where a road reaches a given height, sample the KMZ points through `https://api.opentopodata.org/v1/ned10m?locations=lat,lng|…` (≤ 100 points a call, one call a second).
+
+**A neighbour's notice is not the road's status (26 Dec 2026).** NOAA's page says "no site access for the general public to the Mauna Loa Observatory", and the guide wrote the whole Observatory Road off as closed. The road is the state's (`idKey` 19): `closed: false`, paved to 8,895 ft and graded above. Ask the body that manages the road or trail itself, then read this month's AllTrails reviews (`tpl/alltrails-reviews.mjs`) for what people actually drove. Google Maps gives no driving route above the pavement there, which proves nothing either way.
+
 ## Tides (snorkel timing, low-tide walks)
 
 NOAA CO-OPS, curl: `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=trip_planner&begin_date=YYYYMMDD&end_date=YYYYMMDD&datum=MLLW&station=<id>&time_zone=lst_ldt&units=english&interval=hilo&format=json` → high/low times. Big Island: Kawaihae 1617433 (west), Hilo 1617760
