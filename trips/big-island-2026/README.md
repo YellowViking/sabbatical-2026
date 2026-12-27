@@ -255,13 +255,12 @@ Each of us pays half of every shared cost. Paid so far:
 | 2 mask & snorkel sets (Walmart, Reef Tourer, 11 Dec 2026) | YellowViking | $50.67 |
 | 2 manta snorkel vouchers (Groupon, My Kona Adventures, 12 Dec 2026) | YellowViking | $97.38 |
 | Groceries, Day 2 (Malama Market, Pāhoa: $24.82 + $123.28) | YellowViking | $148.10 |
-| Hilo, Day 4: Ola Brew ($52.83) + Kula Shave Ice ($12.96) | YellowViking | $65.79 |
-| Hilo, Day 4: Kuhio Grille | YellowViking | amount to come |
+| Hilo, Day 4: Ola Brew ($52.83) + Kula Shave Ice ($12.96) + Kuhio Grille ($43.20) | YellowViking | $108.99 |
 | Vegetables | Leo-ATP | $24.00 |
 | Gas | Leo-ATP | amount to come |
-| **Total** | YellowViking $1,680.32 · Leo-ATP $1,580.23 | **$3,260.55** ($1,630.28 each) |
+| **Total** | YellowViking $1,723.52 · Leo-ATP $1,580.23 | **$3,303.75** ($1,651.88 each) |
 
-**To square up: Leo-ATP pays YellowViking $50.05**, before the two amounts still to come (Kuhio Grille and the gas). Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
+**To square up: Leo-ATP pays YellowViking $71.65**, before the gas amount still to come. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
