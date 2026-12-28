@@ -37,7 +37,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 ## Ask the user first
 
 1. **Which coast stops did they skip on Day 5?** Only the Brewhaus and the Mauna Loa sunset are confirmed. A skipped nature stop (Onomea, ʻAkaka, Laupāhoehoe, Kalōpā, Waipiʻo) should be offered a new slot, and the Day 5 Maps notes marked done once he answers.
-2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $105.29).
+2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $129.94).
 3. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
 
 ## Still to do, without being asked
