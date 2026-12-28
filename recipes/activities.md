@@ -96,6 +96,13 @@ CONAF's passes (Torres del Paine, Huerquehue, the Saltos del Petrohué in Vicent
 
 - 22 Dec 2026: January 2027 was on sale for the Saltos del Petrohué (`/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600`), and not yet for Torres del Paine (`/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412`) or Huerquehue (`/es/pucon-256/parque-nacional-huerquehue-3470`). Each park opens on its own day, so read every park the plan needs.
 
+## Kīlauea: notices, how past episodes went, and the vents right now
+
+- **Newest notice, by curl:** `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` → `noticeHtml`, `sent_unixtime`, `noticeHighestAlertLevel`.
+- **Past notices:** `POST https://volcanoes.usgs.gov/hans-public/api/search/search`, JSON body `{obsAbbr:'hvo',noticeTypeCd:'VAN',volcCd:'hi3',startUnixtime,endUnixtime,searchText:null,preflightTotal:null,pageIndex:0}` → `noticeTotal`, `noticeData[]` (`sentUnixtime`, `noticeHtml`, `permLink`). `noticeTypeCd:'DU'` gives the daily updates. Each episode leaves a chain of VANs: "Precursory low-level eruptive activity … began" (alert ADVISORY → WATCH), "Episode N … began", height updates, "ended abruptly". Read them to measure the lag from the warm-up to the fountains, the peak height and the duration.
+- **Measured on 27 Dec 2026 (episodes 55–58):** fountains 1, 3 and 5.4 days after the warm-up notice; from ≈ 100 ft to 500–720 ft within about two hours; ≈ 6 hours long; three of four began between 10 pm and 4 am; the "began" notice was sent 19–27 minutes after the start.
+- **What the vents show now:** `VID=gXKuUyKt8mc OUT=/tmp/frame.png node pw.mjs tpl/yt-live-frame.mjs`, then look at the PNG. That is USGS's V3cam live stream, the one the park's page `nps.gov/havo/learn/photosmultimedia/webcams.htm` embeds. Don't trust the stream's thumbnail (`i.ytimg.com/vi/<id>/hqdefault_live.jpg`): for this stream it is a fixed cover picture of an old fountain. The USGS still frames (`volcanoes.usgs.gov/observatories/hvo/cams/<V1cam|K2cam|B1cam|KWcam|S1cam>/images/M.jpg`) can be black at night.
+
 ## Mauna Kea: summit-road status, forecast and rules (by curl)
 
 - **Road status and summit weather now:** `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` → `data.roadStatus` ("Open"), and under `data.cfht` the temperature, wind and `lastUpdated`. The road-conditions phone line is (808) 935-6268.
