@@ -1,6 +1,6 @@
 # Big Island trip: where things stand
 
-For an assistant picking this trip up in a new session or on another machine. Written on Day 5 (Sun 27 Dec 2026), 5:30 am Hawaiʻi time. The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
+For an assistant picking this trip up in a new session or on another machine. Written on Day 5 (Sun 27 Dec 2026), 5:30 am Hawaiʻi time; shared costs updated that evening (the Day 5 loop was driven: the Brewhaus bill is recorded). The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
 
 ## Where everything is
 
@@ -37,7 +37,7 @@ For an assistant picking this trip up in a new session or on another machine. Wr
 ## Ask the user first
 
 1. **Which sunset did they take on Day 5?** Puʻu Huluhulu, the end of Mauna Loa's road, or neither. Day 8's row says what to skip in each case; until he answers, leave Day 8 alone.
-2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $71.65).
+2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $102.33).
 3. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
 
 ## Still to do, without being asked

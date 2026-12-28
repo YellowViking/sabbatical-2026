@@ -257,11 +257,12 @@
 | 两张夜潜魔鬼鱼团购券（Groupon，My Kona Adventures，2026 年 12 月 12 日） | YellowViking | $97.38 |
 | 第 2 天买菜和食品（帕霍阿 Malama Market 超市：$24.82 + $123.28） | YellowViking | $148.10 |
 | 第 4 天在希洛：Ola Brew（$52.83）+ Kula Shave Ice 刨冰（$12.96）+ Kuhio Grille（$43.20） | YellowViking | $108.99 |
+| 第 5 天在 Waimea：Big Island Brewhaus | YellowViking | $61.36 |
 | 买蔬菜 | Leo-ATP | $24.00 |
 | 加油 | Leo-ATP | 金额待补 |
-| **合计** | YellowViking $1,723.52 · Leo-ATP $1,580.23 | **$3,303.75**（每人 $1,651.88） |
+| **合计** | YellowViking $1,784.88 · Leo-ATP $1,580.23 | **$3,365.11**（每人 $1,682.56） |
 
-**结清：Leo-ATP 付给 YellowViking $71.65**（加油的金额还没算进去）。岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
+**结清：Leo-ATP 付给 YellowViking $102.33**（加油的金额还没算进去）。岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
 
 ## 还没核实的
 - **节假日营业时间：** 市场、农场和小店的营业时间来自 Google 地图，节假日可能变。
