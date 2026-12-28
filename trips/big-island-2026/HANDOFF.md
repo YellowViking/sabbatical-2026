@@ -23,7 +23,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 | Day | Plan | Driving |
 |---|---|---|
-| 6 Mon | Easy day: Kaūmana Caves, Hilo's gallery, Paradise Cliffs, a brewery. Leave 9:40. No sea swim: High Surf Advisory on Hilo's shore until midnight | 1 h 50 |
+| 6 Mon | Easy day: Paradise Cliffs, Kaūmana Caves, Hilo's gallery, happy hour on Keawe Street in Hilo (3–5), Wailuku Brew Works on the way home. Leave 10:30. No sea swim: High Surf Advisory on Hilo's shore until midnight | 1 h 43 |
 | 7 Tue | Saddle Road forest trails, then Hilo's hula, reef museum and turtles (a swim only if the lifeguards' page no longer rates Hilo's beaches "Extreme"). Leave 7:40; fuel, pack and cook for Day 8 in the evening | 2 h 5 |
 | 8 Wed | Move to Kona over the Saddle Road: Puʻu Huluhulu, then the Mauna Kea summit. Leave 6:45, Manago ≈ 2:00. Mauna Loa was Day 5's sunset, so its sunrise is dropped | 3 h 34 |
 | 9 Thu | South coast from the Manago; Green Sand Beach only if South Point Road has reopened | 2 h 41, or 3 h 22 |
