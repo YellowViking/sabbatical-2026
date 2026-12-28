@@ -37,7 +37,7 @@ For an assistant picking this trip up in a new session or on another machine. Wr
 ## Ask the user first
 
 1. **Which sunset did they take on Day 5?** Puʻu Huluhulu, the end of Mauna Loa's road, or neither. Day 8's row says what to skip in each case; until he answers, leave Day 8 alone.
-2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $102.33).
+2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $105.29).
 3. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
 
 ## Still to do, without being asked
