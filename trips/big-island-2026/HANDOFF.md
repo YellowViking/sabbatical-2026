@@ -1,6 +1,6 @@
 # Big Island trip: where things stand
 
-For an assistant picking this trip up in a new session or on another machine. Written on Day 5 (Sun 27 Dec 2026), 5:30 am Hawaiʻi time; shared costs updated that evening (the Day 5 loop was driven: the Brewhaus bill is recorded). The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
+For an assistant picking this trip up in a new session or on another machine. Last updated on Day 5 (Sun 27 Dec 2026), 9 pm Hawaiʻi time. The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
 
 ## Where everything is
 
@@ -17,15 +17,15 @@ For an assistant picking this trip up in a new session or on another machine. Wr
 | 2 | The Puna coast |
 | 3 | The whole national park (go back only if lava shows) |
 | 4 | Hilo's falls and market, then sunset and stars at the Mauna Kea visitor station |
+| 5 | The Hāmākua coast, Big Island Brewhaus in Waimea, sunset from the end of Mauna Loa's road |
 
 ## The plan from here
 
 | Day | Plan | Driving |
 |---|---|---|
-| 5 Sun | Hāmākua coast on LP's old-highway drive, Big Island Brewhaus in Waimea, home over the Saddle Road with a sunset stop. Leave 8:00 | 4 h 43, or 5 h 33 with Mauna Loa's road |
 | 6 Mon | Easy day: Kaūmana Caves, Hilo's gallery, Paradise Cliffs, a brewery. Leave 9:40 | 1 h 50 |
 | 7 Tue | Saddle Road forest trails, then Hilo's hula, reef museum and turtles. Leave 7:40; fuel, pack and cook for Day 8 in the evening | 2 h 5 |
-| 8 Wed | Move to Kona over both volcanoes: Mauna Loa sunrise, Puʻu Huluhulu, the Mauna Kea summit. Leave 5:00, Manago ≈ 2:00 | 4 h 26 |
+| 8 Wed | Move to Kona over the Saddle Road: Puʻu Huluhulu, then the Mauna Kea summit. Leave 6:45, Manago ≈ 2:00. Mauna Loa was Day 5's sunset, so its sunrise is dropped | 3 h 34 |
 | 9 Thu | South coast from the Manago; Green Sand Beach only if South Point Road has reopened | 2 h 41, or 3 h 22 |
 | 10 Fri | Captain Cook Monument hike | 45 min |
 | 11 Sat | The Kohala loop. Leave 6:45 | 4 h 40 |
@@ -36,7 +36,7 @@ For an assistant picking this trip up in a new session or on another machine. Wr
 
 ## Ask the user first
 
-1. **Which sunset did they take on Day 5?** Puʻu Huluhulu, the end of Mauna Loa's road, or neither. Day 8's row says what to skip in each case; until he answers, leave Day 8 alone.
+1. **Which coast stops did they skip on Day 5?** Only the Brewhaus and the Mauna Loa sunset are confirmed. A skipped nature stop (Onomea, ʻAkaka, Laupāhoehoe, Kalōpā, Waipiʻo) should be offered a new slot, and the Day 5 Maps notes marked done once he answers.
 2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $105.29).
 3. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
 
@@ -53,7 +53,7 @@ All of these answer a plain `curl`, with no sign-in.
 | What | When | Where |
 |---|---|---|
 | Kīlauea's next eruption (episode 59, expected 27 Dec to 2 Jan) | When he asks, and each morning in that window | `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` (`noticeHtml`). The guide's Kīlauea table says what each day changes |
-| Mauna Kea summit road and summit weather | Day 7 evening and Day 8 before 5:00 | `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` (`data.roadStatus`); forecast at `http://mkwc.ifa.hawaii.edu/forecast/mko/` |
+| Mauna Kea summit road and summit weather | Day 7 evening and Day 8 before 6:45 | `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` (`data.roadStatus`); forecast at `http://mkwc.ifa.hawaii.edu/forecast/mko/` |
 | Hourly forecast for any stop | Before changing a day | `https://api.weather.gov/points/<lat>,<lng>`, then its `forecastGridData` (cloud, temperature, wind, rain by the hour) |
 | South Point Road (closed since 16 Nov) | Day 8 evening | The source linked in Day 9's row |
 | Is the sun hidden by the mountain at a viewpoint? | Before naming a sunrise or sunset spot | `https://api.open-meteo.com/v1/elevation` along the sun's azimuth. From the end of Mauna Loa's road the slope hides the sun 22 min before sunset |
