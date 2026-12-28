@@ -40,6 +40,17 @@ The embed API answers plain `curl` (no tab, no cookies; checked 18 Dec 2026), an
 
 NOAA CO-OPS, curl: `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=trip_planner&begin_date=YYYYMMDD&end_date=YYYYMMDD&datum=MLLW&station=<id>&time_zone=lst_ldt&units=english&interval=hilo&format=json` → high/low times. Big Island: Kawaihae 1617433 (west), Hilo 1617760
 
+## Hawaiʻi sea state: surf forecast, waves at one spot, lifeguard ratings (swim and snorkel days)
+
+Four sources, read together before any swim or snorkel day. Tool: `python3 tpl/hi-sea-state.py --from YYYY-MM-DD --days 3 Keaukaha=19.745,-155.010 TwoStep=19.424,-155.920` prints the first three in one go (≈ 5 s); `node pw.mjs tpl/hi-beach-hazard.mjs` reads the fourth.
+
+- **NWS surf forecast (SRF), by curl:** `https://api.weather.gov/products/types/SRF/locations/HFO` → `@graph[0].@id` → `productText`. One section per zone ("Big Island Windward and Southeast", "Big Island Leeward", …): surf height per shore direction for tonight and tomorrow only, the day's weather, Hilo or Kona tides, sunrise and sunset. Issued about 3:40 am and 3:40 pm HST. Later days are in the forecasters' text: `…/products/types/AFD/locations/HFO`, the `.MARINE...` paragraph. Advisories: `https://api.weather.gov/alerts/active?area=HI`, filter `event` on surf.
+- **Waves at one spot by the hour, a week ahead (PacIOOS SWAN model, ERDDAP, by curl):** `https://pae-paha.pacioos.hawaii.edu/erddap/griddap/swan_bigi.json?shgt[(<UTC time>):1:(<UTC time>)][(0.0)][(<lat>)][(<lng + 360>)]` → significant wave height in metres; `mdir` is the direction the waves come from, `mper` the period. Hawaiʻi Island grid 500 m (18.85–20.35 N, 203.8–205.3 E); other islands `swan_oahu`, `swan_maui`, `swan_kauai`. A land cell returns null: move the point 0.005° offshore. The grid does not resolve breakwaters or reef lagoons, so read it as the water outside. A lat/lng range in the brackets returns the whole patch at once. The NWS grid's `waveHeight` only has values in sea cells and is far coarser.
+- **Tides:** the section above (Hilo 1617760).
+- **Lifeguards' hazard ratings (safebeachday.com/county/big-island, also reached as hawaiibeachsafety.com):** drawn by script from a GraphQL service (`api-yourwatchtower.graphcdn.app`, operations `GetAgencyConfigs`, `GetWeatherData`, `GetNwsAlerts`), so curl only gets "Checking conditions…". One page load lists every beach with Caution / High Hazard / Extreme / Closed. The ratings follow the NWS advisory and run conservative (the whole Kona side read "High Hazard" at 2–4 ft on 27 Dec 2026), so use them as a stop sign, not as a go-ahead.
+
+Reading of 27 Dec 2026, for scale: a north-north-west swell gave 9.4 ft at 10 s off Hilo's Keaukaha beaches and "Extreme" at Richardson, Carlsmith and Onekahakaha, while Kealakekua Bay stayed at 0.5 ft and Two Step at 2 ft all week. Winter swells hit the north and east shores; the south Kona coast is shadowed.
+
 ## Weather normals
 
 Open-Meteo `archive-api.open-meteo.com/v1/archive` (rate-limits — pause between cities)
