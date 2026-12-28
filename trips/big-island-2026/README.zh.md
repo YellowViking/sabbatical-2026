@@ -51,7 +51,7 @@
 - **有多大：** 最近四次都是从 30 米左右起步，两小时左右升到 150–220 米，持续约 6 小时，然后突然停止。其中三次是在晚上 10 点到凌晨 4 点之间开始的。
 - **出发信号是 USGS 的邮件 "Episode 59 … began"**：这四次都是开始后 19–27 分钟发出的。收到后半小时内出发：从青旅过去还能看约 4 小时，从 Manago 过去约 3 小时。所以每天晚上留一个人不喝酒、能开车，下面列的东西提前装好包。
 - **前奏阶段小得多，** 只有住在这一侧的晚上才值得去：天黑后喷口发红光、喷溅，越接近喷泉，溢流越长、越频繁。先看[直播](https://www.youtube.com/@usgs/streams)，熔岩在流再去。
-- **早饭时、下午三四点和睡前各查一次：** [每日通报](https://www.usgs.gov/volcanoes/kilauea/volcano-updates)、[摄像头](https://www.usgs.gov/volcanoes/kilauea/summit-webcams)和[直播](https://www.youtube.com/@usgs/streams)。YellowViking 已经注册了免费的[邮件提醒](https://volcanoes.usgs.gov/vns2/)。
+- **早饭时、下午三四点和睡前各查一次：** [每日通报](https://www.usgs.gov/volcanoes/kilauea/volcano-updates)、[摄像头](https://www.usgs.gov/volcanoes/kilauea/summit-webcams)和[直播](https://www.youtube.com/@usgs/streams)；公园的[摄像头页面](https://www.nps.gov/havo/learn/photosmultimedia/webcams.htm)一页就能看到喷口的直播。封面图是以前喷泉的旧画面，要点播放才是现在的样子。YellowViking 已经注册了免费的[邮件提醒](https://volcanoes.usgs.gov/vns2/)。
 
 **喷泉开始后，当天这样改**（到 [Uēkahuna](https://www.google.com/maps?ftid=0x7953db4e4c7fd863:0xa41bb3b58111cce4) 观景点的车程，Google）：
 
