@@ -23,8 +23,8 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 | Day | Plan | Driving |
 |---|---|---|
-| 6 Mon | Easy day: Kaūmana Caves, Hilo's gallery, Paradise Cliffs, a brewery. Leave 9:40 | 1 h 50 |
-| 7 Tue | Saddle Road forest trails, then Hilo's hula, reef museum and turtles. Leave 7:40; fuel, pack and cook for Day 8 in the evening | 2 h 5 |
+| 6 Mon | Easy day: Kaūmana Caves, Hilo's gallery, Paradise Cliffs, a brewery. Leave 9:40. No sea swim: High Surf Advisory on Hilo's shore until midnight | 1 h 50 |
+| 7 Tue | Saddle Road forest trails, then Hilo's hula, reef museum and turtles (a swim only if the lifeguards' page no longer rates Hilo's beaches "Extreme"). Leave 7:40; fuel, pack and cook for Day 8 in the evening | 2 h 5 |
 | 8 Wed | Move to Kona over the Saddle Road: Puʻu Huluhulu, then the Mauna Kea summit. Leave 6:45, Manago ≈ 2:00. Mauna Loa was Day 5's sunset, so its sunrise is dropped | 3 h 34 |
 | 9 Thu | South coast from the Manago; Green Sand Beach only if South Point Road has reopened | 2 h 41, or 3 h 22 |
 | 10 Fri | Captain Cook Monument hike | 45 min |
@@ -54,6 +54,7 @@ All of these answer a plain `curl`, with no sign-in.
 | Kīlauea's next eruption (episode 59, expected 27 Dec to 2 Jan) | When he asks, and each morning in that window | `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` (`noticeHtml`). The guide's Kīlauea table says what each day changes |
 | Mauna Kea summit road and summit weather | Day 7 evening and Day 8 before 6:45 | `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` (`data.roadStatus`); forecast at `http://mkwc.ifa.hawaii.edu/forecast/mko/` |
 | Hourly forecast for any stop | Before changing a day | `https://api.weather.gov/points/<lat>,<lng>`, then its `forecastGridData` (cloud, temperature, wind, rain by the hour) |
+| Sea state, before any swim or snorkel | The evening before and the morning of a water day (Days 7, 10, 12, 13) | Surf heights and advisories: `https://api.weather.gov/products/types/SRF/locations/HFO` (the newest product's `productText`). Waves at one spot by the hour, in metres: `https://pae-paha.pacioos.hawaii.edu/erddap/griddap/swan_bigi.json?shgt[(<time>)][(0.0)][(<lat>)][(<lng + 360>)]`. Tides: NOAA station 1617760 (Hilo). Lifeguards' ratings: `https://www.safebeachday.com/county/big-island/` (drawn by script, so it needs a browser). Read on Day 5: Hilo's shore ≈ 9 ft on Day 6, ≈ 7 ft on Day 7 and 6 to 7.6 ft through Day 11; the Kona side 0.5 to 2 ft all week |
 | South Point Road (closed since 16 Nov) | Day 8 evening | The source linked in Day 9's row |
 | Is the sun hidden by the mountain at a viewpoint? | Before naming a sunrise or sunset spot | `https://api.open-meteo.com/v1/elevation` along the sun's azimuth. From the end of Mauna Loa's road the slope hides the sun 22 min before sunset |
 
