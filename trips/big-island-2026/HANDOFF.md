@@ -17,7 +17,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 | 2 | The Puna coast |
 | 3 | The whole national park (go back only if lava shows) |
 | 4 | Hilo's falls and market, then sunset and stars at the Mauna Kea visitor station |
-| 5 | The Hāmākua coast, Big Island Brewhaus in Waimea, sunset from the end of Mauna Loa's road |
+| 5 | The whole Hāmākua coast plan (nothing skipped), Big Island Brewhaus in Waimea, sunset from the end of Mauna Loa's road |
 
 ## The plan from here
 
@@ -36,14 +36,13 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 ## Ask the user first
 
-1. **Which coast stops did they skip on Day 5?** Only the Brewhaus and the Mauna Loa sunset are confirmed. A skipped nature stop (Onomea, ʻAkaka, Laupāhoehoe, Kalōpā, Waipiʻo) should be offered a new slot, and the Day 5 Maps notes marked done once he answers.
-2. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $129.94).
-3. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
+1. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $129.94).
+2. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
 
 ## Still to do, without being asked
 
 - **Lonely Planet's driving tours.** Only "Papaikou to Waipiʻo Valley" (Day 5) has been checked waypoint by waypoint and pinned to LP's roads. Do the same before their days for "South Point" and "Kaʻalaiki Road" (Day 9), "All Kohala Loop" and "A Magical Mountain Road Trip" (Day 11), and the walking tours of Kailua town and Hōlualoa.
-- **Google Maps tags for Days 10, 11, 13 and 15** have not been compared with the guide. Days 4 to 9, 12's manta snorkel and 14 match.
+- **Google Maps tags for Days 10, 11, 13 and 15** have not been compared with the guide. Days 4 to 9, 12's manta snorkel and 14 match; Day 5's pins are marked done.
 - **Picks that rate below 4.5★ and are still in the plan** (swaps offered, no answer yet): Kaʻū Coffee Mill 4.4, Umekes 4.4, Hilo Bay Cafe 4.4, Mauna Loa macadamia centre 4.2, Hong Kong Chop Suey 4.3, Junjira Thai 4.3.
 
 ## Check on the day
