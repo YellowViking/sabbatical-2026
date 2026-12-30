@@ -1,6 +1,6 @@
 # Big Island trip: where things stand
 
-For an assistant picking this trip up in a new session or on another machine. Last updated on Day 5 (Sun 27 Dec 2026), 9 pm Hawaiʻi time. The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
+For an assistant picking this trip up in a new session or on another machine. Last updated on Day 7 (Tue 29 Dec 2026), 6:30 pm Hawaiʻi time. The two guides are the source of truth; this file only says what is done, what is open and how to carry on. Update it whenever the plan changes.
 
 ## Where everything is
 
@@ -15,33 +15,33 @@ For an assistant picking this trip up in a new session or on another machine. La
 | Day | What |
 |---|---|
 | 2 | The Puna coast |
-| 3 | The whole national park (go back only if lava shows) |
+| 3 | The whole national park. Episode 59's lava fountains ran on Day 6 from 6:15 to 8:15 am and the eruption is paused, so there is no going back |
 | 4 | Hilo's falls and market, then sunset and stars at the Mauna Kea visitor station |
 | 5 | The whole Hāmākua coast plan (nothing skipped), Big Island Brewhaus in Waimea, sunset from the end of Mauna Loa's road |
+| 6 | Planned: the easy day and happy hour on Keawe Street in Hilo. He has not said what was done |
+| 7 | Sunrise from the end of Mauna Loa's road, then "everything on saddle rd" (his words). Taken to mean the two forest trails, Puʻu Huluhulu and the Mauna Kea summit; he has not confirmed the summit by name. Hilo's reef museum and turtle swim were not done and moved to Day 8 |
 
 ## The plan from here
 
 | Day | Plan | Driving |
 |---|---|---|
-| 6 Mon | Easy day: Paradise Cliffs, Kaūmana Caves, Hilo's gallery, happy hour on Keawe Street in Hilo (3:00 Jackie Rey's for food, 4:00 the Booch Bar / Honoliʻi Brewing for beer; both end at 5; Hale Kanikapila is the optional third, until 6), Wailuku Brew Works on the way home. Leave 10:30. No sea swim: High Surf Advisory on Hilo's shore until midnight | 1 h 43 |
-| 7 Tue | Saddle Road forest trails, then Hilo's hula, reef museum and turtles (a swim only if the lifeguards' page no longer rates Hilo's beaches "Extreme"). Leave 7:40; fuel, pack and cook for Day 8 in the evening | 2 h 5 |
-| 8 Wed | Move to Kona over the Saddle Road: Puʻu Huluhulu, then the Mauna Kea summit. Leave 6:45, Manago ≈ 2:00. Mauna Loa was Day 5's sunset, so its sunrise is dropped | 3 h 34 |
-| 9 Thu | South coast from the Manago; Green Sand Beach only if South Point Road has reopened | 2 h 41, or 3 h 22 |
+| 8 Wed | Move to Kona along the south coast (Hwy 11): turtle snorkel at Carlsmith and the Mokupāpapa reef museum in Hilo, Akatsuka orchids, picnic at Punaluʻu, Honuʻapo Bay, Paradise Meadows bee farm. Leave 8:00, Manago ≈ 3:50. Without Hilo: leave 10:00, 2 h 44 | 3 h 34 |
+| 9 Thu | Back to Kaʻū from the Manago: the walk to Green Sand Beach, the South Point cliffs, the Kahuku Unit. Leave 7:00, home ≈ 2:30. South Point Road is open again | 2 h 32 |
 | 10 Fri | Captain Cook Monument hike | 45 min |
 | 11 Sat | The Kohala loop. Leave 6:45 | 4 h 40 |
 | 12 Sun | Snorkelling, sunset, manta rays at night | 1 h 30 |
 | 13 Mon | The North Kona coast | 2 h 35 |
-| 14 Tue | Puʻu Waʻawaʻa cone, coffee farms. Fallback: the Mauna Kea summit at sunset, if Day 8 could not go up | 1 h 35 |
+| 14 Tue | Puʻu Waʻawaʻa cone, coffee farms | 1 h 35 |
 | 15 Wed | Kona market, flight home | |
 
 ## Ask the user first
 
 1. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $129.94).
-2. **The car model.** Does it have a low range ("4L")? It matters for the gravel descent from the Mauna Kea summit.
+2. **Was the Mauna Kea summit really done on Day 7?** If not, put it back: the old plan is in this branch's history (commit `201a748`, Day 8 and Day 14's fallback).
 
 ## Still to do, without being asked
 
-- **Lonely Planet's driving tours.** Only "Papaikou to Waipiʻo Valley" (Day 5) has been checked waypoint by waypoint and pinned to LP's roads. Do the same before their days for "South Point" and "Kaʻalaiki Road" (Day 9), "All Kohala Loop" and "A Magical Mountain Road Trip" (Day 11), and the walking tours of Kailua town and Hōlualoa.
+- **Lonely Planet's driving tours.** Checked waypoint by waypoint: "Papaikou to Waipiʻo Valley" (Day 5), and on Day 7 "South Point" (the bee farm is on Day 8, Green Sand Beach and South Point on Day 9; its farm stand and the Paliʻokūlani Overlook have no Google Maps listing, so they are not tagged) and "Kaʻalaiki Road" (left out, see the guide's table). Still to do before their days: "All Kohala Loop" and "A Magical Mountain Road Trip" (Day 11), and the walking tours of Kailua town and Hōlualoa.
 - **Google Maps tags for Days 10, 11, 13 and 15** have not been compared with the guide. Days 4 to 9, 12's manta snorkel and 14 match; Day 5's pins are marked done.
 - **Picks that rate below 4.5★ and are still in the plan** (swaps offered, no answer yet): Kaʻū Coffee Mill 4.4, Umekes 4.4, Hilo Bay Cafe 4.4, Mauna Loa macadamia centre 4.2, Hong Kong Chop Suey 4.3, Junjira Thai 4.3.
 
@@ -51,11 +51,10 @@ All of these answer a plain `curl`, with no sign-in.
 
 | What | When | Where |
 |---|---|---|
-| Kīlauea, episode 59: the warm-up (short lava overflows, alert WATCH) began on 27 Dec at 8:14 pm; USGS expects the lava fountains between 28 Dec and 2 Jan. In episodes 56 to 58 they came 3, 1 and 5 days after the warm-up began, rose to 500–720 ft and lasted about 6 hours | When he asks, each morning and each evening until the fountains have come | `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` (`noticeHtml`). Past notices: `POST https://volcanoes.usgs.gov/hans-public/api/search/search` with `{obsAbbr:'hvo',noticeTypeCd:'VAN',volcCd:'hi3',startUnixtime,endUnixtime,searchText:null,preflightTotal:null,pageIndex:0}` → `noticeData`. The guide's Kīlauea section says what each day changes: the go signal is the notice "Episode 59 … began" |
-| Mauna Kea summit road and summit weather | Day 7 evening and Day 8 before 6:45 | `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` (`data.roadStatus`); forecast at `http://mkwc.ifa.hawaii.edu/forecast/mko/` |
+| Kīlauea: episode 59's fountains ran on 28 Dec from 6:15 to 8:15 am (the "began" notice went out at 6:49). The eruption is paused, alert ADVISORY. USGS expects the next episode "in the coming weeks"; the last four pauses lasted 15 to 20 days, so about 12–17 Jan, after the flight home. The plan no longer waits for lava | Once a day, and at once when he forwards an alert email. If a warm-up notice comes, read it every morning before 7: on 28 Dec nobody read the notice until the fountains were over | `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` (`noticeHtml`). Past notices: `POST https://volcanoes.usgs.gov/hans-public/api/search/search` with `{obsAbbr:'hvo',noticeTypeCd:'VAN',volcCd:'hi3',startUnixtime,endUnixtime,searchText:null,preflightTotal:null,pageIndex:0}` → `noticeData`. The go signal would be the notice "Episode 60 … began" |
 | Hourly forecast for any stop | Before changing a day | `https://api.weather.gov/points/<lat>,<lng>`, then its `forecastGridData` (cloud, temperature, wind, rain by the hour) |
-| Sea state, before any swim or snorkel | The evening before and the morning of a water day (Days 7, 10, 12, 13) | Surf heights and advisories: `https://api.weather.gov/products/types/SRF/locations/HFO` (the newest product's `productText`). Waves at one spot by the hour, in metres: `https://pae-paha.pacioos.hawaii.edu/erddap/griddap/swan_bigi.json?shgt[(<time>)][(0.0)][(<lat>)][(<lng + 360>)]`. Tides: NOAA station 1617760 (Hilo). Lifeguards' ratings: `https://www.safebeachday.com/county/big-island/` (drawn by script, so it needs a browser). Read on Day 5: Hilo's shore ≈ 9 ft on Day 6, ≈ 7 ft on Day 7 and 6 to 7.6 ft through Day 11; the Kona side 0.5 to 2 ft all week |
-| South Point Road (closed since 16 Nov) | Day 8 evening | The source linked in Day 9's row |
+| Sea state, before any swim or snorkel | The evening before and the morning of a water day (Days 8, 10, 12, 13) | Surf heights and advisories: `https://api.weather.gov/products/types/SRF/locations/HFO` (the newest product's `productText`). Waves at one spot by the hour, in metres: `https://pae-paha.pacioos.hawaii.edu/erddap/griddap/swan_bigi.json?shgt[(<time>)][(0.0)][(<lat>)][(<lng + 360>)]`. Tides: NOAA station 1617760 (Hilo). Lifeguards' ratings: `https://www.safebeachday.com/county/big-island/` (drawn by script, so it needs a browser). Read on Day 7: Hilo's east shore 3–5 ft on Day 8 with no advisory, the lifeguards' page still "High Hazard" (down from "Extreme"); the Kona side 1.7 to 2.1 ft |
+| South Point Road: closed on 16 Nov, open again (the Green Sand Beach trail has dated AllTrails reviews through 26 Dec) | Day 8 evening, only if in doubt | The newest reviews on the trail's AllTrails page (needs a browser) |
 | Is the sun hidden by the mountain at a viewpoint? | Before naming a sunrise or sunset spot | `https://api.open-meteo.com/v1/elevation` along the sun's azimuth. From the end of Mauna Loa's road the slope hides the sun 22 min before sunset |
 
 ## How he wants days planned
