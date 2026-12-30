@@ -33,3 +33,14 @@ Prefer the restaurant's own published file: Next.js sites keep the menu in `/_ne
 ## Multitap tap lists, beers + prices (Poland)
 
 **`curl https://<pub>.ontap.pl/`** works without a browser (the age gate is client-side). City index `ontap.pl/<city>` gives tap counts. Each beer row reads `0.15l: Xzł · 0.3l: Yzł · 0.5l: Zzł`
+
+## Happy hours and craft houses in a region (index, price, cross-check)
+
+The user wants beer deals with a dated price from the place's own page and a review that agrees (Big Island, 29 Dec 2026). Four steps:
+
+1. **Index twice, because each misses places.** The Maps area sweep (`tpl/maps-area-list.mjs`, queries `brewery`, `distillery`, `taproom`, `bar`, `happy hour`, `winery`) finds producers and bars, but not a deli or restaurant whose draw is a beer deal: it missed Poi Dog Deli ($3 craft beers, the best deal in Kailua-Kona). One Google AI Mode prompt (`tpl/ai-mode.mjs`, `LINKS=1`) that asks for "every happy hour with days, hours, the beer price and the source" fills that gap and names local aggregators. In Hawaiʻi, `https://alohacalendar.com/happy-hours/<island>` is a plain `curl` and lists ≈ 30 per island with hours. Both are leads only: AI Mode listed a bar that had since been renamed and rated 4.1.
+2. **Status and hours by feature id:** `F_FILE=<[[key,"0x…:0x…"]]> ./pwlock.sh node pw.mjs tpl/maps-place-panel.mjs` (≈ 3 s a place) gives rating, "Permanently closed", category, address, the week's hours with holiday notes, and the website. It is how a guidebook's brewery was found closed for good.
+3. **Price on the own site.** `curl` first; Wix and Squarespace sites answer 403, so read those in the agent browser. Look in three places: the page text, the menu PDFs (fetch in the page, `pypdf`, or `sips` a page to PNG and read it), and **graphics**. Kona Brewing shows "Happy hour weekdays 3–5, $2 off pints" only as an inline SVG whose `<title>` says "happy hour $2 off pints" with no days or hours: remove the fixed overlays (age gate, cookie banner) with `page.evaluate`, screenshot the block, and read the picture. A search of the page text for "happy hour" had found nothing, and the place was nearly written up as having none.
+4. **Cross-check:** `FID=… KW='happy.hour|\$\d' tpl/maps-reviews-read.mjs` (≈ 20 s a place). Keep a deal when a review from the past year agrees. No posted price, or only a third-party page: leave it out and say so.
+
+Then tag them (bars, taprooms and producers to Craft beer 🍺, sit-down restaurants to Restaurants), with days, hours, prices and the source in the note.
