@@ -13,7 +13,9 @@ With --base REF it also compares against `git show REF:<file>`, so that cutting 
   * links dropped (booking and operator links are listed; Maps links are counted, and places whose only link went are named);
   * links, prices and clock times that are in the new text but not in the old one (a rewrite must not invent any);
   * images dropped, day-table rows lost, and headings other files link to that no longer exist.
-Exit code 1 when a file has an error (an invented link/number, a lost day row, a lost linked heading), else 0.
+It also reports day pages that are out of date: a guide that has a days/ folder made by tools/split_days.py must be
+split again after every edit.
+Exit code 1 when a file has an error (an invented link/number, a lost day row, a lost linked heading, stale day pages), else 0.
 """
 import argparse, glob, os, re, subprocess, sys, unicodedata
 from urllib.parse import unquote
@@ -144,4 +146,9 @@ if __name__ == '__main__':
     ap.add_argument('--cell', type=int, default=320, help='visible characters a table cell (or one <br> line of it) may hold')
     a = ap.parse_args()
     bad = [f for f in a.files if lint(os.path.abspath(f), a.base, a.cell)]
+    try:
+        import split_days                      # tools/split_days.py: one page per day, generated from the guide
+        for msg in sorted({m for m in (split_days.stale(f) for f in a.files) if m}): print(msg); bad.append(msg)
+    except ImportError:
+        pass
     sys.exit(1 if bad else 0)
