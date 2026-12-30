@@ -36,7 +36,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 ## Ask the user first
 
-1. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $116.94).
+1. **Leo's gas amount.** Its row in "Who paid what" says "amount to come". Fill it in both guides and redo the total, the half and the square-up line (now: Leo-ATP owes YellowViking $217.52).
 2. **Was the Mauna Kea summit really done on Day 7?** If not, put it back: the old plan is in this branch's history (commit `201a748`, Day 8 and Day 14's fallback).
 
 ## Still to do, without being asked
