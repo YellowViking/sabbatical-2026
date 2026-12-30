@@ -19,13 +19,13 @@ For an assistant picking this trip up in a new session or on another machine. La
 | 4 | Hilo's falls and market, then sunset and stars at the Mauna Kea visitor station |
 | 5 | The whole Hāmākua coast plan (nothing skipped), Big Island Brewhaus in Waimea, sunset from the end of Mauna Loa's road |
 | 6 | Planned: the easy day and happy hour on Keawe Street in Hilo. He has not said what was done |
-| 7 | Sunrise from the end of Mauna Loa's road, then "everything on saddle rd" (his words). Taken to mean the two forest trails, Puʻu Huluhulu and the Mauna Kea summit; he has not confirmed the summit by name. Hilo's reef museum and turtle swim were not done and moved to Day 8 |
+| 7 | Sunrise from the end of Mauna Loa's road, then "everything on saddle rd" (his words). Taken to mean the two forest trails, Puʻu Huluhulu and the Mauna Kea summit; he has not confirmed the summit by name. Hilo's reef museum and turtle swim were not done; they are an optional early start on Day 8 |
 
 ## The plan from here
 
 | Day | Plan | Driving |
 |---|---|---|
-| 8 Wed | Move to Kona along the south coast (Hwy 11): turtle snorkel at Carlsmith and the Mokupāpapa reef museum in Hilo, Akatsuka orchids, picnic at Punaluʻu, Honuʻapo Bay, Paradise Meadows bee farm. Leave 8:00, Manago ≈ 3:50. Without Hilo: leave 10:00, 2 h 44 | 3 h 34 |
+| 8 Wed | Move to Kona along the south coast, straight down Hwy 11 with no detour back to Hilo (he asked "why go to hilo agian if we go south?"): Akatsuka orchids, picnic at Punaluʻu, Honuʻapo Bay, Paradise Meadows bee farm. Leave 10:00, Manago ≈ 3:05. Optional early start through Hilo (leave 8:00: Carlsmith turtle snorkel, Mokupāpapa reef museum; Manago ≈ 3:50, 3 h 34) | 2 h 44 |
 | 9 Thu | Back to Kaʻū from the Manago: the walk to Green Sand Beach, the South Point cliffs, the Kahuku Unit. Leave 7:00, home ≈ 2:30. South Point Road is open again | 2 h 32 |
 | 10 Fri | Captain Cook Monument hike | 45 min |
 | 11 Sat | The Kohala loop. Leave 6:45 | 4 h 40 |
