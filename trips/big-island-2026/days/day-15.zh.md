@@ -15,6 +15,10 @@
 
 **开车：** 1 小时
 
+![第 9 到第 15 天：从 Manago 出发的科纳一周，包括 Puʻu Waʻawaʻa 和北科纳环线、科哈拉环线，以及去科纳镇和机场的短线路](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![第 10、12、14、15 天：Manago 附近的短线路（放大）](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← 第 14 天](day-14.zh.md) · [全部日程](README.zh.md) · [完整攻略](../README.zh.md)

@@ -23,6 +23,10 @@
 - **Moon:** Down all evening; it rises at 12:57 am after Day 8, about 55 min later each night
 - **Where:** [Hōnaunau Bay (Two Step)](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351), 15 min from the Manago, is listed as open 24 h (Google Maps): park along the road as for snorkelling and keep to a red light. The evenings of Days 9, 10, 13 and 14 are free. ≈ 35% cloud as far as Day 10
 
+![Days 9 to 15: the Kona week from the Manago, with the Puʻu Waʻawaʻa and North Kona loop, the Kohala loop and the short loops to Kailua-Kona and the airport](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![Days 10, 12, 14 and 15: the short loops near the Manago, close up](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← Day 13](day-13.md) · [All days](README.md) · [Day 15 →](day-15.md) · [Full guide](../README.md)

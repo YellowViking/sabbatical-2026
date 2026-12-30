@@ -26,6 +26,10 @@
 - **Moon:** Thin crescent, rises 4:33 am
 - **Where:** Quadrantid meteors. The peak is at 5:30 pm on Sunday ([AMS](https://www.amsmeteors.org/meteor-showers/meteor-shower-calendar/)), before their radiant rises here, so expect only a few, from midnight to dawn on Monday
 
+![Days 9 to 15: the Kona week from the Manago, with the Puʻu Waʻawaʻa and North Kona loop, the Kohala loop and the short loops to Kailua-Kona and the airport](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![Days 10, 12, 14 and 15: the short loops near the Manago, close up](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← Day 11](day-11.md) · [All days](README.md) · [Day 13 →](day-13.md) · [Full guide](../README.md)

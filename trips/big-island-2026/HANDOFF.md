@@ -43,8 +43,8 @@ For an assistant picking this trip up in a new session or on another machine. La
 ## Still to do, without being asked
 
 - **Lonely Planet's driving tours.** Checked waypoint by waypoint: "Papaikou to Waipiʻo Valley" (Day 5), and on Day 7 "South Point" (the bee farm and South Point are on Day 8, Green Sand Beach is only an option there; its farm stand and the Paliʻokūlani Overlook have no Google Maps listing, so they are not tagged) and "Kaʻalaiki Road" (left out, see the guide's table). Still to do before their days: "All Kohala Loop" and "A Magical Mountain Road Trip" (Day 11), and the walking tours of Kailua town and Hōlualoa.
-- **The Kona close-up map** (`img/big-island-kona-map-…`) is out of date: it shows Day 12 with a dinner in Kailua-Kona and the manta snorkel on Day 14. Redraw it for Days 10, 12, 14 and 15 as they are now. Give its alt text the days it covers ("Days 10, 12 and 14: …") and the day pages will show it. The whole-island map (`img/big-island-days-map-…`) also shows the old Days 8 to 14.
-- **Google Maps tags for Days 10, 11, 13 and 15** have not been compared with the guide. Days 4 to 9, 12's manta snorkel and 14 match; Day 5's pins are marked done.
+- **Maps** (redrawn 29 Dec): Days 4–9, Days 9–15 and the close-up of Days 10, 12, 14 and 15; the old whole-island overview is gone. Their plan files are scratch (`/tmp/bi/map9/plan.json`, `/tmp/bi/mapk/wide.json` and `close.json`): if they are lost, rebuild a plan from the day rows' 🗺️ route links (`tools/route-map/day_routes_map.py`; `"pad": 10` keeps the closer zoom).
+- **Google Maps tags** match the guide for Days 8 to 15 (58 notes rewritten and read back on 29 Dec, 19:25): moved stops carry their new day and time, and stops dropped by the bars say "left out" with the rating.
 - **Picks that rate below 4.5★ and are still in the guide**, all on days already done: Hilo Bay Cafe 4.4, the Mauna Loa macadamia centre 4.2.
 
 ## Check on the day

@@ -21,6 +21,10 @@
 - **月亮：** 整个晚上都没有月亮；第 8 天之后是凌晨 12:57 月出，以后每晚再晚约 55 分钟
 - **去哪里：** [Hōnaunau 湾（Two Step）](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351)离 Manago 15 分钟，Google 地图标的是 24 小时开放：和浮潜时一样把车停在路边，只用红光手电。第 9、10、13、14 天晚上都空着。到第 10 天为止预报云量约 35%
 
+![第 9 到第 15 天：从 Manago 出发的科纳一周，包括 Puʻu Waʻawaʻa 和北科纳环线、科哈拉环线，以及去科纳镇和机场的短线路](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![第 10、12、14、15 天：Manago 附近的短线路（放大）](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← 第 9 天](day-09.zh.md) · [全部日程](README.zh.md) · [第 11 天 →](day-11.zh.md) · [完整攻略](../README.zh.md)

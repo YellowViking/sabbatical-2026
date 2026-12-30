@@ -56,8 +56,6 @@
 
 **📖 = a Lonely Planet highlight.** Every day is one loop from the base, with the stops in driving order; nothing gets driven twice. Drive times are Google Maps' and leave out stops. Each day's **🗺️ route** opens the whole loop in Google Maps on a phone.
 
-![Day-by-day driving loops on the Big Island](img/big-island-days-map-51a8f46b.jpg)
-
 **Week 1: the east side (Days 1 → 8)**
 - **Christmas Eve is light:** the Puna coast near the base after the late arrival, and food shopping for Christmas Day.
 - **The volcano is done:** we saw the whole park on Christmas Day. [Episode 59's fountains](#kīlauea-the-fountains-came-on-day-6-and-the-eruption-is-paused) ran on Monday from 6:15 to 8:15 am and the eruption is paused, so we don't go back.
@@ -80,11 +78,13 @@
 - **Wednesday:** Huliheʻe Palace and poke on the way to the airport, and the flight home in the afternoon.
 - **Whales:** humpback season has started, so watch the sea for spouts on every coast day ([distances to keep](#fees-and-rules)).
 
-**Close-ups:** the new routes for Days 4–9 (the island map above still shows the old ones), and the short Kona-week loops.
+**Maps:** Days 4–9 (the Hilo side and the move), Days 9–15 (the Kona week), and a close-up of the short loops near the Manago.
 
 ![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast by South Point, and the Puʻu Waʻawaʻa and North Kona loop from the Manago](img/big-island-days4-9-map-383b70c9.jpg)
 
-![Kona-week loops near the Manago](img/big-island-kona-map-55b2f155.jpg)
+![Days 9 to 15: the Kona week from the Manago, with the Puʻu Waʻawaʻa and North Kona loop, the Kohala loop and the short loops to Kailua-Kona and the airport](img/big-island-days9-15-map-a30fa505.jpg)
+
+![Days 10, 12, 14 and 15: the short loops near the Manago, close up](img/big-island-kona-map-8d2096b4.jpg)
 
 ## Day by day
 

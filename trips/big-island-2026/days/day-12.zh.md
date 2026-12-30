@@ -26,6 +26,10 @@
 - **月亮：** 细细的残月，凌晨 4:33 月出
 - **去哪里：** 象限仪座流星雨。极大在周日下午 5:30（[AMS](https://www.amsmeteors.org/meteor-showers/meteor-shower-calendar/)），那时辐射点还没升起，所以只能看到零星几颗，时间是周一午夜到天亮
 
+![第 9 到第 15 天：从 Manago 出发的科纳一周，包括 Puʻu Waʻawaʻa 和北科纳环线、科哈拉环线，以及去科纳镇和机场的短线路](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![第 10、12、14、15 天：Manago 附近的短线路（放大）](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← 第 11 天](day-11.zh.md) · [全部日程](README.zh.md) · [第 13 天 →](day-13.zh.md) · [完整攻略](../README.zh.md)

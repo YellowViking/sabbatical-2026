@@ -24,6 +24,8 @@
 
 ![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast by South Point, and the Puʻu Waʻawaʻa and North Kona loop from the Manago](../img/big-island-days4-9-map-383b70c9.jpg)
 
+![Days 9 to 15: the Kona week from the Manago, with the Puʻu Waʻawaʻa and North Kona loop, the Kohala loop and the short loops to Kailua-Kona and the airport](../img/big-island-days9-15-map-a30fa505.jpg)
+
 ---
 
 [← Day 8](day-08.md) · [All days](README.md) · [Day 10 →](day-10.md) · [Full guide](../README.md)

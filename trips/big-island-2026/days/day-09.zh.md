@@ -24,6 +24,8 @@
 
 ![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去南角），以及从 Manago 出发的 Puʻu Waʻawaʻa 和北科纳环线](../img/big-island-days4-9-map-383b70c9.jpg)
 
+![第 9 到第 15 天：从 Manago 出发的科纳一周，包括 Puʻu Waʻawaʻa 和北科纳环线、科哈拉环线，以及去科纳镇和机场的短线路](../img/big-island-days9-15-map-a30fa505.jpg)
+
 ---
 
 [← 第 8 天](day-08.zh.md) · [全部日程](README.zh.md) · [第 10 天 →](day-10.zh.md) · [完整攻略](../README.zh.md)

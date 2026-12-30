@@ -15,6 +15,10 @@ That's 58 min of driving with all of them. 🗺️ [route](https://www.google.co
 
 **Driving:** 1 h
 
+![Days 9 to 15: the Kona week from the Manago, with the Puʻu Waʻawaʻa and North Kona loop, the Kohala loop and the short loops to Kailua-Kona and the airport](../img/big-island-days9-15-map-a30fa505.jpg)
+
+![Days 10, 12, 14 and 15: the short loops near the Manago, close up](../img/big-island-kona-map-8d2096b4.jpg)
+
 ---
 
 [← Day 14](day-14.md) · [All days](README.md) · [Full guide](../README.md)
