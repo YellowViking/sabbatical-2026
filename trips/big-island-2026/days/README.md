@@ -12,7 +12,7 @@
 - [**Day 6** · Mon](day-06.md): The easy day: sea cliffs, a lava tube, Hilo's gallery, then happy hour on Keawe Street · Driving 1 h 43
 - [**Day 7** · Tue](day-07.md): ✅ Done: sunrise from the end of Mauna Loa's road, then everything on the Saddle Road and Hilo's noon hula · Driving ≈ 4 h 19
 - [**Day 8** · Wed](day-08.md): Along the south coast to Kona, with Kaʻū seen on the way: orchids, 📖 Punaluʻu's black sand, Honuʻapo Bay, South Point and a bee farm · Driving 3 h 17
-- [**Day 9** · Thu · 🎆 New Year's Eve](day-09.md): One loop north: the Puʻu Waʻawaʻa cinder cone, then the North Kona coast on the way home · Driving 2 h 22
+- [**Day 9** · Thu · 🎆 New Year's Eve](day-09.md): One loop north: the Puʻu Waʻawaʻa cinder cone, then the North Kona coast on the way home · Driving 2 h 25
 - [**Day 10** · Fri · 🎆 New Year's Day](day-10.md): 📖 Captain Cook Monument · Driving 45 min
 - [**Day 11** · Sat](day-11.md): 📖 The Kohala loop · Driving 3 h 59
 - [**Day 12** · Sun](day-12.md): Snorkelling, sunset and the manta rays · Driving 1 h 15

@@ -26,13 +26,13 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 | Day | Plan | Driving |
 |---|---|---|
-| 8 Wed | Move to Kona along the south coast, straight down Hwy 11, with Kaʻū seen on the way: leave 9:00, Akatsuka orchids 9:45, Punaluʻu 10:50, picnic at Whittington / Honuʻapo Bay 11:35, South Point 12:50, Paradise Meadows bee farm 1:35, the Manago ≈ 3:00. Optional on the way: Hoʻokena Beach (+27 min). The Green Sand Beach walk (4.6★) is below his bar: kept only as an early-start option (leave 7:15, car park 10:35, the Manago ≈ 3:50, 3 h 19) | 3 h 17 |
-| 9 Thu | One loop north with no road driven twice: leave 6:45, Puʻu Waʻawaʻa cone 7:30–11:30, north on Hwy 190 and down Waikoloa Road, Kīholo overlook 12:05, Kua Bay 12:30 (swim, picnic; gate locks 5 pm that day), turtles at Honokōhau Beach from the harbour 2:35, home ≈ 3:50. Can swap with Day 13 | 2 h 22 |
+| 8 Wed | Move to Kona along the south coast, straight down Hwy 11, with Kaʻū seen on the way: leave 9:00, Akatsuka orchids 9:45, Punaluʻu 10:50, picnic at Whittington / Honuʻapo Bay 11:35, South Point 12:50, Paradise Meadows bee farm 1:35, the Manago ≈ 3:00. Optional on the way: Hoʻokena Beach (+27 min); Big Island Meadery first (opens 10:00: leave 9:40, the Manago ≈ 4:10); the Theatery's happy hour 4:30–6, 7 min north of the Manago. The Green Sand Beach walk (4.6★) is below his bar: kept only as an early-start option (leave 7:15, car park 10:35, the Manago ≈ 3:50, 3 h 19) | 3 h 17 |
+| 9 Thu | One loop north with no road driven twice: leave 6:45, Puʻu Waʻawaʻa cone 7:30–11:30, north on Hwy 190 and down Waikoloa Road, Kīholo overlook 12:05, Kua Bay 12:30 (swim, picnic; gate locks 5 pm that day), turtles at Honokōhau Beach from the harbour 2:35, Poi Dog Deli 3:30 ($3 craft beers 3–5, on the way home), home ≈ 4:40. Can swap with Day 13 | 2 h 25 |
 | 10 Fri | Captain Cook Monument hike | 45 min |
-| 11 Sat | The Kohala loop, out on Hwy 190 and home along the coast: leave 6:15, Waimea market 7:30, Pololū 8:55, Fresh Off the Grid 10:35, Hāwī, Puʻukoholā 12:15, picnic at Spencer 1:00, Hāpuna 2:00, malasadas 3:35, Kalāhuipuaʻa fishponds 4:00, home ≈ 5:50 | 3 h 59 |
+| 11 Sat | The Kohala loop, out on Hwy 190 and home along the coast: leave 6:15, Waimea market 7:30, Pololū 8:55, Fresh Off the Grid 10:35, Hāwī, Puʻukoholā 12:15, picnic at Spencer 1:00, Hāpuna 2:00, malasadas 3:35, Island Hopper Taproom 3:50 (happy hour to 5:00), Kalāhuipuaʻa fishponds 4:35, home ≈ 6:20 | 3 h 59 |
 | 12 Sun | Green market, Two Step, Kahaluʻu, tacos on Aliʻi Drive (Shaka Tacoz, Sundays 10–5), sunset at Magic Sands, manta rays at 7:20 pm (arrive by 6:40). No run up to Kailua-Kona | 1 h 15 |
-| 13 Mon | Spare day: a water day lost to surf, Day 9's loop if swapped, or a beach near home; the evening is kept for a manta re-ride | — |
-| 14 Tue | Living History Farm 10:00, Greenwell tour 11:30, Hōlualoa galleries 1:00, Kailua-Kona pier walk 2:00, brewery dinner 4:00 (Kona Brewing or Ola Brew), optional sunset at Old Kona Airport | 1 h 05 |
+| 13 Mon | Spare day: a water day lost to surf, Day 9's loop if swapped, or a beach near home, with a beer in Kailua-Kona (happy hours 3–5); the evening is kept for a manta re-ride | — |
+| 14 Tue | Living History Farm 10:00, Greenwell tour 11:30, Hōlualoa galleries 1:00, Kailua-Kona pier walk 2:00, optional first beer 3:10 (Da Shark Shack or Poi Dog Deli), dinner 4:00 in Kona Brewing's happy hour (weekdays 3–5, $2 off pints; Ola Brew has none), optional sunset at Old Kona Airport | 1 h 05 |
 | 15 Wed | Huliheʻe Palace at 10, Pau Hana Poke, Kona Sea Salt, Wawaloli, flight home | 1 h |
 
 ## Ask the user first
@@ -45,6 +45,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 - **Lonely Planet's driving tours.** Checked waypoint by waypoint: "Papaikou to Waipiʻo Valley" (Day 5), and on Day 7 "South Point" (the bee farm and South Point are on Day 8, Green Sand Beach is only an option there; its farm stand and the Paliʻokūlani Overlook have no Google Maps listing, so they are not tagged) and "Kaʻalaiki Road" (left out, see the guide's table). Still to do before their days: "All Kohala Loop" and "A Magical Mountain Road Trip" (Day 11), and the walking tours of Kailua town and Hōlualoa.
 - **Maps** (redrawn 29 Dec): Days 4–9, Days 9–15 and the close-up of Days 10, 12, 14 and 15; the old whole-island overview is gone. Their plan files are scratch (`/tmp/bi/map9/plan.json`, `/tmp/bi/mapk/wide.json` and `close.json`): if they are lost, rebuild a plan from the day rows' 🗺️ route links (`tools/route-map/day_routes_map.py`; `"pad": 10` keeps the closer zoom).
 - **Google Maps tags** match the guide for Days 8 to 15 (58 notes rewritten and read back on 29 Dec, 19:25): moved stops carry their new day and time, and stops dropped by the bars say "left out" with the rating.
+- **Happy hours and craft houses** (he asked on 29 Dec that all be tagged): the guide's beer table (in "Food near the Manago") lists every one on the Kona side with its price, and 11 places were added to his lists and read back on 29 Dec, 20:57. Craft beer: Island Hopper Taproom, Poi Dog Deli, Da Shark Shack, 12th Hawaii Distiller, Big Island Meadery, Islander Sake Brewery, Ola Distillery, Kvasir's Mead. Restaurants: Theatery, Jackie Rey's Kona, Seafood Bar and Grill. Kona Brewing's and Ola Brew's notes carry the prices. Bars, taprooms and producers go to Craft beer; sit-down restaurants with a happy hour go to Restaurants. Not tagged: anything below 4.5★, and happy hours with no posted price.
 - **Picks that rate below 4.5★ and are still in the guide**, all on days already done: Hilo Bay Cafe 4.4, the Mauna Loa macadamia centre 4.2.
 
 ## Check on the day
@@ -66,7 +67,7 @@ All of these answer a plain `curl`, with no sign-in.
 - About 4 hours of driving a day at most; 4 h 30 is fine for a scenic loop, 5 h is too much. A loop beats the same road twice, and no backtracking beats an even split between days.
 - Every place links to Google Maps, every trail to AllTrails, every day has a 🗺️ route link, and the Days 4 to 9 map is redrawn when a route changes.
 - He works in short corrections. Give the trade-off in two lines and apply the change at once, in both guides.
-- After every replan, re-sync his Google Maps lists for the days that moved, in the same turn. Sights go to Want to go, food to Restaurants, drinking to Craft beer, walks and hikes to their own lists; the text sits in each item's note as "Big Island · Day N · …".
+- After every replan, re-sync his Google Maps lists for the days that moved, in the same turn. Sights go to Want to go, food to Restaurants, drinking to Craft beer, walks and hikes to their own lists; the text sits in each item's note as "Big Island · Day N · …". A happy hour needs its price and items from the place's own page, plus a recent review that agrees; beer deals come first.
 - Budget's rental terms ban unpaved roads. He knows and has decided; do not repeat the warning.
 
 ## What only works on his Mac

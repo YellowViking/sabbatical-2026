@@ -9,6 +9,7 @@
 - a water day lost to surf: Day 10's cove, or Day 12's Two Step and Kahaluʻu;
 - Day 9's loop, if the two days were swapped;
 - otherwise a beach near home: Two Step again (15 min), or [Hoʻokena Beach Park](https://www.google.com/maps?ftid=0x7956aa8b8aaf5bbd:0xd770f5afd728b918) (23 min south) with a plate lunch from [Kaaloa's Super J's](https://www.google.com/maps?ftid=0x795400ed209cbc65:0xada30f97f8ea0077) on the way (Mondays 10–3).
+- 🍺 a late-afternoon beer in Kailua-Kona, 30 min north: [the happy hours](../README.md#beer-happy-hours-and-craft-houses) at Poi Dog Deli and Kona Brewing both run 3–5 on a Monday.
 - **Evening:** free, unless Day 12's boat saw no mantas: then email My Kona Adventures for the free re-ride from [Keauhou Bay](https://www.google.com/maps?ftid=0x795405e9ef629a59:0x95cb584f69164df3) (6:30 or 7:20 pm, space permitting).
 
 **Driving:** —

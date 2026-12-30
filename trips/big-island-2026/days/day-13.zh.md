@@ -9,6 +9,7 @@
 - 补一个因为浪大没去成的下水日：第 10 天的海湾，或第 12 天的 Two Step 和 Kahaluʻu；
 - 走第 9 天的环线（如果两天对调了）；
 - 不然就在附近的海滩待一天：再去 Two Step（15 分钟），或者往南 23 分钟的 [Hoʻokena 海滩公园](https://www.google.com/maps?ftid=0x7956aa8b8aaf5bbd:0xd770f5afd728b918)，路上在 [Kaaloa's Super J's](https://www.google.com/maps?ftid=0x795400ed209cbc65:0xada30f97f8ea0077) 买夏威夷盒饭（周一 10–3）。
+- 🍺 傍晚去科纳镇喝一杯，往北 30 分钟：Poi Dog Deli 和 Kona Brewing 的[欢乐时光](../README.zh.md#啤酒欢乐时光和精酿酒厂)周一都是 3–5 点。
 - **晚上：** 空着；如果第 12 天没看到魔鬼鱼，就发邮件给 My Kona Adventures 约免费重游，从 [Keauhou 湾](https://www.google.com/maps?ftid=0x795405e9ef629a59:0x95cb584f69164df3)出发（6:30 或 7:20，看有没有位子）。
 
 **开车：** —

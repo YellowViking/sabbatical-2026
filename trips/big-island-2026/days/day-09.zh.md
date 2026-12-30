@@ -10,10 +10,11 @@
 - **12:05** [Kīholo 湾观景台](https://www.google.com/maps?ftid=0x795474215fdcc517:0x5bee4ab06769db65)（4.6，549 条），再开 36 分钟：沿 190 号公路往北，从 Waikoloa Road 下山，再沿海边公路往南。在路边停车处能看到整个海湾，留 10 分钟。
 - **12:30** [Kua 湾](https://www.google.com/maps?ftid=0x795472f91ebffeab:0x3107923651834fa7)（4.8★，1,866 条评价），再开 13 分钟：有救生员的白沙滩，游泳、吃野餐午饭。从 2026 年 1 月起这一段对非本州居民收费：每人 $5 + 每车 $10，只收信用卡（[DLNR](https://dlnr.hawaii.gov/dsp/parks/hawaii/kekaha-kai-kona-coast-state-park/)）；今天下午 5 点锁门。浪太大，或者不想交这笔钱？到 Kua 湾前 11 分钟，Kūkiʻo 度假区里的 [Kikaua Point 公园](https://www.google.com/maps?ftid=0x795473ab3428d1ff:0x8dbd5e1b572aa4b3)（4.8，752 条）有一个礁石围住的沙底泻湖，常有海龟游进来。到 Kūkiʻo 大门向保安要免费停车证：大约 30 个车位（[县政府](https://www.hawaiicounty.gov/departments/planning/shoreline-access/north-kona)；评价），有厕所和淋浴。停车证发完了就继续去 Kua 湾。 🌦️ 27°C，风速 8 公里/小时，晴间多云
 - **2:35** [Honokōhau 海滩](https://www.google.com/maps?ftid=0x79540e0eafed4009:0x552abff34f0da226)（4.6★），往南 19 分钟：在 📖 [Kaloko-Honokōhau 国家历史公园](https://www.google.com/maps?ftid=0x79540e0b76679667:0x14cda6041399181c)（免费）的海边看海龟和古代鱼塘。车停在 [Honokōhau 港](https://www.google.com/maps?ftid=0x79540e12755cd17b:0xcc5beb0bc3537533)北端，走一小段就到。这是圣地，不能晒太阳或野餐。僧海豹会爬上这一带的熔岩海岸休息，在黑色礁石上不容易看见，走路留神。 🌦️ 28°C，晴
-- **约 3:50** 回到酒店（29 分钟）。去 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)把元旦吃的买好（今天 6am–8pm，明天不开）。科纳没有公开的跨年烟花，晚 9 点到凌晨 1 点各家可以合法放鞭炮，会比较吵。 🌦️ 23°C，降雨 21% 🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.80257,-155.83966/19.8410758,-155.9232788/19.81067,-156.00630/19.6719444,-156.0269444/19.48923,-155.91099/data=!4m2!4m1!3e0)
+- 🍺 **3:30** 科纳镇的 [Poi Dog Deli](https://www.google.com/maps?ftid=0x79540fa1f318fc8b:0x619e6efc417ce290)（4.6，494 条；今天 10:30–6），往南 8 分钟，回程顺路：3 点到 5 点，所有 12 盎司的精酿啤酒、苹果酒和气泡酒都是 $3（[官网](https://www.poidogdeli.com/)），半个三明治（$13.99）可以当一顿早一点的晚饭。开车的人自己配 6 罐带走（减 $3）。
+- **约 4:40** 回到酒店（22 分钟）。去 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)把元旦吃的买好（今天 6am–8pm，明天不开）。科纳没有公开的跨年烟花，晚 9 点到凌晨 1 点各家可以合法放鞭炮，会比较吵。 🌦️ 23°C，降雨 21% 🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.80257,-155.83966/19.8410758,-155.9232788/19.81067,-156.00630/19.6719444,-156.0269444/19.6460445,-155.9884113/19.48923,-155.91099/data=!4m2!4m1!3e0)
 - *搬家第二天想歇一歇？* 把这个环线和第 13 天（机动日）对调。
 
-**开车：** 2 小时 22 分
+**开车：** 2 小时 25 分
 
 ## 看星星：哪几晚天够黑
 
