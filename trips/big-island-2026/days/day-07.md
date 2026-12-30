@@ -15,9 +15,9 @@
 ## Stargazing: which nights are dark
 
 - **Moon:** Down until 12:04 am
-- **Where:** The clearest evening (13% cloud), for a second night at the [Mauna Kea visitor station](https://www.google.com/maps?ftid=0x7953bf006cff862b:0x9590ce9b5623e0d1) if you want one; Day 8 leaves at 10:00
+- **Where:** The clearest evening (13% cloud), for a second night at the [Mauna Kea visitor station](https://www.google.com/maps?ftid=0x7953bf006cff862b:0x9590ce9b5623e0d1) if you want one; Day 8 leaves at 8:15
 
-![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast, and Green Sand Beach and Kahuku from the Manago](../img/big-island-days4-9-map-7406f26d.jpg)
+![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast with Green Sand Beach and South Point, and Kahuku from the Manago](../img/big-island-days4-9-map-f928cca4.jpg)
 
 ---
 

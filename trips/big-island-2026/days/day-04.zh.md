@@ -16,7 +16,7 @@
 
 **开车：** 2 小时 50 分
 
-![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳，以及从 Manago 出发的绿沙滩和 Kahuku](../img/big-island-days4-9-map-7406f26d.jpg)
+![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去绿沙滩和南角），以及从 Manago 出发的 Kahuku](../img/big-island-days4-9-map-f928cca4.jpg)
 
 ---
 

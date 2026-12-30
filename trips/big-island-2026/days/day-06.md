@@ -25,7 +25,7 @@
 - **Moon:** Rises at 11:09 pm: 4 dark hours
 - **Where:** The cloudiest evening on the mountain (44%), and Puna clouds over too, so it isn't worth a drive
 
-![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast, and Green Sand Beach and Kahuku from the Manago](../img/big-island-days4-9-map-7406f26d.jpg)
+![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast with Green Sand Beach and South Point, and Kahuku from the Manago](../img/big-island-days4-9-map-f928cca4.jpg)
 
 ---
 
