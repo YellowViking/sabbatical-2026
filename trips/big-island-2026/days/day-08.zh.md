@@ -4,21 +4,19 @@
 
 # 第 8 天 · 周三
 
-**沿南海岸搬去科纳，顺路把 Kaʻū 走完：兰花园、📖 Punaluʻu 黑沙滩、Honuʻapo 湾、走去 📖 绿沙滩、南角和蜂场。** Kaʻū 这几站离 Manago 都远（南角要开 1 小时 14 分），所以路过时就去：今天只多开 35 分钟，第 9 天就不用专门来回开 2 小时 32 分。只有 Kahuku 园区排不进来：它周三不开。
+**沿南海岸搬去科纳，顺路看 Kaʻū：兰花园、📖 Punaluʻu 黑沙滩、Honuʻapo 湾、南角和蜂场。** Kaʻū 离 Manago 远（南角要开 1 小时 14 分），所以路过时就去：今天只多开 33 分钟，以后不用专门回来。有两处没达到我们的标准（地点 4.5★、步道 4.7★），不排：走去 📖 绿沙滩（AllTrails 和 Google 都是 4.6★；想去的话看最后一条，要早出发）和 Kahuku 园区（三条步道都是 4.6★，而且周三不开）。
 
-- **8:15** 带上全部行李离开青旅（退房截止是 11 点）：前一晚做好的野餐午饭、每人 2 升水、防晒霜、帽子、墨镜和一点现金。想在外面吃早饭，帕霍阿的 📖 [Pele's Kitchen](https://www.google.com/maps?ftid=0x795230fb32e2bb09:0xdee7628b1035cb24)（4.7，1,090 条）7:30 开门。油没满的话在帕霍阿或 Keaʻau 加满。每一站都别把包留在车里显眼的地方。 🌦️ 17–18°C，阵雨 55%
-- **9:00** 📖 [Akatsuka 兰花园](https://www.google.com/maps?ftid=0x7953d2171c0efed7:0x3b19c8a6addc02e5)（4.7，336 条；[周一至周三 9–1](https://www.akatsukaorchid.com/)），从青旅走 11 号公路 43 分钟，到的时候刚开门：免费的展厅，满屋盛开的兰花。留 20 分钟。之后路过国家公园大门不用停：喷发[暂停了](../README.zh.md#基拉韦厄火山熔岩喷泉在第-6-天出现过目前暂停)。 🌦️ 16°C，风速 24 公里/小时，阵雨 35%
-- **10:05** 📖 [Punaluʻu 黑沙滩](https://www.google.com/maps?ftid=0x795142edc6ddbcf5:0x736dbac0bc597c76)（4.7，1,525 条），从兰花园 42 分钟：海龟常在沙滩上休息，厕所旁边一道矮墙围着几块岩画。10:35 前离开。 🌦️ 23°C，晴
-- **10:45** 📖 Honuʻapo 湾的 [Whittington 海滩公园](https://www.google.com/maps?ftid=0x795143e10bfb6dd3:0x7c9c3b8377c8c808)（4.5，695 条；免费），再开 9 分钟：在树荫下的餐桌提早吃野餐午饭，旁边是潮池、古老的鱼塘和老糖厂码头的遗迹。11:20 前离开。再往前 2 分钟，公路边的 📖 [Haleokane 观景台](https://www.google.com/maps?ftid=0x79514159877de2bd:0xef9d7d2129b7a70d)（4.8，141 条）可以回望海湾和 Kaʻū 海岸。Nāʻālehu 镇上的 [Punaluʻu 面包店](https://www.google.com/maps?ftid=0x7951465f8a590515:0xa4856e52181f6c77)自 [2026 年 8 月 Lala 飓风引发泥石流](https://www.hawaiinewsnow.com/2026/08/25/famous-hawaii-island-bakery-vows-reopen-after-hurricane-lala/)后还关着（Google 地图，12 月 26 日）。 🌦️ 23–24°C，风速 13–24 公里/小时，降雨 9%
-- **12:00** 📖 从 South Point Road 尽头的[停车场](https://www.google.com/maps?ftid=0x795131a9408d2c23:0x6958cad4918ebaaf)走去 [Papakōlea 绿沙滩](https://www.google.com/maps?ftid=0x795139eb93432f89:0x19ef898b735b1400)，从 Whittington 开 32 分钟（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/papakolea-green-sand-beach)：往返 8.9 公里，单程约 1 小时）。这条路 2026 年 11 月 16 日因电线杆倒塌被警方封过（[Big Island Now](https://bigislandnow.com/2026/11/16/portion-of-south-point-road-closed-for-downed-utility-pole/)），现在已经通车：之后每隔几天就有人写步道评价，最近一条在第 7 天。**走路去：** 拉客的皮卡是违法的。沿最靠海的那条路走。全程没有树荫，又正好是中午：帽子、防晒霜和水都带上。12 月的评价说：风沙很大（所以带墨镜），最后下到沙滩的梯子缺了几级，停车场的厕所要买东西或给小费才开。别带走沙子。留 3 小时。 🌦️ 28°C，风速 29–32 公里/小时，降雨 6%，晴
-- *停在绿沙滩停车场的车* 这 3 小时里装着全部行李：把行李盖好，护照、钱包和电子产品随身带。停车场整天都有本地人在，3 月以来的 114 条步道评价里没有人提到车被撬。
-- **3:05** 📖 [南角 South Point](https://www.google.com/maps?ftid=0x795130b0b4266cd3:0xe937be331dd575b6) 悬崖，离停车场 3 分钟：全岛的最南端。留 20 分钟。 🌦️ 27°C，风速 32 公里/小时
-- **3:45** 📖 [Paradise Meadows 果园蜂场](https://www.google.com/maps?ftid=0x795147d435b7636d:0x107bda451bb34192)（4.8，714 条；[每天 9–5](https://www.paradisemeadows.com/)），往回开 18 分钟，在 South Point Road 靠近路口的一段：免费试吃自家的蜂蜜、夏威夷果、咖啡和巧克力。4:15 前离开。回到公路往科纳方向，过了路口不久有个路边停车处，就是 📖 Paliʻokūlani 观景点，可以望见一直伸向南角的悬崖线（Google 地图上没有这个点）。 🌦️ 23°C，风速 27 公里/小时，降雨 9%
-- **约 5:15** 到 [Manago](https://www.google.com/maps?ftid=0x795406d348e3debf:0xc33e5ddb77b74fb3)（56 分钟），天黑前到（日落 5:56，USNO）；入住截止是晚 8 点。晚饭就在楼下吃 Manago 的煎猪排（周三至周六 5–7:30）。 🌦️ 22°C，降雨 16% 🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.4539695,-155.1756141/19.13576,-155.50479/19.08555,-155.55046/18.92148,-155.67304/18.91361,-155.68333/19.0494536,-155.6626181/19.48923,-155.91099/data=!4m2!4m1!3e0)
-- *不想在正午的太阳下走？* 不去兰花园，7:15 出发：后面每一站都提前 1 小时 25 分（绿沙滩 10:35，约 3:50 到 Manago），野餐就在沙滩上吃。
-- *风太大不想走，或者时间来不及？* 只有绿沙滩可以留到第 9 天，和 Kahuku 园区一起去。那样今天在到 Punaluʻu 之前还能加两站：过了兰花园再开 19 分钟，公路边的 [Kaʻū 沙漠步道口](https://www.google.com/maps?ftid=0x7953d927c7233ee5:0x1beb1af554e79dab)（在旧火山灰上单程 1.3 公里，去看 1790 年喷发时留下的脚印；[NPS](https://www.nps.gov/havo/planyourvisit/footprints.htm)；[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/kau-desert-footprints-trail)，4.5★；多花 50 分钟，没有树荫，有火山烟雾时别去），以及 📖 Pāhala 山上的 [Kaʻū 咖啡厂](https://www.google.com/maps?ftid=0x79515dedc406de11:0xe96b87b728a52cf0)（每天 9–4，免费试喝；4.4★，235 条评价；多开 15 分钟）。
+- **9:00** 带上全部行李离开青旅（退房截止是 11 点）：前一晚做好的野餐午饭、水、防晒霜、帽子和墨镜。想在外面吃早饭，帕霍阿的 📖 [Pele's Kitchen](https://www.google.com/maps?ftid=0x795230fb32e2bb09:0xdee7628b1035cb24)（4.7，1,090 条）7:30 开门。油没满的话在帕霍阿或 Keaʻau 加满。每一站都别把包留在车里显眼的地方。 🌦️ 19°C，阵雨 55%
+- **9:45** 📖 [Akatsuka 兰花园](https://www.google.com/maps?ftid=0x7953d2171c0efed7:0x3b19c8a6addc02e5)（4.7，336 条；[周一至周三 9–1](https://www.akatsukaorchid.com/)），从青旅走 11 号公路 43 分钟：免费的展厅，满屋盛开的兰花。留 20 分钟。之后路过国家公园大门不用停：喷发[暂停了](../README.zh.md#基拉韦厄火山熔岩喷泉在第-6-天出现过目前暂停)。 🌦️ 16–17°C，风速 24 公里/小时，阵雨 35%
+- **10:50** 📖 [Punaluʻu 黑沙滩](https://www.google.com/maps?ftid=0x795142edc6ddbcf5:0x736dbac0bc597c76)（4.7，1,525 条），从兰花园 42 分钟：海龟常在沙滩上休息，厕所旁边一道矮墙围着几块岩画。11:25 前离开。 🌦️ 23–26°C，晴
+- **11:35** 📖 Honuʻapo 湾的 [Whittington 海滩公园](https://www.google.com/maps?ftid=0x795143e10bfb6dd3:0x7c9c3b8377c8c808)（4.5，695 条；免费），再开 9 分钟：在树荫下的餐桌吃野餐午饭，旁边是潮池、古老的鱼塘和老糖厂码头的遗迹。12:15 前离开。再往前 2 分钟，公路边的 📖 [Haleokane 观景台](https://www.google.com/maps?ftid=0x79514159877de2bd:0xef9d7d2129b7a70d)（4.8，141 条）可以回望海湾和 Kaʻū 海岸。Nāʻālehu 镇上的 [Punaluʻu 面包店](https://www.google.com/maps?ftid=0x7951465f8a590515:0xa4856e52181f6c77)自 [2026 年 8 月 Lala 飓风引发泥石流](https://www.hawaiinewsnow.com/2026/08/25/famous-hawaii-island-bakery-vows-reopen-after-hurricane-lala/)后还关着（Google 地图，12 月 26 日）。 🌦️ 24–26°C，风速 24 公里/小时，降雨 7–9%
+- **12:50** 📖 [南角 South Point](https://www.google.com/maps?ftid=0x795130b0b4266cd3:0xe937be331dd575b6) 悬崖（4.8★），从 Whittington 开 33 分钟，在 South Point Road 的尽头：全岛的最南端。这条路 2026 年 11 月 16 日因电线杆倒塌被警方封过（[Big Island Now](https://bigislandnow.com/2026/11/16/portion-of-south-point-road-closed-for-downed-utility-pole/)），现在已经通车。留 25 分钟。 🌦️ 27°C，风速 34 公里/小时，晴
+- **1:35** 📖 [Paradise Meadows 果园蜂场](https://www.google.com/maps?ftid=0x795147d435b7636d:0x107bda451bb34192)（4.8，714 条；[每天 9–5](https://www.paradisemeadows.com/)），往回开 18 分钟，在 South Point Road 靠近路口的一段：免费试吃自家的蜂蜜、夏威夷果、咖啡和巧克力。2:05 前离开。回到公路往科纳方向，过了路口不久有个路边停车处，就是 📖 Paliʻokūlani 观景点，可以望见一直伸向南角的悬崖线（Google 地图上没有这个点）。 🌦️ 23°C，风速 27–29 公里/小时，降雨 9%
+- **约 3:00** 到 [Manago](https://www.google.com/maps?ftid=0x795406d348e3debf:0xc33e5ddb77b74fb3)（56 分钟）；入住截止是晚 8 点。去往北 5 分钟的 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)（开到晚 8 点）买第 9 天的早饭和野餐。晚饭就在楼下吃 Manago 的煎猪排（周三至周六 5–7:30）。 🌦️ 24°C，降雨 16% 🗺️ [路线](https://www.google.com/maps/dir/19.49376,-154.94490/19.4539695,-155.1756141/19.13576,-155.50479/19.08555,-155.55046/18.91361,-155.68333/19.0494536,-155.6626181/19.48923,-155.91099/data=!4m2!4m1!3e0)
+- *可选，顺路：* [Hoʻokena 海滩公园](https://www.google.com/maps?ftid=0x7956aa8b8aaf5bbd:0xd770f5afd728b918)是第 10 天的可选海滩（4.6★），从蜂场开 1 小时 3 分，离 Manago 还有 20 分钟。今天顺路去要多开 27 分钟（全天 3 小时 44 分），第 10 天就不用来回开 46 分钟：约 3:10 到，约 4:15 到 Manago。 🌦️ 26°C，多云间晴
+- *还是想去绿沙滩？* 7:15 出发，不去兰花园：8:40 Punaluʻu，9:20 Whittington，10:35 到 South Point Road 尽头的[停车场](https://www.google.com/maps?ftid=0x795131a9408d2c23:0x6958cad4918ebaaf)，留 3 小时走去 📖 [Papakōlea 绿沙滩](https://www.google.com/maps?ftid=0x795139eb93432f89:0x19ef898b735b1400)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/papakolea-green-sand-beach)：往返 8.9 公里，5,657 条评价 4.6★），1:40 南角，2:20 蜂场，约 3:50 到 Manago（开车 3 小时 19 分）。走路去（拉客的皮卡是违法的），沿最靠海的那条路：全程没有树荫，风速约 32 公里/小时，风沙大，带上帽子、墨镜，每人 2 升水。这段时间车里装着全部行李：把行李盖好，护照、钱包和电子产品随身带；3 月以来的 114 条步道评价里没有人提到车被撬。
 
-**开车：** 3 小时 19 分
+**开车：** 3 小时 17 分
 
 ## 看星星：哪几晚天够黑
 
@@ -27,7 +25,7 @@
 - **月亮：** 整个晚上都没有月亮；第 8 天之后是凌晨 12:57 月出，以后每晚再晚约 55 分钟
 - **去哪里：** [Hōnaunau 湾（Two Step）](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351)离 Manago 15 分钟，Google 地图标的是 24 小时开放：和浮潜时一样把车停在路边，只用红光手电。第 9、10、13、14 天晚上都空着。到第 10 天为止预报云量约 35%
 
-![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去绿沙滩和南角），以及从 Manago 出发的 Kahuku](../img/big-island-days4-9-map-f928cca4.jpg)
+![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去南角），以及从 Manago 出发的 Puʻu Waʻawaʻa 和北科纳环线](../img/big-island-days4-9-map-383b70c9.jpg)
 
 ---
 

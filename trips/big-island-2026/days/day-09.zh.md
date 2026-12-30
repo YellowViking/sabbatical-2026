@@ -4,15 +4,16 @@
 
 # 第 9 天 · 周四 · 🎆 跨年夜
 
-**轻松的一天：上午去 Kahuku 园区，下午空着。** 绿沙滩和南角第 8 天已经去过。Kaʻū 只剩 Kahuku 这一站，因为它周一到周三不开；单程要开 55 分钟，不去的话今天就是休息日。
+**往北一个环线：先爬 Puʻu Waʻawaʻa 火山锥，回来的路上走北科纳海岸。** 去程走山上的 190 号公路，从 Waikoloa Road 下到海边，回程走海边的 19 号公路，不走回头路。6:45 出发，早饭和野餐第 8 天买好。
 
-- **8:00** 出发，带上水和野餐，或者在下面说的塔可餐车买午饭。
-- **9:00** 火山国家公园的 [Kahuku 园区](https://www.google.com/maps?ftid=0x7951494c6fc9078d:0xcecb64ce24b0d23f)（周四至周日 8–4）：走 [Puʻu o Lokuana 环线](https://www.alltrails.com/trail/hawaii/hawaii/pu-u-o-lokuana-loop)（2.4 公里，4.6★）和 [Kamakapaʻa 步道](https://www.alltrails.com/trail/hawaii/hawaii/kamakapa-a-trail)（0.8 公里环线，4.6★）：穿过草甸登上一座小火山渣锥，能望见整片 Kaʻū 低地（[NPS](https://www.nps.gov/havo/planyourvisit/kahuku.htm)）。留 1 小时 15 分。今天时间多，还可以加走 [Pit Crater 步道](https://www.alltrails.com/trail/hawaii/hawaii/pit-crater)（7.7 公里，爬升 355 米，4.7★），要多花约 2 小时 30 分。它的起点在一段被雨水冲出深沟的路上面，NPS 建议开四驱车；再往上的路过了洗鞋站就封了，先问大门口的管理员。那段路要是没铺装，租车合同的问题[和上冒纳凯阿一样](../README.zh.md#没安排的-lonely-planet-推荐)。 🌦️ 18–22°C，风速 24–29 公里/小时，降雨 7%，晴
-- *不想吃野餐，想吃热的？* South Point Road 路口和 Kahuku 大门之间的公路边有 [El Encanto](https://www.google.com/maps?ftid=0x7951495ab0ae38d5:0x5de6aa26b936d0ad) 塔可餐车（4.8，184 条；$10–20；周四 10–5，跨年夜的时间可能有变）。
-- **约 11:15** 回到酒店（55 分钟）；走了 Pit Crater 步道的话约 1:45。节前去 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)（开到晚 8 点）买菜。下午空着，这也是科纳这一周唯一的机动时间：别的日子的海滩或浮潜可以挪到这里。科纳没有公开的跨年烟花，晚 9 点到凌晨 1 点各家可以合法放鞭炮，会比较吵。 🌦️ 24°C，降雨 21% 🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.06404,-155.67802/19.48923,-155.91099/data=!4m2!4m1!3e0)
-- *第 8 天没走成绿沙滩？* 那就 7:00 出发：8:15 到[停车场](https://www.google.com/maps?ftid=0x795131a9408d2c23:0x6958cad4918ebaaf)，11:30 南角，12:30 到 Kahuku 走两条短步道，约 2:30 回到酒店（开车 2 小时 32 分；🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/18.92148,-155.67304/18.91361,-155.68333/19.06404,-155.67802/19.48923,-155.91099/data=!4m2!4m1!3e0)）。
+- **7:30** [Puʻu Waʻawaʻa](https://www.google.com/maps?ftid=0x79538a8c91f032a9:0x4fc4bf977d14fc56) 火山锥步道（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puu-waa-waa-cinder-cone-trail)：10.6 公里，爬升 554 米，2,316 条评价 4.7★），开车 48 分钟：长满草的火山渣锥，山顶有两张长椅，能看到几座火山和海岸。大门 6–6 开，车开到门前会自动打开；往里开约 400 米，停在登记站旁边并签到（[DLNR](https://hawaiibirdingtrails.hawaii.gov/birding_hotspot/puu-waawaa-halapepe-and-%CA%BBohi%CA%BBa-trails/)）。前半段是普通的牧场路，晚了会很晒，尽早开始走。评价里说逆时针走（先上草坡路）更省力，下来那段陡，半路有一个移动厕所。留 4 小时，赶在快到中午起云之前登顶。没有水，每人带 2 升；一路是牧场，有山羊、绵羊和不少粪便；有人打猎，穿颜色鲜艳的衣服。 🌦️ 12–21°C，风速 5–14 公里/小时，晴
+- **12:05** [Kīholo 湾观景台](https://www.google.com/maps?ftid=0x795474215fdcc517:0x5bee4ab06769db65)（4.6，549 条），再开 36 分钟：沿 190 号公路往北，从 Waikoloa Road 下山，再沿海边公路往南。在路边停车处能看到整个海湾，留 10 分钟。
+- **12:30** [Kua 湾](https://www.google.com/maps?ftid=0x795472f91ebffeab:0x3107923651834fa7)（4.8★，1,866 条评价），再开 13 分钟：有救生员的白沙滩，游泳、吃野餐午饭。从 2026 年 1 月起这一段对非本州居民收费：每人 $5 + 每车 $10，只收信用卡（[DLNR](https://dlnr.hawaii.gov/dsp/parks/hawaii/kekaha-kai-kona-coast-state-park/)）；今天下午 5 点锁门。浪太大，或者不想交这笔钱？到 Kua 湾前 11 分钟，Kūkiʻo 度假区里的 [Kikaua Point 公园](https://www.google.com/maps?ftid=0x795473ab3428d1ff:0x8dbd5e1b572aa4b3)（4.8，752 条）有一个礁石围住的沙底泻湖，常有海龟游进来。到 Kūkiʻo 大门向保安要免费停车证：大约 30 个车位（[县政府](https://www.hawaiicounty.gov/departments/planning/shoreline-access/north-kona)；评价），有厕所和淋浴。停车证发完了就继续去 Kua 湾。 🌦️ 27°C，风速 8 公里/小时，晴间多云
+- **2:35** [Honokōhau 海滩](https://www.google.com/maps?ftid=0x79540e0eafed4009:0x552abff34f0da226)（4.6★），往南 19 分钟：在 📖 [Kaloko-Honokōhau 国家历史公园](https://www.google.com/maps?ftid=0x79540e0b76679667:0x14cda6041399181c)（免费）的海边看海龟和古代鱼塘。车停在 [Honokōhau 港](https://www.google.com/maps?ftid=0x79540e12755cd17b:0xcc5beb0bc3537533)北端，走一小段就到。这是圣地，不能晒太阳或野餐。僧海豹会爬上这一带的熔岩海岸休息，在黑色礁石上不容易看见，走路留神。 🌦️ 28°C，晴
+- **约 3:50** 回到酒店（29 分钟）。去 [KTA Express 超市](https://www.google.com/maps?ftid=0x795406e9a4609e77:0x89d3318ffae3d6c6)把元旦吃的买好（今天 6am–8pm，明天不开）。科纳没有公开的跨年烟花，晚 9 点到凌晨 1 点各家可以合法放鞭炮，会比较吵。 🌦️ 23°C，降雨 21% 🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.80257,-155.83966/19.8410758,-155.9232788/19.81067,-156.00630/19.6719444,-156.0269444/19.48923,-155.91099/data=!4m2!4m1!3e0)
+- *搬家第二天想歇一歇？* 把这个环线和第 13 天（机动日）对调。
 
-**开车：** 1 小时 50 分
+**开车：** 2 小时 22 分
 
 ## 看星星：哪几晚天够黑
 
@@ -21,7 +22,7 @@
 - **月亮：** 整个晚上都没有月亮；第 8 天之后是凌晨 12:57 月出，以后每晚再晚约 55 分钟
 - **去哪里：** [Hōnaunau 湾（Two Step）](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351)离 Manago 15 分钟，Google 地图标的是 24 小时开放：和浮潜时一样把车停在路边，只用红光手电。第 9、10、13、14 天晚上都空着。到第 10 天为止预报云量约 35%
 
-![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去绿沙滩和南角），以及从 Manago 出发的 Kahuku](../img/big-island-days4-9-map-f928cca4.jpg)
+![第 4 到第 9 天：希洛、哈马库阿海岸、冒纳罗亚、Saddle Road 和冒纳凯阿山顶、沿南海岸搬去科纳（顺路去南角），以及从 Manago 出发的 Puʻu Waʻawaʻa 和北科纳环线](../img/big-island-days4-9-map-383b70c9.jpg)
 
 ---
 

@@ -4,17 +4,17 @@
 
 # 第 14 天 · 周二
 
-**上午爬 Puʻu Waʻawaʻa 火山锥，下午看咖啡农场。** 6:45 出发，早饭和野餐前一晚备好。
+**咖啡农场，然后一个环线：Hōlualoa 小镇、科纳镇，晚饭在啤酒厂吃。** 去程走山上的老路（180 号公路），回程走公路。
 
-- **7:30** [Puʻu Waʻawaʻa](https://www.google.com/maps?ftid=0x79538a8c91f032a9:0x4fc4bf977d14fc56) 火山锥步道（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/puu-waa-waa-cinder-cone-trail)：10.6 公里，爬升 554 米，2,311 条评价 4.7★），开车 44 分钟：长满草的火山渣锥，山顶有两张长椅，能看到几座火山和海岸。大门 6–6 开，车开到门前会自动打开；往里开约 400 米，停在登记站旁边并签到（[DLNR](https://hawaiibirdingtrails.hawaii.gov/birding_hotspot/puu-waawaa-halapepe-and-%CA%BBohi%CA%BBa-trails/)）。前半段是普通的牧场路，晚了会很晒，尽早开始走。评价里说逆时针走（先上草坡路）更省力，下来那段陡，半路有一个移动厕所。留 4 小时，赶在快到中午起云之前登顶。没有水，每人带 2 升；一路是牧场，有山羊、绵羊和不少粪便；有人打猎，穿颜色鲜艳的衣服。
-- **11:30** 野餐，12:00 前离开。想吃好一点，改去 [Da Poke Shack](https://www.google.com/maps?ftid=0x79540f6ae84bdfc3:0x445447a6d23ace89)（31 分钟；4.6★，2,720 条；人均 $20–30；工作日 10–4），不去活历史农场，赶 Greenwell 1:00 或 1:30 的导览。
-- **12:45** 📖 酒店隔壁的[科纳咖啡活历史农场](https://www.google.com/maps?ftid=0x795406d2ea286881:0xb9078276b28b694e)（$20；只在周二、周五 10–2 开，1:15 后不再入场，路上别耽搁）。
-- **1:50** [Greenwell 农场](https://www.google.com/maps?ftid=0x795406bf5e3f901b:0x46235b8fedab66d9)：赶 [2:00 那班免费导览](https://www.greenwellfarms.com/pages/tours)，当天最后一班（45–60 分钟；不能自己逛农场）。约 3:00 回到 Manago。
-- *可选* **3:20** 📖 在[科纳镇 Kailua-Kona](https://www.google.com/maps?ftid=0x79540eb26a91b401:0x7911d83882da5a7) 走一圈历史街区，逛[码头](https://www.google.com/maps?ftid=0x79540eff3728c40d:0x2d1a0c1c6da9c7b5)。码头旁边是 Kamakahonu：卡美哈梅哈一世晚年住过的 Ahuʻena 神庙，还有一小片平静的沙滩。镇上停车场都收费，停一次车走着逛。（Huliheʻe 宫周二不开，见第 15 天。）早点吃晚饭：📖 [Umekes](https://www.google.com/maps?ftid=0x79540e563815a5c7:0x1e742a1125bf712b) 生鱼饭（4.4，6,617 条）。*可选的日落（约 6:00）：* 码头往北 5 分钟的 [Old Kona Airport 州立休闲区](https://www.google.com/maps?ftid=0x79540e51bb4c1803:0x164b9a210869fb6f)（4.5，2,141 条；免费，7–8）：车停在旧跑道上，逛潮池或走花园小路（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/kailua-kona-old-airport-walking-path)：1.1 公里）。这里不适合游泳。
-- *想轻松一点？* 早上不爬山：10:00 活历史农场，11:30 Greenwell 导览，12:30 午饭，然后 **1:30** [Makāula–ʻŌʻoma 环线](https://www.google.com/maps?ftid=0x79540b7f9d456c7f:0x661556143575dbd2)（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/makuala-ooma-trail)：6.1 公里，爬升 209 米，4,294 条评价 4.6★）：Kaloko Drive 尽头凉爽的云雾林，满是 ʻōhiʻa 和树蕨（[DLNR](https://hawaiibirdingtrails.hawaii.gov/birding_hotspot/honuaula-forest-reserve-makaula-ooma-section/)），离 Da Poke Shack 22 分钟，离码头 17 分钟。车停在 Makahi Street 尽头的路边。路上有泥、树根和雾；保护区里有人打猎，穿颜色鲜艳的衣服；岔路多，跟着 AllTrails 地图走。约 2 小时；吃完午饭 1:00 出发。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.49002,-155.91387/19.51102,-155.92044/19.60792,-155.97717/19.71730,-155.94828/19.63937,-155.99695/19.56202,-155.96200/19.48923,-155.91099/data=!4m2!4m1!3e0)。完全不想走步道的话，1:30 改去 [Holualoa Kona Coffee Co](https://www.google.com/maps?ftid=0x795408b30bbc00c3:0xe14bb7737a62b1d1)：免费农场参观，周一至周四开。然后逛 📖 [Hōlualoa](https://www.google.com/maps?ftid=0x79540921a02d07ed:0x7d697a6c4c671165) 小镇的画廊。
-- **晚上：** 空着；如果第 13 天没能重游，这是最后的机会（见第 12 天）。如果浪太大船取消了，[Outrigger Kona 度假酒店](https://www.google.com/maps?ftid=0x795405aabca420f1:0x631dd8cf4fa1aced)临海的观景台正对着 "Manta Village"，在岸上就能看到灯光下的魔鬼鱼。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.80257,-155.83966/19.49002,-155.91387/19.51102,-155.92044/19.48923,-155.91099/data=!4m2!4m1!3e0) · [加上科纳镇](https://www.google.com/maps/dir/19.48923,-155.91099/19.80257,-155.83966/19.49002,-155.91387/19.51102,-155.92044/19.63937,-155.99695/19.48923,-155.91099/data=!4m2!4m1!3e0)（2 小时 15 分）
+- **10:00** 📖 酒店隔壁的[科纳咖啡活历史农场](https://www.google.com/maps?ftid=0x795406d2ea286881:0xb9078276b28b694e)（$20；只在周二、周五 10–2 开，1:15 后不再入场）。
+- **11:20** 往北 5 分钟的 [Greenwell 农场](https://www.google.com/maps?ftid=0x795406bf5e3f901b:0x46235b8fedab66d9)：参加 11:30 的[免费导览](https://www.greenwellfarms.com/pages/tours)（45–60 分钟；不能自己逛农场；最后一班是 2:00）。之后吃野餐午饭。
+- **1:00** 📖 [Hōlualoa](https://www.google.com/maps?ftid=0x79540921a02d07ed:0x7d697a6c4c671165) 小镇的画廊，沿山上的老路往北 20 分钟。
+- **2:00** 📖 在[科纳镇 Kailua-Kona](https://www.google.com/maps?ftid=0x79540eb26a91b401:0x7911d83882da5a7) 走一圈历史街区，逛[码头](https://www.google.com/maps?ftid=0x79540eff3728c40d:0x2d1a0c1c6da9c7b5)，从 Hōlualoa 沿 Hualālai Road 下山 15 分钟。码头旁边是 Kamakahonu：卡美哈梅哈一世晚年住过的 Ahuʻena 神庙，还有一小片平静的沙滩。镇上停车场都收费，停一次车走着逛。（Huliheʻe 宫周二不开，见第 15 天。）
+- **4:00** 早点吃晚饭、喝啤酒，都在码头北边不远：📖 [Kona Brewing 啤酒馆](https://www.google.com/maps?ftid=0x79540ef8fac60ce3:0xa8d7b3610014626)（4.5★，4,621 条评价；每天 11–9），或者 [Ola Brew](https://www.google.com/maps?ftid=0x79540ef7e5b64fc1:0xdb44bb9ee33c69ea) 的科纳店，视频博主觉得比 Kona Brewing 好（4.6，1,036；周二 11–9）。开车的人别喝，买罐装的带回去。
+- *可选的日落（约 6:00）：* 码头往北 5 分钟的 [Old Kona Airport 州立休闲区](https://www.google.com/maps?ftid=0x79540e51bb4c1803:0x164b9a210869fb6f)（4.5，2,141 条；免费，7–8）：车停在旧跑道上，逛潮池。这里不适合游泳。
+- **晚上：** 从科纳镇回酒店 30 分钟。如果第 13 天没能重游魔鬼鱼，这是最后的机会（见第 12 天）。如果浪太大船取消了，[Outrigger Kona 度假酒店](https://www.google.com/maps?ftid=0x795405aabca420f1:0x631dd8cf4fa1aced)临海的观景台正对着 "Manta Village"，在岸上就能看到灯光下的魔鬼鱼。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.49002,-155.91387/19.51102,-155.92044/19.59476,-155.94637/19.63937,-155.99695/19.64308,-155.99752/19.48923,-155.91099/data=!4m2!4m1!3e0)
 
-**开车：** 1 小时 35 分
+**开车：** 1 小时 5 分
 
 ## 看星星：哪几晚天够黑
 

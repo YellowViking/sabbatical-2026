@@ -11,11 +11,11 @@
 - [**Day 5** · Sun](day-05.md): ✅ Done: the Hāmākua coast, a loop home over Waimea with a beer at Big Island Brewhaus, and sunset from the end of Mauna Loa's road · Driving 5 h 33
 - [**Day 6** · Mon](day-06.md): The easy day: sea cliffs, a lava tube, Hilo's gallery, then happy hour on Keawe Street · Driving 1 h 43
 - [**Day 7** · Tue](day-07.md): ✅ Done: sunrise from the end of Mauna Loa's road, then everything on the Saddle Road and Hilo's noon hula · Driving ≈ 4 h 19
-- [**Day 8** · Wed](day-08.md): Along the south coast to Kona, with Kaʻū done on the way: orchids, 📖 Punaluʻu's black sand, Honuʻapo Bay, the walk to 📖 Green Sand Beach,… · Driving 3 h 19
-- [**Day 9** · Thu · 🎆 New Year's Eve](day-09.md): A light day: the Kahuku Unit in the morning, then a free afternoon · Driving 1 h 50
+- [**Day 8** · Wed](day-08.md): Along the south coast to Kona, with Kaʻū seen on the way: orchids, 📖 Punaluʻu's black sand, Honuʻapo Bay, South Point and a bee farm · Driving 3 h 17
+- [**Day 9** · Thu · 🎆 New Year's Eve](day-09.md): One loop north: the Puʻu Waʻawaʻa cinder cone, then the North Kona coast on the way home · Driving 2 h 22
 - [**Day 10** · Fri · 🎆 New Year's Day](day-10.md): 📖 Captain Cook Monument · Driving 45 min
-- [**Day 11** · Sat](day-11.md): 📖 The Kohala loop · Driving 4 h 40
-- [**Day 12** · Sun](day-12.md): Snorkelling, sunset and the manta rays · Driving 1 h 30
-- [**Day 13** · Mon](day-13.md): The North Kona coast · Driving 2 h 35
-- [**Day 14** · Tue](day-14.md): The Puʻu Waʻawaʻa cinder cone in the morning, coffee farms in the afternoon · Driving 1 h 35
-- [**Day 15** · Wed](day-15.md): Check out and fly home in the afternoon from KOA, 40 minutes from the Manago · Driving 1 h 5
+- [**Day 11** · Sat](day-11.md): 📖 The Kohala loop · Driving 3 h 59
+- [**Day 12** · Sun](day-12.md): Snorkelling, sunset and the manta rays · Driving 1 h 15
+- [**Day 13** · Mon](day-13.md): Spare day · Driving —
+- [**Day 14** · Tue](day-14.md): Coffee farms, then one loop through Hōlualoa and Kailua-Kona, with a brewery dinner · Driving 1 h 05
+- [**Day 15** · Wed](day-15.md): Check out and fly home in the afternoon from KOA, 40 minutes from the Manago · Driving 1 h

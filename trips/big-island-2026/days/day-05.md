@@ -31,7 +31,7 @@
 - **Moon:** Rises at 10:12 pm: 3 dark hours from 7:10
 - **Where:** ✅ Mauna Kea's stars were Day 4; tonight was sunset from Mauna Loa's road
 
-![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast with Green Sand Beach and South Point, and Kahuku from the Manago](../img/big-island-days4-9-map-f928cca4.jpg)
+![Days 4 to 9: Hilo, the Hāmākua coast, Mauna Loa, the Saddle Road and the Mauna Kea summit, the move to Kona along the south coast by South Point, and the Puʻu Waʻawaʻa and North Kona loop from the Manago](../img/big-island-days4-9-map-383b70c9.jpg)
 
 ---
 

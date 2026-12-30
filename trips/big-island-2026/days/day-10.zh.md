@@ -8,7 +8,7 @@
 
 - **7:30** [Kaʻawaloa 步道](https://www.google.com/maps?ftid=0x795406cd06792607:0x5d751a7095c1259b)就在上坡 2 分钟的地方（[AllTrails](https://www.alltrails.com/trail/hawaii/hawaii/ka-awaloa-captain-cook-monument-trail)：6.1 公里，回程爬升 383 米）。天热要早走，在 📖 [Kaʻawaloa 湾](https://www.google.com/maps?ftid=0x79540148ad6c7a0b:0x99474c9e2b112a7)浮潜，那里是夏威夷最好的珊瑚礁之一。那里没有救生员，离救援也远，所以只在风平浪静时下水（前一晚看一下浪况），而且别一个人下；浪大就只看风景，下午改去 Two Step 浮潜。入水的石头上有海胆，穿涉水鞋。
 - **下午：** 📖 南科纳观景自驾，从 Manago 门口出发：沿 Napoʻopoʻo 路下到[凯阿拉凯夸湾 Kealakekua Bay](https://www.google.com/maps?ftid=0x79540148498d51a5:0x953da32274188140)，看 [Hikiau 神庙](https://www.google.com/maps?ftid=0x7954013bb203c6a3:0xbe4ab1140ce8f07f)的石台（免费；在路边看，别爬上去），1779 年库克船长在这里受到迎接。沿海边到 [Hōnaunau 湾（Two Step）](https://www.google.com/maps?ftid=0x795401b84cdec9cf:0x2d42c740d5ac9351)，再上山去 📖 [圣本笃彩绘教堂 St. Benedict's Painted Church](https://www.google.com/maps?ftid=0x7954005ba899b58d:0xdd15b0d1bc76a3e7)（免费，7–5；4.7★，1,041 条评价），1899 年的教堂，里面画满了壁画，然后开回 Manago。
-- *可选：* 往南 23 分钟的 [Hoʻokena 海滩公园](https://www.google.com/maps?ftid=0x7956aa8b8aaf5bbd:0xd770f5afd728b918)（免费，7–7；4.6★，1,483 条评价）：悬崖下的灰沙小海湾，常有长吻原海豚在湾里休息。本地人的博客说这里人比较少。
+- *可选（第 8 天没顺路去的话）：* 往南 23 分钟的 [Hoʻokena 海滩公园](https://www.google.com/maps?ftid=0x7956aa8b8aaf5bbd:0xd770f5afd728b918)（免费，7–7；4.6★，1,491 条评价）：悬崖下的灰沙小海湾，常有长吻原海豚在湾里休息。本地人的博客说这里人比较少。
 
 今天很多地方关门：KTA 元旦不开（圣诞节除希洛市中心店外大多开 7–4），所以第 9 天就把东西买好。🗺️ [路线](https://www.google.com/maps/dir/19.48923,-155.91099/19.49208,-155.91791/19.47558,-155.91927/19.42330,-155.91132/19.43507,-155.88831/19.48923,-155.91099/data=!4m2!4m1!3e0)
 
