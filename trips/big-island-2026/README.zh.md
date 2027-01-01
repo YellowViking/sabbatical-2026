@@ -264,16 +264,19 @@
 | 第 4 天在希洛：Ola Brew（$52.83）+ Kula Shave Ice 刨冰（$12.96）+ Kuhio Grille（$43.20） | YellowViking | $108.99 |
 | 第 5 天：Waimea 的 Big Island Brewhaus（$61.36）+ Coastal Island Inc（$5.92）+ Waimea 的 Foodland 超市（$49.30） | YellowViking | $116.58 |
 | 第 6 天：希洛的 The Booch Bar（$51.53）+ Keaʻau 的 Foodland 超市（$26.04） | YellowViking | $77.57 |
+| 第 5 或第 6 天买菜（Pāhoa 的 Malama Market） | YellowViking | $14.80 |
 | 第 7 天：Hawaiian Style Cafe（$95.58）+ Poi Balls Hawaii（$7.00） | YellowViking | $102.58 |
 | 第 8 天买菜（Captain Cook 的 ChoiceMART） | YellowViking | $24.04 |
+| 第 8 或第 9 天买菜（KTA 超市） | YellowViking | $17.05 |
+| 第 8 或第 9 天：在 Manago 酒店的刷卡消费 | YellowViking | $57.13 |
 | 买蔬菜 | Leo-ATP | $24.00 |
 | 水果和鱼（$20 + $4 + $2） | Leo-ATP | $26.00 |
 | 加油，第 6 天晚上 | Leo-ATP | 约 $30（等 Leo 补准确金额） |
 | 加油，第 7 天 | Leo-ATP | 约 $25（等 Leo 补准确金额） |
 | 第 8 天：Leo 给 YellowViking 洗自己衣服的现金（$5 + $4）：不平摊，全额归还 | Leo-ATP → YellowViking | $9.00 |
-| **合计** | YellowViking $2,044.29 · Leo-ATP $1,606.23 | **$3,650.52**（每人 $1,825.26） |
+| **合计** | YellowViking $2,133.27 · Leo-ATP $1,606.23 | **$3,739.50**（每人 $1,869.75） |
 
-**结清：Leo-ATP 付给 YellowViking $210.03**；把标着"约"的金额（共约 $55）算进去后，大约是 $183。岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
+**结清：Leo-ATP 付给 YellowViking $254.52**；把标着"约"的金额（共约 $55）算进去后，大约是 $227。岛上的花费随花随分，各一半；如果 Manago 前台另收税，也各付一半。
 
 ## 还没核实的
 - **节假日营业时间：** 市场、农场和小店的营业时间来自 Google 地图，节假日可能变。
