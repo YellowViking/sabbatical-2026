@@ -269,7 +269,7 @@ Each of us pays half of every shared cost. Paid so far:
 | Fruit and fish ($20 + $4 + $2) | Leo-ATP | $26.00 |
 | Gas, Day 6 evening | Leo-ATP | ≈ $30 (Leo to fill in the exact amount) |
 | Gas, Day 7 | Leo-ATP | ≈ $25 (Leo to fill in the exact amount) |
-| Cash from Leo for YellowViking's own laundry ($5 + $4): not shared, owed back in full | Leo-ATP → YellowViking | $9.00 |
+| Day 8: cash from Leo for YellowViking's own laundry ($5 + $4): not shared, owed back in full | Leo-ATP → YellowViking | $9.00 |
 | **Total** | YellowViking $2,043.29 · Leo-ATP $1,606.23 | **$3,649.52** ($1,824.76 each) |
 
 **To square up: Leo-ATP pays YellowViking $209.53**, or ≈ $182 once the amounts marked ≈ ($55 in all) are in. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
