@@ -7,7 +7,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 > 🛏️ **[Casa Lula León Hostal](https://www.google.com/maps?ftid=0x8f711f9220627a41:0x543702970b44123f)**, a bed in a mixed dorm: **≈ $63.25** for 5 nights on Booking or Agoda · backup Poco a Poco Junior, ≈ $66 · cheaper: ViaVia León, ≈ $50 ✅ · airport night: Runway 108, $44.55 on a phone or in the app → [Where to sleep](#️-where-to-sleep)<br>
 > 🚐 **In:** Bigfoot's shared shuttle from Granada, Day 65 06:00 → ≈ 09:00, $19.90 · **Out:** Bigfoot's shuttle to the airport hotel's door, Day 70 09:00 → ≈ 11:00–11:30, $19.90 (or the buses: ≈ 4 h, ≈ $2.30) → [Book](#-book-one-click)
 
-<sub>Prices last checked: Dec 2026, USD, 1 adult. C$ = córdobas. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
+<sub>Prices last checked: the flight home Jan 2027, the rest Dec 2026; USD, 1 adult. C$ = córdobas. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QcH5WLMaFpde4oOhMsJpmuDERNgew-x4mKju3gQkP0G26hE9YMj8tLqZ9vmlvpBuHQzJm-5saVeEG2j_LKLoN37iWTHCs9Sv92GIKSE7fztZ-K4GTNBzJqMJowXom-3YWqXUdI=w1200-h360-p-k-no" alt="The black and red slopes of Cerro Negro" width="100%">
 
@@ -58,7 +58,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 - **Cerro Negro early on Day 66:** the black sand gets very hot. 08:00 is the latest start worth taking; never the 12:30 sunset tour by choice.
 - **The beach on Day 66 too, not at the weekend:** the Holy Week break fills the beach and its buses from Day 68 🟡.
 - **El Hoyo overnight, Day 67 → 68:** the overnight to do while Telica is shut. The afternoon of Day 68 is the buffer.
-- **Day 69 is spare:** it is here only because no award seat home is sold on Day 70. **If one opens, drop it:** leave León on Day 69 and fly on Day 70 ([*Day 71*](#-day-71-the-flight-home)).
+- **Day 69 is spare:** it is here only because no good award seat home is sold on Day 70. **If one opens, drop it:** leave León on Day 69 and fly on Day 70 ([*Day 71*](#-day-71-the-flight-home)).
 - **If an earlier leg slips a day:** arrive on Day 66, Cerro Negro on Day 67, the El Hoyo overnight on [Day 68 → 69](https://www.bigfoothostelleon.com/booking-calendar/el-hoyo-volcano-camping-lake-asososca?date=2027-03-20&timezone=America%2FManagua). Nothing else moves: both tours had every place free on each of Days 66–69 ✅.
 
 | Day | Plan |
@@ -69,7 +69,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Costa Rica + Ni
 | **Day 68** (Sat) | 🌋 Breakfast on El Hoyo, a swim in [Laguna Asososca](https://www.google.com/maps?ftid=0x8f71160bd1534a99:0xbb655caa8c368172) (the crater lake), back at the hostel ≈ 12:30.<br>🛟 **Buffer:** a slow afternoon in the shade (laundry, the [Mercado Central](https://www.google.com/maps?ftid=0x8f711f917ca4ede7:0x55f2fe9015de8377)). Not the beach: it's the first weekend of the Holy Week break 🟡. |
 | **Day 69** (Sun) · 🌴 Palm Sunday: Semana Santa starts | 🌿 **Spare day.** Sleep in.<br>🚶 A walking tour you haven't taken: the [Urban Odyssey](https://www.guruwalk.com/walks/55405-urban-odyssey-explore-leon-on-foot-with-a-local-expert) at 09:30, or [The essential free walking tour](https://www.guruwalk.com/walks/66742-the-essential-free-walking-tour-in-leon-nicaragua) at 09:00 or 16:00. Both run today ✅.<br>🍽️ Lunch at the [Mercado Central](https://www.google.com/maps?ftid=0x8f711f917ca4ede7:0x55f2fe9015de8377), then the hot hours in the shade.<br>**Not the beach:** Palm Sunday is the busiest day yet on the road to [Las Peñitas](https://www.google.com/maps?ftid=0x8f70dcf0b3f38e1d:0xbc0a871b800095e6) 🟡. Street processions have been banned since 2023 🟡, so no streets close.<br>🎒 Evening: pay Casa Lula and pack. |
 | **Day 70** (Mon) | 🚐 **[Bigfoot's shared shuttle](https://www.bigfoothostelleon.com/booking-calendar/from-leon-to-managua-airport-shared-shuttle?date=2027-03-22&timezone=America%2FManagua) at 09:00** (pick-up 08:30–09:30) → the door of [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774) ≈ 11:00–11:30, $19.90.<br>🚌 **Or by bus, ≈ $2.30:** leave ≈ 10:00, there ≈ 14:00. The legs are in [*Leaving*](#-leaving-león--managua-airport-day-70).<br>🌙 An early night: the alarm is at ≈ 02:00–02:15. |
-| **Day 71** (Tue) | ✈️ **Home.** Not booked yet: three award choices, at 05:45 or 06:00, in [*Day 71*](#-day-71-the-flight-home).<br>🚶 **Leave [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774) ≈ 02:30–02:50:** a 10-min [walk](https://www.google.com/maps/dir/?api=1&origin=12.1478896,-86.1757805&destination=12.1444609,-86.1710823&travelmode=walking) to the [terminal](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a), to be there 3 h before. If the walk doesn't feel right, the host books a taxi the evening before. |
+| **Day 71** (Tue) | ✈️ **Home.** Not booked yet: the Alaska award at 06:00, or the others in [*Day 71*](#-day-71-the-flight-home).<br>🚶 **Leave [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774) ≈ 02:30–02:50:** a 10-min [walk](https://www.google.com/maps/dir/?api=1&origin=12.1478896,-86.1757805&destination=12.1444609,-86.1710823&travelmode=walking) to the [terminal](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a), to be there 3 h before. If the walk doesn't feel right, the host books a taxi the evening before. |
 
 ## 🔖 Book (one click)
 
@@ -104,7 +104,7 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. ⚠�
 | ⭐ Out | 🚐 **Bigfoot shared shuttle** León → Managua city or airport, to the hotel door, ≈ 2 h | **Day 70 09:00** (pick-up 08:30–09:30) → ≈ 11:00–11:30<br>15 of 15 seats free ✅ | **$19.90** | [book](https://www.bigfoothostelleon.com/booking-calendar/from-leon-to-managua-airport-shared-shuttle?date=2027-03-22&timezone=America%2FManagua) |
 | or | 🚌 **Interlocal + two city buses** to the airport: the legs are in [*Leaving*](#-leaving-león--managua-airport-day-70) | Day 70, leave ≈ 10:00 → ≈ 14:00 🟡 | **≈ C$83–105 ($2.30–2.90)**, cash córdobas | at the stops |
 | Fallback | 🚗 Bigfoot private car, León → any Managua hotel (1–3 people) | any time ✅ | $80 | [book](https://www.bigfoothostelleon.com/booking-calendar/from-leon-to-managua-airport-private-shuttle?date=2027-03-22&timezone=America%2FManagua) |
-| ✈️ Home | Three award choices ✅, **not booked**: see [*Day 71*](#-day-71-the-flight-home) | **Day 71, 05:45 or 06:00** | from 25,000 miles + $60.49 | [LifeMiles search](https://www.lifemiles.com/fly/find) · [Alaska, Day 71](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-23&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) · [Alaska, Day 70](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-22&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
+| ✈️ Home | Alaska award, **not booked**: see [*Day 71*](#-day-71-the-flight-home) | **Day 71, 05:45 or 06:00** | 25,000 miles + $94.42 | [LifeMiles search](https://www.lifemiles.com/fly/find) · [Alaska, Day 71](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-23&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) · [Alaska, Day 70](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-22&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) |
 
 ## 🚐 Getting here: Granada → León, Day 65
 
@@ -226,16 +226,17 @@ There's **no direct bus from León to the airport**. The plan is Bigfoot's shutt
 
 ## 🛫 Day 71: the flight home
 
-**Not booked, and the choice is yours** ([itinerary, *Open decisions*](../itinerary.md#open-decisions)). Three award tickets were on sale for Day 71 ✅:
+**Not booked, and the choice is yours** ([itinerary, *Open decisions*](../itinerary.md#open-decisions)). On sale for Day 71 ✅:
 
 | Ticket | Flights from [MGA](https://www.google.com/maps?ftid=0x8f73fbfc3f69cac7:0x23fd903b3fad5c5a) | In Seattle |
 |---|---|---|
-| **LifeMiles 25,000 + $60.49**<br>+ a $25 fee; a change costs $150<br>[LifeMiles search](https://www.lifemiles.com/fly/find) | **United UA1531 05:45** → Houston · **UA1979** → Seattle | **19:20 the same day**<br>9 seats |
-| **Alaska 25,000 + $100.02**<br>free to change<br>[Alaska award search](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-23&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) | **AA1318 06:00** → Miami 10:49 · AA2113 22:15 → Chicago 00:47 · AS343 06:00 → Seattle (7 seats)<br>Or by Atlanta: AA3078 Miami 17:00 → Atlanta 19:14 · AS377 07:01 → Seattle 09:37 on Day 72 (9 seats) | **08:44 on Day 72**<br>after a night in a US airport |
-| **Alaska 50,000 + $94.42**<br>the same search | AA1318 06:00 → Miami 10:49 · **AS305** 18:13 → Seattle | **22:04 the same day**<br>5 seats |
+| ⭐ **Alaska 25,000 + $94.42**<br>free to change<br>[Alaska award search](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-23&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) | **AA1318 06:00** → Miami 10:49 · **AA1029** 13:40 → Atlanta 15:51 · **AS334** 17:00 → Seattle | **19:35 the same day**<br>9 seats |
+| The same award, other connections | From Miami by Dallas (AA1763 + AS317), Los Angeles (AA1994 + AS1474) or New York (AA1717 + AS17) | 21:14, 21:44 or 22:00<br>9 seats each |
+| **LifeMiles 25,000 + $92**<br>+ a $25 fee; a change costs $150<br>[LifeMiles search](https://www.lifemiles.com/fly/find) | **05:25** → San Salvador → Houston · **UA1979** → Seattle | **19:20 the same day** |
+| **Cash, $418** | United 05:45 → Houston → Seattle | 19:20 the same day |
 
-- **Cash** is ≈ $636–701 🟡, on separate tickets.
-- **Look at [Day 70](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-22&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) again before you book.** No award seat was on sale for it ✅. If one has opened, take it, drop León's Day 69 and sleep by the airport on Day 69 → 70. Bigfoot's 09:00 shuttle runs that day too (15 of 15 seats ✅).
+- **Atlanta is a 69-minute change.** If Miami runs late, the Dallas and Los Angeles connections are the spares.
+- **[Day 70](https://www.alaskaair.com/search/results?A=1&O=MGA&D=SEA&OD=2027-03-22&OT=Anytime&RT=false&UPG=none&ShoppingMethod=onlineaward&awardType=MilesOnly) has only poor awards** ✅: LifeMiles 25,000 + $100.02 with three changes, landing at 00:52 on Day 71, or Alaska 50,000 in business. Look again before you book: if a good one opens, drop León's Day 69 and sleep by the airport on Day 69 → 70. Bigfoot's 09:00 shuttle runs that day too (15 of 15 seats ✅).
 - **You enter the US at the first stop** (Houston or Miami): immigration, customs, bag re-check. Confirm the times in the booking a week before.
 - **Be at the terminal 3 h before:** ≈ 02:45 for United's 05:45, ≈ 03:00 for AA1318. Alarm ≈ 02:00–02:15, **leave [Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774) ≈ 02:30–02:50**, a 10-min [walk](https://www.google.com/maps/dir/?api=1&origin=12.1478896,-86.1757805&destination=12.1444609,-86.1710823&travelmode=walking).
 - **Check-in limits:** American asks for 3 h ✅ ([aa.com](https://www.aa.com/i18n/travel-info/check-in-and-arrival.jsp)); its hard limit for check-in and bags is 60 min before, so 05:00. United's weren't read 🟡: check the booking. Cutting it to 2 h means the terminal at 03:45–04:00.

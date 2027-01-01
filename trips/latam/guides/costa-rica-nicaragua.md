@@ -68,11 +68,11 @@ Part of the [LatAm itinerary](../itinerary.md) · ← [Boquete](boquete.md), in 
    - Nicaragua's state workers and schools start their break at about the end of Day 67 🟡, so the beaches at Las Peñitas and Poneloya fill on Days 68–69. The plan has the beach on Day 66, a light Day 69 and the move on Day 70, a working day.
 4. **The airport night and the flight home (Day 70 → 71)**
    - 🛏️ **[Runway 108](https://www.google.com/maps?ftid=0x8f73fdcc39c0b29f:0xc4adf7fb2836a774)**, a 10-min walk from the terminal; price and link in the [León guide](leon.md). Backup: the Best Western Las Mercedes across the road, ≈ $101–108 with VAT.
-   - ✈ **The flight is not booked.** Three award choices ✅, all leaving on Day 71 (hours are from the hotel door to landing):
-     - **LifeMiles 25,000 + $60.49** (+ a $25 fee; a change costs $150): United UA1531 Managua 05:45 → Houston, then UA1979 → Seattle 19:20 the same day. ≈ 18 h; 9 seats.
-     - **Alaska 25,000 + $100.02**, free to change: AA1318 Managua 06:00 → Miami 10:49, then a night in Chicago's airport (Seattle 08:44 on Day 72; 7 seats) or Atlanta's (09:37; 9 seats). ≈ 31–32 h.
-     - **Alaska 50,000 + $94.42:** AA1318, then AS305 Miami 18:13 → Seattle 22:04 the same day. ≈ 20 h; 5 seats.
-   - **Neither programme sells a seat on Day 70**, the only reason León has a fifth night. If one opens, Day 69 is dropped ([itinerary, *Open decisions*](../itinerary.md#open-decisions)).
+   - ✈ **The flight is not booked.** All leave on Day 71 and land the same day ✅ ([the table](leon.md#-day-71-the-flight-home)):
+     - ⭐ **Alaska 25,000 + $94.42**, free to change: AA1318 Managua 06:00 → Miami → Atlanta → Seattle 19:35; 9 seats.
+     - **LifeMiles 25,000 + $92** (+ a $25 fee; a change costs $150): 05:25 by San Salvador and Houston → Seattle 19:20.
+     - **Cash, $418:** United 05:45 by Houston → Seattle 19:20.
+   - **Day 70 has only poor award seats**, the only reason León has a fifth night. If a good one opens, Day 69 is dropped ([itinerary, *Open decisions*](../itinerary.md#open-decisions)).
    - **Be at the terminal 3 h before:** ≈ 02:45 for United, ≈ 03:00 for AA1318, whose check-in and bag drop close at 05:00 ✅. So the alarm is ≈ 02:00–02:15 and the walk ≈ 02:30–02:50.
    - Reviewers did the walk in the dark and felt safe. Or the host books a taxi the evening before; city buses only start ≈ 04:30.
    - Re-check the booked times a week before.

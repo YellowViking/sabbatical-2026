@@ -31,7 +31,7 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 |---|---|---|---|
 | Day 21 → 23 | San Pedro → Uyuni | 🚙 the 3-day [jeep tour](uyuni-jeep-tour.md) over Hito Cajón, 2 nights in lodges<br>**US$260** ✅ | — |
 | Day 24 | Uyuni → [Sucre](sucre.md) | 🚌 07:00 → Potosí 11:00, then a 🚗 shared car → ≈ 14:00–14:30 🟡<br>≈ 7–7½ h · US$14.55 ✅ + Bs 50–70 🟡 | 🚌 from Potosí, the 12:30 bus → 16:30 in place of the car: ≈ 9½ h, + US$7 ✅<br>✈ none worth it: BoA sells no Uyuni → Sucre ticket ✅; through La Paz it is 8–10½ h, US$284–353 🟡 |
-| Day 30 | Sucre → [La Paz](la-paz.md) | ✈ BoA 09:05 → Cochabamba → 11:25, with the airport minibus at each end<br>≈ 6 h · **US$120.80** ✅ | 🚌 night bus 19:00–20:00 → 06:00–07:00, ≈ 12½ h, US$27–31 ✅ |
+| Day 30 | Sucre → [La Paz](la-paz.md) | ✈ BoA 09:05 → Cochabamba → 11:25, with the airport minibus at each end. ⚠️ Not sold on Day 30 any more<br>≈ 6 h · **US$109.30** on Day 31 ✅ | 🚌 night bus 19:00–20:00 → 06:00–07:00, ≈ 12½ h, US$27–31 ✅ |
 | Day 35 | La Paz → [Copacabana](copacabana-isla-del-sol.md) | 🚌 Vicuña Travel 07:30 → 11:30, then 🚶 7 min to the bed<br>≈ 5 h · US$7.00 ✅ | 🚌 Trans Titicaca 08:00 → 12:00, US$7.27 ✅<br>no airport |
 | Day 36 | Copacabana ⇄ [Isla del Sol](copacabana-isla-del-sol.md) | ⛴️ the 08:30 boat → Yumani ≈ 10:00; back on the 15:00 or 16:00 boat 🟡 (confirm with the boatman)<br>≈ 1 h 30–1 h 45 each way · ≈ Bs 110–140 (≈ US$9–12) with the landing fee 🟡 | the north boat and the walk down the island, ≈ Bs 150–180 (≈ US$13–15) 🟡, on a clear morning only<br>a guided tour, from US$59 (a listing price ✅) |
 | Day 37 | Copacabana → [Puno](puno.md) | 🚌 Trans Titicaca 13:30 → 16:30 by the Kasani border, after a free morning<br>≈ 3 h · US$10.00 ✅<br>16:30 is Bolivian time 🟡: ≈ 15:30 in Peru | 🚌 18:00 → 21:00–21:30, US$10.91–15 ✅<br>no airport and no morning bus |
@@ -156,7 +156,7 @@ Nothing is booked. Each stop's guide has the detail.
    - A one-day delay costs the Uyuni night: take the night bus to Sucre on Day 24, or the Day 25 day buses via Potosí.
    - A longer one eats into Sucre's spare Days 28–29, and beyond those it moves the Day 30 flight.
 3. **The jeep tour:** ✅ Estrella del Sur has Day 21 open at US$260 (US$100 deposit, the rest in cash in San Pedro). Book 1–2 weeks ahead. The backup, World White Travel, lists only 2026 prices (US$275 🟡).
-4. **The flight Sucre → La Paz on Day 30 (Ash Wednesday), not bought:** ✅ BoA OB573 + OB610, **US$120.80**, with 9 seats at that fare ([Sucre guide](sucre.md#-leaving-sucre--la-paz-day-30-ash-wednesday)).
+4. **The flight Sucre → La Paz on Day 30 (Ash Wednesday), not bought:** ⚠️ BoA no longer sells OB573 + OB610 that day; on Day 31 it is **US$109.30**, with 9 seats at that fare ✅ ([Sucre guide](sucre.md#-leaving-sucre--la-paz-day-30-ash-wednesday)).
    - It is the only day flight on the day after Carnaval, and the one ticket in Bolivia to buy early.
    - No nonstop, and no other airline sells the route (an undated Ecojet post mentions one 🟡; its site doesn't list Sucre).
 5. **Carnaval (Days 26–29)**, in the [Sucre guide](sucre.md):

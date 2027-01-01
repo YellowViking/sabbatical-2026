@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 > **Stop 4 · Day 11 → 16 · 5 nights.** Lakes, araucaria forest and an active volcano. Four full days for four outings, every one by local bus ✅.<br>
 > 🥾 **Day 12** Huerquehue · **Day 13 or 14** the Villarrica crater, guided ($145–150, optional), and El Cañi on the other · **Day 15** Ojos del Caburgua + Playa Blanca<br>
 > 🛏️ **[Soley Hostel](https://www.google.com/maps?ftid=0x96147ffc4e102483:0x7b0388cfbe836e3f)**, a bed in a 6-bed mixed dorm on the lake: **$93.21** for 5 nights on Hostelworld, on a phone or in the app ✅ · backup Lucky's Hostel, $98.11 → [Where to sleep](#️-where-to-sleep)<br>
-> 🚌 **In:** JAC from Puerto Varas, Day 11 09:30 → 14:20, $25.60 ✅ · **Out:** Day 16, the van to Temuco airport at 08:30, $15.46 ✅, then ✈ LATAM 11:27 → Calama 16:41, $126.55 ✅ → [Book](#-book-one-click)
+> 🚌 **In:** JAC from Puerto Varas, Day 11 09:30 → 14:20, $25.60 ✅ · **Out:** Day 16, the van to Temuco airport at 08:30, $15.46 ✅, then ✈ LATAM 11:27 → Calama 16:41, $129.80 ✅ → [Book](#-book-one-click)
 
 <sub>Prices last checked: Dec 2026, USD, 1 adult. CLP 1,035 = US$1. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
@@ -132,7 +132,7 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. ⚠�
 | Day 14 (or 13) | 🚌 **Buses Alto Huife** → El Cañi (Pichares), 35 min. ⚠️ Winter timetable | Weekdays out 07:00 / 08:20<br>Sundays out 07:20 / 09:55 | **CLP 4,000 same-day return** ($3.86) ✅; 2,500 one way | at the [Palguín 555 terminal](https://www.google.com/maps?ftid=0x96147f41b31fdc29:0x377a8fb17d4ce239); times on [WhatsApp](https://wa.me/56940910774) |
 | Day 15 | 🚌 **Buses Caburgua** → El Cristo and Playa Blanca; every 30 min on weekdays, hourly at weekends | from ≈ 09:30; last back 19:50 | ≈ CLP 1,500–2,500 a ride 🟡 | on the bus |
 | ⚠️ Out | 🚐 **TransAraucanía** shared van → [Temuco airport](https://www.google.com/maps?ftid=0x9614dec58f5d709b:0xfdcdf026ce8a1f31), ≈ 1 h 30. **Book ≥ 24 h ahead** | **Day 16 08:30** → ≈ 10:00 | **CLP 16,000 ($15.46)** ✅ | [transaraucania.cl](https://www.transaraucania.cl/), *Desde* Pucón |
-| ⚠️ Out | ✈ **LATAM LA24**, Light fare (12 kg cabin bag) · Temuco → [Calama](https://www.google.com/maps?ftid=0x96ac081e3e078f91:0xee9faa9acc913a26), a change in Santiago | **Day 16 11:27 → 16:41** | **CLP 130,980 ($126.55)** ✅ | [latamairlines.com](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=ZCO&destination=CJC&outbound=2027-01-27T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ Out | ✈ **LATAM LA24**, Light fare (12 kg cabin bag) · Temuco → [Calama](https://www.google.com/maps?ftid=0x96ac081e3e078f91:0xee9faa9acc913a26), a change in Santiago | **Day 16 11:27 → 16:41** | **$129.80** ✅ | [latamairlines.com](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=ZCO&destination=CJC&outbound=2027-01-27T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 | Out | 🚐 **Transvip** · Calama airport → San Pedro de Atacama | off the flight; there ≈ 19:10 | $17.29 ✅ | [San Pedro guide](san-pedro-de-atacama.md#-book-one-click) |
 
 **Climb and park tickets**
@@ -296,7 +296,7 @@ Buses and timetables are in [*Day by day*](#-day-by-day).
 - **On the morning:** be outside 15 min early. The van may come up to 15 min off its time, and it waits 2 minutes ✅.
 - **At the airport ≈ 1 h 25 before the flight:** check in online and carry the bag on (the Light fare's 12 kg cabin bag).
 - **More margin:** the 06:30 van, at the airport ≈ 08:00.
-- **Other flights at the same $126.55** ✅: LA26 14:05 → 19:44 (the 10:00 van; in San Pedro ≈ 21:30) · LA32 08:10 → 16:41 (the 05:00 van). Faster: LA22 09:07 → 13:42, $151.67 (the 05:00 van).
+- **Other flights, at the same fare when read in December** ✅: LA26 14:05 → 19:44 (the 10:00 van; in San Pedro ≈ 21:30) · LA32 08:10 → 16:41 (the 05:00 van). Faster: LA22 09:07 → 13:42, $151.67 (the 05:00 van).
 - **If the van won't run** 🟡 (the company's services page still asks for a minimum number of passengers to Pucón): JAC to Temuco, every 15 min from 05:40 (2 h 20, CLP 7,500 ✅; the 06:15 gets in at 08:35), then TransAraucanía's van from Temuco to the airport (CLP 9,000 ✅, booked the same way).
 
 ---

@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 > **Stop 7 · Day 24 → 30 · 6 nights · 🎭 Carnaval (Saturday to Tuesday).** The white colonial city, the warmest stop of the section, over the four days of Carnaval.<br>
 > 🥾 **Day 24** arrive; market, textile museum, sunset viewpoint · **Days 25–26** the Maragua crater trek, guided (US$125) · **Day 27** the *Carnaval Grande* parade 🟡 · **Day 28** Siete Cascadas · **Day 29** Cerro Churuquella · **Day 30** fly to La Paz<br>
 > 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a mixed dorm with privacy curtains: **US$33.06** for 6 nights on Hostelworld ✅ · backup Santa Teresa Alley Hostel, US$35 → [Where to sleep](#️-where-to-sleep)<br>
-> 🚌 **In:** Uyuni 07:00 → Potosí 11:00 (US$14.55 ✅), then a shared car (Bs 50–70 🟡, Sucre ≈ 14:00–14:30 🟡) or the 12:30 bus (US$7 ✅, Sucre 16:30) · ✈ **Out:** BoA to La Paz via Cochabamba, Day 30 09:05 → 11:25, **US$120.80** ✅, the one ticket to buy early → [Book](#-book-one-click)
+> 🚌 **In:** Uyuni 07:00 → Potosí 11:00 (US$14.55 ✅), then a shared car (Bs 50–70 🟡, Sucre ≈ 14:00–14:30 🟡) or the 12:30 bus (US$7 ✅, Sucre 16:30) · ✈ **Out:** BoA to La Paz via Cochabamba, 09:05 → 11:25. ⚠️ **No longer sold on Day 30**: Day 31 has it at **US$109.30** ✅; on Day 30 the 09:05 lands at 17:10, US$168.10 ✅ → [Book](#-book-one-click)
 
 <sub>Prices last checked: Dec 2026, USD, 1 adult. Bs 11.75 = US$1. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
@@ -104,7 +104,7 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. Loca
 | Trek | 🥾 **Maragua, 2 days, guided**, Jalq'a Tours | Day 25 → 26 | **US$125**; availability not confirmed 🟡 | [GetYourGuide](https://www.getyourguide.com/-t508350/?date_from=2027-02-05&adults=1) |
 | Out | 🚕 **Official airport taxi**, 38 min | Day 30 **06:30** | **Bs 80** ✅ (≈ $6.81) | the desk, on Day 28 or Day 29; cash |
 | Out, cheaper | 🚐 **Tulobo airport minibus**, ≈ 40 min. No timetable; early vans not confirmed 🟡 | at [its stop](https://www.google.com/maps?ftid=0x93fbcf301cfab50d:0x80a74a586fff0c64) by 06:20 | **Bs 15** ✅ (≈ $1.28) | cash |
-| ⚠️ Out | ✈ **BoA OB573 + OB610** → La Paz via Cochabamba; the only day flight | **Day 30 09:05 → 11:25** | **$120.80** ✅, hold bags included | [BoA](https://www.boa.bo) (search SRE → LPB; no dated link) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDU1JFcgUSA0xQQkABSAGYAQI&curr=USD&hl=en) to compare |
+| ⚠️ Out | ✈ **BoA OB573 + OB610** → La Paz via Cochabamba; the only day flight | ⚠️ **No longer sold on Day 30**.<br>**Day 31 09:05 → 11:25**, or Day 30 09:05 → 17:10 | **$109.30** or $168.10 ✅, hold bags included | [BoA](https://www.boa.bo) (search SRE → LPB; no dated link) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDU1JFcgUSA0xQQkABSAGYAQI&curr=USD&hl=en) to compare |
 | Fallback | 🚌 **Night bus → La Paz**, cama, if the flight fails | Day 30 or Day 29, **19:00–20:00 → 06:00–07:00** | **$27.27–30.91** ✅ | [Tickets Bolivia](https://www.ticketsbolivia.com.bo/pasajes-en-bus/sucre-la_paz.php) or the [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) counters |
 
 ## 🚌 Getting here: Uyuni → Potosí → Sucre, Day 24

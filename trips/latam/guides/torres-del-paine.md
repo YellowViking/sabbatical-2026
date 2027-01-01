@@ -4,11 +4,11 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 > **Stop 2 · Day 4 → 9 · 5 nights: 4 in Puerto Natales, 1 in the Cuernos hut on the W trek.** The towers as a day trip, then the lake trail under the Cuernos and the Valle del Francés, with one night in the park and no tent.<br>
 > 🏔️ **Day 5** Base Torres by bus from town · **Day 6** along Lago Nordenskjöld to the Cuernos hut · **Day 7** the Valle del Francés, then boat and bus to town · **Day 8** spare: the Grey glacier, the towers again, or rest<br>
-> 🛖 **Hut:** [Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3), a shared-room bed for the Day 6 night: **$230** ✅ (⚠️ 2 beds left) → [Book](#-book-one-click)<br>
-> 🛏️ **Town:** **[Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678)**, a 6-bed mixed dorm, for both stays: **CLP 84,000 ≈ $81.16** for the 4 nights on its own site ✅, $112 on Hostelworld (⚠️ 3 and 2 beds left) → [Where to sleep](#️-where-to-sleep-puerto-natales)<br>
-> ✈️ **In:** Day 4, LATAM from Santiago 14:56 → 18:13, $106.98 ✅ · **Out:** Day 9, the 08:00 bus to Punta Arenas airport, then LATAM 12:34 → Puerto Montt 14:48, $149.05 ✅ → [Book](#-book-one-click)
+> 🛖 **Hut:** [Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3), a shared-room bed for the Day 6 night: ⚠️ **sold out**. What to book instead: [Backup plans](#-backup-plans)<br>
+> 🛏️ **Town:** **[Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678)**, a 6-bed mixed dorm, for both stays: **CLP 84,000 ≈ $81.16** for the 4 nights on its own site ✅, $112 on Hostelworld. ⚠️ Full on the Day 4 and Day 5 nights → [Where to sleep](#️-where-to-sleep-puerto-natales)<br>
+> ✈️ **In:** Day 4, LATAM from Santiago 15:00 → 18:17, $128.90 ✅ · **Out:** Day 9, the 08:00 bus to Punta Arenas airport, then LATAM 12:34 → Puerto Montt 14:48, $148.90 ✅ → [Book](#-book-one-click)
 
-<sub>Prices last checked: Dec 2026, USD, 1 adult. CLP 1,035 = US$1. ✅ checked live · ≈ an estimate · 🟡 a lead, not confirmed.</sub>
+<sub>Prices last checked: flights, huts and hostel beds Jan 2027, the rest Dec 2026; USD, 1 adult. CLP 1,035 = US$1. ✅ checked live · ≈ an estimate · 🟡 a lead, not confirmed.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RC-qEwUJCqt8CWROX7bxw6a4oBmOlUcc3xboLbCkHxNGrRslcOpWVoz1Wc9aPCtCRYK-Y7qEk6y8Ye25iCmlkXC6nRtq9MZZS8JKlxfhBkCZxsq8YR_DOWNhcfzw-f0xhYRCsv=w1200-h360-p-k-no" alt="The three granite towers of Torres del Paine above the Base Torres lookout" width="100%">
 
@@ -17,7 +17,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 ## ⚠️ What shapes the plan (checked)
 
 - **Puerto Natales airport is shut Monday–Thursday** for runway works, from the second week of January ([Chile Travel](https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/)). Day 4 is a Friday: you fly straight in from Santiago. Day 9 is a Wednesday, when nothing flies from Puerto Natales ✅: you leave through **Punta Arenas, 3 h by bus**.
-- **One hut night, and it is the scarce part** ✅: Cuernos has 2 beds left for the Day 6 night, and none for the Day 5 or Day 8 night.
+- **One hut night, and it is the scarce part** ✅: no Cuernos bunk is left on any night from Day 5 to Day 8. Paine Grande still has some for the Day 5 and Day 6 nights → [Backup plans](#-backup-plans).
 - **The hut is paid in full, with no refund this close** ✅, and its date can't be changed. So buy the Day 4 flight first.
 - **The 2027 park pass isn't on sale yet** ✅. The 2026 price is **CLP 48,500 (≈ $46.86)** for an international multi-day pass, valid for up to 10 days in a row (CLP 32,400 for one day). No quota: buy it once January opens.
 - **CONAF's rules** ✅: each trail has a cut-off time (in each day's row and under [Hiking alone](#-hiking-alone)). Every night on the W needs a confirmed booking, and the free camps (Torres, Italiano, Paso) are closed for good.
@@ -75,7 +75,7 @@ One night in the park, with one light pack; the city bag stays at Puma House. Ca
 
 | Day | Plan |
 |---|---|
-| **Day 4** (Fri) | ✈ **LATAM LA1873, [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 14:56 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:13**, nonstop. To the airport: the [Santiago guide](santiago.md).<br>🚐 The shared airport minibus to ★ [Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678): ≈ CLP 4,000, ≈ 15–30 min 🟡. The desk is open until 22:00.<br>🛒 [Unimarc](https://www.google.com/maps?ftid=0xbdafe9d3b668a3c5:0x24297297c60c624c), [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-51.7309834,-72.4987312&destination=-51.7264906,-72.5004969&travelmode=walking), open until 21:30 ≈: no-cook food for Days 5–7.<br>🥢 Poles: booked ahead, they are waiting at the hostel ([Book](#-book-one-click)). Otherwise ask the desk, which rents trek gear 🟡.<br>🎒 Buy the park pass if you haven't. Have the hut voucher and the bus and boat tickets on your phone and on paper. Sunset ≈ 22:00. |
+| **Day 4** (Fri) | ✈ **LATAM LA1873, [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 15:00 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:17**, nonstop. To the airport: the [Santiago guide](santiago.md).<br>🚐 The shared airport minibus to ★ [Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678): ≈ CLP 4,000, ≈ 15–30 min 🟡. The desk is open until 22:00.<br>🛒 [Unimarc](https://www.google.com/maps?ftid=0xbdafe9d3b668a3c5:0x24297297c60c624c), [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-51.7309834,-72.4987312&destination=-51.7264906,-72.5004969&travelmode=walking), open until 21:30 ≈: no-cook food for Days 5–7.<br>🥢 Poles: booked ahead, they are waiting at the hostel ([Book](#-book-one-click)). Otherwise ask the desk, which rents trek gear 🟡.<br>🎒 Buy the park pass if you haven't. Have the hut voucher and the bus and boat tickets on your phone and on paper. Sunset ≈ 22:00. |
 | **Day 5** (Sat) | 🚌 **Bus-Sur 07:05** from the [Rodoviario](https://www.google.com/maps?ftid=0xbdafe8006c2e3475:0x9893010f835d796c), [🚶 13 min](https://www.google.com/maps/dir/?api=1&origin=-51.7309834,-72.4987312&destination=-51.7285535,-72.4881366&travelmode=walking) → [Laguna Amarga](https://www.google.com/maps?ftid=0xbda533955d714cdb:0x6640cbcffae40b66) 09:00. Register at the ranger station, then the Las Torres shuttle to the [Welcome Centre](https://www.google.com/maps?ftid=0xbda531b392ed8bff:0xdfcb42d8d28923d): CLP 5,000, cash.<br>🥾 **[Base Torres](https://www.google.com/maps?ftid=0xbda5302225e94dc3:0x869ee31822f1c95e) and back**, with the daypack ([AllTrails](https://www.alltrails.com/trail/chile/magallanes/mirador-torres-del-paine-via-sendero-las-torres-a-chileno) ★ 4.8: 20.9 km, +980 m, ≈ 8 h, 4.5 h of it up). Start from Laguna Amarga by **10:00**.<br>Turn round by **15:00** (≈), wherever you are: the lookout closes at **16:00**, and you need the shuttle back for the bus.<br>🚌 **Bus-Sur 20:05 → Natales 21:40**. The last one is Austral Bus at 20:15 (→ 22:15).<br>★ Puma House: in after 22:00 with the gate code. |
 | **Day 6** (Sun) | 🎒 Check out. The city bag goes into Puma House's free storage ✅.<br>🚌 **Bus-Sur 07:05** → Laguna Amarga 09:00. Register, then the shuttle to the Welcome Centre.<br>🥾 **Welcome Centre → [Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3)** along Lago Nordenskjöld, under the Cuernos ([AllTrails](https://www.alltrails.com/trail/chile/magallanes/refugio-torres-central-to-domos-frances-via-cuernos) ★ 4.8, the trail as far as Francés): 11.6 km, ≈ 4.5 h. The easy day: stop for lunch at the lake.<br>🛖 **Refugio Los Cuernos**: check in between 15:00 and **21:00**. Ask tonight for an early packed breakfast ✅.<br>**Legs heavy after Day 5?** The 12:00 bus (→ 14:00) gets you to the hut ≈ 19:30. Ask Las Torres first for the latest start on this trail 🟡. |
 | **Day 7** (Mon) | 🥾 Leave by **07:00** → [Italiano](https://www.google.com/maps?ftid=0xbda53bee3d5128c5:0x2049121a45d9016f) ≈ 09:30 (5 km). Most hikers leave the big pack by the old camp 🟡.<br>🥾 **[Mirador Francés](https://www.google.com/maps?ftid=0xbda53b8fdb3162f7:0x64829c1db77d5c95) → [Mirador Británico](https://www.google.com/maps?ftid=0xbda53b6d26b7a74f:0x725372ff433a240) and back** ([AllTrails](https://www.alltrails.com/trail/chile/magallanes/mirador-britanico-via-valle-frances) ★ 4.9: 12.2 km, +612 m, ≈ 5½ h). Both take their last walkers at **14:00**. In wind or low cloud, turn at Mirador Francés.<br>🥾 Leave Italiano by **15:30** → [Paine Grande](https://www.google.com/maps?ftid=0xbda53ec233b404bf:0x5ef28cba34d5f1af), 7.5 km, 2.5 h.<br>⛴ **Catamaran 18:40 → Pudeto 19:10**, then 🚌 **Bus-Sur 19:35 → Natales 21:40**. Both are the last. Turned back early? The **17:00** boat and the **17:40** bus, in at 20:30.<br>★ [Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678), [🚶 11 min](https://www.google.com/maps/dir/?api=1&origin=-51.7285535,-72.4881366&destination=-51.7309834,-72.4987312&travelmode=walking): you reach the door ≈ 21:55 and the desk shuts at 22:00, so arrange the late check-in when you leave on Day 6. |
@@ -87,29 +87,29 @@ One night in the park, with one light pack; the city bag stays at Puma House. Ca
 Dates and 1 adult are pre-filled where the site allows it. The first channel listed is the cheapest. ⚠️ = time-sensitive. Location = Booking's location score.
 
 **In this order:**
-1. ⚠️⚠️ The **Day 4 flight** (1 seat at this price), then the **Day 9 flight**.
-2. ⚠️⚠️ The **Cuernos hut**, right after the flights: 2 beds left.
-3. ⚠️ **Puma House**, both stays: 3 beds left for the first, 2 for the second.
+1. ⚠️⚠️ The **bed in the park**: Cuernos has sold out, so pick from [Backup plans](#-backup-plans) first. It fixes the town nights too.
+2. ⚠️⚠️ The **Day 4 flight**, then the **Day 9 flight**.
+3. ⚠️ **The town beds**: Puma House is full on the Day 4 and Day 5 nights.
 4. The park buses, the Day 7 catamaran, the Day 9 bus and the poles; the park pass once January opens.
 
 **Beds in Puerto Natales** (two stays of 2 nights)
 
 | | Bed | Location | Total for the stay | Book |
 |---|---|:---:|---|---|
-| ⭐ **Day 4 → 6** | **[Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678)** · 6-bed mixed dorm · ⚠️ 3 left | 9.3 | **CLP 42,000 ≈ $40.58** on its own site, paid ahead ✅<br>Hostelworld **$56**: the same on a computer, on a phone and in the app ✅<br>Booking $63, on a computer and on a phone ✅ | [own site](https://new-booking.frontdeskmaster.com/?hostelId=Al3rp8rd2HKi%2BM3ZJa9GK%2BnLJIhVrNCY&arrival=2027-01-15&nights=2&guests=1&language=EN) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Puma-House/Puerto-Natales/285903?from=2027-01-15&to=2027-01-17&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/cl/puma-house.html?checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| ⭐ **Day 7 → 9** | **Puma House** · the same dorm, so the city bag never moves · ⚠️ 2 left, and 1 in the 4-bed dorm | 9.3 | The same three prices ✅ | [own site](https://new-booking.frontdeskmaster.com/?hostelId=Al3rp8rd2HKi%2BM3ZJa9GK%2BnLJIhVrNCY&arrival=2027-01-18&nights=2&guests=1&language=EN) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Puma-House/Puerto-Natales/285903?from=2027-01-18&to=2027-01-20&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/cl/puma-house.html?checkin=2027-01-18&checkout=2027-01-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Day 4 → 6** | **[Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678)** · 6-bed mixed dorm · ⚠️ **full** | 9.3 | **CLP 42,000 ≈ $40.58** on its own site, paid ahead ✅<br>Hostelworld **$56**: the same on a computer, on a phone and in the app ✅<br>Booking $63, on a computer and on a phone ✅ | [own site](https://new-booking.frontdeskmaster.com/?hostelId=Al3rp8rd2HKi%2BM3ZJa9GK%2BnLJIhVrNCY&arrival=2027-01-15&nights=2&guests=1&language=EN) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Puma-House/Puerto-Natales/285903?from=2027-01-15&to=2027-01-17&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/cl/puma-house.html?checkin=2027-01-15&checkout=2027-01-17&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Day 7 → 9** | **Puma House** · the same dorm, so the city bag never moves · 4 left | 9.3 | The same three prices ✅ | [own site](https://new-booking.frontdeskmaster.com/?hostelId=Al3rp8rd2HKi%2BM3ZJa9GK%2BnLJIhVrNCY&arrival=2027-01-18&nights=2&guests=1&language=EN) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Puma-House/Puerto-Natales/285903?from=2027-01-18&to=2027-01-20&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/cl/puma-house.html?checkin=2027-01-18&checkout=2027-01-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 | Backup, second stay only | **[El Patagónico](https://www.google.com/maps?ftid=0xbdafe81e07d2bc1f:0x9c185568056d6a95)** · 5-bed mixed dorm, breakfast · ⚠️ 1 left | 9.6 | **$52 + 19% VAT** ($61.88) on Hostelworld and on Booking: the same on a computer, on a phone and in the app ✅ | [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/El-Patagonico/Puerto-Natales/49151?from=2027-01-18&to=2027-01-20&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/cl/el-patagonico-hostel.html?checkin=2027-01-18&checkout=2027-01-20&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
 - **Taxes:** no price above includes the 19% VAT. Puma House waives it for foreign visitors who pay in US dollars and show the passport and the PDI slip ✅. In pesos or by card it is added: $66.64 on Hostelworld, $74.97 on Booking.
 - **Own site:** the basket shows CLP 42,000 a stay ✅, but the page's header quotes USD 56 for the same dates 🟡, and it doesn't say whether VAT is added (then CLP 49,980 ≈ $48.29). Read the total at the payment step: below $56, book here; if not, use Hostelworld.
 - **Paying:** the own site wants the full amount within 48 h by PayPal or Wise, fees on you, with no refund. Hostelworld takes a 15% deposit by card and the rest at the desk. Booking is paid at the desk.
-- **No backup for the first stay:** on the Day 5 night, a Saturday, Puma House is the only dorm with a location score of 9.2 or more ✅. Book it first among the beds.
+- **The first stay is the problem** ✅: the dorms with a bed on both the Day 4 and the Day 5 night score 88 or less on Hostelworld (the best is VIVE HOSTEL, $32 a night). El Patagónico has one on the Day 4 night alone, $26 + VAT (2 left; [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/El-Patagonico/Puerto-Natales/49151?from=2027-01-15&to=2027-01-16&guests=1&currency=USD)), which fits a night in the park on Day 5.
 
 **In the park**
 
 | | What | Price | Book |
 |---|---|---|---|
-| ⚠️⚠️ Day 6 night | 🛖 **[Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3)** (Las Torres) · a bed in a shared room of 6 to 8, sleeping bag, pillow and hot showers included, meals extra | **$230** ✅ · 2 left | [book.lastorres.com](https://book.lastorres.com/Booking/Night/?f_inicio=2027-01-17&f_fin=2027-01-18&idioma=EN): pick USD, then Cuernos, "Mountain Hostel / Single bed" |
+| ⚠️⚠️ Day 6 night | 🛖 **[Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3)** (Las Torres) · a bed in a shared room of 6 to 8, sleeping bag, pillow and hot showers included, meals extra | ⚠️ **Sold out** (it was $230) | [book.lastorres.com](https://book.lastorres.com/Booking/Night/?f_inicio=2027-01-17&f_fin=2027-01-18&idioma=EN): pick USD, then Cuernos, "Mountain Hostel / Single bed" |
 | ⚠️ before Day 5 | 🎟️ **Park pass**, international, more than 1 day | CLP 48,500 ≈ $46.86 at the 2026 price ✅ | [pasesparques.cl](https://www.pasesparques.cl/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412), once January is on sale |
 | Day 5 | 🚌 **Bus-Sur** [Rodoviario](https://www.google.com/maps?ftid=0xbdafe8006c2e3475:0x9893010f835d796c) 07:05 → [Laguna Amarga](https://www.google.com/maps?ftid=0xbda533955d714cdb:0x6640cbcffae40b66) 09:00 · 30 seats; back 20:05 → 21:40 · 33 seats<br>Backup: Austral Bus 06:30 or 06:55 out, 20:15 back, CLP 17,000 | ✅ CLP 18,000 ≈ $17.39 each way | [out](https://www.recorrido.cl/es/bus/puerto-natales/torres-del-paine/16-01-2027) · [back](https://www.recorrido.cl/es/bus/torres-del-paine/puerto-natales/16-01-2027) |
 | Days 5 and 6 | 🚐 Shuttle Laguna Amarga ↔ [Welcome Centre](https://www.google.com/maps?ftid=0xbda531b392ed8bff:0xdfcb42d8d28923d), ≈ 25 min; it meets the buses | CLP 5,000 ≈ $4.83 a ride, cash ✅ | on the spot |
@@ -125,17 +125,17 @@ Dates and 1 adult are pre-filled where the site allows it. The first channel lis
 
 | | What | Price | Book |
 |---|---|---|---|
-| ⚠️ In, Day 4 | ✈ **LATAM LA1873** [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 14:56 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:13, nonstop | **Light (12 kg cabin bag) CLP 110,720 ≈ $106.98** ✅ · 1 seat at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=SCL&destination=PNT&outbound=2027-01-15T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ In, Day 4 | ✈ **LATAM LA1873** [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 15:00 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:17, nonstop | **Light (12 kg cabin bag) $128.90** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=SCL&destination=PNT&outbound=2027-01-15T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 | In, Day 4 | 🚐 Shared airport minibus to town; it meets each flight, door to door | ≈ CLP 4,000 ≈ $3.86 🟡 | on arrival |
 | Out, Day 9 | 🚌 **Buses Fernández** 08:00 → [Punta Arenas](https://www.google.com/maps?ftid=0xbdb2696a1e3540bb:0x7a5ad24b2659eb62) airport 10:30 (also 07:15 → 09:45)<br>or **Bus-Sur** 07:00 → 09:45 · 35 seats | CLP 10,500 ≈ $10.14 ✅<br>Bus-Sur CLP 11,000 ≈ $10.63 ✅ | [Kupos](https://www.kupos.cl/es/pasajes-bus/puerto-natales,chile/punta-arenas--aeropuerto,chile?date_onward=20-01-2027) · [recorrido.cl](https://www.recorrido.cl/es/bus/puerto-natales/punta-arenas---aeropuerto-puq/20-01-2027) |
-| ⚠️ Out, Day 9 | ✈ **LATAM LA310** Punta Arenas 12:34 → [Puerto Montt airport](https://www.google.com/maps?ftid=0x9618180d92b8a285:0xe832ce1a3e5d101e) 14:48, nonstop | **Light CLP 154,264 ≈ $149.05** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=PUQ&destination=PMC&outbound=2027-01-20T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ Out, Day 9 | ✈ **LATAM LA310** Punta Arenas 12:34 → [Puerto Montt airport](https://www.google.com/maps?ftid=0x9618180d92b8a285:0xe832ce1a3e5d101e) 14:48, nonstop | **Light $148.90** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=PUQ&destination=PMC&outbound=2027-01-20T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 
 ## ✈️ Getting here: Santiago → Puerto Natales, Day 4
 
 The flight and the minibus are in [*Book*](#-book-one-click).
 
 - **No poles on the plane:** rent them in Natales.
-- **Other flights that day** ✅: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PNT&departureDate=2027-01-15&arrivalDate=2027-01-15&flightType=OW&ADT=1) H2 97 16:32 → 19:49, Light CLP 110,990 ≈ $107.24, 9 seats · LATAM LA1871 12:59 → 16:17, Light CLP 161,067 ≈ $155.62 · at dawn, LATAM LA1 05:00 → 08:18 and Sky H2 91 06:01 → 09:18, both CLP 110,990.
+- **Other flights that day** ✅: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PNT&departureDate=2027-01-15&arrivalDate=2027-01-15&flightType=OW&ADT=1) H2 97 16:32 → 19:49, Light CLP 101,990 ≈ $99.63, 9 seats · LATAM LA1871 12:59 → 16:17, Light $170.90 · at dawn, LATAM LA1 05:00 → 08:18 Light $144.90, and Sky H2 91 06:01 → 09:18, Light CLP 91,990 ≈ $89.86.
 - **🚐 Airport → town:** [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) is ≈ 7 km north of town. The minibus is a lead, not checked live 🟡; the official taxi is ≈ CLP 8,000 for up to 4.
 - **Daylight:** sunrise ≈ 06:00, sunset ≈ 22:00. The clock stays on UTC−3.
 
@@ -226,7 +226,7 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 
 | Item | US$ |
 |---|---:|
-| ✈ In: LATAM Light | 106.98 |
+| ✈ In: LATAM Light | 128.90 |
 | 🚐 Airport minibus (≈) | 3.86 |
 | 🛏️ Puma House, 4 nights, on its own site | 81.16 |
 | Park pass (2026 price) | 46.86 |
@@ -235,8 +235,8 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 | 🛖 One hut night | 230.00 |
 | ⛴ 🚌 Day 7: catamaran + bus | 44.44 |
 | 🚌 Bus to Punta Arenas airport | 10.14 |
-| ✈ Out: LATAM Light | 149.05 |
-| **Total** | **≈ 739 + food** |
+| ✈ Out: LATAM Light | 148.90 |
+| **Total** | **≈ 761 + food** |
 
 Not included: the Grey day (≈ $89) or a second Base Torres day (≈ $44), hut meals, poles ($24), and the transfer to Puerto Varas (≈ $6–10). On Hostelworld the bed is $112, or $133.28 with the VAT.
 
@@ -323,13 +323,18 @@ The bus and the flight are in [*Book*](#-book-one-click).
 ## 🔁 Backup plans
 
 - **Towers in cloud on Day 5:** go up again on Day 8, on the same buses (≈ $44). A storm forecast for Day 5 itself: rest, and keep Day 8 for the towers.
-- **The Cuernos beds sell out before you book** (2 left ✅):
-  - A rented tent at Cuernos, fully equipped with a sleeping bag and mat: $290, 2 left ✅.
-  - Or move the hut night to Day 7: 3 beds ✅. Day 6 becomes the rest day, and Day 8 ends in town at 21:40 with no spare before the Day 9 flight.
+- ⚠️ **The Cuernos bunks have sold out**. Three ways on, best first:
+  - **A night at [Paine Grande](https://www.google.com/maps?ftid=0xbda53ec233b404bf:0x5ef28cba34d5f1af) on Day 5** ([Vertice](https://booking.vertice.travel/circuitoW?seniorsNumber=1&childrenNumber=0&residents=false)): a bunk is **$66** without bedding (9 left ✅; rent a sleeping bag in town) or $114 with sheets (4 left ✅).
+    - **Day 5:** 🚌 07:05 → Pudeto 10:00, ⛴ 10:30 → Paine Grande 11:00, 🥾 the Grey glacier lookout and back (7–8 h), with no boat to catch.
+    - **Day 6:** the Valle del Francés from Paine Grande (07:00 → Italiano 09:30, Británico and back by 15:00), ⛴ 18:40, 🚌 19:35 → town 21:40.
+    - **Days 7 and 8:** Base Torres on the clearer day, rest on the other.
+    - **In town:** [El Patagónico](https://www.google.com/maps?ftid=0xbdafe81e07d2bc1f:0x9c185568056d6a95) has beds for exactly those nights: [Day 4](https://www.hostelworld.com/pwa/hosteldetails.php/El-Patagonico/Puerto-Natales/49151?from=2027-01-15&to=2027-01-16&guests=1&currency=USD) $26 (2 left) and [Day 6 → 9](https://www.hostelworld.com/pwa/hosteldetails.php/El-Patagonico/Puerto-Natales/49151?from=2027-01-17&to=2027-01-20&guests=1&currency=USD) $78 (1 left), + 19% VAT, breakfast included ✅. Email your arrival time: check-in ends at 19:00.
+    - **You give up** the lake trail under the Cuernos; you gain the glacier. ≈ $248 for the three sights with one town night, against ≈ $450 by Cuernos with a Grey day.
+  - **The same bunk on the Day 6 night** ($66, 1 left; $114, 2 left ✅): the towers stay on Day 5, Grey is Day 6. Three hard days in a row, and the dorms left in town for the Day 5 night score 88 or less on Hostelworld.
+  - **A pitched tent at Cuernos**, with a sleeping bag and mat: $290, 3 left for the Day 6 night ✅. The day plan above then stands.
   - Or no night in the park: Base Torres and Grey as day trips (≈ $200), without the Valle del Francés.
-  - Central has 3 beds for the Day 6 night ✅, but from there the Valle del Francés and the last boat don't fit in one day. Francés is full.
 - **The Day 4 flight fails:**
-  - The same evening: Sky H2 97, 16:32 → 19:49, Light ≈ $107.24 ✅ ([Getting here](#️-getting-here-santiago--puerto-natales-day-4)). You're in town ≈ 20:30 and Unimarc shuts at 21:30: buy the trek food in Santiago.
+  - The same evening: Sky H2 97, 16:32 → 19:49, Light ≈ $99.63 ✅ ([Getting here](#️-getting-here-santiago--puerto-natales-day-4)). You're in town ≈ 20:30 and Unimarc shuts at 21:30: buy the trek food in Santiago.
   - By Punta Arenas: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PUQ&departureDate=2027-01-15&arrivalDate=2027-01-15&flightType=OW&ADT=1) H2 1, 10:22 → 13:45, Light CLP 102,990 ≈ $99.51 ✅ (1 seat), then the bus to Puerto Natales, ≈ 3 h, CLP 11,000.
   - A day late: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PNT&departureDate=2027-01-16&arrivalDate=2027-01-16&flightType=OW&ADT=1) H2 93 on Day 5, 14:13 → 17:30, Light CLP 120,990 ≈ $116.90 ✅. The hut night stands; the towers move to Day 8.
 - **The wind cancels the boats on Day 7:** the 18:40 backs up the 17:00. If neither runs, ask at Paine Grande for a bunk or a rented tent 🟡 and take a Day 8 boat: Day 8 is the spare, so the Day 9 flight is still safe.

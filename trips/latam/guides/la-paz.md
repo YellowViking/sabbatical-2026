@@ -5,7 +5,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 > **Stop 8 · Day 30 → 35 · 5 nights.** A canyon city at 3,640 m under Illimani: cable cars, El Alto's market and wrestling, and three big days out.<br>
 > 📅 **Day 30** arrive · **Days 31–33** Tiwanaku, a mountain day and the Death Road, in the order the forecast suggests · **Day 34** El Alto's market and cholitas wrestling<br>
 > 🛏️ **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)**, a bed in an 8-bed mixed dorm with privacy curtains: **$40** for 5 nights on Booking ✅ · backup [La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef), $43.55 on Agoda → [Where to sleep](#️-where-to-sleep)<br>
-> ✈ **In:** BoA from Sucre via Cochabamba, Day 30 09:05 → 11:25, $120.80 ✅ · 🚌 **Out:** Vicuña Travel to Copacabana, Day 35 07:30 → 11:30, $7.00 ✅ → [Book](#-book-one-click)
+> ✈ **In:** BoA from Sucre via Cochabamba, 09:05 → 11:25. ⚠️ **No longer sold on Day 30**: Day 31 has it at $109.30 ✅; on Day 30 the 09:05 lands at 17:10, $168.10 ✅ · 🚌 **Out:** Vicuña Travel to Copacabana, Day 35 07:30 → 11:30, $7.00 ✅ → [Book](#-book-one-click)
 
 <sub>Prices last checked: Dec 2026, USD, 1 adult. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
@@ -94,7 +94,7 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. ⚠�
 
 | | Leg | When | Price | Book |
 |---|---|---|---|---|
-| ⚠️ In | ✈ **BoA** OB573 + OB610 · Sucre → Cochabamba → La Paz. The only day flight: buy it early | **Day 30 09:05 → 11:25** | **$120.80** ✅ | [boa.bo](https://www.boa.bo) (search SRE → LPB) |
+| ⚠️ In | ✈ **BoA** OB573 + OB610 · Sucre → Cochabamba → La Paz. The only day flight: buy it early | ⚠️ **No longer sold on Day 30**.<br>**Day 31 09:05 → 11:25**, or Day 30 09:05 → 17:10 | **$109.30** or $168.10 ✅ | [boa.bo](https://www.boa.bo) (search SRE → LPB) |
 | Out | 🚌 **Vicuña Travel**, semi-cama · La Paz → Copacabana | **Day 35 07:30 → 11:30** | **$7.00** ✅ | [Tickets Bolivia](https://www.ticketsbolivia.com.bo/pasajes-en-bus/la_paz-copacabana.php), or the terminal counters, a few days ahead |
 | Out, second choice | 🚌 **Trans Titicaca**, semi-cama | Day 35 08:00 → 12:00 | $7.27 ✅ | the same link, or [its own site](https://titicacaboliviabus.com/trip/la-paz-copacabana/) (Bs 85) |
 

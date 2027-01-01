@@ -29,7 +29,7 @@ It's ≈ $1.1–1.3k more than the short route of the morning of 18 Dec ($5.4–
 |---|---:|---|
 | **Living** (beds + food + 2 drinks/day + local transport and small costs) | **≈ $3.23k** (≈ $46/night) | table (b) |
 | 10% cushion on living | ≈ $0.32k | |
-| **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.36–1.43k | list (c) and each guide's Book table |
+| **Intercity transport** (buses, boats, shuttles, six paid flight tickets, border fees, the award taxes both ways) | ≈ $1.38–1.49k | list (c) and each guide's Book table |
 | **The jeep tour San Pedro → Uyuni**, beds and meals included (US$260 + ≈ $18–21 park fees and border tax) | ≈ $0.28k | [Uyuni](guides/uyuni-jeep-tour.md) |
 | Sights, park fees and day tours (core) | ≈ $1.09–1.38k | list (c); the upper end has the Masaya night tour alone |
 | Admin: travel insurance, eSIMs | ≈ $0.26–0.42k | 10 weeks |
@@ -40,7 +40,7 @@ It's ≈ $1.1–1.3k more than the short route of the morning of 18 Dec ($5.4–
 
 **Flights on points, none booked:**
 - **In:** Seattle → Dallas → Santiago, AA2370 + AA945, leaving on Day 0 and landing at 08:35 on Day 1: Alaska **30,000 miles + $25.60**.
-- **Home, Day 71** (read 18 Dec; no award is sold on Day 70): **LifeMiles 25,000 + $60.49** and a $25 fee, United UA1531 Managua 05:45 → Houston, UA1979 → Seattle 19:20 the same day (9 seats); or Alaska **25,000 + $100.02** with a night in a US airport, landing on Day 72; or Alaska **50,000 + $94.42** to land the same day at 22:04. The choice is in the itinerary's [Open decisions](itinerary.md#open-decisions).
+- **Home, Day 71** (read 1 Jan): **Alaska 25,000 + $94.42**, American 06:00 by Miami and Atlanta, in Seattle 19:35 the same day (9 seats); or LifeMiles 25,000 + $92 and a $25 fee, 05:25 → 19:20; or $418 in cash. Day 70 has only poor award seats. The choice is in the itinerary's [Open decisions](itinerary.md#open-decisions).
 - An Alaska award can be changed for free; a LifeMiles ticket costs $150 to change.
 
 ## (b) Living cost by country (picks, Day 1 → 71)
@@ -60,16 +60,16 @@ It's ≈ $1.1–1.3k more than the short route of the morning of 18 Dec ($5.4–
 
 ## (c) Transport and fees
 
-**Intercity transport, ≈ $1.36–1.43k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
-- **Flights, ≈ $1.01–1.03k** (the plan as picked: $1,011.46):
+**Intercity transport, ≈ $1.38–1.49k** (each leg is in its guide's Book table and in the itinerary's [leg table](itinerary.md#transport-leg-by-leg)):
+- **Flights, ≈ $1.03–1.10k** (the plan as picked, with the Day 31 flight to La Paz: $1,033.91):
   - Award taxes in (Seattle → Dallas → Santiago, Day 0): $25.60.
-  - LATAM Santiago → Puerto Natales, nonstop, Day 4 (a Friday), LA1873 14:56: $106.98 Light with a cabin bag (Basic $79.22, under-seat bag only); 1 seat at the Light price on 22 Dec. Sky's H2 97 at 16:32 is $107.24 Light (9 seats). Puerto Natales airport is shut Monday–Thursday in January for runway works.
-  - LATAM Punta Arenas → Puerto Montt, Day 9, LA310 12:34: $149.05 Light on 22 Dec (9 seats; $135.26 that morning). It leaves from Punta Arenas because Day 9 is a Wednesday.
-  - LATAM Temuco → Santiago → Calama, Day 16, one ticket, LA24 11:27: $126.55 Light on 22 Dec (4 seats; the 14:05 costs the same).
-  - BoA Sucre → Cochabamba → La Paz, Day 30 (Ash Wednesday), 09:05 → 11:25: $120.80 ✅ on BoA's own site (18 Dec, 9 seats); no nonstop and no other airline. The sleeper bus the evening before or after is $27–31.
+  - LATAM Santiago → Puerto Natales, nonstop, Day 4 (a Friday), LA1873 15:00: $128.90 Light with a cabin bag (Basic $92.90, under-seat bag only), 9 seats, read 1 Jan ($106.98 on 22 Dec). Sky's H2 97 at 16:32 is $99.63 Light (9 seats). Puerto Natales airport is shut Monday–Thursday in January for runway works.
+  - LATAM Punta Arenas → Puerto Montt, Day 9, LA310 12:34: $148.90 Light on 1 Jan (9 seats; $149.05 on 22 Dec). It leaves from Punta Arenas because Day 9 is a Wednesday.
+  - LATAM Temuco → Santiago → Calama, Day 16, one ticket, LA24 11:27: $129.80 Light on 1 Jan (6 seats; $126.55 on 22 Dec).
+  - BoA Sucre → Cochabamba → La Paz, 09:05 → 11:25: no longer sold on Day 30 (1 Jan); $109.30 ✅ on Day 31, or $168.10 on Day 30 landing at 17:10; no nonstop and no other airline. The sleeper bus the evening before or after is $27–31.
   - LATAM Arequipa → Lima, Day 43, 08:45 (LA2204): $87.87 ✅ on the Light fare, with a cabin bag, on LATAM's Peru site on 22 Dec (9 seats; $61.91 on 18 Dec; Basic, $67.81, has no cabin bag). It leaves 6 h 20 in Lima before the Copa flight, and four later flights still connect, three of them at the same fare.
   - Copa Lima → Panama City → San José, one ticket with the free 6-night Panama Stopover, the longest Copa sells: **$309.12** ✅ on Copa's own site on 22 Dec, on every departure of that week; it was $267.82 on 18 Dec (CM132 at 16:40 on Day 43; CM162 to San José on Day 49, which the plan leaves unflown). A Copa ticket that ends in Panama City costs $811.49, and one that ends in David $863.69.
-  - Award taxes home: $85.49 with LifeMiles ($60.49 + a $25 fee), or $94.42–100.02 with Alaska.
+  - Award taxes home: $94.42 with Alaska, or $117 with LifeMiles ($92 + a $25 fee).
 - **Chile, ≈ $0.08k:**
   - Santiago airport ⇄ Santa Isabel on Day 1 and Day 4: Centropuerto's return ticket, CLP 4,300 ≈ $4.15, + two Metro rides, ≈ CLP 1,630 ≈ $1.57.
   - The shared minibus from Puerto Natales airport to town, Day 4, ≈ CLP 4,000 ≈ $3.86; Buses Fernández Puerto Natales → Punta Arenas airport, Day 9, CLP 10,500 ≈ $10.14. (The park buses and the catamaran are with the sights.)
