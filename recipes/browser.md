@@ -70,7 +70,23 @@ Q='Describe what you hear.' FILE=/path/clip.wav node ~/.local/share/cdp-tools/pw
 
 ## Parallel runs
 
-(User, 14 Dec 2026: "we should always do parallel search on everything when possible".) `~/.local/share/cdp-tools/par.sh N VAR 'JOBS' TOOL.mjs [URL]` splits any one-page-per-query pw.mjs tool into N background tabs, one process each, under pwlock, and merges the JSON. New scripts open one tab per query (`ctx.newPage()` + `Promise.all`). Rate-limited sites get fewer lanes: Alaska ≤ 2, LifeMiles 2, Google Maps sequential. When several agents share Chrome, wrap every `pw.mjs` run in `~/.local/share/cdp-tools/pwlock.sh` (3 slots, waits up to 900 s).
+(User, 14 Dec 2026: "we should always do parallel search on everything when possible".) `~/.local/share/cdp-tools/par.sh N VAR 'JOBS' TOOL.mjs [URL]` splits any one-page-per-query pw.mjs tool into N background tabs, one process each, under pwlock, and merges the JSON. New scripts open one tab per query (`ctx.newPage()` + `Promise.all`). Rate-limited sites get fewer lanes: Alaska ≤ 2, LifeMiles 2, Google Maps sequential. When several agents share Chrome, wrap every `pw.mjs` run in `~/.local/share/cdp-tools/pwlock.sh` (6 slots since 1 Jan 2027, waits up to 900 s).
+
+## Speed: time every run, and wait for the answer
+
+(User, 1 Jan 2027: "please benchmark for all tool calls and revise whenever it's taking a lot of time so that you can make it faster".) `pw.mjs` writes one line per run to `~/.local/share/cdp-tools/bench/pw-log.jsonl`: the wait for a slot, the connection, the run, and how much of the run was fixed sleeps.
+
+- `node bench/pw-report.mjs [days]` ranks the tools. A long run with a high `idle%` is the next one to fix.
+- `python3 bench/toolcalls.py <session.jsonl> [--since …]` times every tool call of a Claude Code session, the non-browser ones too. A call in a parallel batch can show its neighbour's time.
+- `bench/ab.sh <folder with the old versions>` runs old and new on the same query and says whether the result is the same. Run it before committing a speed-up.
+
+**What was slow on 1 Jan 2027, in order of gain:**
+
+1. **Fixed sleeps: 64–90% of most tools' run time.** Write `await page.until(async () => <what you need>, maxMs)` (built into `pw.mjs`) instead of `waitForTimeout`. Check that the condition can come true: the Google booking-link tool waited for the word "Loading" to go, which is always in the page's hidden text, so each link took the full 15 s (now about 2 s).
+2. **Rendering a page whose data is already in its HTML.** Open a light page on the same site (`/robots.txt`) and `fetch()` the real one. Alaska's award search: 11 s → 2.4 s. Google Flights: 3 s → 0.8 s for two searches. seats.aero refuses a fetch from its `robots.txt`, so it still opens the search page.
+3. **Waiting for a browser slot:** up to 22 s with three slots. Six run well on the Mac (10 cores, 16 GB).
+
+Speed never changes a site's limit: the same number of requests, the same lanes, and the pauses between requests stay (Alaska ≤ 2 lanes and about 25 searches in 20 minutes, Las Torres one tab, Copa a handful of pages a day).
 
 ## Scheduled jobs on the laptop
 
