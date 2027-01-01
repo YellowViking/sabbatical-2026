@@ -271,10 +271,11 @@ Each of us pays half of every shared cost. Paid so far:
 | Fruit and fish ($20 + $4 + $2) | Leo-ATP | $26.00 |
 | Gas, Day 6 evening | Leo-ATP | ≈ $30 (Leo to fill in the exact amount) |
 | Gas, Day 7 | Leo-ATP | ≈ $25 (Leo to fill in the exact amount) |
+| Gas, Day 9 (≈ 14 gallons at Costco Kona's price that day, $4.759 for regular) | Leo-ATP | ≈ $67 (Leo to fill in the exact amount) |
 | Day 8: cash from Leo for YellowViking's own laundry ($5 + $4): not shared, owed back in full | Leo-ATP → YellowViking | $9.00 |
 | **Total** | YellowViking $2,133.27 · Leo-ATP $1,606.23 | **$3,739.50** ($1,869.75 each) |
 
-**To square up: Leo-ATP pays YellowViking $254.52**, or ≈ $227 once the amounts marked ≈ ($55 in all) are in. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
+**To square up: Leo-ATP pays YellowViking $254.52**, or ≈ $194 once the amounts marked ≈ ($122 in all) are in. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
