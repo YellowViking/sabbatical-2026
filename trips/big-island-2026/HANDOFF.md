@@ -37,7 +37,7 @@ For an assistant picking this trip up in a new session or on another machine. La
 
 ## Ask the user first
 
-1. **Leo's gas amounts.** Two rows in "Who paid what" are placeholders: ≈ $30 on the evening of Day 6 and ≈ $25 on Day 7 (the user's guess; "just put a place holder so that he can fill in later"). They stay out of the total. When Leo gives the exact amounts, put "$NN.NN" in those cells in both guides and run `python3 tools/big-island-2026/costs.py`: it redoes the total, the half and the square-up line (now: Leo-ATP owes YellowViking $209.53). The same script adds new shared rows.
+1. **Leo's gas amounts.** Two rows in "Who paid what" are placeholders: ≈ $30 on the evening of Day 6 and ≈ $25 on Day 7 (the user's guess; "just put a place holder so that he can fill in later"). They stay out of the total. When Leo gives the exact amounts, put "$NN.NN" in those cells in both guides and run `python3 tools/big-island-2026/costs.py`: it redoes the total, the half and the square-up line (now: Leo-ATP owes YellowViking $210.03). The same script adds new shared rows.
 2. **Was the Mauna Kea summit really done on Day 7?** If not, put it back: the old plan is in this branch's history (commit `201a748`, Day 8 and Day 14's fallback).
 
 ## Still to do, without being asked

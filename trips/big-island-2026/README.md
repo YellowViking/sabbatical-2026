@@ -263,16 +263,16 @@ Each of us pays half of every shared cost. Paid so far:
 | Hilo, Day 4: Ola Brew ($52.83) + Kula Shave Ice ($12.96) + Kuhio Grille ($43.20) | YellowViking | $108.99 |
 | Day 5: Big Island Brewhaus, Waimea ($61.36) + Coastal Island Inc ($5.92) + Foodland, Waimea ($49.30) | YellowViking | $116.58 |
 | Day 6: The Booch Bar, Hilo ($51.53) + Foodland, Keaʻau ($26.04) | YellowViking | $77.57 |
-| Day 7: Hawaiian Style Cafe ($95.58) + Poi Balls Hawaii ($6.00) | YellowViking | $101.58 |
+| Day 7: Hawaiian Style Cafe ($95.58) + Poi Balls Hawaii ($7.00) | YellowViking | $102.58 |
 | Groceries, Day 8 (ChoiceMART, Captain Cook) | YellowViking | $24.04 |
 | Vegetables | Leo-ATP | $24.00 |
 | Fruit and fish ($20 + $4 + $2) | Leo-ATP | $26.00 |
 | Gas, Day 6 evening | Leo-ATP | ≈ $30 (Leo to fill in the exact amount) |
 | Gas, Day 7 | Leo-ATP | ≈ $25 (Leo to fill in the exact amount) |
 | Day 8: cash from Leo for YellowViking's own laundry ($5 + $4): not shared, owed back in full | Leo-ATP → YellowViking | $9.00 |
-| **Total** | YellowViking $2,043.29 · Leo-ATP $1,606.23 | **$3,649.52** ($1,824.76 each) |
+| **Total** | YellowViking $2,044.29 · Leo-ATP $1,606.23 | **$3,650.52** ($1,825.26 each) |
 
-**To square up: Leo-ATP pays YellowViking $209.53**, or ≈ $182 once the amounts marked ≈ ($55 in all) are in. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
+**To square up: Leo-ATP pays YellowViking $210.03**, or ≈ $183 once the amounts marked ≈ ($55 in all) are in. Costs on the island are split 50/50 as they come; if the Manago adds tax at the desk, half of it is added to this.
 Not included: the optional extras (Puʻuhonua $20, a Hilo Bay Cafe dinner), souvenirs and any car-insurance add-ons.
 
 ## Not verified yet
