@@ -18,7 +18,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 - **Puerto Natales airport is shut Monday–Thursday** for runway works, from the second week of January ([Chile Travel](https://chile.travel/blog/aerodromo-de-natales-tendra-cierres-parciales-entre-enero-y-marzo-de-2027/)). Day 4 is a Friday: you fly straight in from Santiago. Day 9 is a Wednesday, when nothing flies from Puerto Natales ✅: you leave through **Punta Arenas, 3 h by bus**.
 - **One hut night, and it is the scarce part** ✅: no Cuernos bunk is left on any night from Day 5 to Day 8. Paine Grande still has some for the Day 5 and Day 6 nights → [Backup plans](#-backup-plans).
-- **The hut is paid in full, with no refund this close** ✅, and its date can't be changed. So buy the Day 4 flight first.
+- **The hut is paid in full, with no refund this close** ✅, and its date can't be changed. So buy it and the Day 4 flight in one sitting.
 - **The 2027 park pass isn't on sale yet** ✅. The 2026 price is **CLP 48,500 (≈ $46.86)** for an international multi-day pass, valid for up to 10 days in a row (CLP 32,400 for one day). No quota: buy it once January opens.
 - **CONAF's rules** ✅: each trail has a cut-off time (in each day's row and under [Hiking alone](#-hiking-alone)). Every night on the W needs a confirmed booking, and the free camps (Torres, Italiano, Paso) are closed for good.
 - **Wind can cancel the catamaran, and rangers close lookouts without notice** for wind, swollen rivers or storms. Day 8 is the spare → [Backup plans](#-backup-plans).
