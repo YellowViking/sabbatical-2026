@@ -265,9 +265,8 @@ Each of us pays half of every shared cost. Paid so far:
 | Day 6: The Booch Bar, Hilo ($51.53) + Foodland, Keaʻau ($26.04) | YellowViking | $77.57 |
 | Groceries, Day 5 or 6 (Malama Market, Pāhoa) | YellowViking | $14.80 |
 | Day 7: Hawaiian Style Cafe ($95.58) + Poi Balls Hawaii ($7.00) | YellowViking | $102.58 |
-| Groceries, Day 8 (ChoiceMART, Captain Cook) | YellowViking | $24.04 |
-| Groceries, Day 8 or 9 (KTA Super Stores) | YellowViking | $17.05 |
-| Manago Hotel, Day 8 or 9 (card charge at the hotel) | YellowViking | $57.13 |
+| Day 8: ChoiceMART groceries ($24.04) + dinner at the Manago's restaurant ($57.13) | YellowViking | $81.17 |
+| Day 9: KTA groceries | YellowViking | $17.05 |
 | Vegetables | Leo-ATP | $24.00 |
 | Fruit and fish ($20 + $4 + $2) | Leo-ATP | $26.00 |
 | Gas, Day 6 evening | Leo-ATP | ≈ $30 (Leo to fill in the exact amount) |

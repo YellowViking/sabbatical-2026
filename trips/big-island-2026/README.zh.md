@@ -266,9 +266,8 @@
 | 第 6 天：希洛的 The Booch Bar（$51.53）+ Keaʻau 的 Foodland 超市（$26.04） | YellowViking | $77.57 |
 | 第 5 或第 6 天买菜（Pāhoa 的 Malama Market） | YellowViking | $14.80 |
 | 第 7 天：Hawaiian Style Cafe（$95.58）+ Poi Balls Hawaii（$7.00） | YellowViking | $102.58 |
-| 第 8 天买菜（Captain Cook 的 ChoiceMART） | YellowViking | $24.04 |
-| 第 8 或第 9 天买菜（KTA 超市） | YellowViking | $17.05 |
-| 第 8 或第 9 天：在 Manago 酒店的刷卡消费 | YellowViking | $57.13 |
+| 第 8 天：ChoiceMART 买菜（$24.04）+ Manago 餐厅的晚饭（$57.13） | YellowViking | $81.17 |
+| 第 9 天：KTA 超市买菜 | YellowViking | $17.05 |
 | 买蔬菜 | Leo-ATP | $24.00 |
 | 水果和鱼（$20 + $4 + $2） | Leo-ATP | $26.00 |
 | 加油，第 6 天晚上 | Leo-ATP | 约 $30（等 Leo 补准确金额） |
