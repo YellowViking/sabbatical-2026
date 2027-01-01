@@ -50,7 +50,7 @@
 - **现在：** 喷发暂停，警戒级别降回 **ADVISORY（黄色）**。USGS 预计下一次喷泉"在未来几周内"。最近四次间隔是 15 到 20 天，推算在第 21–26 天前后，那时我们已经在第 15 天飞回家了。
 - **所以行程不再等熔岩：** 晚上不用留人待命，第 8 天路过公园大门也不停。喷口夜里还有红光，但不值得从 Manago 单程开 1 小时 55 分去看。
 - **万一提前喷：** 信号是 USGS 的邮件 "Episode 60 … began"；YellowViking 已经注册了[邮件提醒](https://volcanoes.usgs.gov/vns2/)。刚开始喷、当天又腾得出单程 1 小时 55 分才去：第 59 次只喷了 2 小时，之前四次约 6 小时。出发前先看[每日通报](https://www.usgs.gov/volcanoes/kilauea/volcano-updates)、[摄像头](https://www.usgs.gov/volcanoes/kilauea/summit-webcams)和[直播](https://www.youtube.com/@usgs/streams)。
-- **观景点：** [Uēkahuna](https://www.google.com/maps?ftid=0x7953db4e4c7fd863:0xa41bb3b58111cce4)、[Kīlauea Overlook](https://www.google.com/maps?ftid=0x7953d09fd8df7cc3:0x2a43f85d9c40e464)、[Wahinekapu（蒸汽崖 Steaming Bluff）](https://www.google.com/maps?ftid=0x7953d08fba8edfe9:0xa11c52e0385bb250)，都在 Crater Rim Drive 西段，可以停车。[Keanakākoʻi](https://www.google.com/maps?ftid=0x7953d0b428bac227:0xb18f9b31317ca57b) 那一侧的观景点[2026 年 10 月初起关闭](https://www.nps.gov/havo/learn/news/20261007-nr-trail-closures.htm)。公园 24 小时开放；第 3 天买的 $30 车辆门票用到第 9 天为止。
+- **观景点：** [Uēkahuna](https://www.google.com/maps?ftid=0x7953db4e4c7fd863:0xa41bb3b58111cce4)、[Kīlauea Overlook](https://www.google.com/maps?ftid=0x7953d09fd8df7cc3:0x2a43f85d9c40e464)、[Wahinekapu（蒸汽崖 Steaming Bluff）](https://www.google.com/maps?ftid=0x7953d08fba8edfe9:0xa11c52e0385bb250)，都在 Crater Rim Drive 西段，可以停车。[Keanakākoʻi](https://www.google.com/maps?ftid=0x7953d0b428bac227:0xb18f9b31317ca57b) 那一侧的观景点[2026 年 10 月初起关闭](https://www.nps.gov/havo/learn/news/20261007-nr-trail-closures.htm)。公园 24 小时开放。门票每车 $30，7 天有效；第 3 天没有收我们的钱，所以手里没有票。
 
 ## 每周安排
 
