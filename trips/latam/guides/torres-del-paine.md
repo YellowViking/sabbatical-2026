@@ -6,7 +6,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 > 🏔️ **Day 5** Base Torres by bus from town · **Day 6** along Lago Nordenskjöld to the Cuernos hut · **Day 7** the Valle del Francés, then boat and bus to town · **Day 8** spare: the Grey glacier, the towers again, or rest<br>
 > 🛖 **Hut:** [Refugio Los Cuernos](https://www.google.com/maps?ftid=0xbda53a2947da0359:0x9b6adfb88d1968e3), a shared-room bed for the Day 6 night: ⚠️ **sold out**. What to book instead: [Backup plans](#-backup-plans)<br>
 > 🛏️ **Town:** **[Puma House](https://www.google.com/maps?ftid=0xbdafe81d22dcbe71:0x36f4d2a05b121678)**, a 6-bed mixed dorm, for both stays: **CLP 84,000 ≈ $81.16** for the 4 nights on its own site ✅, $112 on Hostelworld. ⚠️ Full on the Day 4 and Day 5 nights → [Where to sleep](#️-where-to-sleep-puerto-natales)<br>
-> ✈️ **In:** Day 4, LATAM from Santiago 15:00 → 18:17, $128.90 ✅ · **Out:** Day 9, the 08:00 bus to Punta Arenas airport, then LATAM 12:34 → Puerto Montt 14:48, $148.90 ✅ → [Book](#-book-one-click)
+> ✈️ **In:** Day 4, LATAM from Santiago 15:00 → 18:17, $100.27 ✅ · **Out:** Day 9, the 08:00 bus to Punta Arenas airport, then LATAM 12:34 → Puerto Montt 14:48, $130.70 ✅ → [Book](#-book-one-click)
 
 <sub>Prices last checked: flights, huts and hostel beds Jan 2027, the rest Dec 2026; USD, 1 adult. CLP 1,035 = US$1. ✅ checked live · ≈ an estimate · 🟡 a lead, not confirmed.</sub>
 
@@ -125,17 +125,17 @@ Dates and 1 adult are pre-filled where the site allows it. The first channel lis
 
 | | What | Price | Book |
 |---|---|---|---|
-| ⚠️ In, Day 4 | ✈ **LATAM LA1873** [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 15:00 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:17, nonstop | **Light (12 kg cabin bag) $128.90** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=SCL&destination=PNT&outbound=2027-01-15T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ In, Day 4 | ✈ **LATAM LA1873** [Santiago](https://www.google.com/maps?ftid=0x9662c1c698e8603b:0x5ff1cd81b19fa9e5) 15:00 → [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) 18:17, nonstop | **Light (12 kg cabin bag) CLP 102,647 ≈ $100.27** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=SCL&destination=PNT&outbound=2027-01-15T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 | In, Day 4 | 🚐 Shared airport minibus to town; it meets each flight, door to door | ≈ CLP 4,000 ≈ $3.86 🟡 | on arrival |
 | Out, Day 9 | 🚌 **Buses Fernández** 08:00 → [Punta Arenas](https://www.google.com/maps?ftid=0xbdb2696a1e3540bb:0x7a5ad24b2659eb62) airport 10:30 (also 07:15 → 09:45)<br>or **Bus-Sur** 07:00 → 09:45 · 35 seats | CLP 10,500 ≈ $10.14 ✅<br>Bus-Sur CLP 11,000 ≈ $10.63 ✅ | [Kupos](https://www.kupos.cl/es/pasajes-bus/puerto-natales,chile/punta-arenas--aeropuerto,chile?date_onward=20-01-2027) · [recorrido.cl](https://www.recorrido.cl/es/bus/puerto-natales/punta-arenas---aeropuerto-puq/20-01-2027) |
-| ⚠️ Out, Day 9 | ✈ **LATAM LA310** Punta Arenas 12:34 → [Puerto Montt airport](https://www.google.com/maps?ftid=0x9618180d92b8a285:0xe832ce1a3e5d101e) 14:48, nonstop | **Light $148.90** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=PUQ&destination=PMC&outbound=2027-01-20T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
+| ⚠️ Out, Day 9 | ✈ **LATAM LA310** Punta Arenas 12:34 → [Puerto Montt airport](https://www.google.com/maps?ftid=0x9618180d92b8a285:0xe832ce1a3e5d101e) 14:48, nonstop | **Light CLP 133,793 ≈ $130.70** ✅ · 9 seats at that price | [LATAM](https://www.latamairlines.com/cl/es/ofertas-vuelos?origin=PUQ&destination=PMC&outbound=2027-01-20T12%3A00%3A00.000Z&inbound=null&adt=1&chd=0&inf=0&trip=OW&cabin=Economy&redemption=false&sort=RECOMMENDED) |
 
 ## ✈️ Getting here: Santiago → Puerto Natales, Day 4
 
 The flight and the minibus are in [*Book*](#-book-one-click).
 
 - **No poles on the plane:** rent them in Natales.
-- **Other flights that day** ✅: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PNT&departureDate=2027-01-15&arrivalDate=2027-01-15&flightType=OW&ADT=1) H2 97 16:32 → 19:49, Light CLP 101,990 ≈ $99.63, 9 seats · LATAM LA1871 12:59 → 16:17, Light $170.90 · at dawn, LATAM LA1 05:00 → 08:18 Light $144.90, and Sky H2 91 06:01 → 09:18, Light CLP 91,990 ≈ $89.86.
+- **Other flights that day** ✅: [Sky](https://initial-sale.skyairline.com/es/chile?origin=SCL&destination=PNT&departureDate=2027-01-15&arrivalDate=2027-01-15&flightType=OW&ADT=1) H2 97 16:32 → 19:49, Light CLP 101,990 ≈ $99.63, 9 seats · LATAM LA1871 12:59 → 16:17, Light CLP 135,706 ≈ $132.57 · at dawn, LATAM LA1 05:00 → 08:18 Light CLP 116,031 ≈ $113.35, and Sky H2 91 06:01 → 09:18, Light CLP 91,990 ≈ $89.86.
 - **🚐 Airport → town:** [Puerto Natales airport](https://www.google.com/maps?ftid=0xbdafe8a3cb468ec3:0xb8e8428fbbe08cd9) is ≈ 7 km north of town. The minibus is a lead, not checked live 🟡; the official taxi is ≈ CLP 8,000 for up to 4.
 - **Daylight:** sunrise ≈ 06:00, sunset ≈ 22:00. The clock stays on UTC−3.
 
@@ -226,7 +226,7 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 
 | Item | US$ |
 |---|---:|
-| ✈ In: LATAM Light | 128.90 |
+| ✈ In: LATAM Light | 100.27 |
 | 🚐 Airport minibus (≈) | 3.86 |
 | 🛏️ Puma House, 4 nights, on its own site | 81.16 |
 | Park pass (2026 price) | 46.86 |
@@ -235,8 +235,8 @@ The W's three big sights are the Base Torres towers, the Valle del Francés and 
 | 🛖 One hut night | 230.00 |
 | ⛴ 🚌 Day 7: catamaran + bus | 44.44 |
 | 🚌 Bus to Punta Arenas airport | 10.14 |
-| ✈ Out: LATAM Light | 148.90 |
-| **Total** | **≈ 761 + food** |
+| ✈ Out: LATAM Light | 130.70 |
+| **Total** | **≈ 714 + food** |
 
 Not included: the Grey day (≈ $89) or a second Base Torres day (≈ $44), hut meals, poles ($24), and the transfer to Puerto Varas (≈ $6–10). On Hostelworld the bed is $112, or $133.28 with the VAT.
 
