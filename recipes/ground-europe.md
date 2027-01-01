@@ -36,7 +36,7 @@ Its own results page loads from a GET URL: `biglietti.italotreno.com/en/booking/
 
 ## Buses
 
-FlixBus `global.api.flixbus.com/search/autocomplete/cities` + `/search/service/v4/search`
+FlixBus `global.api.flixbus.com/search/autocomplete/cities` + `/search/service/v4/search` (plain curl; it covers the US and Canada too: Seattle `e449edce-f86a-4ddd-8d24-fc2af4ef5f6e` → Vancouver `f48483bc-4b4b-4908-ac6e-9a91ce4b5fdf`)
 
 ## Lux Express (Baltics)
 

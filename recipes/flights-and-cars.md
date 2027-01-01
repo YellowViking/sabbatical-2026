@@ -10,6 +10,8 @@ Google Flights `FlightsFrontendService/GetShoppingResults` replayed from a googl
 
 Google Flights' BotGuard token is now bound to the request body: a *modified* `GetShoppingResults` replay returns `["wrb.fr",null,…,[13]]` (error 13). Don't work around it. Load one real search page per query instead: `https://www.google.com/travel/flights/search?tfs=<base64url protobuf>&curr=USD` (Info{3: FlightData{2:'YYYY-MM-DD', 13:{2:'FCO'}, 14:{2:'SEA'}}, 8:1, 9:1, 19:2}) and parse that page's own response. Tool: `~/.local/share/gf-batch/gf-pages.mjs` (`JOBS='[[o,d,date],…]'`, `HARD=` ms; about 8 s per query). The free-text `?q=Flights to…` URL now lands on the Explore page and runs no search. **14 Dec 2026: don't render or wait at all.** The search page's own HTML already holds the results (`AF_initDataCallback` `ds:1`, same layout as GetShoppingResults), while the later GetShoppingResults call now parses to nothing (gf-pages.mjs returned 0 flights). Use `~/.local/share/gf-batch/gf-ssr.mjs` (`JOBS=`, `CONC=4`): it `fetch`es the tfs= pages from a google.com tab in parallel and parses the HTML; 6 searches in 0.75 s
 
+**`LEGS=1` (1 Jan 2027)** makes `gf-ssr.mjs` also return every leg (flight number, airports, times, aircraft), so a cheap fare can be matched with the flights an award uses.
+
 **18 Dec 2026: a soft block looks like "no flights".** After about 150 `gf-ssr.mjs` searches in one session, every search came back as a normal-size page with `n=0` and no `/sorry/` page. The session had stopped resolving airports: the `tfs=` link loads the blank search form (date kept, airports dropped) and the form's own airport box answers "No matching locations found". It was still blocked 45 minutes later; how long it lasts is not known. Don't retry in a loop. Price on the airline's own site (Copa and Sky recipes) and use Kiwi to find routes and days: `J='[[o,d,start,end],…]' python3 gf-batch/kiwi-batch.py` (Kiwi's public GraphQL, a date range per route in one call, `RECHECK` = self-transfer; its prices ran 8–16 % above the airlines' own). `HAND=1` prices one cabin bag in (the default price has none). `FIRST=CM220 LIMIT=60` also lists every itinerary whose first flight is that one, which finds the cheapest through ticket that starts on a given flight. Kiwi has gaps: it lists no Copa fare to David, and its BoA price leaves out the taxes (the BoA recipe).
 
 ## A link to one exact flight, with every seller's price
@@ -18,6 +20,13 @@ Google Flights' BotGuard token is now bound to the request body: a *modified* `G
 
 - Tool: `tpl/gf-booking-link.mjs`. It exports `link(pax, [[from, to, "YYYY-MM-DD", "KE54"], …])`, and run through `pw.mjs` (`JOBS='[[label, pax, segments],…]' CONC=3`) it also lists the sellers. Each segment carries its own local departure date, zero-padded: `2027-1-6` opens the blank search form.
 - **Read the sellers before quoting a connecting fare.** Kona → Honolulu → Seoul → Shanghai showed at $858 in the search, but only small agencies sold it; Korean Air's own price was $5,364. The search results give no hint of this.
+
+## Booking.com Flights (a cross-check of Google's fares)
+
+One-way fares from `flights.booking.com` (1 Jan 2027). Plain curl gets an HTTP 429 page, so each search is one page load in the agent Chrome: open `https://flights.booking.com/flights/<O>.AIRPORT-<D>.AIRPORT/?type=ONEWAY&adults=1&cabinClass=ECONOMY&from=<O>.AIRPORT&to=<D>.AIRPORT&depart=YYYY-MM-DD&sort=CHEAPEST&selected_currency=USD&lang=en-us` and keep the answer of the page's own `GET /api/flights/?…` → `flightOffers[].{priceBreakdown.total, segments[0].legs[]}`. Tool: `tpl/bk-flights.mjs` (`J='[["SEA","SCL","2027-01-11"],…]'`, about 15 s a search; seven searches ran without a challenge).
+
+- It is a reseller: on the 10 routes compared on 1 Jan it matched Google within $5 or came out dearer (Vancouver → Santiago $344 against $343; an Air Canada ticket $453 against $437 on the airline's site). Its use is the odd mix of airlines Google doesn't sell as one ticket (Seattle → Santiago at $602 on Frontier + Arajet, 36 h).
+- The bag field reads "0 cabin" even for fares that include a cabin bag. Take the bag rule from the airline or from `tpl/gf-booking-link.mjs` with `RAW=1`.
 
 ## Flight price calendar (cheapest day, ~2 months per route)
 
