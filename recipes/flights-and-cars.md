@@ -86,6 +86,7 @@ Seen on 18 Dec 2026:
 
 - **"Access Denied" after a quick burst.** Several searches in a row were answered with an HTML "Access Denied" page in place of the JSON. Each one answered when retried slowly, one at a time. The tool now reports a refused search, waits 25 s, retries it once, and pauses 8 s between searches (`PAUSE=`, `RETRYWAIT=`). Keep LATAM to one tab; don't run parallel lanes.
 - **The country path sets the currency.** `/cl/es/` prices Chilean domestic flights in CLP (Santiago → Temuco, 10 Feb 2027: Basic CLP 40,990, Light CLP 66,277); `/py/es/` prices in USD. Pick it with `CC=cl` (default `py`).
+- **It also changes the price: read both before you quote a fare (1 Jan 2027).** Same flights, same minute, Light fare: Santiago → Puerto Natales CLP 102,647 (≈ $100) on `/cl/` against $128.90 on `/py/`; Punta Arenas → Puerto Montt ≈ $131 against $149; Temuco → Calama the other way round, ≈ $138 against $129.80. Compare a fare with an older reading only when both came from the same site.
 - A route or date LATAM does not sell comes back as `n: 0`, or as `no offers response` with the page's text. Read that text before calling it a block.
 
 ## Sky Airline fares (Chile, Peru)
