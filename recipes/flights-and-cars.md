@@ -25,7 +25,7 @@ Google Flights' BotGuard token is now bound to the request body: a *modified* `G
 
 One-way fares from `flights.booking.com` (1 Jan 2027). Plain curl gets an HTTP 429 page, so each search is one page load in the agent Chrome: open `https://flights.booking.com/flights/<O>.AIRPORT-<D>.AIRPORT/?type=ONEWAY&adults=1&cabinClass=ECONOMY&from=<O>.AIRPORT&to=<D>.AIRPORT&depart=YYYY-MM-DD&sort=CHEAPEST&selected_currency=USD&lang=en-us` and keep the answer of the page's own `GET /api/flights/?…` → `flightOffers[].{priceBreakdown.total, segments[0].legs[]}`. Tool: `tpl/bk-flights.mjs` (`J='[["SEA","SCL","2027-01-11"],…]'`, about 15 s a search; seven searches ran without a challenge).
 
-- It is a reseller: on the 10 routes compared on 1 Jan it matched Google within $5 or came out dearer (Vancouver → Santiago $344 against $343; an Air Canada ticket $453 against $437 on the airline's site). Its use is the odd mix of airlines Google doesn't sell as one ticket (Seattle → Santiago at $602 on Frontier + Arajet, 36 h).
+- It is a reseller: on the seven routes compared on 1 Jan it matched Google within $5 or came out dearer (Vancouver → Santiago $344 against $343; an Air Canada ticket $453 against $437 on the airline's site). Its use is the odd mix of airlines Google doesn't sell as one ticket (Seattle → Santiago at $602 on Frontier + Arajet, 36 h).
 - The bag field reads "0 cabin" even for fares that include a cabin bag. Take the bag rule from the airline or from `tpl/gf-booking-link.mjs` with `RAW=1`.
 
 ## Flight price calendar (cheapest day, ~2 months per route)
