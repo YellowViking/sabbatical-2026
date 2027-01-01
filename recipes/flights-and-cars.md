@@ -10,6 +10,8 @@ Google Flights `FlightsFrontendService/GetShoppingResults` replayed from a googl
 
 Google Flights' BotGuard token is now bound to the request body: a *modified* `GetShoppingResults` replay returns `["wrb.fr",null,…,[13]]` (error 13). Don't work around it. Load one real search page per query instead: `https://www.google.com/travel/flights/search?tfs=<base64url protobuf>&curr=USD` (Info{3: FlightData{2:'YYYY-MM-DD', 13:{2:'FCO'}, 14:{2:'SEA'}}, 8:1, 9:1, 19:2}) and parse that page's own response. Tool: `~/.local/share/gf-batch/gf-pages.mjs` (`JOBS='[[o,d,date],…]'`, `HARD=` ms; about 8 s per query). The free-text `?q=Flights to…` URL now lands on the Explore page and runs no search. **14 Dec 2026: don't render or wait at all.** The search page's own HTML already holds the results (`AF_initDataCallback` `ds:1`, same layout as GetShoppingResults), while the later GetShoppingResults call now parses to nothing (gf-pages.mjs returned 0 flights). Use `~/.local/share/gf-batch/gf-ssr.mjs` (`JOBS=`, `CONC=4`): it `fetch`es the tfs= pages from a google.com tab in parallel and parses the HTML; 6 searches in 0.75 s
 
+**`LEGS=1` (1 Jan 2027)** makes `gf-ssr.mjs` also return every leg (flight number, airports, times, aircraft), so a cheap fare can be matched with the flights an award uses.
+
 **18 Dec 2026: a soft block looks like "no flights".** After about 150 `gf-ssr.mjs` searches in one session, every search came back as a normal-size page with `n=0` and no `/sorry/` page. The session had stopped resolving airports: the `tfs=` link loads the blank search form (date kept, airports dropped) and the form's own airport box answers "No matching locations found". It was still blocked 45 minutes later; how long it lasts is not known. Don't retry in a loop. Price on the airline's own site (Copa and Sky recipes) and use Kiwi to find routes and days: `J='[[o,d,start,end],…]' python3 gf-batch/kiwi-batch.py` (Kiwi's public GraphQL, a date range per route in one call, `RECHECK` = self-transfer; its prices ran 8–16 % above the airlines' own). `HAND=1` prices one cabin bag in (the default price has none). `FIRST=CM220 LIMIT=60` also lists every itinerary whose first flight is that one, which finds the cheapest through ticket that starts on a given flight. Kiwi has gaps: it lists no Copa fare to David, and its BoA price leaves out the taxes (the BoA recipe).
 
 ## A link to one exact flight, with every seller's price
@@ -18,6 +20,13 @@ Google Flights' BotGuard token is now bound to the request body: a *modified* `G
 
 - Tool: `tpl/gf-booking-link.mjs`. It exports `link(pax, [[from, to, "YYYY-MM-DD", "KE54"], …])`, and run through `pw.mjs` (`JOBS='[[label, pax, segments],…]' CONC=3`) it also lists the sellers. Each segment carries its own local departure date, zero-padded: `2027-1-6` opens the blank search form.
 - **Read the sellers before quoting a connecting fare.** Kona → Honolulu → Seoul → Shanghai showed at $858 in the search, but only small agencies sold it; Korean Air's own price was $5,364. The search results give no hint of this.
+
+## Booking.com Flights (a cross-check of Google's fares)
+
+One-way fares from `flights.booking.com` (1 Jan 2027). Plain curl gets an HTTP 429 page, so each search is one page load in the agent Chrome: open `https://flights.booking.com/flights/<O>.AIRPORT-<D>.AIRPORT/?type=ONEWAY&adults=1&cabinClass=ECONOMY&from=<O>.AIRPORT&to=<D>.AIRPORT&depart=YYYY-MM-DD&sort=CHEAPEST&selected_currency=USD&lang=en-us` and keep the answer of the page's own `GET /api/flights/?…` → `flightOffers[].{priceBreakdown.total, segments[0].legs[]}`. Tool: `tpl/bk-flights.mjs` (`J='[["SEA","SCL","2027-01-11"],…]'`, about 15 s a search; seven searches ran without a challenge).
+
+- It is a reseller: on the 10 routes compared on 1 Jan it matched Google within $5 or came out dearer (Vancouver → Santiago $344 against $343; an Air Canada ticket $453 against $437 on the airline's site). Its use is the odd mix of airlines Google doesn't sell as one ticket (Seattle → Santiago at $602 on Frontier + Arajet, 36 h).
+- The bag field reads "0 cabin" even for fares that include a cabin bag. Take the bag rule from the airline or from `tpl/gf-booking-link.mjs` with `RAW=1`.
 
 ## Flight price calendar (cheapest day, ~2 months per route)
 
@@ -120,3 +129,22 @@ Sales and Atmos Members Day award deals are announced on the newsroom: `curl htt
 ## Rental cars (any airport; peak weeks)
 
 Kayak results page, one per search: `kayak.com/cars/<PU>[/<DO>]/YYYY-MM-DD-HHh/YYYY-MM-DD-HHh?sort=price_a`. Read the cards with `~/.local/share/cdp-tools/tpl/cars/kayak-cards.mjs` (`J='[[key,url],…]' HARD=400000`): price, rental company (logo alt `Car agency: X`), pick-up type, cancellation terms. `kayak-deal.mjs` opens a deal to show the broker's terms. **At peak times, price one-way splits between the island's airports:** Big Island at Christmas 2026 was $2,642 for one KOA car, but KOA → ITO + ITO → KOA (swapped on a Hilo day) came to $1,354 (Car Rental 8, a broker that names the company only after booking) or $2,129 (Hertz). Costco Travel's form works by script (`costco-search.mjs`; pick suggestions with ArrowDown+Enter, times like `01:00 PM`; its noon label differs); Discount Hawaii's hub API is `GET hub.discountusacarrental.com/api/search/?location=…&pickup_date_time=…` (`dh-search.mjs`); Turo: `POST turo.com/api/v2/search` (`turo.mjs`; `avgDailyPrice` is before fees). All three were dearer than Kayak that week
+
+## 4WD jeep rentals on Hawaiʻi Island (the Mauna Kea summit road)
+
+The big agencies' contracts ban unpaved roads, and the summit road needs 4WD with low range. Two companies in Kailua-Kona allow it, both on Hulikoa Drive by the airport; Hilo has none (Dec 2026).
+
+**Hawaii Lifted Jeep Rentals** runs its own WordPress booking plugin: `POST https://www.hawaiiliftedjeeprentals.com/wp-admin/admin-ajax.php` with `action` and the `nonce` from `var HLJR` in the booking page. curl gets 403 even with the nonce, so call it from a tab on the page: `tpl/cars/hawaii-lifted.mjs` (`SPECS='["2027-01-05,06:30,2027-01-05,21:30"]'` lists every class with price and stock; add `CLS=71 SETS='{"none":[],"liability":[81]}' COUPON=…` for checkout totals). The calls are read-only.
+
+- Actions: `hljr_get_dates_config` (locations, opening hours, class names), `hljr_validate_dates` (classes, prices, stock), `hljr_get_charges` (extras and cover), `hljr_calculate_price` (the total). Arrays go as `additional_charges[]`.
+- The season of the **pick-up date** sets the day rate: $600–800 a day from 22 Dec to 3 Jan, $210–350 from 4 Jan. Price the days on both sides of a holiday.
+- No minimum rental. A rental of up to 26 hours still counts as one day.
+- The total adds a $7.50-a-day rental tax, a 3% card fee, a 1.5% service fee, a $3.57 insurance check and 4.712% tax: $280 becomes $318.64. Cover is extra unless the renter proves a personal policy with comprehensive and collision (liability $37.99 a day, id 81; CDW $59.99, id 80).
+- The live campaign code is in the booking page as `window.hljrcCodes` (ALOHA15, 15% off, in Dec 2026). A booking made with a code can't be refunded. The charges call also returns codes that belong to named groups and people: don't use those.
+- Dated link (it fills the form; checked): `/book-jeep/?pick_up_location=2&return_location=2&pick_up_date=YYYY-MM-DD&return_date=YYYY-MM-DD&pick_up_time=HH:MM&return_time=HH:MM&coupon_code=…`. Location 2 is Kona, 5 is Līhuʻe.
+- Its contract allows "state or county-maintained" roads at the renter's risk, names the Mauna Kea summit as allowed, and gives no cover at Green Sand Beach or Makalawena.
+
+**Big Island Jeep Rental** sells through Checkfront: `https://bigislandjeeprental.checkfront.com/reserve/?start_date=YYYY-MM-DD&end_date=YYYY-MM-DD`. curl gets 403 on the inventory call, so read the page with `tpl/cars/checkfront-list.mjs` (`J='[[key,url],…]'`). **The list is not proof that a short rental can be booked:** it showed single days as available at $133.50–148.50, but "Book Now" answered "A minimum of 3 Days required". Shorter rentals are by text only. Clicking "Book Now" on a valid range holds the Jeep for 15 minutes, so don't click it to read a price. Drivers must be 25; a full refund runs to 48 hours before.
+
+**Turo:** `tpl/cars/turo.mjs` runs the search (`makes=Jeep` in the URL), and `tpl/cars/turo-listing.mjs` reads one listing's price and "Rules of the road". All 34 Jeeps in Kona (5 hosts) carried "No off-roading" and none named Mauna Kea, so a Turo Jeep needs the host's written permission. The detail API returns `description` and `guidelines` as null to a signed-out session.
+

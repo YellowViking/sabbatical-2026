@@ -30,9 +30,26 @@ The embed API answers plain `curl` (no tab, no cookies; checked 18 Dec 2026), an
 
 `curl 'https://developer.nps.gov/api/v1/alerts?parkCode=havo,puho&api_key=DEMO_KEY'` (the public demo key works for a few calls). `…/visitorcenters?parkCode=` gives each visitor centre's `operatingHours`, `…/parks?parkCode=` gives fees, and `…/thingstodo?parkCode=` gives each walk's trailhead, distance and parking notes (e.g. Keanakākoʻi is a 1.6 km walk on the closed road). The park pages' alert lists are rendered by JavaScript, so curl gets nothing from them
 
+## Hawaiʻi state trails and access roads: open or closed, notices, route files (Nā Ala Hele, by curl)
+
+`https://hawaiitrails.ehawaii.gov/trails/api/trail` lists the state's 132 trails and access roads (26 on Hawaiʻi island) with `idKey`, `name`, `island`, length and `closed`. `…/api/trail/<idKey>` adds the description, `announcements[]` (title, description, `closed`), `sections[]` (directions) and `kmlFiles[]`; a route file downloads from `…/api/fs/<fileName>` (a KMZ whose `<coordinates>` are lng,lat). Plain curl, no key. To find where a road reaches a given height, sample the KMZ points through `https://api.opentopodata.org/v1/ned10m?locations=lat,lng|…` (≤ 100 points a call, one call a second).
+
+**A neighbour's notice is not the road's status (26 Dec 2026).** NOAA's page says "no site access for the general public to the Mauna Loa Observatory", and the guide wrote the whole Observatory Road off as closed. The road is the state's (`idKey` 19): `closed: false`, paved to 8,895 ft and graded above. Ask the body that manages the road or trail itself, then read this month's AllTrails reviews (`tpl/alltrails-reviews.mjs`) for what people actually drove. Google Maps gives no driving route above the pavement there, which proves nothing either way.
+
 ## Tides (snorkel timing, low-tide walks)
 
 NOAA CO-OPS, curl: `https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=trip_planner&begin_date=YYYYMMDD&end_date=YYYYMMDD&datum=MLLW&station=<id>&time_zone=lst_ldt&units=english&interval=hilo&format=json` → high/low times. Big Island: Kawaihae 1617433 (west), Hilo 1617760
+
+## Hawaiʻi sea state: surf forecast, waves at one spot, lifeguard ratings (swim and snorkel days)
+
+Four sources, read together before any swim or snorkel day. Tool: `python3 tpl/hi-sea-state.py --from YYYY-MM-DD --days 3 Keaukaha=19.745,-155.010 TwoStep=19.424,-155.920` prints the first three in one go (≈ 5 s); `node pw.mjs tpl/hi-beach-hazard.mjs` reads the fourth.
+
+- **NWS surf forecast (SRF), by curl:** `https://api.weather.gov/products/types/SRF/locations/HFO` → `@graph[0].@id` → `productText`. One section per zone ("Big Island Windward and Southeast", "Big Island Leeward", …): surf height per shore direction for tonight and tomorrow only, the day's weather, Hilo or Kona tides, sunrise and sunset. Issued about 3:40 am and 3:40 pm HST. Later days are in the forecasters' text: `…/products/types/AFD/locations/HFO`, the `.MARINE...` paragraph. Advisories: `https://api.weather.gov/alerts/active?area=HI`, filter `event` on surf.
+- **Waves at one spot by the hour, a week ahead (PacIOOS SWAN model, ERDDAP, by curl):** `https://pae-paha.pacioos.hawaii.edu/erddap/griddap/swan_bigi.json?shgt[(<UTC time>):1:(<UTC time>)][(0.0)][(<lat>)][(<lng + 360>)]` → significant wave height in metres; `mdir` is the direction the waves come from, `mper` the period. Hawaiʻi Island grid 500 m (18.85–20.35 N, 203.8–205.3 E); other islands `swan_oahu`, `swan_maui`, `swan_kauai`. A land cell returns null: move the point 0.005° offshore. The grid does not resolve breakwaters or reef lagoons, so read it as the water outside. A lat/lng range in the brackets returns the whole patch at once. The NWS grid's `waveHeight` only has values in sea cells and is far coarser.
+- **Tides:** the section above (Hilo 1617760).
+- **Lifeguards' hazard ratings (safebeachday.com/county/big-island, also reached as hawaiibeachsafety.com):** drawn by script from a GraphQL service (`api-yourwatchtower.graphcdn.app`, operations `GetAgencyConfigs`, `GetWeatherData`, `GetNwsAlerts`), so curl only gets "Checking conditions…". One page load lists every beach with Caution / High Hazard / Extreme / Closed. The ratings follow the NWS advisory and run conservative (the whole Kona side read "High Hazard" at 2–4 ft on 27 Dec 2026), so use them as a stop sign, not as a go-ahead.
+
+Reading of 27 Dec 2026, for scale: a north-north-west swell gave 9.4 ft at 10 s off Hilo's Keaukaha beaches and "Extreme" at Richardson, Carlsmith and Onekahakaha, while Kealakekua Bay stayed at 0.5 ft and Two Step at 2 ft all week. Winter swells hit the north and east shores; the south Kona coast is shadowed.
 
 ## Weather normals
 
@@ -78,3 +95,18 @@ CONAF's passes (Torres del Paine, Huerquehue, the Saltos del Petrohué in Vicent
 `U='<park page URL>' MONTHS=2 HARD=80000 ./pwlock.sh node pw.mjs tpl/pasesparques-cal.mjs` → `[{m:'enero 2027', on:'2,3,…', off:'1'}, …]`. `on` = days that can be bought; `off` = closed days (Huerquehue shuts on Mondays) or days not on sale yet. About 10 s a park.
 
 - 22 Dec 2026: January 2027 was on sale for the Saltos del Petrohué (`/es/puerto-varas-270/parque-nacional-vicente-perez-rosales-3600`), and not yet for Torres del Paine (`/es/torres-del-paine-300/parque-nacional-torres-del-paine-3412`) or Huerquehue (`/es/pucon-256/parque-nacional-huerquehue-3470`). Each park opens on its own day, so read every park the plan needs.
+
+## Kīlauea: notices, how past episodes went, and the vents right now
+
+- **Newest notice, by curl:** `https://volcanoes.usgs.gov/hans-public/api/volcano/newestForVolcano/332010` → `noticeHtml`, `sent_unixtime`, `noticeHighestAlertLevel`.
+- **Past notices:** `POST https://volcanoes.usgs.gov/hans-public/api/search/search`, JSON body `{obsAbbr:'hvo',noticeTypeCd:'VAN',volcCd:'hi3',startUnixtime,endUnixtime,searchText:null,preflightTotal:null,pageIndex:0}` → `noticeTotal`, `noticeData[]` (`sentUnixtime`, `noticeHtml`, `permLink`). `noticeTypeCd:'DU'` gives the daily updates. Each episode leaves a chain of VANs: "Precursory low-level eruptive activity … began" (alert ADVISORY → WATCH), "Episode N … began", height updates, "ended abruptly". Read them to measure the lag from the warm-up to the fountains, the peak height and the duration.
+- **Measured on 27 Dec 2026 (episodes 55–58):** fountains 1, 3 and 5.4 days after the warm-up notice; from ≈ 100 ft to 500–720 ft within about two hours; ≈ 6 hours long; three of four began between 10 pm and 4 am; the "began" notice was sent 19–27 minutes after the start.
+- **What the vents show now:** `VID=gXKuUyKt8mc OUT=/tmp/frame.png node pw.mjs tpl/yt-live-frame.mjs`, then look at the PNG. That is USGS's V3cam live stream, the one the park's page `nps.gov/havo/learn/photosmultimedia/webcams.htm` embeds. Don't trust the stream's thumbnail (`i.ytimg.com/vi/<id>/hqdefault_live.jpg`): for this stream it is a fixed cover picture of an old fountain. The USGS still frames (`volcanoes.usgs.gov/observatories/hvo/cams/<V1cam|K2cam|B1cam|KWcam|S1cam>/images/M.jpg`) can be black at night.
+
+## Mauna Kea: summit-road status, forecast and rules (by curl)
+
+- **Road status and summit weather now:** `https://hilo.hawaii.edu/maunakea/api/1.0/conditions/cfht` → `data.roadStatus` ("Open"), and under `data.cfht` the temperature, wind and `lastUpdated`. The road-conditions phone line is (808) 935-6268.
+- **Forecast:** `http://mkwc.ifa.hawaii.edu/forecast/mko/` is plain HTML: a 5-day table (cloud cover, fog and precipitation chance, temperature in °C, wind) and the summit's sunset and moon times. It is issued in the morning; holiday weeks have no afternoon update and skip the holidays themselves.
+- **Rules** are on two plain pages under `hilo.hawaii.edu/maunakea/visitor-information/`: `public-safety` and `important-things-to-know`. In Dec 2026: 4WD only above the visitor station (4.5 miles of steep gravel), at least 30 minutes at the station first, the summit closed from 30 minutes after sunset to 30 minutes before sunrise, nobody under 13, no scuba in the 24 hours before, phones off above the station, muddy cars turned away, half a tank of fuel. Lake Waiʻau is a 30-minute walk each way from Park 3.
+- Sunset on the summit is about 9 minutes later than USNO's time for the same coordinates, because USNO assumes a sea-level horizon.
+
