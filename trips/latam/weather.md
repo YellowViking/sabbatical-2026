@@ -17,16 +17,16 @@ Part of the [LatAm itinerary](itinerary.md). The question, first asked for the [
 | 16 → 21 | San Pedro de Atacama | 8–17 % | 2 % | Evening showers, 20:00–24:00 (Calama) |
 | 21 → 24 | Uyuni + the jeep tour | 38–39 % | 2–5 % | No station; brief storms |
 | 24 → 30 | Sucre and the Maragua trek | 50–53 % | 15–17 % | Mostly afternoon, but about 1 morning in 4 is wet too |
-| 30 → 35 | La Paz | 53–60 % | 12–15 % | 14:00–17:00 and overnight. The morning (06–12) is dry on about 4 days in 5; thunder on 60 % of days |
+| 31 → 35 | La Paz | 53–60 % | 12–15 % | 14:00–17:00 and overnight. The morning (06–12) is dry on about 4 days in 5; thunder on 60 % of days |
 | 35 → 37 | Copacabana (Isla del Sol by day) | 58 % | 16 % | Mostly night and early morning over the lake |
 | 37 → 38 | Puno | 63–65 % | 18–19 % | Evening and night, 20:00–24:00 (Juliaca) |
 | 40 → 41 | Colca (the guided trek from Arequipa: Chivay, Sangalle) | ≈ 50 % by the Chivay gauge (the satellite's 76–77 % is too high: see the check below) | 6–12 % | Mostly light showers, from early afternoon. The trek's first day walks from mid-morning to ≈ 17:30, so its last three hours are in the storm hours |
-| 38 → 40, 41 → 43 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle. Fog is the airport's problem, in the early morning and above all the evening: the flight out leaves at 08:45, with four later ones behind it ([why](guides/arequipa.md#-leaving-arequipa--lima--panama-city-day-44)) |
+| 38 → 40, 41 → 43 | Arequipa | 16 % (gauge) | 2–3 % | 16:00–21:00; 86 % of rainy days have a dry morning. The satellite's 50 % is mostly drizzle. Fog is the airport's problem, in the early morning and above all the evening: the flight out leaves at 08:45, with four later ones behind it ([why](guides/arequipa.md#-leaving-arequipa--lima--panama-city-day-43)) |
 | 43 → 50 | Panama City, Boquete | 6–14 % | 1–8 % | Short afternoon showers |
 | 50 → 58 | Costa Rica | 3–22 % | 0–10 % | Afternoon; La Fortuna (Caribbean side) is the wettest at 22 % |
 | 58 → 71 | Nicaragua | 0–12 % | 0–2 % | Dry season |
 
-**The pattern:** Chile and Central America are dry on these dates. The altiplano block (Day 21 → 43) is in its rainy season. Rain falls on about every other day in Sucre, La Paz and the Colca and on 3 days in 5 at Lake Titicaca, but it comes as afternoon and night storms. Mornings mostly work, and about 1 day in 6–8 is a real soaker. Plan each day's outing for the morning, and use the swap days (La Paz's Days 31–33, Arequipa's Day 42).
+**The pattern:** Chile and Central America are dry on these dates. The altiplano block (Day 21 → 43) is in its rainy season. Rain falls on about every other day in Sucre, La Paz and the Colca and on 3 days in 5 at Lake Titicaca, but it comes as afternoon and night storms. Mornings mostly work, and about 1 day in 6–8 is a real soaker. Plan each day's outing for the morning, and use the swap days (La Paz's Days 32–33, Arequipa's Day 42).
 
 **This summer:** NOAA's 11 Dec update gives a strong to very strong El Niño through January–March (> 81 %). In past El Niño Februaries the altiplano was drier: La Paz's gauge logged 53 % rain days against 61 % in other years, Juliaca 50 % against 69 %, Uyuni (satellite) 16–24 % against 38–39 %, Sucre 42 % against 50 %. It isn't guaranteed: La Paz had 76 % in February 2024, and Colca and Arequipa weren't drier in 2016 or 2024.
 

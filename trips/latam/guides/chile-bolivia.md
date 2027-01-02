@@ -4,7 +4,7 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 
 > **Day 1 → 37 · Chile (Day 1 → 21), then Bolivia (Day 21 → 37).** You cross into Peru at Kasani on Day 37.<br>
 > ⚠️ **Biggest risk:** Bolivian strikes and road blockades → [Bolivia unrest](#bolivia-unrest-live-risk)<br>
-> 🎟️ **Buy early:** the Day 30 flight Sucre → La Paz → [Open issues](#open-issues-chile--bolivia)
+> 🎟️ **Buy early:** the Day 31 flight Sucre → La Paz → [Open issues](#open-issues-chile--bolivia)
 
 <sub>Prices last checked: Dec 2026 (some Chile ones earlier; see each guide), USD, 1 adult. CLP 1,035 = US$1 · Bs 11.91 = US$1 ✅. ✅ read on the seller's own site · ≈ an estimate · 🟡 a lead or a dated traveller report.</sub>
 
@@ -13,13 +13,13 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 | Stop | Days |
 |---|---|
 | [Santiago](santiago.md) | Day 1 → 4, then ✈️ south |
-| [Torres del Paine (Puerto Natales)](torres-del-paine.md) | Day 4 → 9: Base Torres as a day trip from town, then one hut night on the W (the Cuernos lake trail, the Valle del Francés)<br>✈️ in nonstop to Puerto Natales, out by Punta Arenas |
+| [Torres del Paine (Puerto Natales)](torres-del-paine.md) | Day 4 → 9: the Grey glacier and the Valle del Francés from one hut night at Paine Grande, then Base Torres as a day trip from town<br>✈️ in nonstop to Puerto Natales, out by Punta Arenas |
 | [Puerto Varas](puerto-varas.md) | Day 9 → 11, ✈️ in by Puerto Montt |
 | [Pucón](pucon.md) | Day 11 → 16 |
 | [San Pedro de Atacama](san-pedro-de-atacama.md) | Day 16 → 21, ✈️ from Temuco by Calama |
 | [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) | Day 21 → 23, then a night in Uyuni (Day 23 → 24) |
 | [Sucre](sucre.md) | Day 24 → 30, over Carnaval |
-| [La Paz](la-paz.md) | Day 30 → 35 |
+| [La Paz](la-paz.md) | Day 31 → 35 |
 | [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) | Day 35 → 37 |
 | [Puno](puno.md) and southern Peru | from Day 37: [Peru and Panama notes](peru-panama.md) |
 
@@ -31,7 +31,7 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 |---|---|---|---|
 | Day 21 → 23 | San Pedro → Uyuni | 🚙 the 3-day [jeep tour](uyuni-jeep-tour.md) over Hito Cajón, 2 nights in lodges<br>**US$260** ✅ | — |
 | Day 24 | Uyuni → [Sucre](sucre.md) | 🚌 07:00 → Potosí 11:00, then a 🚗 shared car → ≈ 14:00–14:30 🟡<br>≈ 7–7½ h · US$14.55 ✅ + Bs 50–70 🟡 | 🚌 from Potosí, the 12:30 bus → 16:30 in place of the car: ≈ 9½ h, + US$7 ✅<br>✈ none worth it: BoA sells no Uyuni → Sucre ticket ✅; through La Paz it is 8–10½ h, US$284–353 🟡 |
-| Day 30 | Sucre → [La Paz](la-paz.md) | ✈ BoA 09:05 → Cochabamba → 11:25, with the airport minibus at each end. ⚠️ Not sold on Day 30 any more<br>≈ 6 h · **US$109.30** on Day 31 ✅ | 🚌 night bus 19:00–20:00 → 06:00–07:00, ≈ 12½ h, US$27–31 ✅ |
+| Day 31 | Sucre → [La Paz](la-paz.md) | ✈ BoA 09:05 → Cochabamba → 11:25, with the airport minibus at each end<br>≈ 6 h · **US$109.30** ✅ | 🚌 night bus 19:00–20:00 → 06:00–07:00, ≈ 12½ h, US$27–31 ✅ |
 | Day 35 | La Paz → [Copacabana](copacabana-isla-del-sol.md) | 🚌 Vicuña Travel 07:30 → 11:30, then 🚶 7 min to the bed<br>≈ 5 h · US$7.00 ✅ | 🚌 Trans Titicaca 08:00 → 12:00, US$7.27 ✅<br>no airport |
 | Day 36 | Copacabana ⇄ [Isla del Sol](copacabana-isla-del-sol.md) | ⛴️ the 08:30 boat → Yumani ≈ 10:00; back on the 15:00 or 16:00 boat 🟡 (confirm with the boatman)<br>≈ 1 h 30–1 h 45 each way · ≈ Bs 110–140 (≈ US$9–12) with the landing fee 🟡 | the north boat and the walk down the island, ≈ Bs 150–180 (≈ US$13–15) 🟡, on a clear morning only<br>a guided tour, from US$59 (a listing price ✅) |
 | Day 37 | Copacabana → [Puno](puno.md) | 🚌 Trans Titicaca 13:30 → 16:30 by the Kasani border, after a free morning<br>≈ 3 h · US$10.00 ✅<br>16:30 is Bolivian time 🟡: ≈ 15:30 in Peru | 🚌 18:00 → 21:00–21:30, US$10.91–15 ✅<br>no airport and no morning bus |
@@ -76,7 +76,7 @@ Part of the [LatAm itinerary](../itinerary.md) · next: [Peru and Panama notes](
 | Copacabana | ≈ 3,840 m; Isla del Sol 3,810–4,050 m |
 | Puno | the height of the lake |
 
-The climbing is done on the jeep tour. After Sucre, keep the first La Paz afternoon (Day 30) easy; the high day trips (Chacaltaya ≈ 5,400 m, Pico Austria 5,320 m) come after a night or two back up.
+The climbing is done on the jeep tour. After Sucre, keep the first La Paz afternoon (Day 31) easy; the high day trips (Chacaltaya ≈ 5,400 m, Pico Austria 5,320 m) come after a night or two back up.
 
 ## Bolivia unrest (live risk)
 
@@ -90,7 +90,7 @@ The climbing is done on the jeep tour. After Sucre, keep the first La Paz aftern
 | Leg | If the road is blocked |
 |---|---|
 | Day 24, Uyuni → Potosí → Sucre | The buses stop, for days if it lasts. Wait in Uyuni: Sucre's spare Days 28–29 absorb a day or two (the Maragua trek moves to them, or goes).<br>**A long wait:** 🟡 fly Uyuni → La Paz with BoA and drop Sucre. OB307 (09:40 on Day 24) showed only inside longer tickets (US$274 on to Santa Cruz), and not for Days 25–26: check BoA's own site. |
-| Day 30, Sucre → La Paz | The flight goes over it: only the two airport roads matter. A drivers' strike would stop Sucre's airport minibus and airport taxi alike. The night-bus fallback would not run. |
+| Day 31, Sucre → La Paz | The flight goes over it: only the two airport roads matter. A drivers' strike would stop Sucre's airport minibus and airport taxi alike. The night-bus fallback would not run. |
 | Day 35, La Paz → Copacabana | Take a direct La Paz → Puno bus round the lake by the Desaguadero border, US$20–48 ✅, and lose Copacabana and the island.<br>**Or** wait a day in La Paz: one night in Copacabana, the island only as a Day 37 morning trip with the 18:00 bus 🟡 ([La Paz guide](la-paz.md#-leaving-la-paz--copacabana-day-35)). |
 | Day 37, Copacabana → Puno | The border is ≈ 15 min from town, so little Bolivian road is left. Peru's side: [Peru and Panama notes](peru-panama.md). |
 
@@ -107,7 +107,7 @@ Rain days = the share of days with ≥ 2 mm, heavy = ≥ 10 mm (2016–25, these
 | [Jeep tour](uyuni-jeep-tour.md) | Day 21 → 23 | 31 % | 3 % | — | 13 / 1 °C |
 | [Uyuni](uyuni-jeep-tour.md) | Day 23 → 24 | 26 % | 1 % | ≈ 7 of 28 days | 18 / 6 °C |
 | [Sucre](sucre.md) | Day 24 → 30 | 45 % ≈ | 18 % ≈ | ≈ 14 of 28 days | 19 / 10 °C |
-| [La Paz](la-paz.md) | Day 30 → 35 | 54 % | 11 % | ≈ 16 of 28 days (El Alto) | 16 / 6 °C |
+| [La Paz](la-paz.md) | Day 31 → 35 | 54 % | 11 % | ≈ 16 of 28 days (El Alto) | 16 / 6 °C |
 | [Copacabana](copacabana-isla-del-sol.md) | Day 35 → 37 | 56 % (at the island) | 13 % (at the island; ≈ 20 % in Copacabana) | ≈ 14 of 28 days (Copacabana) | 13 / 8 °C |
 
 - 🌦️ **Feb = afternoon storms: outdoor plans before ≈ 13:00.** In the altiplano's rainy season (the *invierno altiplánico*) storms build after midday, with hail or snow above ≈ 4,000 m. Mornings are usually dry, so every Bolivian guide puts hikes, boats, viewpoints and cable cars there, with an indoor fallback.
@@ -124,7 +124,7 @@ Rain days = the share of days with ≥ 2 mm, heavy = ≥ 10 mm (2016–25, these
 | Jeep tour, Days 21–22 | 18 % and 11 % | rises 02:30–03:30: dark skies over the lagoons |
 | Uyuni, Day 23 | 6 % | |
 | Maragua, Day 25 | 2 % | new moon on Day 26, Carnaval Saturday in Sucre |
-| La Paz, Days 30–34 | 18 → 58 %, waxing | sets 21:40 → 00:45 |
+| La Paz, Days 31–34 | 27 → 58 %, waxing | sets ≈ 22:25 → 00:45 |
 | The lake, Days 35–36 | 69 % and 79 % | high at sunset; sets 01:45 and 02:50 |
 
 - Full moon on Day 40, in Peru.
@@ -154,15 +154,15 @@ Nothing is booked. Each stop's guide has the detail.
 1. **Bolivian transport strikes and blockades (the biggest risk):** see [*Bolivia unrest*](#bolivia-unrest-live-risk).
 2. **Hito Cajón closures** (storms or snow, 1–3 days at a time in the rainy season): the tour waits in San Pedro or reroutes via Ollagüe ≈.
    - A one-day delay costs the Uyuni night: take the night bus to Sucre on Day 24, or the Day 25 day buses via Potosí.
-   - A longer one eats into Sucre's spare Days 28–29, and beyond those it moves the Day 30 flight.
+   - A longer one eats into Sucre's spare Days 28–30, and beyond those it moves the Day 31 flight.
 3. **The jeep tour:** ✅ Estrella del Sur has Day 21 open at US$260 (US$100 deposit, the rest in cash in San Pedro). Book 1–2 weeks ahead. The backup, World White Travel, lists only 2026 prices (US$275 🟡).
-4. **The flight Sucre → La Paz on Day 30 (Ash Wednesday), not bought:** ⚠️ BoA no longer sells OB573 + OB610 that day; on Day 31 it is **US$109.30**, with 9 seats at that fare ✅ ([Sucre guide](sucre.md#-leaving-sucre--la-paz-day-30-ash-wednesday)).
+4. **The flight Sucre → La Paz on Day 31, not bought:** OB573 + OB610, **US$109.30**, with 9 seats at that fare ✅. BoA no longer sells it on Ash Wednesday, Day 30 ([Sucre guide](sucre.md#-leaving-sucre--la-paz-day-31)).
    - It is the only day flight on the day after Carnaval, and the one ticket in Bolivia to buy early.
    - No nonstop, and no other airline sells the route (an undated Ecojet post mentions one 🟡; its site doesn't list Sucre).
 5. **Carnaval (Days 26–29)**, in the [Sucre guide](sucre.md):
    - 🟡 The big parade (the Carnaval Grande entrada; on the Sunday in 2026, so Day 27) and the minibuses for the Maragua trek (Days 25–26): the 2027 programme isn't out.
    - Museums close on the holiday Monday and Tuesday (Days 28–29).
-   - **Day 30, Ash Wednesday, is the travel day**, and a working day again (✅ on the 2026 pattern). 🟡 No source confirms that Sucre's early airport minibuses (Bs 15 ✅) run that morning: be at the stop by 06:20, with the taxi (Bs 80 ✅) if no van is moving by 07:00.
+   - **Day 30, Ash Wednesday, is Sucre's spare day**, and a working day again (✅ on the 2026 pattern). You fly on Day 31; the airport minibus (Bs 15 ✅) has no timetable, so the taxi (Bs 80 ✅) is the plan.
 6. **Isla del Sol (Day 36)**, in the [Copacabana guide](copacabana-isla-del-sol.md): no boat timetable or fares are published, so all of it is 🟡.
    - **The north end** is likely open, but the hop-on operator's guide still calls it "periodically restricted". Ask at the Copacabana pier on Day 35 and again on the Day 36 morning.
    - **Boats back from Yumani:** 15:00, 15:30, 16:00 or 16:30 by report (16:00 is the best-dated). Miss the last one and you sleep on the island; the 13:30 bus of Day 37 still works.
@@ -176,6 +176,6 @@ Nothing is booked. Each stop's guide has the detail.
    - The shared-car fare Potosí → Sucre (Bs 50–70 🟡) and how fast a car fills.
    - Bolivian counter bus fares, La Paz's airport minibus 212 (≈ Bs 5–8) and all food prices.
    - Sucre's airport fares (Bs 15, Bs 80): the July 2026 official tariff ✅, not confirmed since the fuel-price change 🟡.
-   - Pico Austria (1-day US$80–120, 2-day US$190–270): only platform listings (GetYourGuide US$120 for Day 32 ✅) and AI leads. Bookable on arrival, like the Death Road.
+   - Pico Austria (1-day US$80–120, 2-day US$190–270): only platform listings (GetYourGuide US$120 ✅) and AI leads. Bookable on arrival, like the Death Road.
 
 <sub>Weather: CHIRPS rain, ERA5 temperatures and station normals. Moon: computed.</sub>

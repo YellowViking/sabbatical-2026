@@ -83,7 +83,7 @@ Part of the [LatAm itinerary](../itinerary.md) · ← [Copacabana and Isla del S
    - The footbridge between San Juan de Chuccho and Cosñirhua has been out since 2024. The stream was too high for a guided group in January 2026 and knee-deep in February 2026: it's the guide's call.
    - The rain kit is in the [Colca guide](colca-canyon.md#-the-guided-trek-what-you-get). The moon is full on the Sangalle night.
    - **Without a guide:** the midday bus to Cabanaconde on Day 39, with no pre-dawn start ([how](colca-canyon.md#-on-your-own-instead)).
-6. **Day 43 is two separate tickets in one day.** Fog at Arequipa's airport grounds every airline at once, so the plan leaves 6 h 20 in Lima between the 08:45 from Arequipa and Copa's 16:40. The detail is in the [Arequipa guide](arequipa.md#-leaving-arequipa--lima--panama-city-day-44).
+6. **Day 43 is two separate tickets in one day.** Fog at Arequipa's airport grounds every airline at once, so the plan leaves 6 h 20 in Lima between the 08:45 from Arequipa and Copa's 16:40. The detail is in the [Arequipa guide](arequipa.md#-leaving-arequipa--lima--panama-city-day-43).
    - **Later LATAM flights that still connect:** 09:50, 10:35, 11:25 and, as the last chance, 12:40 → 14:15; $87.87 ✅ (the 10:35 is $140.97).
    - **If fog shut the airport on the Day 41 or Day 42 morning, or a strike is called,** go a day early: the 10:35 or 11:25 on Day 42 and a night in Lima.
    - **If the Copa flight is missed,** the ticket is lost 🟡. A new one: the same through ticket, $309.12 ✅ on every day of that week, or US$811.49 ✅ to Panama City alone.

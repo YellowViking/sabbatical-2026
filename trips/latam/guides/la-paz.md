@@ -2,12 +2,12 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Sucre](sucre.md) · [Copacabana + Isla del Sol](copacabana-isla-del-sol.md) →
 
-> **Stop 8 · Day 30 → 35 · 5 nights.** A canyon city at 3,640 m under Illimani: cable cars, El Alto's market and wrestling, and three big days out.<br>
-> 📅 **Day 30** arrive · **Days 31–33** Tiwanaku, a mountain day and the Death Road, in the order the forecast suggests · **Day 34** El Alto's market and cholitas wrestling<br>
-> 🛏️ **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)**, a bed in an 8-bed mixed dorm with privacy curtains: **$40** for 5 nights on Booking ✅ · backup [La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef), $43.55 on Agoda → [Where to sleep](#️-where-to-sleep)<br>
-> ✈ **In:** BoA from Sucre via Cochabamba, 09:05 → 11:25. ⚠️ **No longer sold on Day 30**: Day 31 has it at $109.30 ✅; on Day 30 the 09:05 lands at 17:10, $168.10 ✅ · 🚌 **Out:** Vicuña Travel to Copacabana, Day 35 07:30 → 11:30, $7.00 ✅ → [Book](#-book-one-click)
+> **Stop 8 · Day 31 → 35 · 4 nights.** A canyon city at 3,640 m under Illimani: cable cars, El Alto's market and wrestling, and two big days out.<br>
+> 📅 **Day 31** arrive · **Days 32–33** the Death Road and a mountain day, in the order the forecast suggests (Tiwanaku if the mountain is in cloud) · **Day 34** El Alto's market and cholitas wrestling<br>
+> 🛏️ **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)**, a bed in an 8-bed mixed dorm with privacy curtains: **$32** for 4 nights on Booking ✅ · backup [La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef), $34.44 on Agoda → [Where to sleep](#️-where-to-sleep)<br>
+> ✈ **In:** BoA from Sucre via Cochabamba, Day 31 09:05 → 11:25, $109.30 ✅ · 🚌 **Out:** Vicuña Travel to Copacabana, Day 35 07:30 → 11:30, $7.00 ✅ → [Book](#-book-one-click)
 
-<sub>Prices last checked: Dec 2026, USD, 1 adult. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
+<sub>Prices last checked: beds and the flight in Jan 2027, the rest Dec 2026; USD, 1 adult. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
 <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEUOjBJJiBLPHdHpv87vFH3e8rDRiuPAG6orIH6GVaTuMcigV-qNi13xo8_n_cKzKuPdLjRlh0mi4StJWOuqKfYzrL8C6kBFBicy9T-eDJ4JL1ZukH6EvViMq_tuPDGP0hrbdXQ4BbgOvN=w1200-h360-p-k-no" alt="La Paz's high-rises with snow-capped Illimani behind, from Mirador Killi Killi" width="100%">
 
@@ -59,17 +59,16 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 La Paz has no spare day: the spare time before the Day 43 flight is in [Arequipa](arequipa.md).
 
 - **Outdoors before ≈ 13:00:** February's storms come in the afternoon.
-- **Days 31–33 swap by the 48-h mountain forecast.** The clearest morning gets the mountain. Tiwanaku is weatherproof and the Death Road runs in the rain: they take the other two.
+- **Days 32–33 swap by the 48-h mountain forecast.** The clearer morning gets the mountain; the Death Road runs in the rain and takes the other. Cloud on both: Tiwanaku, which is weatherproof, replaces the mountain.
 - **Ask the Sagárnaga agencies for their earliest start:** a clear, dry morning comes ≈ 1 day in 4 ([weather study](../weather.md)), and the clear window closes by ≈ 10:00–11:00.
-- **If Day 31 has clearly the best forecast:** Chacaltaya that day. Pico Austria is better after one more night up here.
-- **El Alto's market and wrestling run on Thursdays and Sundays**, Days 31 and 34. Day 31 is the spare 🟡: swap El Alto with Tiwanaku if crowds, Carnaval's street closures or a blockade spoil Day 34.
+- **If Day 32 is clearly the better morning:** Chacaltaya that day. Pico Austria is better after one more night up here.
+- **El Alto's market and wrestling run on Thursdays and Sundays**, Days 31 and 34. Day 34 is the plan. The Day 31 evening show is the spare 🟡, if Carnaval's street closures or a blockade threaten Day 34.
 
 | Day | Plan |
 |---|---|
-| **Day 30** (Wed) · ⛪ Ash Wednesday (Carnaval traffic back to the cities) | ✈ **BoA 09:05** Sucre → Cochabamba → [El Alto](https://www.google.com/maps?ftid=0x915edfad500264a3:0xd57a8a6cf6dc4526) **11:25** ✅.<br>🚐 **Minibus 212** from outside arrivals (every ≈ 20 min, ≈ Bs 5–8, ≈ 40–50 min) to Pedro Salazar, next to ★ [Raven](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec). Leave the bag.<br>🚡 **14:00 [free walking tour](#-free-walking-tours-tip-based)** by cable car to El Alto and back, or rest: you've come up from 2,800 m.<br>🌇 Sunset at [Parque Montículo](https://www.google.com/maps?ftid=0x915f2089da342495:0xa645f6ee09a51cf2), 5 min away, if the sky is clear.<br>📝 Read the 48-h mountain forecast and book the three swap days. |
-| **Day 31** (Thu) | 🔁 **Swap day 1: [Tiwanaku](https://www.google.com/maps?ftid=0x915ebd095b253df7:0xb8501935a205e22a) by default**, a gentle second day at altitude (3,850 m).<br>🚌 An agency day trip 08:30 → ≈ 16:00 (Bs 80–150), or the minibus from the [Cementerio General](https://www.google.com/maps?ftid=0x915edf8c494106d9:0x6f1f19800540ccfd) (Bs 15–25 each way). Ticket Bs 100, cash.<br>🎶 [Jallalla](https://www.google.com/maps?ftid=0x915f2167a91f116b:0xe35b03bd2e5dfb81) peña tonight or on Day 32. |
-| **Day 32** (Fri) | 🔁 **Swap day 2: the mountain day by default.**<br>⛰️ Clear: **[Pico Austria](https://www.google.com/maps?ftid=0x915ef93ec3cf40f7:0xfdf911e32fda2ef)**, $120 ✅, start 07:00 ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/pico-austria-desde-laguna-khauan-khota) ★ 4.9).<br>☁️ Cloudier: **[Chacaltaya](https://www.google.com/maps?ftid=0x915f1d99f6bcac21:0xefc1bd1f8087f9d2)** (≈ 5,400 m) with the Valle de la Luna, from ≈ $38. |
-| **Day 33** (Sat) | 🔁 **Swap day 3: the [Death Road](https://www.google.com/maps?ftid=0x915f72c790f54159:0xd84b2c3f8def4d38) by mountain bike by default** ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/camino-de-la-muerte-2) ★ 4.9).<br>🚵 **Barracuda $90** ✅, or Gravity $154. Pickup 06:00–07:00, back ≈ 20:00–21:00. |
+| **Day 31** (Thu) | ✈ **BoA 09:05** Sucre → Cochabamba → [El Alto](https://www.google.com/maps?ftid=0x915edfad500264a3:0xd57a8a6cf6dc4526) **11:25** ✅.<br>🚐 **Minibus 212** from outside arrivals (every ≈ 20 min, ≈ Bs 5–8, ≈ 40–50 min) to Pedro Salazar, next to ★ [Raven](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec). Leave the bag.<br>🚡 **14:00 [free walking tour](#-free-walking-tours-tip-based)** by cable car to El Alto and back, or rest: you've come up from 2,800 m.<br>🌇 Sunset at [Parque Montículo](https://www.google.com/maps?ftid=0x915f2089da342495:0xa645f6ee09a51cf2), 5 min away, if the sky is clear.<br>📝 Read the 48-h mountain forecast and book the two swap days. |
+| **Day 32** (Fri) | 🔁 **Swap day 1: the [Death Road](https://www.google.com/maps?ftid=0x915f72c790f54159:0xd84b2c3f8def4d38) by mountain bike by default** ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/camino-de-la-muerte-2) ★ 4.9).<br>🚵 **Barracuda $90** ✅, or Gravity $154. Pickup 06:00–07:00, back ≈ 20:00–21:00. |
+| **Day 33** (Sat) | 🔁 **Swap day 2: the mountain day by default.**<br>⛰️ Clear: **[Pico Austria](https://www.google.com/maps?ftid=0x915ef93ec3cf40f7:0xfdf911e32fda2ef)**, $120 ✅, start 07:00 ([AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/pico-austria-desde-laguna-khauan-khota) ★ 4.9).<br>☁️ Cloudier: **[Chacaltaya](https://www.google.com/maps?ftid=0x915f1d99f6bcac21:0xefc1bd1f8087f9d2)** (≈ 5,400 m) with the Valle de la Luna, from ≈ $38.<br>🌧️ Cloud on both mornings: **[Tiwanaku](https://www.google.com/maps?ftid=0x915ebd095b253df7:0xb8501935a205e22a)** instead. An agency day trip 08:30 → ≈ 16:00 (Bs 80–150), or the minibus from the [Cementerio General](https://www.google.com/maps?ftid=0x915edf8c494106d9:0x6f1f19800540ccfd) (Bs 15–25 each way). Ticket Bs 100, cash.<br>🎶 [Jallalla](https://www.google.com/maps?ftid=0x915f2167a91f116b:0xe35b03bd2e5dfb81) peña tonight. |
 | **Day 34** (Sun) · 🎭 Domingo de Tentación | 🚡 [Mi Teleférico's red line](https://www.google.com/maps?ftid=0x915edff540c05e71:0x473363a5899d81ff) up to the **[Feria 16 de Julio](https://www.google.com/maps?ftid=0x915edfb8a9cc93a1:0xfede2c30b92be122)** by ≈ 09:00. It winds down by mid-afternoon.<br>🎭 On the way down, get off at Cementerio for the *Entierro del Pepino*, Carnaval's last party 🟡 (≈ midday): water balloons and closed streets.<br>🤼 **[Cholitas wrestling](https://www.google.com/maps?ftid=0x915edf9ef816aa07:0xa37771021bcd72c5)** ✅, under a roof: pickup 15:00–16:00 at [Plaza España](https://www.google.com/maps/search/?api=1&query=Plaza+Espa%C3%B1a%2C+Sopocachi%2C+La+Paz), show from 17:00, back ≈ 19:30–20:00.<br>🎒 Pack. Have the bus seat and the [cash for the lake](#ℹ️-good-to-know) ready. |
 | **Day 35** (Mon) | 🚡 Mi Teleférico from Av. del Poeta when it opens at **06:30**, then 🚶 400 m to the [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2), there ≈ 07:10–07:15.<br>🚌 **07:30 Vicuña Travel → [Copacabana](copacabana-isla-del-sol.md) 11:30**, $7.00 ✅. If that has gone: the **08:00 Trans Titicaca → 12:00**, $7.27 ✅, at its counter.<br>The rest is in [*Leaving*](#-leaving-la-paz--copacabana-day-35). |
 
@@ -77,24 +76,23 @@ La Paz has no spare day: the spare time before the Day 43 flight is in [Arequipa
 
 Dates and 1 adult are pre-filled. The first channel listed is the cheapest. ⚠️ = time-sensitive.
 
-**Beds** (Day 30 → 35, 5 nights)
+**Beds** (Day 31 → 35, 4 nights)
 
 | | Bed | Location | Total | Book |
 |---|---|:---:|---|---|
-| ⭐ **Pick** | **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)** · 8-bed mixed dorm with privacy curtains | **9.4** | **$40** ✅ ($8 a night)<br>6-bed $43 · 4-bed $45 | [Booking](https://www.booking.com/hotel/bo/raven-la-paz2.html?checkin=2027-02-10&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD)<br>Not on Hostelworld for these nights |
-| Backup | **[La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)** · 4-bed mixed dorm, 90 m from the bus terminal | 9.2 | **$43.55** ✅ on Agoda, the same on a phone ($8.71 a night)<br>Hostelworld: $46.15 in its app ($48.60 on its phone site, $54 on a computer)<br>Booking: $54 on a phone ($60 on a computer) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2027-02-10&checkout=2027-02-15&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Casa-de-hu-spedes-La-Casa-Bonita/La-Paz/310839?from=2027-02-10&to=2027-02-15&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/bo/casa-bonita-y-moderna-en-el-centro-de-la-ciudad-la-paz.html?checkin=2027-02-10&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
-| Private alt | **[Hotel Sagarnaga](https://www.google.com/maps?ftid=0x915f2076a0a3b7c5:0x785aadc277d74822)** · single room; free breakfast with Genius | 9.6 | **$127** ✅ signed in ($25.40 a night; $136 without Genius) | [Booking](https://www.booking.com/hotel/bo/sagarnaga.html?checkin=2027-02-10&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| ⭐ **Pick** | **[Raven La Paz](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec)** · 8-bed mixed dorm with privacy curtains | **9.4** | **$32** ✅ ($8 a night), the same on a phone<br>6-bed $34 · 4-bed $36 | [Booking](https://www.booking.com/hotel/bo/raven-la-paz2.html?checkin=2027-02-11&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Backup | **[La Casa Bonita](https://www.google.com/maps?ftid=0x915f217003de40d9:0xb5fd7f2fa25b9fef)** · 4-bed mixed dorm, 90 m from the bus terminal | 9.2 | **$34.44** ✅ on Agoda, the same on a phone ($8.61 a night)<br>Hostelworld: $36.92 in its app ($38.88 on its phone site, $43.20 on a computer)<br>Booking: $43 on a phone ($48 on a computer) | [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=23739894&checkin=2027-02-11&checkout=2027-02-15&NumberofAdults=1&Rooms=1) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Casa-de-hu-spedes-La-Casa-Bonita/La-Paz/310839?from=2027-02-11&to=2027-02-15&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/bo/casa-bonita-y-moderna-en-el-centro-de-la-ciudad-la-paz.html?checkin=2027-02-11&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
+| Private alt | **[Hotel Sagarnaga](https://www.google.com/maps?ftid=0x915f2076a0a3b7c5:0x785aadc277d74822)** · deluxe twin; free breakfast with Genius | 9.6 | **$159** ✅ signed in ($39.75 a night); its single isn't on sale for these nights | [Booking](https://www.booking.com/hotel/bo/sagarnaga.html?checkin=2027-02-11&checkout=2027-02-15&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) |
 
-- **Agoda's $43.55** is its "Basic Shared Dormitory" row (2 bunk beds, shared bathroom; free cancellation until the day before; 1 left at this price). If you see only "Bed in 4-Bed Mixed Dormitory" ($54.05 on a phone, $60.05 on a computer), look again a few minutes later.
+- **Agoda's $34.44** is its "Basic Shared Dormitory" row (2 bunk beds, shared bathroom). If you see only a dearer "Bed in 4-Bed Mixed Dormitory", look again a few minutes later.
 - **Paying:** Hostelworld's price includes tax ✅. Booking's is paid at the property. At La Casa Bonita pay in bolivianos: a review complains about the cash rate and card surcharge.
-- **Hotel Sagarnaga:** non-refundable, date changes allowed; $157 with free cancellation.
 - **Open the links on a phone** to see Booking's mobile-only price and Hostelworld's Mobile Deal. Hostelworld's app takes 5% more off.
 
 **Transport**
 
 | | Leg | When | Price | Book |
 |---|---|---|---|---|
-| ⚠️ In | ✈ **BoA** OB573 + OB610 · Sucre → Cochabamba → La Paz. The only day flight: buy it early | ⚠️ **No longer sold on Day 30**.<br>**Day 31 09:05 → 11:25**, or Day 30 09:05 → 17:10 | **$109.30** or $168.10 ✅ | [boa.bo](https://www.boa.bo) (search SRE → LPB) |
+| ⚠️ In | ✈ **BoA** OB573 + OB610 · Sucre → Cochabamba → La Paz. The only day flight: buy it early | **Day 31 09:05 → 11:25** | **$109.30** ✅ | [boa.bo](https://www.boa.bo) (search SRE → LPB) |
 | Out | 🚌 **Vicuña Travel**, semi-cama · La Paz → Copacabana | **Day 35 07:30 → 11:30** | **$7.00** ✅ | [Tickets Bolivia](https://www.ticketsbolivia.com.bo/pasajes-en-bus/la_paz-copacabana.php), or the terminal counters, a few days ahead |
 | Out, second choice | 🚌 **Trans Titicaca**, semi-cama | Day 35 08:00 → 12:00 | $7.27 ✅ | the same link, or [its own site](https://titicacaboliviabus.com/trip/la-paz-copacabana/) (Bs 85) |
 
@@ -102,19 +100,19 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. ⚠�
 
 | | Tour | Price | Book |
 |---|---|---|---|
-| Day 31 | 🏛️ **Tiwanaku**, guided, daily (4.4 from 177) | from ≈ $37 | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-tiwanaku-archaeological-ruins-guided-tour-t423811/?date_from=2027-02-11&date_to=2027-02-11&currency=USD) |
-| Day 32, clear | ⛰️ **Pico Austria**, 1 day, start 07:00 · Easy Way Tours (5.0 from 13) | **$120** ✅, free cancellation to the day before | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-condoriri-mountain-and-austria-peak-trek-t1147808/?date_from=2027-02-12&date_to=2027-02-12&currency=USD) |
-| Day 32, cloudier | ⛰️ **Chacaltaya + Valle de la Luna**, 7 h, daily (4.6 from 296) | from ≈ $38 | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-mountain-chacaltaya-and-moon-valley-guided-day-tour-t453148/?date_from=2027-02-12&date_to=2027-02-12&currency=USD) |
-| Day 33 | 🚵 **Death Road** · Barracuda Biking, full suspension (premium: Gravity Bolivia) | **$90** ✅ ($154) | [Barracuda](https://barracudabiking.com/product/the-death-road/) · [Gravity](https://www.gravitybolivia.com/rides-2/beginner/death-road/) |
+| Day 32 | 🚵 **Death Road** · Barracuda Biking, full suspension (premium: Gravity Bolivia) | **$90** ✅ ($154) | [Barracuda](https://barracudabiking.com/product/the-death-road/) · [Gravity](https://www.gravitybolivia.com/rides-2/beginner/death-road/) |
+| Day 33, clear | ⛰️ **Pico Austria**, 1 day, start 07:00 · Easy Way Tours (5.0 from 13) | **$120** ✅, free cancellation to the day before | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-condoriri-mountain-and-austria-peak-trek-t1147808/?date_from=2027-02-13&date_to=2027-02-13&currency=USD) |
+| Day 33, cloudier | ⛰️ **Chacaltaya + Valle de la Luna**, 7 h, daily (4.6 from 296) | from ≈ $38 | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-mountain-chacaltaya-and-moon-valley-guided-day-tour-t453148/?date_from=2027-02-13&date_to=2027-02-13&currency=USD) |
+| Cloud on both | 🏛️ **Tiwanaku**, guided, daily (4.4 from 177) | from ≈ $37 | [GetYourGuide](https://www.getyourguide.com/en-gb/la-paz-l4674/la-paz-tiwanaku-archaeological-ruins-guided-tour-t423811/?date_from=2027-02-13&date_to=2027-02-13&currency=USD) |
 | Day 34 | 🤼 **Cholitas wrestling**, package with pickup | ≈ $15–25 🟡 | [cholitaswrestling.com](https://www.cholitaswrestling.com/) · [Red Cap](https://www.redcapwalkingtours.com/cholita-wrestling) |
 
-## ✈ Getting here: Sucre → La Paz, Day 30
+## ✈ Getting here: Sucre → La Paz, Day 31
 
-- **The flight** ([*Book*](#-book-one-click)): 55 min to connect in Cochabamba; hold bags included. The night-bus fallback (19:00–20:00 → 06:00–07:00, $27–31 ✅) is in the [Sucre guide](sucre.md#-leaving-sucre--la-paz-day-30-ash-wednesday).
+- **The flight** ([*Book*](#-book-one-click)): 55 min to connect in Cochabamba; hold bags included. The night-bus fallback (19:00–20:00 → 06:00–07:00, $27–31 ✅) is in the [Sucre guide](sucre.md#-leaving-sucre--la-paz-day-31).
 - **[El Alto airport](https://www.google.com/maps?ftid=0x915edfad500264a3:0xd57a8a6cf6dc4526)** is at 4,050 m, 14 km above the city. The teleférico doesn't reach it.
 - **Minibus 212** (fare and stop in [*Day by day*](#-day-by-day)) has a "Minibus Cotranstur" sign and reads "Aeropuerto – Plaza Isabel la Católica". It runs ≈ 04:20 to 23:20, past the bus terminal and along [El Prado](https://www.google.com/maps?ftid=0x915f21e10c949beb:0xe4ad937aac9ac7f1) to [Plaza Isabel la Católica](https://www.google.com/maps?ftid=0x915f2061712a46e1:0xe87b1d93c0fb1c56). Times and fare are not confirmed 🟡.
 - **If no 212 comes:** a radio taxi from the airport rank, ≈ Bs 80–150.
-- **If you come by the night bus instead:** from the [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) at 06:00–07:00 on Day 31, 🚶 400 m to Estación Central, then Mi Teleférico (from 06:30) Naranja → Blanca to Av. del Poeta, next to [Raven](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec), ≈ 35 min.
+- **If you come by the night bus instead:** from the [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2) at 06:00–07:00 on Day 32, 🚶 400 m to Estación Central, then Mi Teleférico (from 06:30) Naranja → Blanca to Av. del Poeta, next to [Raven](https://www.google.com/maps?ftid=0x915f2100663f191b:0xd4ee72a57faef9ec), ≈ 35 min.
 
 ## 🛏️ Where to sleep
 
@@ -199,10 +197,10 @@ Tour prices and booking links are in [*Book*](#-book-one-click).
 - **Pico Austria** is also on Expedia ($108) and Tripadvisor (from $80). The [Sagárnaga](https://www.google.com/maps?ftid=0x915f2076f5291f01:0x48db720b94821c5e) agencies sell it the day before, which suits a choice by forecast.
 - **In the wet season** the clear window is ≈ 06:00–10:00. Then come fog, sleet and wet snow above 5,000 m; microspikes are sometimes needed. A summit with a view is maybe 40–50% ≈.
 - **Chacaltaya** is shorter, and gives a 5,400 m view even in a short clear spell. A small-group version starts from $30.
-- **Pico Austria in 2 days**, with a night at [Laguna Chiar Khota](https://www.google.com/maps?ftid=0x915ef94bd0454963:0x477d18d1defdd40c) (4,600 m; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/pico-austria): 6.9 km return, +656 m): ≈ $190–270 shared, $270–350 private; park fee ≈ Bs 20. Ask [Altitud 6000](https://www.google.com/maps?ftid=0x915f21ca048c0a5d:0xfb1288fa26b0b35b), Latina Bolivia, [Jiwaki](https://www.google.com/maps?ftid=0x915f21c35908ec9b:0xb04cd3c8bd88c987) or the Sagárnaga agencies. It takes two swap days: Tiwanaku would go.
+- **Pico Austria in 2 days**, with a night at [Laguna Chiar Khota](https://www.google.com/maps?ftid=0x915ef94bd0454963:0x477d18d1defdd40c) (4,600 m; [AllTrails](https://www.alltrails.com/trail/bolivia/la-paz/pico-austria): 6.9 km return, +656 m): ≈ $190–270 shared, $270–350 private; park fee ≈ Bs 20. Ask [Altitud 6000](https://www.google.com/maps?ftid=0x915f21ca048c0a5d:0xfb1288fa26b0b35b), Latina Bolivia, [Jiwaki](https://www.google.com/maps?ftid=0x915f21c35908ec9b:0xb04cd3c8bd88c987) or the Sagárnaga agencies. It takes both swap days: the Death Road would go.
 
 **The Death Road**
-- **[Barracuda Biking](https://www.google.com/maps?ftid=0x915f207435bf7d71:0x2cbd4ee24a335b7d)** sells every month of 2027 at $90 ✅. Pick any of Days 31–33 in its calendar.
+- **[Barracuda Biking](https://www.google.com/maps?ftid=0x915f207435bf7d71:0x2cbd4ee24a335b7d)** sells every month of 2027 at $90 ✅. Pick Day 32 or 33 in its calendar.
 - **Others:** [Gravity Bolivia](https://www.google.com/maps?ftid=0x915f20706e8d7ca9:0xcb565982a5f5c2cc), the premium operator · [Xtreme Downhill](https://www.google.com/maps?ftid=0x915f20769be69777:0xe92e1f80ba3c0537) (Sagárnaga 392), safety-focused and cheaper, ≈ Bs 400–600 · Altitude Travel, $115–150, on WhatsApp only 🟡.
 - ⚠️ **Don't save money here:** operators have no minimum safety standards, and some 27 cyclists have died. Check the brakes and suspension.
 - **Ask** whether the ≈ Bs 50 fee for the old road is in the price. Bring sun cream and a swimsuit: some tours end at a pool.
@@ -217,9 +215,9 @@ Tour prices and booking links are in [*Book*](#-book-one-click).
 
 ### 🚶 Free walking tours (tip-based)
 
-Book a free place on GuruWalk and tip the guide at the end. English places are open on Days 30–34 ✅.
+Book a free place on GuruWalk and tip the guide at the end. English places are open on Days 31–34 ✅.
 
-- **Day 30, 14:00** (or 17:00): **[La Paz & El Alto: Cable Cars, Secrets and Local Experience](https://www.guruwalk.com/walks/66325-la-paz-el-alto-cable-cars-secrets-and-local-experience)** (Tura Tours; ★ 4.98 from 395; 2 h 45; English 10:00, 14:00 and 17:00 every day). From [Galería Sumaya](https://www.google.com/maps?ftid=0x915f20743e47b641:0x1116ff6d7187bf19) on Calle Linares, [🚶 30 min](https://www.google.com/maps/dir/?api=1&origin=-16.5106013,-68.1249727&destination=-16.496215,-68.1387729&travelmode=walking), up to El Alto by Mi Teleférico and back to Plaza Murillo: bring small change. Also the fallback for a swap day the weather spoils.
+- **Day 31, 14:00** (or 17:00): **[La Paz & El Alto: Cable Cars, Secrets and Local Experience](https://www.guruwalk.com/walks/66325-la-paz-el-alto-cable-cars-secrets-and-local-experience)** (Tura Tours; ★ 4.98 from 395; 2 h 45; English 10:00, 14:00 and 17:00 every day). From [Galería Sumaya](https://www.google.com/maps?ftid=0x915f20743e47b641:0x1116ff6d7187bf19) on Calle Linares, [🚶 30 min](https://www.google.com/maps/dir/?api=1&origin=-16.5106013,-68.1249727&destination=-16.496215,-68.1387729&travelmode=walking), up to El Alto by Mi Teleférico and back to Plaza Murillo: bring small change. Also the fallback for a swap day the weather spoils.
 - **Or [Understand La Paz & El Alto](https://www.guruwalk.com/walks/47008-understand-la-paz-el-alto-daily-life-cable-car)** (Alpaca Steps; ★ 4.84 from 432; English 10:30 and 15:00, only 10:30 on Sundays). From the [Alcaldía](https://www.google.com/maps?ftid=0x915f20719fbfffff:0x568e6a5eb6dc4e0f), [🚶 25 min](https://www.google.com/maps/dir/?api=1&origin=-16.5106013,-68.1249727&destination=-16.4981778,-68.1341053&travelmode=walking).
 
 ## 🍽️ Eat and drink
@@ -238,21 +236,21 @@ Book a free place on GuruWalk and tip the guide at the end. English places are o
 - **All prices here are ≈.** Those below are from before 2020: treat them as relative.
 - **Carry Bs 10 and Bs 20 notes:** markets can't change Bs 100.
 - **Lunch:** [Popular Cocina Boliviana](https://www.google.com/maps?ftid=0x915f207413c25c13:0x8b4f349a33c42230) (Murillo 826), a three-course gourmet take on the market almuerzo, ≈ Bs 50, Mon–Sat 12:30–14:30; expect a queue · [La Espinita](https://www.google.com/maps?ftid=0x915f20883ce92149:0x37e3c26238377771) (Quintín Barrios 712, Sopocachi), fried lake fish with ispi, potato and mote, ≈ Bs 20–30, Tue–Sun 12:00–14:30 · [Mercado Camacho](https://www.google.com/maps?ftid=0x915f207021551c1d:0x81dc2f2897d38ab) (Camacho and Bueno), the other big food market.
-- **Peña:** [Jallalla](https://www.google.com/maps?ftid=0x915f2167a91f116b:0xe35b03bd2e5dfb81) (Indaburo 710 at Jaén), live Andean music under Mamani Mamani's ceiling art. Tue, Thu, Fri and Sat 21:00–01:00: Days 31–33, but not after the Death Road. Cover with a cocktail ≈ Bs 30–70.
+- **Peña:** [Jallalla](https://www.google.com/maps?ftid=0x915f2167a91f116b:0xe35b03bd2e5dfb81) (Indaburo 710 at Jaén), live Andean music under Mamani Mamani's ceiling art. Tue, Thu, Fri and Sat 21:00–01:00: Day 31 or 33, not after the Death Road. Cover with a cocktail ≈ Bs 30–70.
 - **Drinks in Sopocachi:** [Hallwright's](https://www.google.com/maps?ftid=0x915f20630f3fc001:0xba4c79f890dd4b7b) (Sánchez Lima 2235), a Bolivian wine bar, 2-for-1 happy hour 18:00–19:30, Mon–Sat · [Reineke Fuchs](https://www.google.com/maps?ftid=0x915f20639b2d34e9:0xbfbec0fed3902e1d) (Pasaje Jáuregui 2241) brews its own pilsner, dunkel and amber.
 
 ## ℹ️ Good to know
 
 - **Weather:** rain on ≈ 16 of February's 28 days, mostly afternoon storms; ≥ 10 mm on ≈ 1 day in 9. ≈ 16 °C by day, 6 °C at night.
-- **Altitude:** 3,640 m (El Alto 4,050 m). You're acclimatised from the jeep tour (≈ 4,900 m crossed, nights at ≈ 4,000–4,300 m) and Uyuni, but Sucre was lower (2,800 m, 6 nights): go easy on Day 30.
-- 🎭 **Carnaval** ends the day before you arrive, and nothing is shut on Day 30. Its last party is on Day 34. Expect water balloons all week.
+- **Altitude:** 3,640 m (El Alto 4,050 m). You're acclimatised from the jeep tour (≈ 4,900 m crossed, nights at ≈ 4,000–4,300 m) and Uyuni, but Sucre was lower (2,800 m, 7 nights): go easy on Day 31.
+- 🎭 **Carnaval** ends two days before you arrive. Its last party is on Day 34. Expect water balloons all week.
 - **Strikes and blockades:** the national transport strike ended in December 2026 ✅, but it is a pause, not a settlement: fuel-price talks resume in January ([region notes](chile-bolivia.md)). Blockades start at short notice: check the news and the [ABC road map](https://transitabilidad.abc.gob.bo) before the Day 35 bus. If the road is blocked: [*Leaving*](#-leaving-la-paz--copacabana-day-35).
 - **Pickpockets** work the teleférico, the Feria and the bus terminal.
 - ⚠️ **After dark:** the UK FCDO names **[Sopocachi](https://www.google.com/maps?ftid=0x915f2062f0e41dbf:0x73ae886bde581ec9)**, Raven's district, and the Cementerio General for express kidnappings. Walk the lit main streets, or take the teleférico, Uber or a radio taxi (a roof light shows its phone number; agree the fare first). Never a street taxi. Avoid El Alto, [San Pedro](https://www.google.com/maps?ftid=0x915f207a65c791e3:0x1e3a8f89ad498ae9), the cemetery area and the higher neighbourhoods.
 - **Fake police:** real officers wear uniform, and can't search you in the street without a prosecutor's written order, demand your passport or put you in a taxi. Never get into a car with "police".
 - **Street money changers** on Colón, Camacho and Mariscal Santa Cruz can pass fake notes: use a casa de cambio or an ATM.
 - **[Tourist police](https://www.google.com/maps?ftid=0x915f2068dd864ac5:0x2458398573ad327f):** 24 h, Plaza del Estadio, Miraflores, with a kiosk in front of the [main bus terminal](https://www.google.com/maps?ftid=0x915f200a5e717817:0x1b4009ee4ecb0cb2). Get a written *denuncia* for insurance.
-- **Laundry:** along Illampu, at the top of [Sagárnaga](https://www.google.com/maps?ftid=0x915f2076f5291f01:0x48db720b94821c5e), ≈ Bs 10–15 per kg, back the same day. Drop it on Day 30 or 31.
+- **Laundry:** along Illampu, at the top of [Sagárnaga](https://www.google.com/maps?ftid=0x915f2076f5291f01:0x48db720b94821c5e), ≈ Bs 10–15 per kg, back the same day. Drop it on Day 31.
 - **Cash for the lake:** withdraw it here. ≈ Bs 450–500 for the Isla del Sol day (boats and community fees, up to ≈ Bs 180 🟡), meals and small fees, plus ≈ Bs 300 spare in case the last boat is missed ([Copacabana guide](copacabana-isla-del-sol.md)). Copacabana's ATMs often run dry on Mondays, the day you arrive, and the island has none. The Copacabana hostel takes cards.
 
 ## 🚌 Leaving: La Paz → Copacabana, Day 35

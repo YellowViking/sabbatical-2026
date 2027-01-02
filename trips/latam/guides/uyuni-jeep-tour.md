@@ -50,7 +50,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 **If the pass is closed:** storms or snow shut [Hito Cajón](https://www.google.com/maps?ftid=0x96a995726ed9e6ad:0x9f3956af2d03375f) for 1–3 days at a time, more often from January to March. The tour then waits in San Pedro.
 - **A one-day delay costs the Uyuni night.** The tour ends on Day 24 ≈ 14:00: take the night bus to Sucre that evening (the fallback in [*Book*](#-book-one-click)); the bed there is already booked from Day 24. Or sleep in Uyuni and take the Day 25 day buses.
-- **Sucre's six nights absorb it:** the Maragua trek moves to its spare days, Days 28–29 ([Sucre guide](sucre.md)). A longer closure eats into Sucre, which ends with the flight to [La Paz](la-paz.md) on Day 30; the trip's other spare time is in [Arequipa](arequipa.md).
+- **Sucre's seven nights absorb it:** the Maragua trek moves to its spare days, Days 28–30 ([Sucre guide](sucre.md)). A longer closure eats into Sucre, which ends with the flight to [La Paz](la-paz.md) on Day 31; the trip's other spare time is in [Arequipa](arequipa.md).
 
 ## 🔖 Book (one click)
 

@@ -344,7 +344,7 @@ Skip this if you already hold the yellow-fever certificate. If not, get it here:
 - **Day 4, not Day 3:** Puerto Natales' airport has no flights from Monday to Thursday.
 - **To the airport:** allow an hour on the bus when the Alameda is busy ✅. The fallback is Uber or Cabify, priced in [*Getting here*](#️-getting-here).
 - **If LA1873 is cancelled or full:** Sky H2 97 at 16:32 the same afternoon. Failing both, fly to Punta Arenas and take the bus to Puerto Natales, ≈ 3 h 🟡.
-- **The slack:** the first booking that can't move is the hut night on Day 6. Arriving a day late costs the Day 5 towers hike, which can move to the Day 8 spare.
+- **The slack:** the first booking that can't move is the hut night on Day 5. A day's delay in Santiago loses it: the three hikes then become day trips from Puerto Natales.
 - **In Puerto Natales** you land at 18:17; the airport minibus and the bed are in the [Torres del Paine guide](torres-del-paine.md).
 
 ---

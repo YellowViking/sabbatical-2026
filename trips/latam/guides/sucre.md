@@ -2,12 +2,12 @@
 
 Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia](chile-bolivia.md) · ← [Jeep tour San Pedro → Uyuni](uyuni-jeep-tour.md) (via [Potosí](alternatives/potosi.md)) · [La Paz](la-paz.md) →
 
-> **Stop 7 · Day 24 → 30 · 6 nights · 🎭 Carnaval (Saturday to Tuesday).** The white colonial city, the warmest stop of the section, over the four days of Carnaval.<br>
-> 🥾 **Day 24** arrive; market, textile museum, sunset viewpoint · **Days 25–26** the Maragua crater trek, guided (US$125) · **Day 27** the *Carnaval Grande* parade 🟡 · **Day 28** Siete Cascadas · **Day 29** Cerro Churuquella · **Day 30** fly to La Paz<br>
-> 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a mixed dorm with privacy curtains: **US$33.06** for 6 nights on Hostelworld ✅ · backup Santa Teresa Alley Hostel, US$35 → [Where to sleep](#️-where-to-sleep)<br>
-> 🚌 **In:** Uyuni 07:00 → Potosí 11:00 (US$14.55 ✅), then a shared car (Bs 50–70 🟡, Sucre ≈ 14:00–14:30 🟡) or the 12:30 bus (US$7 ✅, Sucre 16:30) · ✈ **Out:** BoA to La Paz via Cochabamba, 09:05 → 11:25. ⚠️ **No longer sold on Day 30**: Day 31 has it at **US$109.30** ✅; on Day 30 the 09:05 lands at 17:10, US$168.10 ✅ → [Book](#-book-one-click)
+> **Stop 7 · Day 24 → 31 · 7 nights · 🎭 Carnaval (Saturday to Tuesday).** The white colonial city, the warmest stop of the section, over the four days of Carnaval.<br>
+> 🥾 **Day 24** arrive; market, textile museum, sunset viewpoint · **Days 25–26** the Maragua crater trek, guided (US$125) · **Day 27** the *Carnaval Grande* parade 🟡 · **Day 28** Siete Cascadas · **Day 29** Cerro Churuquella · **Day 30** spare · **Day 31** fly to La Paz<br>
+> 🛏️ **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)**, a bed in a mixed dorm with privacy curtains: **US$39.53** for 7 nights on Hostelworld ✅ · backup Santa Teresa Alley Hostel, US$35 → [Where to sleep](#️-where-to-sleep)<br>
+> 🚌 **In:** Uyuni 07:00 → Potosí 11:00 (US$14.55 ✅), then a shared car (Bs 50–70 🟡, Sucre ≈ 14:00–14:30 🟡) or the 12:30 bus (US$7 ✅, Sucre 16:30) · ✈ **Out:** BoA to La Paz via Cochabamba, Day 31 09:05 → 11:25, **US$109.30** ✅ → [Book](#-book-one-click)
 
-<sub>Prices last checked: Dec 2026, USD, 1 adult. Bs 11.75 = US$1. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
+<sub>Prices last checked: beds and the flight out Jan 2027, the rest Dec 2026; USD, 1 adult. Bs 11.75 = US$1. ✅ read on the operator's or the booking site's own page · ≈ an estimate · 🟡 not confirmed.</sub>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/20170805_Bolivia_1128%2B31_Pano_crop_Sucre_sRGB_%2837926300676%29.jpg/1280px-20170805_Bolivia_1128%2B31_Pano_crop_Sucre_sRGB_%2837926300676%29.jpg" alt="Sucre's red rooftops spread below the hills, seen from above the centre" width="100%">
 
@@ -40,7 +40,7 @@ Part of the [LatAm itinerary](../itinerary.md) · region notes: [Chile + Bolivia
 
 | Pin | Place | By road |
 |---|---|---|
-| **A** | [Alcantarí airport](https://www.google.com/maps?ftid=0x93fbd4534a037e1b:0xdab9c59c8a72e36d), 30 km south (the Day 30 flight) |  |
+| **A** | [Alcantarí airport](https://www.google.com/maps?ftid=0x93fbd4534a037e1b:0xdab9c59c8a72e36d), 30 km south (the Day 31 flight) |  |
 | **8** | [Parque Cretácico](https://www.google.com/maps?ftid=0x93fbc91d45c60ef1:0x2f5b7ae02b6c455a) | [🚗 ≈ 21 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.006464,-65.2362161&travelmode=driving) |
 | **9** | [Siete Cascadas](https://www.google.com/maps?ftid=0x93fbc7faf79f18e5:0x80c3966285362242) | [🚗 ≈ 27 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-18.9729385,-65.270977&travelmode=driving) |
 | **10** | [Chaunaca](https://www.google.com/maps?ftid=0x93fbc09a859a53fd:0x4a0aa22b70ea2c11), the foot of the Inca trail | [🚗 ≈ 1 h 17 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-18.9875407,-65.4244574&travelmode=driving) |
@@ -61,11 +61,12 @@ February's storms come in the afternoon: outdoor plans end by ≈ 13:00.
 
 - **The trek goes first, Days 25–26:** a group forms more easily than over the holidays, and you're back for the Carnaval Sunday parade.
 - **Days 28–29 are public holidays:** the museums are shut. They are the trek's weather spare, and the buffer for a late arrival from Uyuni.
+- **Day 30 is the spare day:** a working day again, so the museums reopen.
 
 **If the weather moves them:**
-- **Stormy forecast for Days 25–26:** move the trek to Days 28–29 (free cancellation up to 24 h before). The agency's own transport runs on the holidays; whether a group forms is 🟡. You're back ≈ 15:00–18:00 on Day 29, the evening before the flight.
+- **Stormy forecast for Days 25–26:** move the trek to Days 28–29 (free cancellation up to 24 h before). The agency's own transport runs on the holidays; whether a group forms is 🟡. You're back ≈ 15:00–18:00 on Day 29.
 - **Day 25 then takes** Siete Cascadas in the morning, then what closes on the holidays: the [Casa de la Libertad](https://www.google.com/maps?ftid=0x93fbcf48c19ec0d1:0x6db15529a97180d8), the [ASUR textile museum](https://www.google.com/maps?ftid=0x93fbcf30d85b7851:0x52c72bd2da393baf) and the [Mercado Campesino](https://www.google.com/maps?ftid=0x93fbc8cef38e6c77:0xb405926e8bb6321a).
-- **No group on Days 28–29:** the 1-day trek (US$92) on either day.
+- **No group on Days 28–29:** Days 29–30, or the 1-day trek (US$92).
 - **Not up for two days of hiking:** only the Inca trail, [Chataquila](https://www.google.com/maps?ftid=0x93fbc096049c9bc7:0x584b177cc23d9329) → [Chaunaca](https://www.google.com/maps?ftid=0x93fbc09a859a53fd:0x4a0aa22b70ea2c11), on the Day 25 morning; a bus runs back from Chaunaca.
 - **[Tarabuco](https://www.google.com/maps?ftid=0x93fa28ae3e9086ab:0xa1114355f2334cfb)'s Sunday market** (07:00–16:00) falls on the parade day, Day 27: only if the parade is late in the day 🟡. Micros (Bs 10, 1½ h) leave when full from Av. de las Américas at Mendoza, 06:30–09:30, and return 11:00–15:30; hostels sell minivan seats (Bs 40 return). No ATM there: bring cash.
 
@@ -75,23 +76,25 @@ February's storms come in the afternoon: outdoor plans end by ≈ 13:00.
 | **Day 25** (Fri) | 🥾 **Maragua trek, day 1**, guided by [Jalq'a Tours](https://www.getyourguide.com/-t508350/?date_from=2027-02-05&adults=1). The trufi out with the guide, ≈ 1.5 h.<br>🥾 From **[Chataquila](https://www.google.com/maps?ftid=0x93fbc096049c9bc7:0x584b177cc23d9329)** the Inca trail, 6.5 km down to **[Chaunaca](https://www.google.com/maps?ftid=0x93fbc09a859a53fd:0x4a0aa22b70ea2c11)** by ≈ 12:00, then up the [Río Ravelo canyon](https://www.google.com/maps?ftid=0x93fbc19ec24c9831:0x4f9b253a3ae51201) into the **[crater](https://www.google.com/maps?ftid=0x93fbc10073cd99af:0x72c1f4ed3a6ddfb)** ([AllTrails](https://www.alltrails.com/trail/bolivia/chuquisaca/camino-del-inca-de-chataquila) ★ 4.7).<br>⛈️ Afternoon storms are likely: the guide sets the pace and knows the river crossings.<br>🌙 Night in a shared room in Maragua. New moon is tomorrow: the best stars of the stay. |
 | **Day 26** (Sat) · 🎭 Carnaval | 🥾 **Maragua trek, day 2:** an early start, ≈ 16.5 km over the crater wall, past the **[Niñu Mayu](https://www.google.com/maps?ftid=0x93fbea07ba095d13:0xb0276320750e73d4)** dinosaur tracks, to **[Potolo](https://www.google.com/maps?ftid=0x93fbeb18963b7015:0x55d2fa28fd925adb)** by ≈ 13:00.<br>🚐 The agency's transport back: in Sucre ≈ 15:00–18:00.<br>🎭 Carnaval Saturday: water balloons and foam everywhere; in 2026 it had the Sikuri festival 🟡.<br>🍺 The [Goblin Brew Pub](https://www.google.com/maps?ftid=0x93fbcf3738898e0d:0xb3083a4081a28e85)'s last night of the week. |
 | **Day 27** (Sun) · 🎭 Carnaval | 🏛️ Morning: the **[Casa de la Libertad](https://www.google.com/maps?ftid=0x93fbcf48c19ec0d1:0x6db15529a97180d8)** (Sundays 09:00–13:00), and salteñas at [El Paso de los Abuelos](https://www.google.com/maps?ftid=0x93fbcf482b6a397b:0xf0b7697d02636240) before they sell out.<br>🎭 **The *Carnaval Grande* parade and the Corso Infantil** ran on Carnaval Sunday in 2026: expect them today 🟡 (the 2027 programme comes out in January).<br>🌧️ Wet, or no parade: the market and a café. |
-| **Day 28** (Mon) · 🎭 Carnaval | 💧 Morning: **[Siete Cascadas](https://www.google.com/maps?ftid=0x93fbc7faf79f18e5:0x80c3966285362242)**. Micro 12 or Q from Junín, by the market, to the end of Barrio Alegría, then 2.3 km out-and-back. **Go with others from the hostel.** Back by ≈ 13:00.<br>🥾 Or day 1 of the trek, if the forecast pushed it here.<br>🎭 Afternoon: Carnaval in the streets.<br>✈ Re-check the flight time in the BoA booking, and ask the desk to book the official airport taxi for 06:30 on Day 30. |
-| **Day 29** (Tue) · 🎭 Martes de Ch'alla · 🎭 Carnaval | ⛰️ Morning: **[Cerro Churuquella](https://www.google.com/maps?ftid=0x93fbcf19b5642f45:0x3e8a7e08508301fa)** behind the [Recoleta](https://www.google.com/maps?ftid=0x93fbcf3a4b73bf57:0xc81656ad53e4deaf) ([AllTrails](https://www.alltrails.com/trail/bolivia/chuquisaca/camino-norte-cerro-churuquella) ★ 4.2), then the viewpoint.<br>🚶 Or the 09:30 [free walking tour](#-free-walking-tours-tip-based), or day 2 of the trek.<br>🎭 Afternoon: *ch'alla*, the blessing of houses, shops and cars with beer, confetti and firecrackers.<br>🍺 The last evening: [Brewcraft](https://www.google.com/maps?ftid=0x93fbcf08008594e5:0xb6f47aff8c42c48d), if it opens on the holiday. Pack, and buy breakfast: the taxi comes at 06:30. |
-| **Day 30** (Wed) · ⛪ Ash Wednesday (Carnaval traffic back to the cities) | 🚕 **06:30** the official airport taxi from the hostel door (**Bs 80** ✅, 38 min): at [Alcantarí](https://www.google.com/maps?ftid=0x93fbd4534a037e1b:0xdab9c59c8a72e36d) ≈ 07:10.<br>🚐 Cheaper, the **Tulobo airport minibus** (**Bs 15** ✅; early vans not confirmed 🟡): leave on foot at **05:55**. See [*Leaving*](#-leaving-sucre--la-paz-day-30-ash-wednesday).<br>✈ **BoA OB573 09:05 → Cochabamba 09:45, OB610 10:40 → La Paz 11:25** ✅. Then the [La Paz guide](la-paz.md). |
+| **Day 28** (Mon) · 🎭 Carnaval | 💧 Morning: **[Siete Cascadas](https://www.google.com/maps?ftid=0x93fbc7faf79f18e5:0x80c3966285362242)**. Micro 12 or Q from Junín, by the market, to the end of Barrio Alegría, then 2.3 km out-and-back. **Go with others from the hostel.** Back by ≈ 13:00.<br>🥾 Or day 1 of the trek, if the forecast pushed it here.<br>🎭 Afternoon: Carnaval in the streets. |
+| **Day 29** (Tue) · 🎭 Martes de Ch'alla · 🎭 Carnaval | ⛰️ Morning: **[Cerro Churuquella](https://www.google.com/maps?ftid=0x93fbcf19b5642f45:0x3e8a7e08508301fa)** behind the [Recoleta](https://www.google.com/maps?ftid=0x93fbcf3a4b73bf57:0xc81656ad53e4deaf) ([AllTrails](https://www.alltrails.com/trail/bolivia/chuquisaca/camino-norte-cerro-churuquella) ★ 4.2), then the viewpoint.<br>🚶 Or the 09:30 [free walking tour](#-free-walking-tours-tip-based), or day 2 of the trek.<br>🎭 Afternoon: *ch'alla*, the blessing of houses, shops and cars with beer, confetti and firecrackers.<br>🍺 Evening: [Brewcraft](https://www.google.com/maps?ftid=0x93fbcf08008594e5:0xb6f47aff8c42c48d), if it opens on the holiday. |
+| **Day 30** (Wed) · ⛪ Ash Wednesday (Carnaval traffic back to the cities) | 🛟 **The spare day**: whatever the weather or the holidays took.<br>🚶 The 09:30 or 14:30 [free walking tour](#-free-walking-tours-tip-based) ✅ · the free [Mercado Campesino](https://www.google.com/maps?ftid=0x93fbc8cef38e6c77:0xb405926e8bb6321a) · what was shut: the [ASUR museum](https://www.google.com/maps?ftid=0x93fbcf30d85b7851:0x52c72bd2da393baf) and the [Casa de la Libertad](https://www.google.com/maps?ftid=0x93fbcf48c19ec0d1:0x6db15529a97180d8).<br>🥾 Or day 2 of a late trek.<br>✈ Re-check the flight time in the BoA booking, and have the desk book the official airport taxi for 06:30. Pack, and buy breakfast. |
+| **Day 31** (Thu) | 🚕 **06:30** the official airport taxi from the hostel door (**Bs 80** ✅, 38 min): at [Alcantarí](https://www.google.com/maps?ftid=0x93fbd4534a037e1b:0xdab9c59c8a72e36d) ≈ 07:10.<br>🚐 Cheaper, the **Tulobo airport minibus** (**Bs 15** ✅; no timetable): leave on foot at **05:55**. See [*Leaving*](#-leaving-sucre--la-paz-day-31).<br>✈ **BoA OB573 09:05 → Cochabamba 09:45, OB610 10:40 → La Paz 11:25** ✅. Then the [La Paz guide](la-paz.md). |
 
 ## 🔖 Book (one click)
 
 Dates and 1 adult are pre-filled. The first channel listed is the cheapest. Location is the guests' location score on Booking. ⚠️ = time-sensitive.
 
-**Beds** (Day 24 → 30, 6 nights, the trek night included)
+**Beds** (Day 24 → 31, 7 nights, the trek night included)
 
 | | Bed | Location | Total | Book |
 |---|---|:---:|---|---|
-| ⭐ **Pick** | **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)** · 8- or 6-bed mixed dorm, privacy curtains | 9.8 | **US$33.06** ✅ on Hostelworld (8-bed, US$5.51 a night; 6-bed US$34.08)<br>Booking: US$34 ✅ (6-bed, pay at the property) | [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Villa-Oropeza-Hostel/Sucre/101313?from=2027-02-04&to=2027-02-10&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/bo/villa-oropeza-guest-house.html?checkin=2027-02-04&checkout=2027-02-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-02-04&checkout=2027-02-10&NumberofAdults=1&Rooms=1) |
-| Backup | **[Santa Teresa Alley Hostel](https://www.google.com/maps?ftid=0x93fbcf365f923c47:0x302dbf6480b119b4)** · 4-bed mixed dorm, privacy curtains | 9.5 | US$35 ✅ on Booking<br>Hostelworld: US$35.40 ✅ (US$5.90 a night) | [Booking](https://www.booking.com/hotel/bo/santa-teresa-alley-hostel.html?checkin=2027-02-04&checkout=2027-02-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Santa-Teresa-Alley-Hostel/Sucre/333998?from=2027-02-04&to=2027-02-10&guests=1&currency=USD) |
-| Private room | **[Los Balcones](https://www.google.com/maps?ftid=0x93fbcff17e3c212f:0x2f84f68e0188d1c0)** · budget twin | 9.9 | US$98.26 ✅ on Booking, the Genius price when signed in, before tax (US$110.40 without) | [Booking](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-02-04&checkout=2027-02-10&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78760415&checkin=2027-02-04&checkout=2027-02-10&NumberofAdults=1&Rooms=1) |
+| ⭐ **Pick** | **[Villa Oropeza Hostel](https://www.google.com/maps?ftid=0x93fbcf4a055700cf:0x29b6aa704df67dc4)** · 8- or 6-bed mixed dorm, privacy curtains | 9.8 | **US$39.53** ✅ on Hostelworld (8-bed, US$5.65 a night; 6-bed US$40.74), the same on a phone and in the app<br>Agoda US$39.76 ✅ and Booking US$40 ✅ (both 6-bed) | [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Villa-Oropeza-Hostel/Sucre/101313?from=2027-02-04&to=2027-02-11&guests=1&currency=USD) · [Booking](https://www.booking.com/hotel/bo/villa-oropeza-guest-house.html?checkin=2027-02-04&checkout=2027-02-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=1114745&checkin=2027-02-04&checkout=2027-02-11&NumberofAdults=1&Rooms=1) |
+| Backup | **[Santa Teresa Alley Hostel](https://www.google.com/maps?ftid=0x93fbcf365f923c47:0x302dbf6480b119b4)** · 4-bed mixed dorm, privacy curtains | 9.5 | **US$35** ✅ on Booking<br>Hostelworld: US$42.32 ✅ | [Booking](https://www.booking.com/hotel/bo/santa-teresa-alley-hostel.html?checkin=2027-02-04&checkout=2027-02-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Santa-Teresa-Alley-Hostel/Sucre/333998?from=2027-02-04&to=2027-02-11&guests=1&currency=USD) |
+| Private room | **[Los Balcones](https://www.google.com/maps?ftid=0x93fbcff17e3c212f:0x2f84f68e0188d1c0)** · budget twin | 9.9 | **US$69.22** ✅ on Booking, the Genius price when signed in, before tax (US$78.40 without); 1 left, free cancellation until the day before | [Booking](https://www.booking.com/hotel/bo/los-balcones.html?checkin=2027-02-04&checkout=2027-02-11&group_adults=1&no_rooms=1&group_children=0&selected_currency=USD) · [Agoda](https://www.agoda.com/partners/partnersearch.aspx?hid=78760415&checkin=2027-02-04&checkout=2027-02-11&NumberofAdults=1&Rooms=1) |
 
-- **The 6 nights include the trek night** (Day 25, in Maragua): for ≈ US$5.50 the big bag stays on your own bed, the booking still works if the trek moves, and you don't hunt for a bed on Carnaval Saturday.
+- **A private room is cheap this week:** Los Balcones' twin is ≈ US$10 a night, for US$30 more than the dorm in all.
+- **The 7 nights include the trek night** (Day 25, in Maragua): for ≈ US$5.65 the big bag stays on your own bed, the booking still works if the trek moves, and you don't hunt for a bed on Carnaval Saturday.
 - **Paying:** Hostelworld adds a small fee. Booking is paid at the property, with free cancellation until 18:00 on Day 24. The two were within cents of each other: take the cheaper on the day.
 
 **Transport and trek**
@@ -102,10 +105,10 @@ Dates and 1 adult are pre-filled. The first channel listed is the cheapest. Loca
 | In | 🚗 **Potosí → Sucre**, a shared car | when full → ≈ 14:00–14:30 🟡 | Bs 50–70 🟡 (≈ $4–6) | in Potosí, on the day |
 | In | 🚌 or the Trans Emperador bus | 12:30 → 16:30 | **$7** ✅ | in Potosí |
 | Trek | 🥾 **Maragua, 2 days, guided**, Jalq'a Tours | Day 25 → 26 | **US$125**; availability not confirmed 🟡 | [GetYourGuide](https://www.getyourguide.com/-t508350/?date_from=2027-02-05&adults=1) |
-| Out | 🚕 **Official airport taxi**, 38 min | Day 30 **06:30** | **Bs 80** ✅ (≈ $6.81) | the desk, on Day 28 or Day 29; cash |
-| Out, cheaper | 🚐 **Tulobo airport minibus**, ≈ 40 min. No timetable; early vans not confirmed 🟡 | at [its stop](https://www.google.com/maps?ftid=0x93fbcf301cfab50d:0x80a74a586fff0c64) by 06:20 | **Bs 15** ✅ (≈ $1.28) | cash |
-| ⚠️ Out | ✈ **BoA OB573 + OB610** → La Paz via Cochabamba; the only day flight | ⚠️ **No longer sold on Day 30**.<br>**Day 31 09:05 → 11:25**, or Day 30 09:05 → 17:10 | **$109.30** or $168.10 ✅, hold bags included | [BoA](https://www.boa.bo) (search SRE → LPB; no dated link) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTBqBRIDU1JFcgUSA0xQQkABSAGYAQI&curr=USD&hl=en) to compare |
-| Fallback | 🚌 **Night bus → La Paz**, cama, if the flight fails | Day 30 or Day 29, **19:00–20:00 → 06:00–07:00** | **$27.27–30.91** ✅ | [Tickets Bolivia](https://www.ticketsbolivia.com.bo/pasajes-en-bus/sucre-la_paz.php) or the [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) counters |
+| Out | 🚕 **Official airport taxi**, 38 min | Day 31 **06:30** | **Bs 80** ✅ (≈ $6.81) | the desk, on Day 30; cash |
+| Out, cheaper | 🚐 **Tulobo airport minibus**, ≈ 40 min. No timetable | at [its stop](https://www.google.com/maps?ftid=0x93fbcf301cfab50d:0x80a74a586fff0c64) by 06:20 | **Bs 15** ✅ (≈ $1.28) | cash |
+| ⚠️ Out | ✈ **BoA OB573 + OB610** → La Paz via Cochabamba; the only day flight | **Day 31 09:05 → 11:25** | **$109.30** ✅, hold bags included | [BoA](https://www.boa.bo) (search SRE → LPB; no dated link) · [Google Flights](https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDItMTFqBRIDU1JFcgUSA0xQQkABSAGYAQI&curr=USD&hl=en) to compare |
+| Fallback | 🚌 **Night bus → La Paz**, cama, if the flight fails | Day 31 or Day 30, **19:00–20:00 → 06:00–07:00** | **$27.27–30.91** ✅ | [Tickets Bolivia](https://www.ticketsbolivia.com.bo/pasajes-en-bus/sucre-la_paz.php) or the [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) counters |
 
 ## 🚌 Getting here: Uyuni → Potosí → Sucre, Day 24
 
@@ -141,7 +144,7 @@ The rule: Booking location ≥ 9.2 (ideally ≥ 9.4), then bed privacy curtains.
 
 <details><summary>Not chosen</summary>
 
-- **[Holis](https://www.google.com/maps?ftid=0x93fbcf15d2e851bd:0x8997dd622a82b885)** ([Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Holis/Sucre/330736?from=2027-02-04&to=2027-02-10&guests=1&currency=USD)), a 12-bed ensuite dorm, location 9.7: no bed curtains, and Booking's review summary mentions bedbugs.
+- **[Holis](https://www.google.com/maps?ftid=0x93fbcf15d2e851bd:0x8997dd622a82b885)** ([Hostelworld](https://www.hostelworld.com/pwa/hosteldetails.php/Holis/Sucre/330736?from=2027-02-04&to=2027-02-11&guests=1&currency=USD)), a 12-bed ensuite dorm, location 9.7: no bed curtains, and Booking's review summary mentions bedbugs.
 - **[Hospedaje Sarabia](https://www.google.com/maps?ftid=0x93fbcf0040e32c19:0x338c70457dfdb115)**, private rooms, location 9.8 (827 reviews): not priced for these nights.
 
 </details>
@@ -197,7 +200,7 @@ The rule: Booking location ≥ 9.2 (ideally ≥ 9.4), then bed privacy curtains.
 
 Book a free place on GuruWalk; pay the guide what you think it was worth. Both have English places every day of the stay ✅.
 
-- **Day 29, 09:30**, if you skip Churuquella or it's wet: **[Free Tour Sucre: Market, Alleyways & La Recoleta Viewpoint](https://www.guruwalk.com/walks/50949-free-tour-sucre-market-alleyways-la-recoleta-viewpoint)** (★ 4.93 from 257; 3 h) from [Plaza 25 de Mayo](https://www.google.com/maps?ftid=0x93fbcf36656fb06b:0x5e4f23584d3c808f) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.048106,-65.259272&travelmode=walking). In English at 09:30 and 14:30 on Day 28 and Day 29; at 10:00 and 14:30 on Day 26.
+- **Day 29, 09:30**, if you skip Churuquella or it's wet: **[Free Tour Sucre: Market, Alleyways & La Recoleta Viewpoint](https://www.guruwalk.com/walks/50949-free-tour-sucre-market-alleyways-la-recoleta-viewpoint)** (★ 4.93 from 257; 3 h) from [Plaza 25 de Mayo](https://www.google.com/maps?ftid=0x93fbcf36656fb06b:0x5e4f23584d3c808f) [🚶 6 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.048106,-65.259272&travelmode=walking). In English at 09:30 and 14:30 on Days 28, 29 and 30; at 10:00 and 14:30 on Day 26.
 - **[Hidden Sucre](https://www.guruwalk.com/walks/54164-pasos-a-traves-de-la-ciudad-blanca-historias-ocultas-sabores-locales-el-verdadero-sucre)** (★ 4.93 from 41) from [Plaza Monteagudo](https://www.google.com/maps?ftid=0x93fbcf36e7fda7cf:0xddd3394c1ba0f12a) [🚶 9 min](https://www.google.com/maps/dir/?api=1&origin=-19.0466826,-65.2626675&destination=-19.0486885,-65.2575973&travelmode=walking): 10:00 and 15:00 every day.
 
 ## 🍽️ Eat and drink
@@ -223,32 +226,32 @@ Book a free place on GuruWalk; pay the guide what you think it was worth. Both h
 
 - **Rain:** on ≈ 14 of February's 28 days, mostly afternoon thunderstorms; heavy (≥ 10 mm) on ≈ 1 day in 6. ≈ 19 °C by day, 10 °C at night.
 - 🎭 **Carnaval, Days 26–29:** water balloons, water pistols and spray foam on all four days, mostly aimed at passers-by. Phone and passport in a dry bag; clothes that can get wet. Avoid the drunk crowds late at night.
-- **The holidays, Days 28–29:** museums and banks shut; shops and the market run shorter hours (≈). Ash Wednesday (Day 30) is a normal working day ✅ on the 2026 pattern; the 2027 communiqué comes out ≈ a week before 🟡.
+- **The holidays, Days 28–29:** museums and banks shut; shops and the market run shorter hours (≈). Ash Wednesday (Day 30) is a working day ✅ on the 2026 pattern; the 2027 communiqué comes out ≈ a week before 🟡.
 - **Safety:** one of Bolivia's safest towns. The [tourist police](https://www.google.com/maps?ftid=0x93fbcf363c693d01:0x5cf5b92421eef146) are at [Plazuela Zudáñez](https://www.google.com/maps?ftid=0x93fbcf361f77a5b1:0x8638239adb6e867b) (Dalence 1).
-- **Cash:** withdraw on Day 24: the ATMs can run dry over the long weekend. Keep ≈ Bs 100 in small notes for the Day 30 airport taxi or minibus.
+- **Cash:** withdraw on Day 24: the ATMs can run dry over the long weekend. Keep ≈ Bs 100 in small notes for the Day 31 airport taxi or minibus.
 - **Laundry:** ≈ Bs 9–12 per kg. Most need half a day or more, and close on Sundays and the holidays (≈). Drop it on Day 24 only if it's promised for the Day 26 afternoon; otherwise wash at the hostel.
 - ⚠ **Blockades:** drivers blockaded the Sucre → Potosí road and Sucre itself in November 2026. ✅ The national strike ended in December 2026 with diesel fixed for three months, past your last Bolivian day (Day 37). The drivers' leaders have since talked of a new one: see the [region notes](chile-bolivia.md).
   - **Day 23:** check the news. Day 24's buses use the Uyuni–Potosí and Potosí–Sucre roads.
-  - **Day 28:** check the news and the [ABC road map](https://transitabilidad.abc.gob.bo). A blockade then matters on the airport road, or for the night-bus fallback. A drivers' strike would stop the airport minibus and the taxi alike.
+  - **Day 29:** check the news and the [ABC road map](https://transitabilidad.abc.gob.bo). A blockade then matters on the airport road, or for the night-bus fallback. A drivers' strike would stop the airport minibus and the taxi alike.
   - **Fares** are rising after the fuel-price change: every boliviano fare here may be higher. The airport fares are the July 2026 tariff.
 
-## ✈ Leaving: Sucre → La Paz, Day 30 (Ash Wednesday)
+## ✈ Leaving: Sucre → La Paz, Day 31
 
 The flight, the airport taxi and the night bus are priced in [*Book*](#-book-one-click).
 
 **The flight**
 
-- ✅ **One ticket, 55 min to change planes in Cochabamba.** US$104.00 + US$16.80 of taxes; 9 seats at that fare.
-- **Buy it early, on [boa.bo](https://www.boa.bo):** the only day flight on the day after Carnaval, and the fare steps up as seats sell. Agencies listed it at ≈ US$89–99 🟡 (Trip.com, Booking.com, Kiwi), but a retimed or cancelled flight is easier to sort out with the airline.
+- ✅ **One ticket, 55 min to change planes in Cochabamba.** US$109.30 with taxes; 9 seats at that fare.
+- **Buy it early, on [boa.bo](https://www.boa.bo):** the only day flight, in the week of Carnaval, and the fare steps up as seats sell. Agencies listed it at ≈ US$89–99 🟡 (Trip.com, Booking.com, Kiwi), but a retimed or cancelled flight is easier to sort out with the airline.
 - **No nonstop, and no other airline sells the route.** Look once at [flyecojet.aero](https://www.flyecojet.aero) before paying: an undated post there announces a "new route Sucre–La Paz" 🟡.
 - **Bags:** the "Flex" fare includes a personal item, a 7 kg cabin bag and two 23 kg hold bags ✅. If the desk weighs the backpack, check it in: it costs nothing.
 - **Risks:** Alcantarí closed for low cloud one day in December 2026, and BoA had days of delays and cancellations in late November 2026. Then the night bus, below.
-- **Other BoA flights** ✅: the Day 30 evening pair (OB579 20:45 → Cochabamba, OB624 → La Paz 23:05) costs the same US$120.80, but loses the La Paz afternoon and lands too late to count on the airport minibus. Day 31 starts at US$96.70. Every other routing on Day 29 or Day 30 is US$168.10 or more.
+- **Why not Day 30** ✅: on Ash Wednesday BoA no longer sells this connection. The 09:05 then lands at 17:10 (US$168.10), and the evening pair at 23:05 (US$120.80), too late to count on the airport minibus.
 
 **To the airport** ([Alcantarí airport](https://www.google.com/maps?ftid=0x93fbd4534a037e1b:0xdab9c59c8a72e36d), 30 km south; an ATM, no exchange desk)
 
 - 🚕 **The official taxi** (the Asociación Accidental de Taxis Alcantarí) is the plan. Bs 80 is the licensed fare from the centre ([Gobernación de Chuquisaca](https://www.facebook.com/GobChuquisaca/posts/gobernaci%C3%B3n-garantiz%C3%B3-el-servicio-legal-de-transporte-entre-sucre-y-el-aeropuert/1604302981254990/)): agree it before you get in.
-- 🚐 **The Tulobo minibus** saves Bs 65 (≈ $5.50), for a 05:55 start on foot and a van with no timetable. Whether its early vans run on Ash Wednesday is 🟡.
+- 🚐 **The Tulobo minibus** saves Bs 65 (≈ $5.50), for a 05:55 start on foot and a van with no timetable.
 
 <details><summary>The minibus, step by step</summary>
 
@@ -256,7 +259,7 @@ The flight, the airport taxi and the night bus are priced in [*Book*](#-book-one
 - **How it runs:** a van leaves when it fills (≈ 8 people), and the vans follow the flights ✅ ([Rather Be Exploring](https://ratherbeexploring.github.io/blog/how-to-get-to-and-from-sucre-airport-by-minibus/): for an 08:35 flight, at the stop at 06:00 and away at 06:20). One fixed fare ✅, cash. A short van's passengers split the empty seats (4 people paid Bs 20 each).
 - **By the clock:** 05:55 leave the hostel → 06:20 at the stop. The first van that fills leaves ≈ 06:30–06:50 (airport ≈ 07:10–07:30). The latest safe van pulls out by 07:00 (airport ≈ 07:40–07:45).
 - **No van moving at 07:00:** an official taxi; they wait at the stop. The last workable one leaves ≈ 07:30 (airport ≈ 08:10; BoA's check-in cut-off wasn't checked).
-- **First,** on Day 28 or Day 29, have the desk phone the stop about the early vans on Ash Wednesday. The number is on its Google Maps listing, which gives 05:30–17:00 every day.
+- **First,** on Day 30, have the desk phone the stop about the early vans. The number is on its Google Maps listing, which gives 05:30–17:00 every day.
 
 </details>
 
@@ -264,10 +267,10 @@ The flight, the airport taxi and the night bus are priced in [*Book*](#-book-one
 
 - Sucre's [bus terminal](https://www.google.com/maps?ftid=0x93fbcf2cd33087db:0x737fd9bca6262b76) → La Paz's main bus terminal: ≈ 11 h on the road, ≈ 12½ h door to door. All *cama* (lie-flat, three seats a row). No bus runs by day. The terminal fee is Bs 2.50.
 - **The buses** ✅, the same on both evenings: Expreso Tequila Pluss 19:00 → 06:00 or 20:00 → 07:00 (US$27.27) · Flota Emperador 20:00 → 07:00 (US$28) · Trans Copacabana MEM 19:30 → 06:30 and El Dorado 20:00 → 07:00 (US$30.91).
-- **On the Day 30 evening** (BoA cancels on the day): it saves ≈ US$90, and costs a night's sleep, the first La Paz afternoon and that night's booked La Paz bed. In La Paz 06:00–07:00 on Day 31, in time for that day's plan.
-- **On the Day 29 evening** (the flight is sold out when you come to buy): it also gives up the last Sucre night, on the drunkest night of Carnaval. One lead says some terminals shut on Carnaval Tuesday (Potosí's is named, Sucre's is not): ask at the terminal on Day 28.
+- **On the Day 31 evening** (BoA cancels on the day): it saves ≈ US$80, and costs a night's sleep, the first La Paz afternoon and that night's booked La Paz bed. In La Paz 06:00–07:00 on Day 32, in time for that day's plan.
+- **On the Day 30 evening** (the flight is sold out when you come to buy): it also gives up the last Sucre night.
 
-**At the other end:** minibus 212 from outside arrivals at El Alto runs to Sopocachi ([La Paz guide](la-paz.md#-getting-here-sucre--la-paz-day-30)).
+**At the other end:** minibus 212 from outside arrivals at El Alto runs to Sopocachi ([La Paz guide](la-paz.md#-getting-here-sucre--la-paz-day-31)).
 
 ---
 <sub>Photos: Google Maps contributors. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:20170805_Bolivia_1128%2B31_Pano_crop_Sucre_sRGB_(37926300676).jpg">Sucre panorama</a> (Dan Lundberg, CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Mirador_de_la_Recoleta_IMG_1445.jpg">Mirador de la Recoleta</a> (AbbyCF12, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Mar%C3%A1gua_-_Sucre.jpg">Marágua</a> (Yulacha, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Cal_Orcko_fossil_tracks_2.jpg">Cal Orck'o tracks</a> (John Martin Perry, CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:ChorizoChuquisaque%C3%B1o.jpg">Chorizo chuquisaqueño</a> (Akizia, CC BY-SA 4.0).</sub>
