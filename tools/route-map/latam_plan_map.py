@@ -256,7 +256,7 @@ for i,t in enumerate(['✈ on to Calama,', f'Day {_dnum(SN[5], 0)}']):
 waypoint(o, PC, *PMC, '✈ Puerto Montt', -9, 12, 'end', f'Puerto Montt airport (El Tepual): ✈ in from Punta Arenas (Day {_dnum(SN[3], 0)}), then the transfer to Puerto Varas')
 waypoint(o, PC, *ZCO, '✈ Temuco', -9, 4, 'end', f'Temuco airport: the van from Pucón, then ✈ to Santiago and Calama (Day {_dnum(SN[5], 0)})')
 waypoint(o, PC, *PUQ, 'Punta Arenas ✈', 8, 4, 'start', 'Punta Arenas airport: the 08:00 bus from Puerto Natales (≈ 2 h 30), then ✈ to Puerto Montt')
-waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: Base Torres as a day trip from town, then one hut night on the W (the Cuernos lake trail, the Valle del Francés), by park bus in and catamaran out')
+waypoint(o, PC, *TDP, 'the park', -8, 4, 'end', 'Torres del Paine: one hut night at Paine Grande (the Grey glacier, the Valle del Francés), then Base Torres as a day trip from town, by park bus in and catamaran out')
 for s_ in S:
     if s_[1] in CHI: draw_stop(o, PC, s_, dates=False, r=7.5)
 x,y=PC(*st['Torres del Paine'][3:5]); o.append(f'<text x="{x-10:.0f}" y="{y+18:.0f}" class="ink2 t-date halo" text-anchor="end">Puerto Natales</text>')
