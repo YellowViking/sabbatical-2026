@@ -96,6 +96,7 @@ A launchd job that drives the browser can't trust its start time. The Mac is usu
 - A tick in a dark wake waits: `pmset -g systemstate` lists `Graphics` when the Mac is fully awake. In a dark wake it lists only `CPU Network` (seen live on 17 Dec 2026, lid closed, on battery); the script logs what it read each time it waits.
 - The run holds `caffeinate -i -w <pid>`: on battery this Mac sleeps after one idle minute. It does not keep a lid-closed Mac awake: a sweep started under `caffeinate -i` with the lid shut ran only in two-second slices every 15 minutes (17 Dec 2026). Browser sweeps need the lid open.
 - A run counts only when it got data. Otherwise the slot stays due, the next try backs off (30 → 240 min), and 24 hours without data sends a notification.
+- **Daily report on everything unbooked** (`~/.local/share/trip-watch/daily.py`, launchd `com.buyuchen.trip-watch`): one run a morning reads all sites in parallel (about a minute), compares with the last earlier day, writes `latest.md` and sends one notification. A site that refuses is reported as not read and is left for the next tick. An item that could not be read is never reported as unchanged. Booked items go in `booked.txt`.
 - To see what happened to a run, put `pmset -g log | grep -E ' (Sleep|Wake|DarkWake) '` next to the job's log times. `par.sh` leaves each lane's raw output in `/tmp/par.*/`.
 
 ## One tab per site
